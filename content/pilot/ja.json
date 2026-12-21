@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "id": "ja-A1-1",
+  "language": "ja",
+  "level": "A1",
+  "title": "Premiers pas",
+  "objectives": [
+    "Saluer",
+    "Se présenter simplement"
+  ],
+  "lessons": [
+    {
+      "title": "Première présentation",
+      "text": "学生です。 — Je suis étudiant."
+    },
+    {
+      "title": "Les écritures",
+      "text": "Les hiragana et katakana représentent des mores ; les kanji représentent notamment des unités de sens. です marque ici une formulation polie."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "hello",
+      "target": "こんにちは",
+      "fr": "Bonjour"
+    },
+    {
+      "id": "thanks",
+      "target": "ありがとうございます",
+      "fr": "Merci"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "copule polie",
+      "forms": [
+        {
+          "target": "学生です",
+          "fr": "Je suis étudiant"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "g1",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "学生___。",
+      "answers": [
+        "です"
+      ],
+      "explanation": "学生です — Je suis étudiant"
+    },
+    {
+      "id": "l1",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "audio": "学生です。",
+      "answers": [
+        "Je suis étudiant.",
+        "Je suis étudiante."
+      ],
+      "explanation": "学生です。 — Je suis étudiant."
+    },
+    {
+      "id": "s1",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Présente-toi à voix haute.",
+      "reference": "学生です。"
+    },
+    {
+      "id": "k1",
+      "kind": "text",
+      "section": "writing",
+      "prompt": "Quel hiragana correspond à la voyelle a ?",
+      "answers": [
+        "あ"
+      ],
+      "explanation": "あ est le hiragana a."
+    }
+  ],
+  "scripts": [
+    {
+      "symbol": "あ",
+      "reading": "a",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "い",
+      "reading": "i",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "う",
+      "reading": "u",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "え",
+      "reading": "e",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "お",
+      "reading": "o",
+      "type": "hiragana"
+    }
+  ]
+}

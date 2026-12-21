@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "es-A1-1",
+  "language": "es",
+  "level": "A1",
+  "title": "Premiers pas",
+  "objectives": [
+    "Saluer",
+    "Se présenter simplement"
+  ],
+  "lessons": [
+    {
+      "title": "Première présentation",
+      "text": "Soy estudiante. — Je suis étudiant."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "hello",
+      "target": "Hola",
+      "fr": "Bonjour"
+    },
+    {
+      "id": "thanks",
+      "target": "Gracias",
+      "fr": "Merci"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "ser",
+      "forms": [
+        {
+          "target": "Yo soy",
+          "fr": "Je suis"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "g1",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Yo ___ estudiante.",
+      "answers": [
+        "soy"
+      ],
+      "explanation": "Yo soy — Je suis"
+    },
+    {
+      "id": "l1",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "audio": "Soy estudiante.",
+      "answers": [
+        "Je suis étudiant.",
+        "Je suis étudiante."
+      ],
+      "explanation": "Soy estudiante. — Je suis étudiant."
+    },
+    {
+      "id": "s1",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Présente-toi à voix haute.",
+      "reference": "Soy estudiante."
+    }
+  ],
+  "scripts": []
+}

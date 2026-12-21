@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "en-A1-1",
+  "language": "en",
+  "level": "A1",
+  "title": "Premiers pas",
+  "objectives": [
+    "Saluer",
+    "Se présenter simplement"
+  ],
+  "lessons": [
+    {
+      "title": "Première présentation",
+      "text": "I am a student. — Je suis étudiant."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "hello",
+      "target": "Hello",
+      "fr": "Bonjour"
+    },
+    {
+      "id": "thanks",
+      "target": "Thank you",
+      "fr": "Merci"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "be",
+      "forms": [
+        {
+          "target": "I am",
+          "fr": "Je suis"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "g1",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I ___ a student.",
+      "answers": [
+        "am"
+      ],
+      "explanation": "I am — Je suis"
+    },
+    {
+      "id": "l1",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "audio": "I am a student.",
+      "answers": [
+        "Je suis étudiant.",
+        "Je suis étudiante."
+      ],
+      "explanation": "I am a student. — Je suis étudiant."
+    },
+    {
+      "id": "s1",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Présente-toi à voix haute.",
+      "reference": "I am a student."
+    }
+  ],
+  "scripts": []
+}

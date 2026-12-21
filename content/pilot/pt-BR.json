@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "pt-BR-A1-1",
+  "language": "pt-BR",
+  "level": "A1",
+  "title": "Premiers pas",
+  "objectives": [
+    "Saluer",
+    "Se présenter simplement"
+  ],
+  "lessons": [
+    {
+      "title": "Première présentation",
+      "text": "Eu sou estudante. — Je suis étudiant."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "hello",
+      "target": "Olá",
+      "fr": "Bonjour"
+    },
+    {
+      "id": "thanks",
+      "target": "Obrigado",
+      "fr": "Merci"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "ser",
+      "forms": [
+        {
+          "target": "Eu sou",
+          "fr": "Je suis"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "g1",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Eu ___ estudante.",
+      "answers": [
+        "sou"
+      ],
+      "explanation": "Eu sou — Je suis"
+    },
+    {
+      "id": "l1",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "audio": "Eu sou estudante.",
+      "answers": [
+        "Je suis étudiant.",
+        "Je suis étudiante."
+      ],
+      "explanation": "Eu sou estudante. — Je suis étudiant."
+    },
+    {
+      "id": "s1",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Présente-toi à voix haute.",
+      "reference": "Eu sou estudante."
+    }
+  ],
+  "scripts": []
+}
