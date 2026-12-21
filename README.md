@@ -1,15 +1,4 @@
-# Língua Preview 0.63
+# Mise à jour V0.64 — Validation
+Sur develop, importer les fichiers de l'archive de mise à jour, puis remplacer le contenu de `.github/workflows/validate.yml` via l'éditeur GitHub (le fichier caché est aussi fourni séparément dans l'archive complète). Le workflow comporte deux jobs : checks et browser. Les deux doivent être verts. Le rapport Playwright est disponible dans Artifacts sur la page du run, y compris en cas d'échec. Ne pas fusionner main.
 
-Refactorisation de V0.62 : six modules ES dans src/engines (correction, exam, progression, rewards, animation, immersion). Les interfaces, le rendu Three.js, les sauvegardes et l'orchestration restent dans app.js. Aucun changement pédagogique voulu. Les clés de stockage restent inchangées.
-
-## Test local
-Node 24 recommandé : `npm test`. Puis `python3 -m http.server 8000` et ouvrir http://localhost:8000. Internet nécessaire pour Three.js et Urbanist.
-
-## GitHub
-Sur develop uniquement, importer index.html, README.md, package.json, sw.js, src/ et tests/ depuis cette archive à la racine. Le workflow .github/workflows/validate.yml de V0.62 reste inchangé. Commit V0.63 - Engine modules. Vérifier Actions, puis tester en navigateur. Ne pas fusionner main avant validation finale.
-
-## Préproduction facultative
-Créer un dépôt public Lingua-dev, importer l'archive complète (workflow caché facultatif pour ce dépôt de test), activer Settings > Pages > Deploy from a branch > main > / (root). URL attendue https://w8amin.github.io/Lingua-dev/ après publication. Synchronisation manuelle pour le moment. Les sauvegardes LocalStorage sont partagées entre chemins du même domaine : utiliser un profil navigateur distinct pour tester, sans effacer les données de production. Une synchronisation automatique inter-dépôts nécessitera une autorisation dédiée.
-
-## Limites
-Tests unitaires et structurels exécutés localement, pas de test complet navigateur ni de migration réelle des sauvegardes. Les moteurs sont partiellement isolés : le rendu, la validation des examens dans l'interface et les effets de progression restent dans app.js. Pas de certification linguistique exhaustive. Pas de Vite, TypeScript ou IndexedDB à ce stade.
+`npm test` contrôle désormais aussi les 224 parcours, les lacunes et les 202 tableaux. Pour les tests navigateur : `npm install`, `npx playwright install chromium`, `npm run test:browser`. Trois profils Chromium (ordinateur, Pixel 7 émulé, 320 px) et deux scénarios par profil : navigation, conjugaisons, sauvegarde après rechargement ; examen espagnol avec refus de réponse vide, réussite et déblocage. Les notes ouvertes sont saisies manuellement dans le test. Le serveur local reproduit le chemin GitHub Pages `/Lingua/`. Les tests ne couvrent pas encore le micro réel, tous les examens, ni les comparaisons visuelles pixel à pixel. Les captures et traces sont collectées en cas d'échec. Internet est nécessaire pour Three.js. Les tests Node ont réussi localement ; Chromium a refusé la navigation locale (ERR_BLOCKED_BY_ADMINISTRATOR), et le CDN est inaccessible depuis cet environnement. Les scénarios Playwright restent donc à exécuter dans GitHub Actions. Aucun changement de contenu ni de moteur ; titre et cache versionnés. Les tests structurels ne certifient pas la qualité linguistique.
