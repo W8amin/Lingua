@@ -1,0 +1,9 @@
+{
+  "name": "lingua-preview",
+  "version": "0.62.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/validate.js"
+  }
+}
