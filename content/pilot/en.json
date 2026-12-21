@@ -12,6 +12,10 @@
     {
       "title": "Première présentation",
       "text": "I am a student. — Je suis étudiant."
+    },
+    {
+      "title": "Saluer et remercier",
+      "text": "Hello — Bonjour. Thank you — Merci."
     }
   ],
   "vocabulary": [
@@ -23,7 +27,10 @@
     {
       "id": "thanks",
       "target": "Thank you",
-      "fr": "Merci"
+      "fr": "Merci",
+      "targetVariants": [
+        "Thanks"
+      ]
     }
   ],
   "grammar": [
@@ -46,7 +53,13 @@
       "answers": [
         "am"
       ],
-      "explanation": "I am — Je suis"
+      "explanation": "I am — Je suis",
+      "errors": [
+        {
+          "response": "is",
+          "explanation": "Avec I, on utilise am."
+        }
+      ]
     },
     {
       "id": "l1",
@@ -68,5 +81,96 @@
       "reference": "I am a student."
     }
   ],
-  "scripts": []
+  "scripts": [],
+  "exam": [
+    {
+      "id": "exam-v1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Quelle expression signifie « merci » ?",
+      "answers": [
+        "Thank you",
+        "Thanks"
+      ],
+      "explanation": "Réponse attendue : Thank you"
+    },
+    {
+      "id": "exam-v2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Que signifie « Hello » ?",
+      "answers": [
+        "Bonjour",
+        "Salut"
+      ],
+      "explanation": "Réponse attendue : Bonjour"
+    },
+    {
+      "id": "exam-g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Quel est le verbe ou la copule dans « I am a student. » ?",
+      "answers": [
+        "am"
+      ],
+      "explanation": "Réponse attendue : am"
+    },
+    {
+      "id": "exam-g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je suis étudiant.",
+      "answers": [
+        "I am a student.",
+        "I'm a student."
+      ],
+      "explanation": "Réponse attendue : I am a student."
+    },
+    {
+      "id": "exam-r1",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Hello! I am a student. — La personne est-elle étudiante ?",
+      "answers": [
+        "Oui"
+      ],
+      "explanation": "Réponse attendue : Oui"
+    },
+    {
+      "id": "exam-r2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Hello! I am a student. — Quelle salutation utilise la personne ?",
+      "answers": [
+        "Hello"
+      ],
+      "explanation": "Réponse attendue : Hello"
+    },
+    {
+      "id": "exam-w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Écris une salutation suivie de ton statut étudiant (situation fictive).",
+      "reference": "Hello! I am a student."
+    },
+    {
+      "id": "exam-l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Traduis le remerciement entendu.",
+      "audio": "Thank you!",
+      "answers": [
+        "Merci",
+        "Merci beaucoup"
+      ],
+      "explanation": "Thank you — Merci"
+    },
+    {
+      "id": "exam-s1",
+      "section": "speaking",
+      "kind": "open",
+      "prompt": "Salue puis présente-toi à voix haute. Transcris ensuite ce que tu as dit.",
+      "reference": "Hello! I am a student."
+    }
+  ]
 }

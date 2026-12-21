@@ -12,6 +12,10 @@
     {
       "title": "Première présentation",
       "text": "Eu sou estudante. — Je suis étudiant."
+    },
+    {
+      "title": "Saluer et remercier",
+      "text": "Olá — Bonjour. Obrigado — Merci."
     }
   ],
   "vocabulary": [
@@ -23,7 +27,10 @@
     {
       "id": "thanks",
       "target": "Obrigado",
-      "fr": "Merci"
+      "fr": "Merci",
+      "targetVariants": [
+        "Obrigada"
+      ]
     }
   ],
   "grammar": [
@@ -46,7 +53,13 @@
       "answers": [
         "sou"
       ],
-      "explanation": "Eu sou — Je suis"
+      "explanation": "Eu sou — Je suis",
+      "errors": [
+        {
+          "response": "estou",
+          "explanation": "Ser exprime ici une identité."
+        }
+      ]
     },
     {
       "id": "l1",
@@ -68,5 +81,96 @@
       "reference": "Eu sou estudante."
     }
   ],
-  "scripts": []
+  "scripts": [],
+  "exam": [
+    {
+      "id": "exam-v1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Quelle expression signifie « merci » ?",
+      "answers": [
+        "Obrigado",
+        "Obrigada"
+      ],
+      "explanation": "Réponse attendue : Obrigado"
+    },
+    {
+      "id": "exam-v2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Que signifie « Olá » ?",
+      "answers": [
+        "Bonjour",
+        "Salut"
+      ],
+      "explanation": "Réponse attendue : Bonjour"
+    },
+    {
+      "id": "exam-g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Quel est le verbe ou la copule dans « Sou estudante. » ?",
+      "answers": [
+        "sou"
+      ],
+      "explanation": "Réponse attendue : sou"
+    },
+    {
+      "id": "exam-g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je suis étudiant.",
+      "answers": [
+        "Sou estudante.",
+        "Eu sou estudante."
+      ],
+      "explanation": "Réponse attendue : Sou estudante."
+    },
+    {
+      "id": "exam-r1",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Olá! Sou estudante. — La personne est-elle étudiante ?",
+      "answers": [
+        "Oui"
+      ],
+      "explanation": "Réponse attendue : Oui"
+    },
+    {
+      "id": "exam-r2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Olá! Sou estudante. — Quelle salutation utilise la personne ?",
+      "answers": [
+        "Olá"
+      ],
+      "explanation": "Réponse attendue : Olá"
+    },
+    {
+      "id": "exam-w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Écris une salutation suivie de ton statut étudiant (situation fictive).",
+      "reference": "Olá! Sou estudante."
+    },
+    {
+      "id": "exam-l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Traduis le remerciement entendu.",
+      "audio": "Obrigado!",
+      "answers": [
+        "Merci",
+        "Merci beaucoup"
+      ],
+      "explanation": "Obrigado — Merci"
+    },
+    {
+      "id": "exam-s1",
+      "section": "speaking",
+      "kind": "open",
+      "prompt": "Salue puis présente-toi à voix haute. Transcris ensuite ce que tu as dit.",
+      "reference": "Olá! Sou estudante."
+    }
+  ]
 }

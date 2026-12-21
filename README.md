@@ -11,3 +11,6 @@ Importer l'archive update sur develop, conserver le workflow Ubuntu 24.04. `cont
 
 ## V0.67 — laboratoire pédagogique
 Nouveau format v2 expérimental dans content/pilot, quatre langues, page pilot.html accessible depuis Accueil. Aucun changement de progression officielle, examens, sauvegardes ou catalogues historiques. Japonais en laboratoire uniquement. Réponses ouvertes non notées. Pas de reconnaissance manuscrite ni de sauvegarde du pilote. Migration des modules historiques à venir.
+
+## V0.68 — examens pilotes
+Le laboratoire propose neuf activités distinctes dans six compétences pour chaque langue. Barème historique 100 points, seuil 80 et minima par compétence. Les productions libres restent non notées, sans autoévaluation. Le résultat partiel porte sur 70 points ; aucune note finale ni réussite ne sont déterminées et aucun résultat ne débloque un module officiel. Les variantes sont déclarées dans les données, les accents latins sont signalés sans accorder de point, les signes japonais ne sont pas assimilés. Pas de reconnaissance vocale ni de sauvegarde des examens pilotes. Les contenus sont des démonstrateurs courts, non des examens A1 complets.

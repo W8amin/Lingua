@@ -12,6 +12,10 @@
     {
       "title": "Première présentation",
       "text": "Soy estudiante. — Je suis étudiant."
+    },
+    {
+      "title": "Saluer et remercier",
+      "text": "Hola — Bonjour. Gracias — Merci."
     }
   ],
   "vocabulary": [
@@ -23,7 +27,8 @@
     {
       "id": "thanks",
       "target": "Gracias",
-      "fr": "Merci"
+      "fr": "Merci",
+      "targetVariants": []
     }
   ],
   "grammar": [
@@ -46,7 +51,13 @@
       "answers": [
         "soy"
       ],
-      "explanation": "Yo soy — Je suis"
+      "explanation": "Yo soy — Je suis",
+      "errors": [
+        {
+          "response": "estoy",
+          "explanation": "Ser exprime ici une identité."
+        }
+      ]
     },
     {
       "id": "l1",
@@ -68,5 +79,95 @@
       "reference": "Soy estudiante."
     }
   ],
-  "scripts": []
+  "scripts": [],
+  "exam": [
+    {
+      "id": "exam-v1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Quelle expression signifie « merci » ?",
+      "answers": [
+        "Gracias"
+      ],
+      "explanation": "Réponse attendue : Gracias"
+    },
+    {
+      "id": "exam-v2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Que signifie « Hola » ?",
+      "answers": [
+        "Bonjour",
+        "Salut"
+      ],
+      "explanation": "Réponse attendue : Bonjour"
+    },
+    {
+      "id": "exam-g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Quel est le verbe ou la copule dans « Soy estudiante. » ?",
+      "answers": [
+        "soy"
+      ],
+      "explanation": "Réponse attendue : soy"
+    },
+    {
+      "id": "exam-g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je suis étudiant.",
+      "answers": [
+        "Soy estudiante.",
+        "Yo soy estudiante."
+      ],
+      "explanation": "Réponse attendue : Soy estudiante."
+    },
+    {
+      "id": "exam-r1",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "¡Hola! Soy estudiante. — La personne est-elle étudiante ?",
+      "answers": [
+        "Oui"
+      ],
+      "explanation": "Réponse attendue : Oui"
+    },
+    {
+      "id": "exam-r2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "¡Hola! Soy estudiante. — Quelle salutation utilise la personne ?",
+      "answers": [
+        "Hola"
+      ],
+      "explanation": "Réponse attendue : Hola"
+    },
+    {
+      "id": "exam-w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Écris une salutation suivie de ton statut étudiant (situation fictive).",
+      "reference": "¡Hola! Soy estudiante."
+    },
+    {
+      "id": "exam-l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Traduis le remerciement entendu.",
+      "audio": "¡Gracias!",
+      "answers": [
+        "Merci",
+        "Merci beaucoup"
+      ],
+      "explanation": "Gracias — Merci"
+    },
+    {
+      "id": "exam-s1",
+      "section": "speaking",
+      "kind": "open",
+      "prompt": "Salue puis présente-toi à voix haute. Transcris ensuite ce que tu as dit.",
+      "reference": "¡Hola! Soy estudiante."
+    }
+  ]
 }

@@ -16,6 +16,10 @@
     {
       "title": "Les écritures",
       "text": "Les hiragana et katakana représentent des mores ; les kanji représentent notamment des unités de sens. です marque ici une formulation polie."
+    },
+    {
+      "title": "Saluer et remercier",
+      "text": "こんにちは — Bonjour. ありがとうございます — Merci."
     }
   ],
   "vocabulary": [
@@ -27,7 +31,8 @@
     {
       "id": "thanks",
       "target": "ありがとうございます",
-      "fr": "Merci"
+      "fr": "Merci",
+      "targetVariants": []
     }
   ],
   "grammar": [
@@ -50,7 +55,13 @@
       "answers": [
         "です"
       ],
-      "explanation": "学生です — Je suis étudiant"
+      "explanation": "学生です — Je suis étudiant",
+      "errors": [
+        {
+          "response": "ます",
+          "explanation": "La copule polie est です."
+        }
+      ]
     },
     {
       "id": "l1",
@@ -107,6 +118,95 @@
       "symbol": "お",
       "reading": "o",
       "type": "hiragana"
+    }
+  ],
+  "exam": [
+    {
+      "id": "exam-v1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Quelle expression signifie « merci » ?",
+      "answers": [
+        "ありがとうございます"
+      ],
+      "explanation": "Réponse attendue : ありがとうございます"
+    },
+    {
+      "id": "exam-v2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Que signifie « こんにちは » ?",
+      "answers": [
+        "Bonjour"
+      ],
+      "explanation": "Réponse attendue : Bonjour"
+    },
+    {
+      "id": "exam-g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Quel est le verbe ou la copule dans « 学生です。 » ?",
+      "answers": [
+        "です"
+      ],
+      "explanation": "Réponse attendue : です"
+    },
+    {
+      "id": "exam-g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je suis étudiant.",
+      "answers": [
+        "学生です。",
+        "がくせいです。"
+      ],
+      "explanation": "Réponse attendue : 学生です。"
+    },
+    {
+      "id": "exam-r1",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "こんにちは。学生です。 — La personne est-elle étudiante ?",
+      "answers": [
+        "Oui"
+      ],
+      "explanation": "Réponse attendue : Oui"
+    },
+    {
+      "id": "exam-r2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "こんにちは。学生です。 — Quelle salutation utilise la personne ?",
+      "answers": [
+        "こんにちは"
+      ],
+      "explanation": "Réponse attendue : こんにちは"
+    },
+    {
+      "id": "exam-w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Écris une salutation suivie de ton statut étudiant (situation fictive).",
+      "reference": "こんにちは。学生です。"
+    },
+    {
+      "id": "exam-l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Traduis le remerciement entendu.",
+      "audio": "ありがとうございます。",
+      "answers": [
+        "Merci",
+        "Merci beaucoup"
+      ],
+      "explanation": "ありがとうございます — Merci"
+    },
+    {
+      "id": "exam-s1",
+      "section": "speaking",
+      "kind": "open",
+      "prompt": "Salue puis présente-toi à voix haute. Transcris ensuite ce que tu as dit.",
+      "reference": "こんにちは。学生です。"
     }
   ]
 }
