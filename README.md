@@ -14,3 +14,6 @@ Nouveau format v2 expérimental dans content/pilot, quatre langues, page pilot.h
 
 ## V0.68 — examens pilotes
 Le laboratoire propose neuf activités distinctes dans six compétences pour chaque langue. Barème historique 100 points, seuil 80 et minima par compétence. Les productions libres restent non notées, sans autoévaluation. Le résultat partiel porte sur 70 points ; aucune note finale ni réussite ne sont déterminées et aucun résultat ne débloque un module officiel. Les variantes sont déclarées dans les données, les accents latins sont signalés sans accorder de point, les signes japonais ne sont pas assimilés. Pas de reconnaissance vocale ni de sauvegarde des examens pilotes. Les contenus sont des démonstrateurs courts, non des examens A1 complets.
+
+## V0.69
+Module pilote portugais enrichi : 7 leçons, 48 entrées lexicales, 9 verbes, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 productions orales, 2 écrites et 42 questions d’examen. Parcours officiel et sauvegardes inchangés. Productions libres non notées.
