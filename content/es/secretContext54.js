@@ -1,0 +1,1 @@
+export default ["Platicar : discuter, courant au Mexique ; camión : bus dans de nombreux contextes mexicains.", "Vos : pronom familier du Río de la Plata ; querés : présent du voseo.", "Usted : marque de respect ou de proximité selon la région colombienne ; verbe à la troisième personne."];

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "edition": "preview",
+  "contentVersion": "0.66.0",
+  "languages": [
+    {
+      "language": "pt-BR",
+      "active": true,
+      "counts": [
+        10,
+        12,
+        14,
+        18,
+        18
+      ],
+      "catalog": "pt-BR/catalog.json"
+    },
+    {
+      "language": "es",
+      "active": true,
+      "counts": [
+        10,
+        10,
+        12,
+        16,
+        16
+      ],
+      "catalog": "es/catalog.json"
+    },
+    {
+      "language": "en",
+      "active": true,
+      "counts": [
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "catalog": "en/catalog.json"
+    },
+    {
+      "language": "fr",
+      "active": false
+    },
+    {
+      "language": "it",
+      "active": false
+    },
+    {
+      "language": "ja",
+      "active": false
+    }
+  ]
+}

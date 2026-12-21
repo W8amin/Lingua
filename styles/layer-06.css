@@ -1,0 +1,13 @@
+
+#formation30,#lesson23{font-size:16px;line-height:1.5;overflow-wrap:break-word}
+#formation30 h2,#lesson23 h2{font-size:23px;line-height:1.25;letter-spacing:normal}
+#formation30 h3,#lesson23 h3{font-size:19px;line-height:1.35}
+#formation30 h4,#lesson23 h4{font-size:16px;line-height:1.4;margin:20px 0 10px}
+#formation30 p,#lesson23 p{margin:8px 0 14px}
+#formation30 small,#lesson23 small{font-size:13px;line-height:1.45}
+.conj56{display:grid;gap:0;margin:8px 0 20px;padding:4px 12px;background:#fff;border:1px solid #e1dfe8;border-radius:12px;min-width:0}
+.conj56>div{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start;gap:12px;padding:10px 0;min-width:0;line-height:1.4}
+.conj56>div+div{border-top:1px solid #eceaf0}
+.conj56>div>strong{font-size:16px!important;font-weight:600;letter-spacing:normal;overflow-wrap:break-word;min-width:0}
+.conj56>div>span{font-size:14px;line-height:1.45;color:#625e70;min-width:0;overflow-wrap:break-word}
+@media(max-width:350px){.conj56{padding-inline:9px}.conj56>div{gap:8px}.conj56>div>strong{font-size:15px!important}.conj56>div>span{font-size:13px}}
