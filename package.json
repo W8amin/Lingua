@@ -1,3 +1,4 @@
+
 {
   "name": "lingua-preview",
   "version": "0.66.0",
@@ -9,10 +10,5 @@
   },
   "devDependencies": {
     "@playwright/test": "1.56.1"
-  "version": "0.63.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "test": "node tests/validate.js && node tests/engines.js"
   }
 }
