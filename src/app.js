@@ -5,23 +5,20 @@ import { catalog, rad, angles } from "./engines/animation.js";
 import { level58 } from "./engines/immersion.js";
 import { counts39, levels39, chain, access } from "./engines/progression.js";
 import { schedule } from "./engines/rewards.js";
-import tracks52_0 from "../content/pt-BR/tracks52.js";
-import tracks52_1 from "../content/es/tracks52.js";
-import tracks52_2 from "../content/en/tracks52.js";
 import data_notes44 from "../content/shared/notes44.js";
 import data_native51 from "../content/shared/native51.js";
-import context54_0 from "../content/pt-BR/context54.js";
-import context54_1 from "../content/es/context54.js";
-import context54_2 from "../content/en/context54.js";
-import pedagogy57_0 from "../content/pt-BR/pedagogy57.js";
-import pedagogy57_1 from "../content/es/pedagogy57.js";
-import pedagogy57_2 from "../content/en/pedagogy57.js";
 import data_advanced49 from "../content/shared/advanced49.js";
-import secretContext54_0 from "../content/pt-BR/secretContext54.js";
-import secretContext54_1 from "../content/es/secretContext54.js";
-import secretContext54_2 from "../content/en/secretContext54.js";
 
 import * as T from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {createContentRepository, legacyArrays} from './services/content.js';
+const repository66=createContentRepository();
+let bundles66;
+try { bundles66=(await Promise.all(['pt-BR','es','en'].map(l=>repository66.load(l)))).map(legacyArrays); }
+catch(e){document.getElementById('error').textContent='Impossible de charger les contenus. Actualisez la page.';throw e;}
+const [tracks52_0,tracks52_1,tracks52_2]=bundles66.map(b=>b.tracks);
+const [context54_0,context54_1,context54_2]=bundles66.map(b=>b.context);
+const [pedagogy57_0,pedagogy57_1,pedagogy57_2]=bundles66.map(b=>b.pedagogy);
+const [secretContext54_0,secretContext54_1,secretContext54_2]=bundles66.map(b=>b.secrets);
 const localStorage=createStorage(window.localStorage,window.indexedDB,location.pathname);
 localStorage.initialize().catch(e=>console.warn("Sauvegarde IndexedDB",e));
 const $=id=>document.getElementById(id),view=$('view');let renderer;try{renderer=new T.WebGLRenderer({antialias:true})}catch(e){$('error').textContent='WebGL indisponible sur ce navigateur.';throw e}renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;view.prepend(renderer.domElement);$('error').remove();const scene=new T.Scene(),camera=new T.PerspectiveCamera(42,1,.1,150),controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.maxPolarAngle=Math.PI/2.05;let actors=[], animated=true;let group=new T.Group();scene.add(group);const ambient=new T.HemisphereLight(0xdceeff,0x8b8170,2.1),sun=new T.DirectionalLight(0xffe6c4,3);sun.position.set(-18,32,14);sun.castShadow=true;Object.assign(sun.shadow.camera,{left:-32,right:32,top:32,bottom:-32,far:100});sun.shadow.mapSize.set(2048,2048);scene.add(ambient,sun);let dest=0,mode='world',night=false,pose=false,progress=60,qi=0,xp=0;let earned=new Set();try{let s=JSON.parse(localStorage.getItem('lingua3d')||'{}');xp=s.xp||0;earned=new Set(s.earned||[])}catch{}const cities=['Brésil','Madrid','Londres','Paris','Rome','Tokyo'];const mat=c=>new T.MeshStandardMaterial({color:c,roughness:.8});function mesh(geo,c,x,y,z,parent=group){let m=new T.Mesh(geo,mat(c));m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m}function box(x,y,z,w,h,d,c,p=group){return mesh(new T.BoxGeometry(w,h,d),c,x,y+h/2,z,p)}function ell(x,y,z,a,b,c,col,p=group){let m=mesh(new T.SphereGeometry(1,32,20),col,x,y,z,p);m.scale.set(a,b,c);return m}function limb(a,b,r1,r2,c,p=group){let v=new T.Vector3(...a),w=new T.Vector3(...b),d=w.clone().sub(v),m=mesh(new T.CylinderGeometry(r2,r1,d.length(),24),c,...v.clone().add(w).multiplyScalar(.5).toArray(),p);m.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());return m}function tree(x,z){limb([x,0,z],[x,.9,z],.08,.04,0x80654c);ell(x,1.15,z,.42,.65,.42,0x4c7550)}function building(x,z,h,i){let col=[0xd4c0a3,0xe4d7c2,0xb5c4c6,0xc2a38e][i%4];box(x,0,z,1.2,h,1.2,col);box(x,h,z,1.32,.12,1.32,0x8b8177);for(let y=.4;y<h-.15;y+=.52)for(let k of [-.32,.32]){box(x+k,y,z+.61,.19,.25,.025,0x536d78);box(x+.61,y,z+k,.025,.25,.19,0x536d78)}}function clear(){actors=[];group.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose()}});scene.remove(group);group=new T.Group();scene.add(group)}
@@ -304,7 +301,7 @@ let oldTry38=tryOn;tryOn=function(a){oldTry38(a);saveAppearance38()};
 document.addEventListener('change',saveAppearance38);document.addEventListener('click',()=>queueMicrotask(saveAppearance38));window.addEventListener('pagehide',saveAppearance38);
 function keys38(){return localStorage.keys()}
 function snapshot38(){saveAppearance38();return snapshot(localStorage)}
-function export38(){try{let b=new Blob([JSON.stringify({app:'Lingua',schema:2,version:'0.65',exportedAt:new Date().toISOString(),data:snapshot38()},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='lingua-sauvegarde-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){notice38('Export impossible : '+e.message)}}
+function export38(){try{let b=new Blob([JSON.stringify({app:'Lingua',schema:2,version:'0.66',exportedAt:new Date().toISOString(),data:snapshot38()},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='lingua-sauvegarde-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){notice38('Export impossible : '+e.message)}}
 async function import38(file){try{if(!file||file.size>5000000)throw Error('Fichier absent ou trop volumineux');let data=parseBackup(JSON.parse(await file.text()));if(!confirm('Remplacer la progression locale par cette sauvegarde ?'))return;saveAppearance38();restoring38=true;await localStorage.restore(data);location.reload()}catch(e){restoring38=false;notice38('Restauration impossible : '+e.message)}}
 async function reset38(){if(!confirm('Effacer toute ta progression Língua sur cet appareil ?')||!confirm('Confirmer la réinitialisation ?'))return;try{restoring38=true;await localStorage.reset();location.reload()}catch(e){restoring38=false;notice38('Réinitialisation impossible : '+e.message)}}
 async function recover65(key){try{let b=await localStorage.read(key);if(!b)throw Error('Aucune sauvegarde disponible');if(!confirm('Restaurer la sauvegarde du '+b.at+' ?'))return;restoring38=true;await localStorage.restore(b.data);location.reload()}catch(e){restoring38=false;notice38('Récupération impossible : '+e.message)}}
