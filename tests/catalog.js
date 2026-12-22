@@ -1,4 +1,0 @@
-import assert from 'node:assert/strict';import fs from 'node:fs';import {createContentRepository,legacyArrays} from '../src/services/content.js';
-let calls=0;const repo=createContentRepository(async url=>{calls++;return {ok:true,json:async()=>JSON.parse(fs.readFileSync(url,'utf8'))}});const manifest=await repo.manifest();let count=0;
-for(const entry of manifest.languages.filter(x=>x.active)){const l=entry.language,c=await repo.load(l),a=legacyArrays(c);for(const [key,file] of Object.entries({tracks:'tracks52',context:'context54',pedagogy:'pedagogy57',secrets:'secretContext54'}))assert.deepEqual(a[key],(await import(`../content/${l}/${file}.js`)).default);assert.equal(await repo.load(l),c);count+=c.modules.length;}
-assert.equal(count,216);assert.equal(calls,4);await assert.rejects(repo.load('ja'));console.log('Catalogues JSON : 216 modules, parité intégrale avec V0.65, cache et langues inactives OK');

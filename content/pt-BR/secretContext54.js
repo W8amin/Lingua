@@ -1,1 +1,0 @@
-export default ["Pequeno-almoço : petit-déjeuner au Portugal ; apanhar o autocarro : prendre le bus. Au Brésil : café da manhã, pegar o ônibus.", "Candongueiro : taxi collectif en Angola ; apanhar : prendre un transport."];
