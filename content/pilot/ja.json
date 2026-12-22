@@ -13,8 +13,15 @@
   "lessons": [
     {
       "title": "Salutations et politesse",
-      "text": "おはようございます : bonjour le matin. こんにちは : bonjour en journée. こんばんは : bonsoir. ありがとうございます : merci. すみません : excusez-moi. Les formules polies conviennent aux premières rencontres.",
+      "text": "おはようございます : bonjour le matin. こんにちは : bonjour en journée. こんばんは : bonsoir. ありがとうございます : merci. すみません : excusez-moi. Les formules polies conviennent aux premières rencontres.\n\nRepère culturel : Lors d’une première rencontre, はじめまして puis よろしくお願いします sont des formules courantes. Une légère inclinaison du buste peut accompagner la salutation. Le suffixe さん suit souvent le nom d’autrui, mais pas son propre nom.\nDans こんにちは et こんばんは, le は final se prononce wa.",
       "audioExamples": [
+        "おはようございます",
+        "こんにちは",
+        "こんばんは",
+        "ありがとうございます",
+        "すみません"
+      ],
+      "audioReadings": [
         "おはようございます",
         "こんにちは",
         "こんばんは",
@@ -28,12 +35,21 @@
       "audioExamples": [
         "わたし",
         "フランス"
+      ],
+      "audioReadings": [
+        "わたし",
+        "フランス"
       ]
     },
     {
       "title": "Premiers hiragana",
       "text": "Étudie les séries あいうえお、かきくけこ、さしすせそ. Chaque signe représente une more ici. Le rythme japonais repose sur ces unités. Les autres signes seront étudiés progressivement.",
       "audioExamples": [
+        "あいうえお",
+        "かきくけこ",
+        "さしすせそ"
+      ],
+      "audioReadings": [
         "あいうえお",
         "かきくけこ",
         "さしすせそ"
@@ -45,6 +61,10 @@
       "audioExamples": [
         "私は学生です。",
         "フランス人です。"
+      ],
+      "audioReadings": [
+        "わたしは がくせいです。",
+        "フランスじんです。"
       ]
     },
     {
@@ -54,6 +74,11 @@
         "学生ですか。",
         "日本の大学",
         "私も学生です。"
+      ],
+      "audioReadings": [
+        "がくせいですか。",
+        "にほんの だいがく",
+        "わたしも がくせいです。"
       ]
     },
     {
@@ -63,6 +88,11 @@
         "学生です。",
         "学生ではありません。",
         "学生じゃありません。"
+      ],
+      "audioReadings": [
+        "がくせいです。",
+        "がくせいでは ありません。",
+        "がくせいじゃ ありません。"
       ]
     },
     {
@@ -78,6 +108,17 @@
         "いいえ、学生ではありません。",
         "先生ですか。",
         "はい、先生です。"
+      ],
+      "audioReadings": [
+        "はじめまして。",
+        "マリです。",
+        "よろしく おねがいします。",
+        "かいしゃいんですか。",
+        "はい、かいしゃいんです。",
+        "がくせいですか。",
+        "いいえ、がくせいでは ありません。",
+        "せんせいですか。",
+        "はい、せんせいです。"
       ]
     }
   ],

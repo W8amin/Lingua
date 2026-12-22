@@ -13,7 +13,7 @@
   "lessons": [
     {
       "title": "1. Saluer et prendre congé",
-      "text": "Olá est neutre ; Oi est courant et informel. Bom dia le matin, boa tarde l’après-midi, boa noite le soir ou au coucher. Tudo bem? — Tudo bem, e você? Tchau est courant pour partir. Até logo signifie à bientôt. Obrigado si le locuteur est masculin, obrigada si féminin.",
+      "text": "Olá est neutre ; Oi est courant et informel. Bom dia le matin, boa tarde l’après-midi, boa noite le soir ou au coucher. Tudo bem? — Tudo bem, e você? Tchau est courant pour partir. Até logo signifie à bientôt. Obrigado si le locuteur est masculin, obrigada si féminin.\n\nRepère culturel : Au Brésil, você est très courant, mais tu existe aussi selon la région. Dans un café, Um café, por favor est une demande polie. A gente signifie nous dans la conversation et prend un verbe à la troisième personne du singulier.",
       "audioExamples": [
         "Olá",
         "Oi",
@@ -27,7 +27,7 @@
     },
     {
       "title": "2. Sons et alphabet",
-      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).",
+      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).\nLe ç se prononce comme s dans açúcar. Les lettres k, w et y sont notamment utilisées dans des noms et emprunts.",
       "audioExamples": [
         "banho",
         "filho",
@@ -37,7 +37,8 @@
         "não",
         "amigo",
         "dia",
-        "tia"
+        "tia",
+        "á, bê, cê, dê, é, efe, gê, agá, i, jota, cá, ele, eme, ene, ó, pê, quê, erre, esse, tê, u, vê, dáblio, xis, ípsilon, zê"
       ]
     },
     {

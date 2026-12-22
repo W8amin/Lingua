@@ -13,7 +13,7 @@
   "lessons": [
     {
       "title": "1. Greetings and introductions",
-      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis.",
+      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis.\n\nRepère culturel : Au Royaume-Uni, cheers peut signifier merci dans un échange informel. Aux États-Unis, Hi est courant dans les premières rencontres. Good evening sert à saluer, Good night à prendre congé ; ces usages ne sont pas réservés à un seul pays.",
       "audioExamples": [
         "Hello",
         "Hi",
@@ -26,12 +26,15 @@
     },
     {
       "title": "2. Sons et orthographe",
-      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t.",
+      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t.\nShip /ʃɪp/ et sheep /ʃiːp/ diffèrent par la qualité et souvent la durée de la voyelle. Thank commence par /θ/, sans vibration des cordes vocales ; this commence par /ð/, avec vibration.",
       "audioExamples": [
         "ship",
         "sheep",
         "thank",
-        "name"
+        "name",
+        "this",
+        "think",
+        "thank"
       ]
     },
     {

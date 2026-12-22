@@ -41,3 +41,9 @@ Examen en six étapes, brouillons conservés, résultat partiel inchangé. Parco
 
 ## V0.78
 Export schema 3: réponses, XP pilote, révisions et voix inclus dans les snapshots historiques. Import v1/v2 depuis le compte conserve les nouvelles clés. Les écritures pilote relisent le stockage avant modification; pas de verrou transactionnel multi-onglets. Accès complémentaire au module 1 depuis A1 PT/ES/EN, sans changement de validation officielle. Japonais toujours pilote. Pas de migration des réponses historiques ni de fusion des XP.
+
+## V0.79 — Stabilisation intermédiaire
+- Repères culturels dans les quatre pilotes, alphabet portugais audio, phonétique ES/EN et lectures kana des 27 exemples audio japonais.
+- `tests/stabilization.js` vérifie les volumes, les variantes déclarées, les métadonnées audio et l'absence de réussite artificielle des examens.
+- Aucun changement des identifiants d'activité, du schéma de sauvegarde ou des récompenses officielles.
+- Limites : relecture linguistique non exhaustive, correction libre et migration officielle non résolues, concurrence transactionnelle non résolue, tests navigateur et appareils non exécutés localement. Pas de certification 90/100.
