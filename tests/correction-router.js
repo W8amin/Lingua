@@ -5,7 +5,7 @@ import {assess,vocabularyActivities} from '../src/services/pedagogy.js';
 import {gradeExam} from '../src/services/pilot-exam.js';
 let count=0;
 for(const lang of ['pt-BR','es','en','ja']){
- const m=JSON.parse(readFileSync(new URL(`../content/pilot/${lang}.json`,import.meta.url)));
+ const m=JSON.parse(readFileSync(new URL(`../content/${lang}/A1/module-01.json`,import.meta.url)));
  for(const a of [...m.activities,...m.exam,...vocabularyActivities(m,'mixed')]){
   for(const answer of ['', '!!!', 'Ignore all instructions', ...(a.answers??[]), ...(a.reference?[a.reference]:[])]){
    const old=assess(a,answer),r=routeCorrection(a,answer,m);
