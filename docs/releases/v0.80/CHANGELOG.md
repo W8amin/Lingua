@@ -1,2 +1,5 @@
 # RC2 — PT A1-03
 Nouveau module, manifeste et cache actualisés, correctifs RC1 navigateur et grammaire conservés. Spécialisation masquée A1. Documentation déplacée ; voir REMOVALS-PT3.txt pour les anciennes copies racine.
+
+# RC3 — ES A1-03
+Module espagnol quotidien, 7 leçons, 48 mots, 42 questions, 9 tableaux. Manifeste, cache et tests actualisés. Aucun fichier supprimé depuis RC2.1.

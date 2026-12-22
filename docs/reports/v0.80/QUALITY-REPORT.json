@@ -40,6 +40,14 @@
     "warnings": []
   },
   {
+    "id": "es-A1-3",
+    "fr": 5,
+    "target": 5,
+    "vocabularyQuestions": 10,
+    "repeated": [],
+    "warnings": []
+  },
+  {
     "id": "en-A1-1",
     "fr": 5,
     "target": 5,

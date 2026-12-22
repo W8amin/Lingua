@@ -125,3 +125,5 @@ Voir docs/audits/v0.80/AUDIT-STABILISATION.md et docs/reports/v0.80/TEST-REPORT-
 Voir docs/reports/v0.80/RECETTE-RC1.md et docs/reports/v0.80/TEST-REPORT-RC1.txt.
 
 RC2 : module PT A1-03, spécialisation masquée au A1, documentation dans docs/. Voir docs/audits/v0.80/AUDIT-PT3.md.
+
+RC3 : module ES A1-03, voir docs/audits/v0.80/AUDIT-ES3.md et docs/reports/v0.80/TEST-REPORT-ES3.txt.

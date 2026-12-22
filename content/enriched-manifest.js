@@ -25,6 +25,11 @@ export const entries = [
     "prerequisite": "es-A1-1"
   },
   {
+    "id": "es-A1-3",
+    "title": "La vie quotidienne et les habitudes",
+    "prerequisite": "es-A1-2"
+  },
+  {
     "id": "en-A1-1",
     "title": "Premiers pas",
     "prerequisite": null

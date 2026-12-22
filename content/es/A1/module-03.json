@@ -1,0 +1,2012 @@
+{
+  "schemaVersion": 2,
+  "id": "es-A1-3",
+  "language": "es",
+  "level": "A1",
+  "title": "La vie quotidienne et les habitudes",
+  "objectives": [
+    "Décrire sa routine au présent",
+    "Dire l’heure et la fréquence",
+    "Employer les verbes réfléchis et les variantes régionales"
+  ],
+  "lessons": [
+    {
+      "title": "Le présent régulier",
+      "text": "Le présent décrit une habitude ou un fait actuel. Retire -ar, -er ou -ir et ajoute les terminaisons du tableau. Pour yo : -o ; tú : -as/-es/-es ; él, ella, usted : -a/-e/-e ; nosotros : -amos/-emos/-imos ; vosotros : -áis/-éis/-ís ; ellos, ellas, ustedes : -an/-en/-en. Le sujet peut être omis. No précède le verbe. En Argentine, vos prend -ás/-és/-ís : vos hablás, comés, vivís. En Espagne, vosotros est courant entre proches ; en Amérique latine, ustedes est habituel au pluriel.",
+      "audioExamples": [
+        "Estudio español.",
+        "Vos comés pan.",
+        "Vivimos aquí."
+      ],
+      "audioTranslations": [
+        "J’étudie l’espagnol.",
+        "Tu manges du pain.",
+        "Nous vivons ici."
+      ]
+    },
+    {
+      "title": "Les verbes irréguliers",
+      "text": "Ir (aller) : voy, vas, va, vamos, vais, van. Hacer (faire) : hago à la première personne, puis haces, hace, hacemos, hacéis, hacen. Salir (sortir) : salgo, sales, sale, salimos, salís, salen. Dormir (dormir) change o en ue lorsque le radical est accentué : duermo, duermes, duerme, duermen, mais dormimos et dormís. Avec vos : dormís. Ir a + lieu indique une destination ; a + el devient al. Despertarse (se réveiller) change e en ie : me despierto, te despiertas, se despierta, mais nos despertamos, os despertáis ; vos te despertás. Volver (revenir) change o en ue : vuelvo, vuelve, mais volvemos. Almorzar suit le même changement : almuerzo, almorzamos.",
+      "audioExamples": [
+        "Voy al parque.",
+        "Hago deporte.",
+        "Salgo de casa.",
+        "Dormimos ocho horas.",
+        "Me despierto a las seis.",
+        "Vuelvo a casa.",
+        "Almuerzo a la una."
+      ],
+      "audioTranslations": [
+        "Je vais au parc.",
+        "Je fais du sport.",
+        "Je sors de chez moi.",
+        "Nous dormons huit heures.",
+        "Je me réveille à six heures.",
+        "Je rentre à la maison.",
+        "Je déjeune à une heure."
+      ]
+    },
+    {
+      "title": "Les verbes réfléchis",
+      "text": "Levantarse signifie se lever ; levantar signifie lever quelque chose. Au présent, place me, te, se, nos, os, se avant le verbe conjugué. Vos utilise te, ustedes utilise se. Ducharse signifie se doucher. Acostarse (se coucher) change o en ue sauf avec nosotros, vosotros et vos : me acuesto, nos acostamos. La négation précède le pronom : no me levanto. Pour une partie du corps, on emploie souvent l’article : me lavo las manos.",
+      "audioExamples": [
+        "Me levanto temprano.",
+        "Te duchas por la mañana.",
+        "Nos acostamos tarde."
+      ],
+      "audioTranslations": [
+        "Je me lève tôt.",
+        "Tu te douches le matin.",
+        "Nous nous couchons tard."
+      ]
+    },
+    {
+      "title": "L’heure et la fréquence",
+      "text": "Pour dire l’heure : es la una, son las dos. Pour situer une action : a la una, a las dos. Y media = et demie ; y cuarto = et quart. De la mañana/tarde/noche précise le moment : las ocho de la noche = 20 h. Por la mañana = le matin ; en la mañana est courant dans plusieurs pays américains. Siempre = toujours, a veces = parfois, nunca = jamais. Nunca avant le verbe suffit ; après le verbe, il faut no : no salgo nunca. Los lunes indique une habitude. Prononciation : le h de hora est muet ; ñ dans mañana représente /ɲ/, comme gn dans montagne. Le j de trabajo est une friction, souvent plus douce en Amérique latine. En Espagne centrale, z et c devant e/i se prononcent souvent /θ/, ailleurs généralement /s/.",
+      "audioExamples": [
+        "Es la una.",
+        "Son las siete y media.",
+        "Ceno a las ocho de la noche.",
+        "Nunca trabajo los domingos."
+      ],
+      "audioTranslations": [
+        "Il est une heure.",
+        "Il est sept heures et demie.",
+        "Je dîne à vingt heures.",
+        "Je ne travaille jamais le dimanche."
+      ]
+    },
+    {
+      "title": "Dialogue — Le matin",
+      "text": "Ana : ¿A qué hora te levantas?\nLuis : Me levanto a las siete. Después me ducho y desayuno.\nAna : ¿Desayunas en casa?\nLuis : Sí, siempre desayuno en casa.\nDespués indique la succession. ¿A qué hora? demande l’heure d’une action. Desayunar signifie prendre le petit-déjeuner.",
+      "audioExamples": [
+        "¿A qué hora te levantas?",
+        "Me levanto a las siete.",
+        "Después me ducho y desayuno.",
+        "¿Desayunas en casa?",
+        "Sí, siempre desayuno en casa."
+      ],
+      "audioTranslations": [
+        "À quelle heure te lèves-tu ?",
+        "Je me lève à sept heures.",
+        "Ensuite je me douche et je prends mon petit-déjeuner.",
+        "Prends-tu ton petit-déjeuner chez toi ?",
+        "Oui, je prends toujours mon petit-déjeuner chez moi."
+      ]
+    },
+    {
+      "title": "Dialogue — Après le travail",
+      "text": "Marta : ¿Qué haces por la tarde?\nPablo : Salgo del trabajo a las cinco y voy al parque.\nMarta : ¿Caminas todos los días?\nPablo : No, a veces leo en casa.\nDel = de + el. Todos los días exprime la fréquence. Leer se conjugue comme comer au présent : leo, lees, lee, leemos, leéis, leen.",
+      "audioExamples": [
+        "¿Qué haces por la tarde?",
+        "Salgo del trabajo a las cinco y voy al parque.",
+        "¿Caminas todos los días?",
+        "No, a veces leo en casa."
+      ],
+      "audioTranslations": [
+        "Que fais-tu l’après-midi ?",
+        "Je sors du travail à cinq heures et je vais au parc.",
+        "Marches-tu tous les jours ?",
+        "Non, parfois je lis chez moi."
+      ]
+    },
+    {
+      "title": "Dialogue — Le week-end",
+      "text": "Lucía : ¿Qué hacés los sábados?\nDiego : Visito a mi hermana y almorzamos juntos.\nLucía : ¿Y los domingos?\nDiego : Descanso y me acuesto temprano.\nHacés est la forme de vos, courante en Argentine. Almorzar désigne généralement le déjeuner en Amérique latine ; en Espagne, comer est souvent utilisé pour le repas de midi et almorzar peut désigner une collation matinale. La préposition a précède une personne déterminée : visito a mi hermana.",
+      "audioExamples": [
+        "¿Qué hacés los sábados?",
+        "Visito a mi hermana y almorzamos juntos.",
+        "¿Y los domingos?",
+        "Descanso y me acuesto temprano."
+      ],
+      "audioTranslations": [
+        "Que fais-tu le samedi ?",
+        "Je rends visite à ma sœur et nous déjeunons ensemble.",
+        "Et le dimanche ?",
+        "Je me repose et je me couche tôt."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "levantarse",
+      "fr": "se lever"
+    },
+    {
+      "id": "v2",
+      "target": "ducharse",
+      "fr": "se doucher"
+    },
+    {
+      "id": "v3",
+      "target": "acostarse",
+      "fr": "se coucher"
+    },
+    {
+      "id": "v4",
+      "target": "despertarse",
+      "fr": "se réveiller"
+    },
+    {
+      "id": "v5",
+      "target": "desayunar",
+      "fr": "prendre le petit-déjeuner"
+    },
+    {
+      "id": "v6",
+      "target": "almorzar",
+      "fr": "déjeuner"
+    },
+    {
+      "id": "v7",
+      "target": "cenar",
+      "fr": "dîner"
+    },
+    {
+      "id": "v8",
+      "target": "trabajar",
+      "fr": "travailler"
+    },
+    {
+      "id": "v9",
+      "target": "estudiar",
+      "fr": "étudier"
+    },
+    {
+      "id": "v10",
+      "target": "caminar",
+      "fr": "marcher"
+    },
+    {
+      "id": "v11",
+      "target": "leer",
+      "fr": "lire"
+    },
+    {
+      "id": "v12",
+      "target": "dormir",
+      "fr": "dormir"
+    },
+    {
+      "id": "v13",
+      "target": "salir",
+      "fr": "sortir"
+    },
+    {
+      "id": "v14",
+      "target": "hacer",
+      "fr": "faire"
+    },
+    {
+      "id": "v15",
+      "target": "ir",
+      "fr": "aller"
+    },
+    {
+      "id": "v16",
+      "target": "volver",
+      "fr": "revenir",
+      "frVariants": [
+        "rentrer",
+        "retourner"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "descansar",
+      "fr": "se reposer"
+    },
+    {
+      "id": "v18",
+      "target": "beber",
+      "fr": "boire"
+    },
+    {
+      "id": "v19",
+      "target": "comer",
+      "fr": "manger"
+    },
+    {
+      "id": "v20",
+      "target": "vivir",
+      "fr": "vivre"
+    },
+    {
+      "id": "v21",
+      "target": "hablar",
+      "fr": "parler"
+    },
+    {
+      "id": "v22",
+      "target": "abrir",
+      "fr": "ouvrir"
+    },
+    {
+      "id": "v23",
+      "target": "temprano",
+      "fr": "tôt"
+    },
+    {
+      "id": "v24",
+      "target": "tarde",
+      "fr": "tard"
+    },
+    {
+      "id": "v25",
+      "target": "la mañana",
+      "fr": "le matin",
+      "targetVariants": [
+        "mañana"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "la tarde",
+      "fr": "l’après-midi",
+      "targetVariants": [
+        "tarde"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "la noche",
+      "fr": "la nuit",
+      "targetVariants": [
+        "noche"
+      ],
+      "frVariants": [
+        "le soir",
+        "la soirée"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "el mediodía",
+      "fr": "midi",
+      "targetVariants": [
+        "mediodía"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "la medianoche",
+      "fr": "minuit",
+      "targetVariants": [
+        "medianoche"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "siempre",
+      "fr": "toujours"
+    },
+    {
+      "id": "v31",
+      "target": "a veces",
+      "fr": "parfois"
+    },
+    {
+      "id": "v32",
+      "target": "nunca",
+      "fr": "jamais"
+    },
+    {
+      "id": "v33",
+      "target": "después",
+      "fr": "ensuite"
+    },
+    {
+      "id": "v34",
+      "target": "antes",
+      "fr": "avant"
+    },
+    {
+      "id": "v35",
+      "target": "hoy",
+      "fr": "aujourd’hui"
+    },
+    {
+      "id": "v36",
+      "target": "cada día",
+      "fr": "chaque jour",
+      "targetVariants": [
+        "todos los días"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "el lunes",
+      "fr": "le lundi",
+      "targetVariants": [
+        "lunes"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "el martes",
+      "fr": "le mardi",
+      "targetVariants": [
+        "martes"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "el miércoles",
+      "fr": "le mercredi",
+      "targetVariants": [
+        "miércoles"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "el jueves",
+      "fr": "le jeudi",
+      "targetVariants": [
+        "jueves"
+      ]
+    },
+    {
+      "id": "v41",
+      "target": "el viernes",
+      "fr": "le vendredi",
+      "targetVariants": [
+        "viernes"
+      ]
+    },
+    {
+      "id": "v42",
+      "target": "el sábado",
+      "fr": "le samedi",
+      "targetVariants": [
+        "sábado"
+      ]
+    },
+    {
+      "id": "v43",
+      "target": "el domingo",
+      "fr": "le dimanche",
+      "targetVariants": [
+        "domingo"
+      ]
+    },
+    {
+      "id": "v44",
+      "target": "el fin de semana",
+      "fr": "le week-end",
+      "targetVariants": [
+        "fin de semana"
+      ]
+    },
+    {
+      "id": "v45",
+      "target": "la hora",
+      "fr": "l’heure",
+      "targetVariants": [
+        "hora"
+      ]
+    },
+    {
+      "id": "v46",
+      "target": "el minuto",
+      "fr": "la minute",
+      "targetVariants": [
+        "minuto"
+      ]
+    },
+    {
+      "id": "v47",
+      "target": "el parque",
+      "fr": "le parc",
+      "targetVariants": [
+        "parque"
+      ]
+    },
+    {
+      "id": "v48",
+      "target": "en casa",
+      "fr": "chez soi",
+      "frVariants": [
+        "à la maison",
+        "chez moi",
+        "chez lui",
+        "chez elle",
+        "chez nous"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Hablar — parler",
+      "forms": [
+        {
+          "target": "Yo hablo",
+          "fr": "Je parle"
+        },
+        {
+          "target": "Tú hablas",
+          "fr": "Tu parles"
+        },
+        {
+          "target": "Vos hablás",
+          "fr": "Tu parles"
+        },
+        {
+          "target": "Él / Ella / Usted habla",
+          "fr": "Il / Elle parle / Vous (usted) parlez"
+        },
+        {
+          "target": "Nosotros / Nosotras hablamos",
+          "fr": "Nous parlons"
+        },
+        {
+          "target": "Vosotros / Vosotras habláis",
+          "fr": "Vous parlez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes hablan",
+          "fr": "Ils / Elles parlent / Vous parlez"
+        }
+      ]
+    },
+    {
+      "title": "Comer — manger",
+      "forms": [
+        {
+          "target": "Yo como",
+          "fr": "Je mange"
+        },
+        {
+          "target": "Tú comes",
+          "fr": "Tu manges"
+        },
+        {
+          "target": "Vos comés",
+          "fr": "Tu manges"
+        },
+        {
+          "target": "Él / Ella / Usted come",
+          "fr": "Il / Elle mange / Vous (usted) mangez"
+        },
+        {
+          "target": "Nosotros / Nosotras comemos",
+          "fr": "Nous mangeons"
+        },
+        {
+          "target": "Vosotros / Vosotras coméis",
+          "fr": "Vous mangez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes comen",
+          "fr": "Ils / Elles mangent / Vous mangez"
+        }
+      ]
+    },
+    {
+      "title": "Vivir — vivre",
+      "forms": [
+        {
+          "target": "Yo vivo",
+          "fr": "Je vis"
+        },
+        {
+          "target": "Tú vives",
+          "fr": "Tu vis"
+        },
+        {
+          "target": "Vos vivís",
+          "fr": "Tu vis"
+        },
+        {
+          "target": "Él / Ella / Usted vive",
+          "fr": "Il / Elle vit / Vous (usted) vivez"
+        },
+        {
+          "target": "Nosotros / Nosotras vivimos",
+          "fr": "Nous vivons"
+        },
+        {
+          "target": "Vosotros / Vosotras vivís",
+          "fr": "Vous vivez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes viven",
+          "fr": "Ils / Elles vivent / Vous vivez"
+        }
+      ]
+    },
+    {
+      "title": "Ir — aller",
+      "forms": [
+        {
+          "target": "Yo voy",
+          "fr": "Je vais"
+        },
+        {
+          "target": "Tú vas",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "Vos vas",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "Él / Ella / Usted va",
+          "fr": "Il / Elle va / Vous (usted) allez"
+        },
+        {
+          "target": "Nosotros / Nosotras vamos",
+          "fr": "Nous allons"
+        },
+        {
+          "target": "Vosotros / Vosotras vais",
+          "fr": "Vous allez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes van",
+          "fr": "Ils / Elles vont / Vous allez"
+        }
+      ]
+    },
+    {
+      "title": "Hacer — faire",
+      "forms": [
+        {
+          "target": "Yo hago",
+          "fr": "Je fais"
+        },
+        {
+          "target": "Tú haces",
+          "fr": "Tu fais"
+        },
+        {
+          "target": "Vos hacés",
+          "fr": "Tu fais"
+        },
+        {
+          "target": "Él / Ella / Usted hace",
+          "fr": "Il / Elle fait / Vous (usted) faites"
+        },
+        {
+          "target": "Nosotros / Nosotras hacemos",
+          "fr": "Nous faisons"
+        },
+        {
+          "target": "Vosotros / Vosotras hacéis",
+          "fr": "Vous faites"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes hacen",
+          "fr": "Ils / Elles font / Vous faites"
+        }
+      ]
+    },
+    {
+      "title": "Salir — sortir",
+      "forms": [
+        {
+          "target": "Yo salgo",
+          "fr": "Je sors"
+        },
+        {
+          "target": "Tú sales",
+          "fr": "Tu sors"
+        },
+        {
+          "target": "Vos salís",
+          "fr": "Tu sors"
+        },
+        {
+          "target": "Él / Ella / Usted sale",
+          "fr": "Il / Elle sort / Vous (usted) sortez"
+        },
+        {
+          "target": "Nosotros / Nosotras salimos",
+          "fr": "Nous sortons"
+        },
+        {
+          "target": "Vosotros / Vosotras salís",
+          "fr": "Vous sortez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes salen",
+          "fr": "Ils / Elles sortent / Vous sortez"
+        }
+      ]
+    },
+    {
+      "title": "Dormir — dormir",
+      "forms": [
+        {
+          "target": "Yo duermo",
+          "fr": "Je dors"
+        },
+        {
+          "target": "Tú duermes",
+          "fr": "Tu dors"
+        },
+        {
+          "target": "Vos dormís",
+          "fr": "Tu dors"
+        },
+        {
+          "target": "Él / Ella / Usted duerme",
+          "fr": "Il / Elle dort / Vous (usted) dormez"
+        },
+        {
+          "target": "Nosotros / Nosotras dormimos",
+          "fr": "Nous dormons"
+        },
+        {
+          "target": "Vosotros / Vosotras dormís",
+          "fr": "Vous dormez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes duermen",
+          "fr": "Ils / Elles dorment / Vous dormez"
+        }
+      ]
+    },
+    {
+      "title": "Levantarse — se lever",
+      "forms": [
+        {
+          "target": "Yo me levanto",
+          "fr": "Je me lève"
+        },
+        {
+          "target": "Tú te levantas",
+          "fr": "Tu te lèves"
+        },
+        {
+          "target": "Vos te levantás",
+          "fr": "Tu te lèves"
+        },
+        {
+          "target": "Él / Ella / Usted se levanta",
+          "fr": "Il / Elle se lève / Vous vous levez"
+        },
+        {
+          "target": "Nosotros / Nosotras nos levantamos",
+          "fr": "Nous nous levons"
+        },
+        {
+          "target": "Vosotros / Vosotras os levantáis",
+          "fr": "Vous vous levez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes se levantan",
+          "fr": "Ils / Elles se lèvent / Vous vous levez"
+        }
+      ]
+    },
+    {
+      "title": "Acostarse — se coucher",
+      "forms": [
+        {
+          "target": "Yo me acuesto",
+          "fr": "Je me couche"
+        },
+        {
+          "target": "Tú te acuestas",
+          "fr": "Tu te couches"
+        },
+        {
+          "target": "Vos te acostás",
+          "fr": "Tu te couches"
+        },
+        {
+          "target": "Él / Ella / Usted se acuesta",
+          "fr": "Il / Elle se couche / Vous vous couchez"
+        },
+        {
+          "target": "Nosotros / Nosotras nos acostamos",
+          "fr": "Nous nous couchons"
+        },
+        {
+          "target": "Vosotros / Vosotras os acostáis",
+          "fr": "Vous vous couchez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes se acuestan",
+          "fr": "Ils / Elles se couchent / Vous vous couchez"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "tr-grammar-1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je parle espagnol.",
+      "answers": [
+        "Hablo español.",
+        "Yo hablo español."
+      ],
+      "explanation": "Hablar : yo hablo."
+    },
+    {
+      "id": "tr-grammar-2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu manges à la maison.",
+      "answers": [
+        "Comes en casa.",
+        "Tú comes en casa.",
+        "Vos comés en casa.",
+        "Comés en casa."
+      ],
+      "explanation": "Tú comes ; vos comés."
+    },
+    {
+      "id": "tr-grammar-3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle vit ici.",
+      "answers": [
+        "Ella vive aquí.",
+        "Vive aquí."
+      ],
+      "explanation": "Vivir : vive."
+    },
+    {
+      "id": "tr-grammar-4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous étudions le matin.",
+      "answers": [
+        "Estudiamos por la mañana.",
+        "Nosotros estudiamos por la mañana.",
+        "Estudiamos en la mañana."
+      ],
+      "explanation": "Estudiamos ; por la mañana."
+    },
+    {
+      "id": "tr-grammar-5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Vous parlez (vosotros).",
+      "answers": [
+        "Vosotros habláis.",
+        "Habláis.",
+        "Vosotras habláis."
+      ],
+      "explanation": "Vosotros : -áis."
+    },
+    {
+      "id": "tr-grammar-6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Ils mangent du pain.",
+      "answers": [
+        "Ellos comen pan.",
+        "Comen pan."
+      ],
+      "explanation": "Comen : troisième personne du pluriel."
+    },
+    {
+      "id": "tr-grammar-7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je vais au parc.",
+      "answers": [
+        "Voy al parque.",
+        "Yo voy al parque."
+      ],
+      "explanation": "Ir : voy ; a + el = al."
+    },
+    {
+      "id": "tr-grammar-8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je fais du sport.",
+      "answers": [
+        "Hago deporte.",
+        "Yo hago deporte."
+      ],
+      "explanation": "Hacer : hago."
+    },
+    {
+      "id": "tr-grammar-9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je sors de chez moi.",
+      "answers": [
+        "Salgo de casa.",
+        "Yo salgo de casa.",
+        "Salgo de mi casa."
+      ],
+      "explanation": "Salir : salgo."
+    },
+    {
+      "id": "tr-grammar-10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle dort huit heures.",
+      "answers": [
+        "Ella duerme ocho horas.",
+        "Duerme ocho horas."
+      ],
+      "explanation": "Dormir : duerme."
+    },
+    {
+      "id": "tr-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous dormons bien.",
+      "answers": [
+        "Dormimos bien.",
+        "Nosotros dormimos bien.",
+        "Nosotras dormimos bien."
+      ],
+      "explanation": "Pas de diphtongue avec nosotros."
+    },
+    {
+      "id": "tr-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je me lève tôt.",
+      "answers": [
+        "Me levanto temprano.",
+        "Yo me levanto temprano."
+      ],
+      "explanation": "Me avant levanto."
+    },
+    {
+      "id": "tr-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu te douches.",
+      "answers": [
+        "Te duchas.",
+        "Tú te duchas.",
+        "Te duchás.",
+        "Vos te duchás."
+      ],
+      "explanation": "Te avec tú et vos."
+    },
+    {
+      "id": "tr-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle se couche tard.",
+      "answers": [
+        "Ella se acuesta tarde.",
+        "Se acuesta tarde."
+      ],
+      "explanation": "Acostarse : se acuesta."
+    },
+    {
+      "id": "tr-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous nous levons à sept heures.",
+      "answers": [
+        "Nos levantamos a las siete.",
+        "Nos levantamos a las siete horas.",
+        "Nosotros nos levantamos a las siete."
+      ],
+      "explanation": "Nos + levantamos ; a las siete."
+    },
+    {
+      "id": "tr-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Vous vous levez (vosotros).",
+      "answers": [
+        "Os levantáis.",
+        "Vosotros os levantáis.",
+        "Vosotras os levantáis."
+      ],
+      "explanation": "Os avec vosotros."
+    },
+    {
+      "id": "tr-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Ils se douchent.",
+      "answers": [
+        "Se duchan.",
+        "Ellos se duchan."
+      ],
+      "explanation": "Se avec ellos."
+    },
+    {
+      "id": "tr-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Il est une heure.",
+      "answers": [
+        "Es la una."
+      ],
+      "explanation": "Singulier : es la una."
+    },
+    {
+      "id": "tr-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Il est trois heures.",
+      "answers": [
+        "Son las tres."
+      ],
+      "explanation": "Pluriel : son las tres."
+    },
+    {
+      "id": "tr-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : À une heure.",
+      "answers": [
+        "A la una."
+      ],
+      "explanation": "A la una pour une action."
+    },
+    {
+      "id": "tr-grammar-21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : À cinq heures et demie.",
+      "answers": [
+        "A las cinco y media."
+      ],
+      "explanation": "Y media = et demie."
+    },
+    {
+      "id": "tr-grammar-22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je ne travaille jamais le dimanche.",
+      "answers": [
+        "Nunca trabajo los domingos.",
+        "No trabajo nunca los domingos.",
+        "Nunca trabajo el domingo."
+      ],
+      "explanation": "Nunca avant le verbe ou no + verbe + nunca."
+    },
+    {
+      "id": "tr-grammar-23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Parfois je lis.",
+      "answers": [
+        "A veces leo.",
+        "Leo a veces.",
+        "A veces yo leo."
+      ],
+      "explanation": "A veces = parfois."
+    },
+    {
+      "id": "tr-grammar-24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Que fais-tu le soir ?",
+      "answers": [
+        "¿Qué haces por la noche?",
+        "¿Qué hacés por la noche?",
+        "¿Qué haces en la noche?",
+        "¿Qué hacés en la noche?"
+      ],
+      "explanation": "Haces avec tú ; hacés avec vos."
+    },
+    {
+      "id": "tr-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec yo (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "hablo",
+        "yo hablo"
+      ],
+      "explanation": "yo hablo : forme du présent de hablar."
+    },
+    {
+      "id": "tr-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec yo (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "hago",
+        "yo hago"
+      ],
+      "explanation": "yo hago : forme du présent de hacer."
+    },
+    {
+      "id": "tr-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec ellos (écris le verbe).",
+      "answers": [
+        "salen",
+        "ellos salen"
+      ],
+      "explanation": "Ellos salen : troisième personne du pluriel de salir."
+    },
+    {
+      "id": "tr-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec ustedes (écris le verbe).",
+      "answers": [
+        "comen",
+        "ustedes comen"
+      ],
+      "explanation": "Ustedes comen : troisième personne du pluriel."
+    },
+    {
+      "id": "tr-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec tú (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "duermes",
+        "tú duermes"
+      ],
+      "explanation": "tú duermes : forme du présent de dormir."
+    },
+    {
+      "id": "tr-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec tú (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "te levantas",
+        "tú te levantas"
+      ],
+      "explanation": "tú te levantas : forme du présent de levantarse."
+    },
+    {
+      "id": "tr-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vos (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "vivís",
+        "vos vivís"
+      ],
+      "explanation": "vos vivís : forme du présent de vivir."
+    },
+    {
+      "id": "tr-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec vos (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "hacés",
+        "vos hacés"
+      ],
+      "explanation": "vos hacés : forme du présent de hacer."
+    },
+    {
+      "id": "tr-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec vos (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "te acostás",
+        "vos te acostás"
+      ],
+      "explanation": "vos te acostás : forme du présent de acostarse."
+    },
+    {
+      "id": "tr-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec ella (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "va",
+        "ella va"
+      ],
+      "explanation": "ella va : forme du présent de ir."
+    },
+    {
+      "id": "tr-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec usted (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "duerme",
+        "usted duerme"
+      ],
+      "explanation": "usted duerme : forme du présent de dormir."
+    },
+    {
+      "id": "tr-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec él (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "se acuesta",
+        "él se acuesta"
+      ],
+      "explanation": "él se acuesta : forme du présent de acostarse."
+    },
+    {
+      "id": "tr-conjugation-37",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec nosotros (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "vivimos",
+        "nosotros vivimos"
+      ],
+      "explanation": "nosotros vivimos : forme du présent de vivir."
+    },
+    {
+      "id": "tr-conjugation-38",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec nosotras (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "dormimos",
+        "nosotras dormimos"
+      ],
+      "explanation": "nosotras dormimos : forme du présent de dormir."
+    },
+    {
+      "id": "tr-conjugation-39",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec nosotros (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "nos levantamos",
+        "nosotros nos levantamos"
+      ],
+      "explanation": "nosotros nos levantamos : forme du présent de levantarse."
+    },
+    {
+      "id": "tr-conjugation-40",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec vosotros (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "habláis",
+        "vosotros habláis"
+      ],
+      "explanation": "vosotros habláis : forme du présent de hablar."
+    },
+    {
+      "id": "tr-conjugation-41",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec vosotras (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "os levantáis",
+        "vosotras os levantáis"
+      ],
+      "explanation": "vosotras os levantáis : forme du présent de levantarse."
+    },
+    {
+      "id": "tr-conjugation-42",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec ustedes (écris le verbe, avec le pronom réfléchi si nécessaire).",
+      "answers": [
+        "salen",
+        "ustedes salen"
+      ],
+      "explanation": "ustedes salen : forme du présent de salir."
+    },
+    {
+      "id": "tr-listening-43",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure est-ce que je me lève ?",
+      "answers": [
+        "À six heures",
+        "Six heures",
+        "6 h",
+        "À 6 h"
+      ],
+      "explanation": "A las seis = à six heures.",
+      "audio": "Me levanto a las seis."
+    },
+    {
+      "id": "tr-listening-44",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Où prend-elle son petit-déjeuner ?",
+      "answers": [
+        "Chez elle",
+        "À la maison",
+        "Elle prend son petit-déjeuner chez elle"
+      ],
+      "explanation": "En casa = chez soi.",
+      "audio": "Ella desayuna en casa."
+    },
+    {
+      "id": "tr-listening-45",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quel jour allons-nous au parc ?",
+      "answers": [
+        "Le mardi",
+        "Mardi",
+        "Les mardis"
+      ],
+      "explanation": "Los martes indique une habitude.",
+      "audio": "Vamos al parque los martes."
+    },
+    {
+      "id": "tr-listening-46",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Combien de temps dort Pablo ?",
+      "answers": [
+        "Neuf heures",
+        "9 heures",
+        "9 h",
+        "Il dort neuf heures"
+      ],
+      "explanation": "Nueve horas = neuf heures.",
+      "audio": "Pablo duerme nueve horas."
+    },
+    {
+      "id": "tr-listening-47",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure est-ce que je dîne ?",
+      "answers": [
+        "À neuf heures du soir",
+        "À 21 heures",
+        "21 h",
+        "À 21 h",
+        "À neuf heures"
+      ],
+      "explanation": "De la noche précise 21 h.",
+      "audio": "Ceno a las nueve de la noche."
+    },
+    {
+      "id": "tr-listening-48",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Est-ce que je sors le lundi ?",
+      "answers": [
+        "Non",
+        "Non, jamais",
+        "Je ne sors jamais le lundi"
+      ],
+      "explanation": "Nunca = jamais.",
+      "audio": "Nunca salgo los lunes."
+    },
+    {
+      "id": "tr-listening-49",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Que fait Marta l’après-midi ?",
+      "answers": [
+        "Elle lit",
+        "Elle lit l’après-midi",
+        "Lire"
+      ],
+      "explanation": "Lee = elle lit.",
+      "audio": "Marta lee por la tarde."
+    },
+    {
+      "id": "tr-listening-50",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Que faisons-nous après avoir marché ?",
+      "answers": [
+        "Nous nous douchons",
+        "On se douche",
+        "Nous prenons une douche"
+      ],
+      "explanation": "Nos duchamos = nous nous douchons.",
+      "audio": "Nos duchamos después de caminar."
+    },
+    {
+      "id": "tr-listening-51",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quel jour sommes-nous ?",
+      "answers": [
+        "Jeudi",
+        "Nous sommes jeudi",
+        "C’est jeudi"
+      ],
+      "explanation": "Jueves = jeudi.",
+      "audio": "Hoy es jueves."
+    },
+    {
+      "id": "tr-listening-52",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quelle heure est-il ?",
+      "answers": [
+        "Quatre heures et quart",
+        "4 h 15",
+        "Il est quatre heures et quart"
+      ],
+      "explanation": "Y cuarto = et quart.",
+      "audio": "Son las cuatro y cuarto."
+    },
+    {
+      "id": "tr-speaking-53",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je parle espagnol.",
+      "answers": [
+        "Hablo español.",
+        "Yo hablo español."
+      ],
+      "explanation": "Hablar : hablo."
+    },
+    {
+      "id": "tr-speaking-54",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je me lève tôt.",
+      "answers": [
+        "Me levanto temprano.",
+        "Yo me levanto temprano."
+      ],
+      "explanation": "Me levanto = je me lève."
+    },
+    {
+      "id": "tr-speaking-55",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous allons au parc le vendredi.",
+      "answers": [
+        "Vamos al parque los viernes.",
+        "Nosotros vamos al parque los viernes.",
+        "Vamos al parque el viernes."
+      ],
+      "explanation": "Ir : vamos ; los viernes = le vendredi."
+    },
+    {
+      "id": "tr-speaking-56",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Tu lis le matin.",
+      "answers": [
+        "Lees por la mañana.",
+        "Tú lees por la mañana.",
+        "Vos leés por la mañana.",
+        "Leés por la mañana.",
+        "Lees en la mañana."
+      ],
+      "explanation": "Leer : lees ou leés."
+    },
+    {
+      "id": "tr-speaking-57",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je dîne à huit heures du soir.",
+      "answers": [
+        "Ceno a las ocho de la noche.",
+        "Yo ceno a las ocho de la noche."
+      ],
+      "explanation": "De la noche précise le soir."
+    },
+    {
+      "id": "tr-speaking-58",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Elle ne sort pas le mardi.",
+      "answers": [
+        "Ella no sale los martes.",
+        "No sale los martes.",
+        "Ella no sale el martes."
+      ],
+      "explanation": "No avant sale."
+    },
+    {
+      "id": "tr-speaking-59",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous mangeons ensemble.",
+      "answers": [
+        "Comemos juntos.",
+        "Comemos juntas.",
+        "Nosotros comemos juntos.",
+        "Nosotras comemos juntas."
+      ],
+      "explanation": "Juntos/juntas selon le groupe."
+    },
+    {
+      "id": "tr-speaking-60",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je me couche à minuit.",
+      "answers": [
+        "Me acuesto a medianoche.",
+        "Me acuesto a la medianoche.",
+        "Yo me acuesto a medianoche."
+      ],
+      "explanation": "Acostarse : me acuesto."
+    },
+    {
+      "id": "tr-writing-61",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Je me douche. Ensuite je prends mon petit-déjeuner.",
+      "answers": [
+        "Me ducho. Después desayuno."
+      ],
+      "explanation": "Respecte les deux actions et leur moment.",
+      "units": [
+        [
+          "Me ducho",
+          "Yo me ducho"
+        ],
+        [
+          "Después desayuno",
+          "Después yo desayuno",
+          "Luego desayuno"
+        ]
+      ]
+    },
+    {
+      "id": "tr-writing-62",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Nous travaillons le matin. Nous nous reposons le soir.",
+      "answers": [
+        "Trabajamos por la mañana. Descansamos por la noche."
+      ],
+      "explanation": "Respecte les deux actions et leur moment.",
+      "units": [
+        [
+          "Trabajamos por la mañana",
+          "Trabajamos en la mañana",
+          "Nosotros trabajamos por la mañana"
+        ],
+        [
+          "Descansamos por la noche",
+          "Descansamos en la noche",
+          "Nosotros descansamos por la noche"
+        ]
+      ]
+    }
+  ],
+  "exam": [
+    {
+      "id": "ex-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : se réveiller",
+      "answers": [
+        "despertarse"
+      ],
+      "explanation": "despertarse = se réveiller"
+    },
+    {
+      "id": "ex-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : dîner",
+      "answers": [
+        "cenar"
+      ],
+      "explanation": "cenar = dîner"
+    },
+    {
+      "id": "ex-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : tôt",
+      "answers": [
+        "temprano"
+      ],
+      "explanation": "temprano = tôt"
+    },
+    {
+      "id": "ex-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : l’après-midi",
+      "answers": [
+        "la tarde",
+        "tarde"
+      ],
+      "explanation": "la tarde = l’après-midi"
+    },
+    {
+      "id": "ex-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : parfois",
+      "answers": [
+        "a veces"
+      ],
+      "explanation": "a veces = parfois"
+    },
+    {
+      "id": "ex-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : estudiar",
+      "answers": [
+        "étudier"
+      ],
+      "explanation": "estudiar = étudier"
+    },
+    {
+      "id": "ex-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : dormir",
+      "answers": [
+        "dormir"
+      ],
+      "explanation": "dormir = dormir"
+    },
+    {
+      "id": "ex-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : después",
+      "answers": [
+        "ensuite"
+      ],
+      "explanation": "después = ensuite"
+    },
+    {
+      "id": "ex-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : el sábado",
+      "answers": [
+        "le samedi"
+      ],
+      "explanation": "el sábado = le samedi"
+    },
+    {
+      "id": "ex-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : el parque",
+      "answers": [
+        "le parc"
+      ],
+      "explanation": "el parque = le parc"
+    },
+    {
+      "id": "ex-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je travaille le soir.",
+      "answers": [
+        "Trabajo por la noche.",
+        "Yo trabajo por la noche.",
+        "Trabajo en la noche."
+      ],
+      "explanation": "Trabajo : première personne ; por la noche = le soir."
+    },
+    {
+      "id": "ex-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu vis à Madrid.",
+      "answers": [
+        "Vives en Madrid.",
+        "Tú vives en Madrid.",
+        "Vos vivís en Madrid.",
+        "Vivís en Madrid."
+      ],
+      "explanation": "Vives ou vivís."
+    },
+    {
+      "id": "ex-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous sortons à six heures.",
+      "answers": [
+        "Salimos a las seis.",
+        "Nosotros salimos a las seis.",
+        "Salimos a las seis horas."
+      ],
+      "explanation": "Salir : salimos ; a las seis."
+    },
+    {
+      "id": "ex-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Vous mangez (vosotros).",
+      "answers": [
+        "Coméis.",
+        "Vosotros coméis.",
+        "Vosotras coméis."
+      ],
+      "explanation": "Comer : -éis."
+    },
+    {
+      "id": "ex-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Ils dorment sept heures.",
+      "answers": [
+        "Ellos duermen siete horas.",
+        "Duermen siete horas."
+      ],
+      "explanation": "Dormir : duermen."
+    },
+    {
+      "id": "ex-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je ne me couche pas tard.",
+      "answers": [
+        "No me acuesto tarde.",
+        "Yo no me acuesto tarde."
+      ],
+      "explanation": "No précède me acuesto."
+    },
+    {
+      "id": "ex-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu te lèves à huit heures.",
+      "answers": [
+        "Te levantas a las ocho.",
+        "Tú te levantas a las ocho.",
+        "Vos te levantás a las ocho.",
+        "Te levantás a las ocho.",
+        "Te levantas a las ocho horas.",
+        "Te levantás a las ocho horas."
+      ],
+      "explanation": "Te levantas ou te levantás."
+    },
+    {
+      "id": "ex-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Il est deux heures et quart.",
+      "answers": [
+        "Son las dos y cuarto."
+      ],
+      "explanation": "Son las + heure plurielle."
+    },
+    {
+      "id": "ex-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle va au parc le mercredi.",
+      "answers": [
+        "Ella va al parque los miércoles.",
+        "Va al parque los miércoles.",
+        "Ella va al parque el miércoles."
+      ],
+      "explanation": "Va al parque ; los miércoles."
+    },
+    {
+      "id": "ex-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous ne mangeons jamais à minuit.",
+      "answers": [
+        "Nunca comemos a medianoche.",
+        "No comemos nunca a medianoche.",
+        "Nunca comemos a la medianoche."
+      ],
+      "explanation": "Nunca avant le verbe ou no + verbe + nunca."
+    },
+    {
+      "id": "ex-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : À quelle heure Elena se réveille-t-elle ?",
+      "answers": [
+        "À six heures et demie",
+        "Six heures et demie",
+        "6 h 30",
+        "À 6 h 30",
+        "Elle se réveille à six heures et demie"
+      ],
+      "explanation": "« Se despierta a las seis y media » : À six heures et demie. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : Où prend-elle son petit-déjeuner ?",
+      "answers": [
+        "Chez elle",
+        "À la maison",
+        "Elle prend son petit-déjeuner chez elle"
+      ],
+      "explanation": "« Desayuna en casa » : Chez elle. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : Quand travaille-t-elle ?",
+      "answers": [
+        "L’après-midi",
+        "Elle travaille l’après-midi"
+      ],
+      "explanation": "« Trabaja por la tarde » : L’après-midi. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : À quelle heure rentre-t-elle ?",
+      "answers": [
+        "À sept heures du soir",
+        "À 19 heures",
+        "19 h",
+        "À 19 h",
+        "À sept heures"
+      ],
+      "explanation": "« Vuelve a casa a las siete de la noche » : À sept heures du soir. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : À qui rend-elle visite le vendredi ?",
+      "answers": [
+        "À son frère",
+        "Son frère",
+        "Elle rend visite à son frère"
+      ],
+      "explanation": "« Visita a su hermano » : À son frère. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : Avec qui marche Andrés ?",
+      "answers": [
+        "Avec sa mère",
+        "Sa mère",
+        "Il marche avec sa mère"
+      ],
+      "explanation": "« Camina con su madre » : Avec sa mère. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : À quelle heure déjeunent-ils ?",
+      "answers": [
+        "À une heure",
+        "Une heure",
+        "1 h",
+        "À 1 h",
+        "À 13 heures",
+        "13 h",
+        "À 13 h",
+        "À une heure de l’après-midi"
+      ],
+      "explanation": "« Almuerzan a la una » : À une heure. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : Où lit Andrés ?",
+      "answers": [
+        "Dans le parc",
+        "Au parc",
+        "Il lit au parc"
+      ],
+      "explanation": "« Lee en el parque » : Dans le parc. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : Travaille-t-il le dimanche ?",
+      "answers": [
+        "Non",
+        "Non, jamais",
+        "Il ne travaille jamais le dimanche"
+      ],
+      "explanation": "« Nunca trabaja los domingos » : Non. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : À quelle heure se couche-t-il ?",
+      "answers": [
+        "À dix heures du soir",
+        "À 22 heures",
+        "22 h",
+        "À 22 h",
+        "À dix heures"
+      ],
+      "explanation": "« Se acuesta a las diez de la noche » : À dix heures du soir. Cet indice répond directement à la question."
+    },
+    {
+      "id": "ex-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Je me lève à neuf heures. Je lis l’après-midi.",
+      "answers": [
+        "Me levanto a las nueve. Leo por la tarde."
+      ],
+      "explanation": "Deux phrases : respecte le sujet, la fréquence ou le moment et la négation éventuelle.",
+      "units": [
+        [
+          "Me levanto a las nueve",
+          "Yo me levanto a las nueve",
+          "Me levanto a las nueve horas"
+        ],
+        [
+          "Leo por la tarde",
+          "Yo leo por la tarde",
+          "Leo en la tarde"
+        ]
+      ]
+    },
+    {
+      "id": "ex-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Elle travaille le lundi. Elle ne sort pas le soir.",
+      "answers": [
+        "Ella trabaja los lunes. Ella no sale por la noche."
+      ],
+      "explanation": "Deux phrases : respecte le sujet, la fréquence ou le moment et la négation éventuelle.",
+      "units": [
+        [
+          "Ella trabaja los lunes",
+          "Trabaja los lunes",
+          "Ella trabaja el lunes",
+          "Trabaja el lunes"
+        ],
+        [
+          "Ella no sale por la noche",
+          "No sale por la noche",
+          "Ella no sale en la noche",
+          "No sale en la noche"
+        ]
+      ]
+    },
+    {
+      "id": "ex-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure Carlos se douche-t-il ?",
+      "answers": [
+        "À huit heures",
+        "Huit heures",
+        "8 h",
+        "À 8 h",
+        "Il se douche à huit heures"
+      ],
+      "explanation": "Se ducha a las ocho = il se douche à huit heures.",
+      "audio": "Carlos se ducha a las ocho."
+    },
+    {
+      "id": "ex-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Que buvons-nous après avoir marché ?",
+      "answers": [
+        "De l’eau",
+        "Eau",
+        "Nous buvons de l’eau"
+      ],
+      "explanation": "Bebemos agua = nous buvons de l’eau.",
+      "audio": "Bebemos agua después de caminar."
+    },
+    {
+      "id": "ex-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quel jour Lucía rend-elle visite à son père ?",
+      "answers": [
+        "Le jeudi",
+        "Jeudi",
+        "Les jeudis"
+      ],
+      "explanation": "Los jueves = le jeudi.",
+      "audio": "Lucía visita a su padre los jueves."
+    },
+    {
+      "id": "ex-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quelle heure est-il ?",
+      "answers": [
+        "Onze heures et demie",
+        "11 h 30",
+        "Il est onze heures et demie"
+      ],
+      "explanation": "Y media = et demie.",
+      "audio": "Son las once y media."
+    },
+    {
+      "id": "ex-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure dînons-nous ?",
+      "answers": [
+        "À sept heures du soir",
+        "À 19 heures",
+        "19 h",
+        "À 19 h",
+        "À sept heures"
+      ],
+      "explanation": "De la noche précise 19 h.",
+      "audio": "Cenamos a las siete de la noche."
+    },
+    {
+      "id": "ex-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je fais du sport le samedi.",
+      "answers": [
+        "Hago deporte los sábados.",
+        "Yo hago deporte los sábados.",
+        "Hago deporte el sábado."
+      ],
+      "explanation": "Hacer : hago ; los sábados."
+    },
+    {
+      "id": "ex-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous nous couchons tôt.",
+      "answers": [
+        "Nos acostamos temprano.",
+        "Nosotros nos acostamos temprano.",
+        "Nosotras nos acostamos temprano."
+      ],
+      "explanation": "Nos acostamos sans diphtongue."
+    },
+    {
+      "id": "ex-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Tu vas à la maison.",
+      "answers": [
+        "Vas a casa.",
+        "Tú vas a casa.",
+        "Vos vas a casa."
+      ],
+      "explanation": "Ir : vas ; a casa."
+    },
+    {
+      "id": "ex-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Elle prend son petit-déjeuner à la maison.",
+      "answers": [
+        "Ella desayuna en casa.",
+        "Desayuna en casa."
+      ],
+      "explanation": "Desayunar = prendre le petit-déjeuner."
+    },
+    {
+      "id": "ex-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Parfois nous marchons le matin.",
+      "answers": [
+        "A veces caminamos por la mañana.",
+        "Caminamos a veces por la mañana.",
+        "A veces caminamos en la mañana."
+      ],
+      "explanation": "A veces = parfois ; caminamos = nous marchons."
+    }
+  ]
+}
