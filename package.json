@@ -1,10 +1,10 @@
 {
   "name": "lingua-preview",
-  "version": "0.79.1",
+  "version": "0.79.2",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/validate.js && node tests/engines.js && node tests/content.js && node tests/storage.js && node tests/catalog.js && node tests/pedagogy.js && node tests/pilot-exam.js && node tests/japanese-writing.js && node tests/pilot-storage.js && node tests/review.js && node tests/pilot-ux.js && node tests/professional.js && node tests/unified-storage.js && node tests/stabilization.js && node tests/audit-791.js",
+    "test": "node tests/validate.js && node tests/engines.js && node tests/content.js && node tests/storage.js && node tests/catalog.js && node tests/pedagogy.js && node tests/pilot-exam.js && node tests/japanese-writing.js && node tests/pilot-storage.js && node tests/review.js && node tests/pilot-ux.js && node tests/professional.js && node tests/unified-storage.js && node tests/stabilization.js && node tests/audit-791.js && node tests/correction-router.js",
     "test:browser": "playwright test"
   },
   "devDependencies": {
