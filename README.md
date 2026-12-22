@@ -26,3 +26,6 @@ Module japonais enrichi dans le laboratoire : 7 leçons, 48 mots, 15 hiragana, 4
 
 ### V0.72
 Laboratoires japonais facultatifs : 46 hiragana, 46 katakana, 5 kanji introductifs, reconnaissance visuelle et audio, dessin Canvas avec modèle et annulation. Ordre des traits schématique pour les cinq kanji uniquement. XP de session non persistants, sans effet sur la progression officielle. Aucun score de tracé ni reconnaissance manuscrite automatique. Audio dépendant des voix du navigateur.
+
+### V0.73
+Pilot answers and exam drafts persist in a separate versioned localStorage key, scoped like historical storage. Japanese laboratory XP persist across reopening. Historical progression is untouched. No official module migration, backup export integration, cross-device sync or handwriting persistence yet. Storage errors are displayed; invalid stored data is not overwritten.

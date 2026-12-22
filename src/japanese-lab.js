@@ -1,11 +1,11 @@
 import {groups,matches,choices} from './services/japanese-writing.js';
-export function japaneseLab(panel,speak){
+export function japaneseLab(panel,speak,store){
  const el=(p,t,v='')=>{const e=document.createElement(t);e.textContent=v;p.append(e);return e};
  const btn=(p,t,f)=>{const b=el(p,'button',t);b.onclick=f;return b};
- let group='hiragana',index=0,mode='study',hints=true,earned=new Set();
+ let group='hiragana',index=0,mode='study',hints=true,earned=store.earned();
  const nav=el(panel,'nav'),tools=el(panel,'nav'),body=el(panel,'section'),score=el(panel,'p');
- const update=()=>score.textContent=`XP de session : ${earned.size*5} (sans effet sur la progression officielle)`;
- const award=(key)=>{earned.add(key);update()};
+ const update=()=>score.textContent=`XP du laboratoire : ${earned.size*5} (sans effet sur la progression officielle)`;
+ const award=(key)=>{store.award(key);earned=store.earned();update()};
  for(const [k,t] of Object.entries({hiragana:'Hiragana',katakana:'Katakana',kanji:'Kanji'}))btn(nav,t,()=>{group=k;index=0;render()});
  for(const [k,t] of Object.entries({study:'Étudier',visual:'Reconnaissance visuelle',audio:'Reconnaissance audio',draw:'Écriture manuscrite'}))btn(tools,t,()=>{mode=k;render()});
  btn(tools,'Afficher / masquer les aides',()=>{hints=!hints;render()});
