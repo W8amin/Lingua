@@ -20,3 +20,6 @@ Module pilote portugais enrichi : 7 leçons, 48 entrées lexicales, 9 verbes, 24
 
 ## V0.70
 Modules pilotes espagnol et anglais enrichis indépendamment : chacun 7 leçons, 48 entrées lexicales, 6 verbes, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 productions orales, 2 écrites et 42 activités d’examen. Portugais et japonais inchangés. Productions libres non notées, aucun déblocage officiel. 
+
+## V0.71
+Module japonais enrichi dans le laboratoire : 7 leçons, 48 mots, 15 hiragana, 42 activités d’examen. Parcours officiel et sauvegardes inchangés. Écriture manuscrite reportée.
