@@ -5,7 +5,7 @@ import {gradeExam} from '../src/services/pilot-exam.js';
 import {accessible,certify,completionKey} from '../src/services/pilot-progression.js';
 const m=validateModule(JSON.parse(fs.readFileSync('content/pt-BR/A1/module-03.json')));
 assert.equal(m.lessons.length,7);assert.equal(m.vocabulary.length,48);
-for(const [s,n] of Object.entries({grammar:24,conjugation:18,listening:10,speaking:8,writing:2}))assert.equal(m.activities.filter(a=>a.section===s).length,n);
+for(const [s,n] of Object.entries({grammar:24,conjugation:42,listening:10,speaking:8,writing:2}))assert.equal(m.activities.filter(a=>a.section===s).length,n);
 for(const [s,n] of Object.entries({vocabulary:10,grammar:10,reading:10,writing:2,listening:5,speaking:5}))assert.equal(m.exam.filter(a=>a.section===s).length,n);
 for(const l of m.lessons)assert.equal(l.audioExamples.length,l.audioTranslations.length);
 let count=0;for(const a of [...m.activities,...m.exam,...vocabularyActivities(m,'mixed')]){for(const r of a.answers??[]){assert.equal(assess(a,r).status,'correct');count++;}if(a.kind!=='open')assert.equal(assess(a,'xyz impossible').status,'incorrect');}

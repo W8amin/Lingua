@@ -133,17 +133,20 @@
     {
       "id": "v5",
       "target": "trabalhar",
-      "fr": "travailler"
+      "fr": "travailler",
+      "reviewOf": "pt-BR-A1-1"
     },
     {
       "id": "v6",
       "target": "comer",
-      "fr": "manger"
+      "fr": "manger",
+      "reviewOf": "pt-BR-A1-1"
     },
     {
       "id": "v7",
       "target": "beber",
-      "fr": "boire"
+      "fr": "boire",
+      "reviewOf": "pt-BR-A1-1"
     },
     {
       "id": "v8",
@@ -1293,6 +1296,246 @@
       "kind": "open",
       "prompt": "Décris ton dimanche avec une fréquence et une négation.",
       "reference": "Geralmente caminho no parque. Não trabalho no domingo. Descanso em casa."
+    },
+    {
+      "id": "rc6-conj-0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estudar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "estuda"
+      ],
+      "explanation": "Você / Ele / Ela estuda — Tu étudies / Vous étudiez (você) / Il ou elle étudie"
+    },
+    {
+      "id": "rc6-conj-0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estudar au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "estudamos"
+      ],
+      "explanation": "Nós estudamos — Nous étudions"
+    },
+    {
+      "id": "rc6-conj-0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estudar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "estuda"
+      ],
+      "explanation": "A gente estuda — Nous étudions"
+    },
+    {
+      "id": "rc6-conj-1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "como"
+      ],
+      "explanation": "Eu como — Je mange"
+    },
+    {
+      "id": "rc6-conj-1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "comes"
+      ],
+      "explanation": "Tu comes — Tu manges"
+    },
+    {
+      "id": "rc6-conj-1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "comem"
+      ],
+      "explanation": "Vocês / Eles / Elas comem — Vous mangez / Ils ou elles mangent"
+    },
+    {
+      "id": "rc6-conj-2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue abrir au présent avec Você (forme verbale seule).",
+      "answers": [
+        "abre"
+      ],
+      "explanation": "Você / Ele / Ela abre — Tu ouvres / Vous ouvrez (você) / Il ou elle ouvre"
+    },
+    {
+      "id": "rc6-conj-2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue abrir au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "abrimos"
+      ],
+      "explanation": "Nós abrimos — Nous ouvrons"
+    },
+    {
+      "id": "rc6-conj-2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue abrir au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "abre"
+      ],
+      "explanation": "A gente abre — Nous ouvrons"
+    },
+    {
+      "id": "rc6-conj-3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "vou"
+      ],
+      "explanation": "Eu vou — Je vais"
+    },
+    {
+      "id": "rc6-conj-3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "vais"
+      ],
+      "explanation": "Tu vais — Tu vas"
+    },
+    {
+      "id": "rc6-conj-3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "vão"
+      ],
+      "explanation": "Vocês / Eles / Elas vão — Vous allez / Ils ou elles vont"
+    },
+    {
+      "id": "rc6-conj-4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue fazer au présent avec Você (forme verbale seule).",
+      "answers": [
+        "faz"
+      ],
+      "explanation": "Você / Ele / Ela faz — Tu fais / Vous faites (você) / Il ou elle fait"
+    },
+    {
+      "id": "rc6-conj-4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue fazer au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "fazemos"
+      ],
+      "explanation": "Nós fazemos — Nous faisons"
+    },
+    {
+      "id": "rc6-conj-4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue fazer au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "faz"
+      ],
+      "explanation": "A gente faz — Nous faisons"
+    },
+    {
+      "id": "rc6-conj-5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "durmo"
+      ],
+      "explanation": "Eu durmo — Je dors"
+    },
+    {
+      "id": "rc6-conj-5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "dormes"
+      ],
+      "explanation": "Tu dormes — Tu dors"
+    },
+    {
+      "id": "rc6-conj-5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "dormem"
+      ],
+      "explanation": "Vocês / Eles / Elas dormem — Vous dormez / Ils ou elles dorment"
+    },
+    {
+      "id": "rc6-conj-6-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantar-se au présent avec Eu (forme verbale seule, avec pronom réfléchi).",
+      "answers": [
+        "me levanto"
+      ],
+      "explanation": "Eu me levanto — Je me lève"
+    },
+    {
+      "id": "rc6-conj-6-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantar-se au présent avec Tu (forme verbale seule, avec pronom réfléchi).",
+      "answers": [
+        "te levantas"
+      ],
+      "explanation": "Tu te levantas — Tu te lèves"
+    },
+    {
+      "id": "rc6-conj-6-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantar-se au présent avec Você (forme verbale seule, avec pronom réfléchi).",
+      "answers": [
+        "se levanta"
+      ],
+      "explanation": "Você / Ele / Ela se levanta — Tu te lèves / Il ou elle se lève"
+    },
+    {
+      "id": "rc6-conj-6-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantar-se au présent avec Nós (forme verbale seule, avec pronom réfléchi).",
+      "answers": [
+        "nos levantamos"
+      ],
+      "explanation": "Nós nos levantamos — Nous nous levons"
+    },
+    {
+      "id": "rc6-conj-6-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantar-se au présent avec Vocês (forme verbale seule, avec pronom réfléchi).",
+      "answers": [
+        "se levantam"
+      ],
+      "explanation": "Vocês / Eles / Elas se levantam — Vous vous levez / Ils ou elles se lèvent"
+    },
+    {
+      "id": "rc6-conj-6-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantar-se au présent avec A gente (forme verbale seule, avec pronom réfléchi).",
+      "answers": [
+        "se levanta"
+      ],
+      "explanation": "A gente se levanta — Nous nous levons"
     }
   ],
   "exam": [
@@ -1538,7 +1781,8 @@
       "answers": [
         "Du pain",
         "Pain",
-        "Le pain"
+        "Le pain",
+        "Elle mange du pain"
       ],
       "explanation": "« come pão » : come = mange ; pão = pain."
     },
@@ -1572,7 +1816,8 @@
       "prompt": "Clara acorda às sete. Ela toma banho e come pão. Trabalha de manhã. À tarde, lê um livro. Nunca trabalha no domingo.\nRéponds en français : Quel jour ne travaille-t-elle jamais ?",
       "answers": [
         "Dimanche",
-        "Le dimanche"
+        "Le dimanche",
+        "Elle ne travaille jamais le dimanche"
       ],
       "explanation": "« Nunca trabalha no domingo » : nunca = jamais ; domingo = dimanche."
     },
@@ -1594,7 +1839,8 @@
       "prompt": "Rafael estuda à tarde. No sábado, vai ao parque com a irmã. Geralmente faz o jantar às oito da noite. No domingo, descansa em casa. Dorme às dez da noite.\nRéponds en français : Avec qui va-t-il au parc ?",
       "answers": [
         "Avec sa sœur",
-        "Sa sœur"
+        "Sa sœur",
+        "Il va au parc avec sa sœur"
       ],
       "explanation": "« vai ao parque com a irmã » : com = avec ; a irmã = sa sœur."
     },

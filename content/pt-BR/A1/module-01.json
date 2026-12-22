@@ -1415,6 +1415,366 @@
       "section": "writing",
       "prompt": "Écris une phrase négative sur une langue.",
       "reference": "Não falo espanhol."
+    },
+    {
+      "id": "rc6-conj-0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "és"
+      ],
+      "explanation": "Tu és — Tu es"
+    },
+    {
+      "id": "rc6-conj-0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec Você (forme verbale seule).",
+      "answers": [
+        "é"
+      ],
+      "explanation": "Você é — Tu es / Vous êtes"
+    },
+    {
+      "id": "rc6-conj-0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "são"
+      ],
+      "explanation": "Vocês são — Vous êtes"
+    },
+    {
+      "id": "rc6-conj-0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "é"
+      ],
+      "explanation": "A gente é — Nous sommes"
+    },
+    {
+      "id": "rc6-conj-1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "estás"
+      ],
+      "explanation": "Tu estás — Tu es"
+    },
+    {
+      "id": "rc6-conj-1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "está"
+      ],
+      "explanation": "Você está — Tu es / Vous êtes"
+    },
+    {
+      "id": "rc6-conj-1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "estão"
+      ],
+      "explanation": "Vocês estão — Vous êtes"
+    },
+    {
+      "id": "rc6-conj-1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "está"
+      ],
+      "explanation": "A gente está — Nous sommes"
+    },
+    {
+      "id": "rc6-conj-2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ter au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "tens"
+      ],
+      "explanation": "Tu tens — Tu as"
+    },
+    {
+      "id": "rc6-conj-2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ter au présent avec Você (forme verbale seule).",
+      "answers": [
+        "tem"
+      ],
+      "explanation": "Você tem — Tu as / Vous avez"
+    },
+    {
+      "id": "rc6-conj-2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ter au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "têm"
+      ],
+      "explanation": "Vocês têm — Vous avez"
+    },
+    {
+      "id": "rc6-conj-2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ter au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "tem"
+      ],
+      "explanation": "A gente tem — Nous avons"
+    },
+    {
+      "id": "rc6-conj-3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue falar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "falas"
+      ],
+      "explanation": "Tu falas — Tu parles"
+    },
+    {
+      "id": "rc6-conj-3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue falar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "fala"
+      ],
+      "explanation": "Você fala — Tu parles / Vous parlez"
+    },
+    {
+      "id": "rc6-conj-3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue falar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "falam"
+      ],
+      "explanation": "Vocês falam — Vous parlez"
+    },
+    {
+      "id": "rc6-conj-3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue falar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "fala"
+      ],
+      "explanation": "A gente fala — Nous parlons"
+    },
+    {
+      "id": "rc6-conj-4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue morar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "moras"
+      ],
+      "explanation": "Tu moras — Tu habites"
+    },
+    {
+      "id": "rc6-conj-4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue morar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "mora"
+      ],
+      "explanation": "Você mora — Tu habites / Vous habitez"
+    },
+    {
+      "id": "rc6-conj-4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue morar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "moram"
+      ],
+      "explanation": "Vocês moram — Vous habitez"
+    },
+    {
+      "id": "rc6-conj-4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue morar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "mora"
+      ],
+      "explanation": "A gente mora — Nous habitons"
+    },
+    {
+      "id": "rc6-conj-5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabalhar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "trabalhas"
+      ],
+      "explanation": "Tu trabalhas — Tu travailles"
+    },
+    {
+      "id": "rc6-conj-5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabalhar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "trabalha"
+      ],
+      "explanation": "Você trabalha — Tu travailles / Vous travaillez"
+    },
+    {
+      "id": "rc6-conj-5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabalhar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "trabalham"
+      ],
+      "explanation": "Vocês trabalham — Vous travaillez"
+    },
+    {
+      "id": "rc6-conj-5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabalhar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "trabalha"
+      ],
+      "explanation": "A gente trabalha — Nous travaillons"
+    },
+    {
+      "id": "rc6-conj-6-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar de au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "gostas"
+      ],
+      "explanation": "Tu gostas — Tu aimes"
+    },
+    {
+      "id": "rc6-conj-6-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar de au présent avec Você (forme verbale seule).",
+      "answers": [
+        "gosta"
+      ],
+      "explanation": "Você gosta — Tu aimes / Vous aimez"
+    },
+    {
+      "id": "rc6-conj-6-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar de au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "gostam"
+      ],
+      "explanation": "Vocês gostam — Vous aimez"
+    },
+    {
+      "id": "rc6-conj-6-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar de au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "gosta"
+      ],
+      "explanation": "A gente gosta — Nous aimons"
+    },
+    {
+      "id": "rc6-conj-7-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue aprender au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "aprendes"
+      ],
+      "explanation": "Tu aprendes — Tu apprends"
+    },
+    {
+      "id": "rc6-conj-7-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue aprender au présent avec Você (forme verbale seule).",
+      "answers": [
+        "aprende"
+      ],
+      "explanation": "Você aprende — Tu apprends / Vous apprenez"
+    },
+    {
+      "id": "rc6-conj-7-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue aprender au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "aprendem"
+      ],
+      "explanation": "Vocês aprendem — Vous apprenez"
+    },
+    {
+      "id": "rc6-conj-7-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue aprender au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "aprende"
+      ],
+      "explanation": "A gente aprende — Nous apprenons"
+    },
+    {
+      "id": "rc6-conj-8-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "queres"
+      ],
+      "explanation": "Tu queres — Tu veux"
+    },
+    {
+      "id": "rc6-conj-8-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec Você (forme verbale seule).",
+      "answers": [
+        "quer"
+      ],
+      "explanation": "Você quer — Tu veux / Vous voulez"
+    },
+    {
+      "id": "rc6-conj-8-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "querem"
+      ],
+      "explanation": "Vocês querem — Vous voulez"
+    },
+    {
+      "id": "rc6-conj-8-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "quer"
+      ],
+      "explanation": "A gente quer — Nous voulons"
     }
   ],
   "scripts": [],
@@ -1626,9 +1986,10 @@
       "section": "reading",
       "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nQuel est son prénom ? Réponds en français.",
       "answers": [
-        "Marina"
+        "Marina",
+        "Elle s’appelle Marina"
       ],
-      "explanation": "Réponse : Marina"
+      "explanation": "Dans le texte : « Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa. ». Réponse : Marina"
     },
     {
       "id": "exam-r2",
@@ -1640,7 +2001,7 @@
         "Elle est brésilienne",
         "Du Brésil"
       ],
-      "explanation": "Réponse : Brésilienne"
+      "explanation": "Dans le texte : « Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa. ». Réponse : Brésilienne"
     },
     {
       "id": "exam-r3",
@@ -1648,9 +2009,10 @@
       "section": "reading",
       "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nOù habite-t-elle ? Réponds en français.",
       "answers": [
-        "Recife"
+        "Recife",
+        "Elle habite à Recife"
       ],
-      "explanation": "Réponse : Recife"
+      "explanation": "Dans le texte : « Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa. ». Réponse : Recife"
     },
     {
       "id": "exam-r4",
@@ -1659,9 +2021,10 @@
       "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nDans quel domaine travaille-t-elle ? Réponds en français.",
       "answers": [
         "Musique",
-        "La musique"
+        "La musique",
+        "Elle travaille dans la musique"
       ],
-      "explanation": "Réponse : Musique"
+      "explanation": "Dans le texte : « Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa. ». Réponse : Musique"
     },
     {
       "id": "exam-r5",
@@ -1670,9 +2033,10 @@
       "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nOù est-elle aujourd’hui ? Réponds en français.",
       "answers": [
         "Chez elle",
-        "À la maison"
+        "À la maison",
+        "Elle est chez elle"
       ],
-      "explanation": "Réponse : Chez elle"
+      "explanation": "Dans le texte : « Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa. ». Réponse : Chez elle"
     },
     {
       "id": "exam-r6",
@@ -1680,9 +2044,10 @@
       "section": "reading",
       "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuel est son prénom ? Réponds en français.",
       "answers": [
-        "Paulo"
+        "Paulo",
+        "Il s’appelle Paulo"
       ],
-      "explanation": "Réponse : Paulo"
+      "explanation": "Dans le texte : « Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês. ». Réponse : Paulo"
     },
     {
       "id": "exam-r7",
@@ -1690,9 +2055,10 @@
       "section": "reading",
       "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nOù habite-t-il ? Réponds en français.",
       "answers": [
-        "Curitiba"
+        "Curitiba",
+        "Il habite à Curitiba"
       ],
-      "explanation": "Réponse : Curitiba"
+      "explanation": "Dans le texte : « Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês. ». Réponse : Curitiba"
     },
     {
       "id": "exam-r8",
@@ -1700,9 +2066,10 @@
       "section": "reading",
       "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuel est son statut ? Réponds en français.",
       "answers": [
-        "Étudiant"
+        "Étudiant",
+        "Il est étudiant"
       ],
-      "explanation": "Réponse : Étudiant"
+      "explanation": "Dans le texte : « Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês. ». Réponse : Étudiant"
     },
     {
       "id": "exam-r9",
@@ -1710,9 +2077,10 @@
       "section": "reading",
       "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuelle est la nationalité de son ami ? Réponds en français.",
       "answers": [
-        "Français"
+        "Français",
+        "Son ami est français"
       ],
-      "explanation": "Réponse : Français"
+      "explanation": "Dans le texte : « Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês. ». Réponse : Français"
     },
     {
       "id": "exam-r10",
@@ -1721,9 +2089,10 @@
       "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuelle langue ne parle-t-il pas ? Réponds en français.",
       "answers": [
         "Anglais",
-        "L’anglais"
+        "L’anglais",
+        "Il ne parle pas anglais"
       ],
-      "explanation": "Réponse : Anglais"
+      "explanation": "Dans le texte : « Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês. ». Réponse : Anglais"
     },
     {
       "id": "exam-w1-guided",

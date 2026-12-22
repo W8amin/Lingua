@@ -9,3 +9,6 @@ Présent simple, routine, heures et fréquence. 7 leçons, 48 mots, 42 questions
 
 ## RC5
 Module JA A1-3, 16 hiragana restants, manifeste, cache, tests et audit. Aucun fichier supprimé.
+
+## RC6
+PT4/5 et harmonisation PT1–5 ; variantes, conjugaison, prix, révisions lexicales. Recette GitHub requise.

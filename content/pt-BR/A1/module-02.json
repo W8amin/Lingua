@@ -730,26 +730,26 @@
       "explanation": "Não tenho filhos. — Je n’ai pas d’enfants."
     },
     {
-      "id": "s6",
+      "id": "rc6-s6",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "prompt": "Traduis en portugais : Ma sœur a deux enfants.",
       "answers": [
-        "Você tem irmãos?",
-        "Tu tens irmãos?"
+        "Minha irmã tem dois filhos.",
+        "A minha irmã tem dois filhos."
       ],
-      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+      "explanation": "Minha irmã : ma sœur ; tem : troisième personne de ter."
     },
     {
-      "id": "s7",
+      "id": "rc6-s7",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "Traduis en portugais : Notre grand-père habite ici.",
       "answers": [
-        "Minha família é pequena.",
-        "A minha família é pequena."
+        "Nosso avô mora aqui.",
+        "O nosso avô mora aqui."
       ],
-      "explanation": "Minha família é pequena. — Ma famille est petite."
+      "explanation": "Nosso avô : notre grand-père ; mora aqui : habite ici."
     },
     {
       "id": "w1",
@@ -1226,6 +1226,66 @@
       "kind": "open",
       "prompt": "Présente deux proches fictifs : lien familial, ville, puis une phrase négative.",
       "reference": "Meu tio mora em Recife. Minha prima mora em Natal. Ela não tem filhos."
+    },
+    {
+      "id": "rc6-conj-0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ter au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "tens"
+      ],
+      "explanation": "Tu tens — Tu as"
+    },
+    {
+      "id": "rc6-conj-0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ter au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "tem"
+      ],
+      "explanation": "A gente tem — Nous avons"
+    },
+    {
+      "id": "rc6-conj-1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue morar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "moras"
+      ],
+      "explanation": "Tu moras — Tu habites"
+    },
+    {
+      "id": "rc6-conj-1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue morar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "mora"
+      ],
+      "explanation": "A gente mora — Nous habitons"
+    },
+    {
+      "id": "rc6-conj-2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "és"
+      ],
+      "explanation": "Tu és — Tu es"
+    },
+    {
+      "id": "rc6-conj-2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "é"
+      ],
+      "explanation": "A gente é — Nous sommes"
     }
   ],
   "exam": [
@@ -1445,9 +1505,10 @@
       "kind": "text",
       "prompt": "Paula mora em Belém com a mãe.\nDans quelle ville habite Paula ? Réponds en français.",
       "answers": [
-        "Belém"
+        "Belém",
+        "Elle habite à Belém"
       ],
-      "explanation": "Le texte indique : Paula mora em Belém com a mãe. Réponse : Belém"
+      "explanation": "Dans le texte : « Paula mora em Belém com a mãe. ». Le texte indique : Paula mora em Belém com a mãe. Réponse : Belém"
     },
     {
       "id": "v80-er1",
@@ -1456,9 +1517,10 @@
       "prompt": "Rafael tem uma filha e dois filhos.\nCombien a-t-il d’enfants ? Réponds en français.",
       "answers": [
         "trois",
-        "3"
+        "3",
+        "Il a trois enfants"
       ],
-      "explanation": "Le texte indique : Rafael tem uma filha e dois filhos. Réponse : trois"
+      "explanation": "Dans le texte : « Rafael tem uma filha e dois filhos. ». Le texte indique : Rafael tem uma filha e dois filhos. Réponse : trois"
     },
     {
       "id": "v80-er2",
@@ -1469,7 +1531,7 @@
         "mariée",
         "elle est mariée"
       ],
-      "explanation": "Le texte indique : A tia de Bruno é casada. Réponse : mariée"
+      "explanation": "Dans le texte : « A tia de Bruno é casada. ». Le texte indique : A tia de Bruno é casada. Réponse : mariée"
     },
     {
       "id": "v80-er3",
@@ -1480,7 +1542,7 @@
         "non",
         "non, elle n’en a pas"
       ],
-      "explanation": "Le texte indique : Lúcia não tem irmãos. Réponse : non"
+      "explanation": "Dans le texte : « Lúcia não tem irmãos. ». Le texte indique : Lúcia não tem irmãos. Réponse : non"
     },
     {
       "id": "v80-er4",
@@ -1492,7 +1554,7 @@
         "il vit seul",
         "personne"
       ],
-      "explanation": "Le texte indique : O avô de Eva mora sozinho. Réponse : seul"
+      "explanation": "Dans le texte : « O avô de Eva mora sozinho. ». Le texte indique : O avô de Eva mora sozinho. Réponse : seul"
     },
     {
       "id": "v80-er5",
@@ -1503,7 +1565,7 @@
         "voisins",
         "ils sont voisins"
       ],
-      "explanation": "Le texte indique : Marcos e Ana são vizinhos. Réponse : voisins"
+      "explanation": "Dans le texte : « Marcos e Ana são vizinhos. ». Le texte indique : Marcos e Ana são vizinhos. Réponse : voisins"
     },
     {
       "id": "v80-er6",
@@ -1514,7 +1576,7 @@
         "deux",
         "2"
       ],
-      "explanation": "Le texte indique : Clara tem duas primas em Recife. Réponse : deux"
+      "explanation": "Dans le texte : « Clara tem duas primas em Recife. ». Le texte indique : Clara tem duas primas em Recife. Réponse : deux"
     },
     {
       "id": "v80-er7",
@@ -1525,7 +1587,7 @@
         "portugais",
         "le portugais"
       ],
-      "explanation": "Le texte indique : Meu pai fala francês e minha mãe fala português. Réponse : portugais"
+      "explanation": "Dans le texte : « Meu pai fala francês e minha mãe fala português. ». Le texte indique : Meu pai fala francês e minha mãe fala português. Réponse : portugais"
     },
     {
       "id": "v80-er8",
@@ -1534,9 +1596,10 @@
       "prompt": "Pedro mora com a esposa.\nAvec qui vit Pedro ? Réponds en français.",
       "answers": [
         "sa femme",
-        "son épouse"
+        "son épouse",
+        "Avec sa femme"
       ],
-      "explanation": "Le texte indique : Pedro mora com a esposa. Réponse : sa femme"
+      "explanation": "Dans le texte : « Pedro mora com a esposa. ». Le texte indique : Pedro mora com a esposa. Réponse : sa femme"
     },
     {
       "id": "v80-er9",
@@ -1547,7 +1610,7 @@
         "six",
         "6"
       ],
-      "explanation": "Le texte indique : A família de Joana tem seis pessoas. Réponse : six"
+      "explanation": "Dans le texte : « A família de Joana tem seis pessoas. ». Le texte indique : A família de Joana tem seis pessoas. Réponse : six"
     },
     {
       "id": "v80-ew0",
@@ -1599,42 +1662,42 @@
       "id": "v80-el0",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute puis réponds en français : Dans quelle ville ?",
+      "prompt": "Écoute puis réponds en français : Dans quelle ville habite le frère de la personne ?",
       "answers": [
         "Fortaleza"
       ],
-      "explanation": "Meu irmão mora em Fortaleza. — Fortaleza",
+      "explanation": "Dans l’audio : « Meu irmão mora em Fortaleza. ». Meu irmão mora em Fortaleza. — Fortaleza",
       "audio": "Meu irmão mora em Fortaleza."
     },
     {
       "id": "v80-el1",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute puis réponds en français : Combien de cousins ?",
+      "prompt": "Écoute puis réponds en français : Combien de cousins a la personne ?",
       "answers": [
         "quatre",
         "4"
       ],
-      "explanation": "Tenho quatro primos. — quatre",
+      "explanation": "Dans l’audio : « Tenho quatro primos. ». Tenho quatro primos. — quatre",
       "audio": "Tenho quatro primos."
     },
     {
       "id": "v80-el2",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute puis réponds en français : Quelle langue ?",
+      "prompt": "Écoute puis réponds en français : Quelle langue parle la petite-fille ?",
       "answers": [
         "portugais",
         "le portugais"
       ],
-      "explanation": "Minha neta fala português. — portugais",
+      "explanation": "Dans l’audio : « Minha neta fala português. ». Minha neta fala português. — portugais",
       "audio": "Minha neta fala português."
     },
     {
       "id": "v80-el3",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute puis réponds en français : Avec qui ?",
+      "prompt": "Écoute puis réponds en français : Avec qui habite Ana ?",
       "answers": [
         "son mari",
         "Avec son mari",
@@ -1642,7 +1705,7 @@
         "Son époux",
         "Elle vit avec son mari"
       ],
-      "explanation": "Ana mora com o marido. — son mari",
+      "explanation": "Dans l’audio : « Ana mora com o marido. ». Ana mora com o marido. — son mari",
       "audio": "Ana mora com o marido."
     },
     {

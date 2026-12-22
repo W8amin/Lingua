@@ -21,3 +21,6 @@ A1 : apprentissage général uniquement, aucune activité sectorielle ni évalua
 
 ## Contrôles RC2.1
 COM-07 : contrôler les élisions françaises et couvrir les six groupes de pronoms dans les exercices de conjugaison PT lorsque pertinents. COM-15 : distinguer répétitions intentionnelles et nouveaux contextes oraux. COM-18 : accepter les heures numériques équivalentes uniquement si le contexte fixe le moment de la journée. COM-12 : contextualiser les questions et citer les indices de compréhension dans les corrections.
+
+### RC6 — couverture et révision
+Pour PT-BR, chaque verbe enseigné possède un exercice pour chacun des six groupes de sujets (eu, tu, você/ele/ela, nós, vocês/eles/elas, a gente). Le volume de 18 est un minimum, non un plafond. Les reprises lexicales exactes portent `reviewOf` (premier module), affiché dans la liste des mots. Les variantes numériques et les réponses complètes restent contextualisées ; aucune équivalence globale de devise. Les questions modifiées substantiellement reçoivent un nouvel ID.

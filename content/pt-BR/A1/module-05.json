@@ -1,0 +1,2079 @@
+{
+  "schemaVersion": 2,
+  "id": "pt-BR-A1-5",
+  "language": "pt-BR",
+  "level": "A1",
+  "title": "La ville et les transports",
+  "objectives": [
+    "Demander et comprendre un itinéraire",
+    "Localiser un lieu",
+    "Choisir un transport et acheter un billet",
+    "Comprendre les horaires et les prix"
+  ],
+  "lessons": [
+    {
+      "title": "Les lieux de la ville",
+      "text": "Pour identifier un lieu, utilise ser : É uma farmácia. Pour localiser un lieu, estar ou ficar sont possibles : A farmácia fica perto da praça. Ficar est très courant pour une adresse stable, estar pour une position actuelle, mais cette distinction n’est pas absolue. Onde fica...? demande où se trouve un lieu. Onde está...? convient aussi à une personne ou un objet. Há et tem (courant à l’oral brésilien) expriment la présence. O museu signifie le musée ; o supermercado, le supermarché.\n\nFicar signifie aussi rester (Fico em casa hoje : je reste chez moi aujourd’hui) ou séjourner (Fico no hotel por dois dias : je séjourne à l’hôtel deux jours). Le contexte distingue ces sens.",
+      "audioExamples": [
+        "É uma farmácia.",
+        "Onde fica a estação?",
+        "Tem um banco aqui perto?"
+      ],
+      "audioTranslations": [
+        "C’est une pharmacie.",
+        "Où se trouve la gare ?",
+        "Y a-t-il une banque près d’ici ?"
+      ]
+    },
+    {
+      "title": "Localiser et comprendre les prépositions",
+      "text": "Perto de, longe de, ao lado de, em frente a, atrás de et entre situent les lieux. De + o/a = do/da ; em + o/a = no/na ; a + o/a = ao/à. Ainsi em frente à escola signifie en face de l’école. Entre o banco e a praça signifie entre la banque et la place. Aqui = ici, ali = là, lá = là-bas.",
+      "audioExamples": [
+        "O banco fica ao lado da farmácia.",
+        "A escola fica em frente à praça.",
+        "Estou na estação."
+      ],
+      "audioTranslations": [
+        "La banque est à côté de la pharmacie.",
+        "L’école est en face de la place.",
+        "Je suis à la gare."
+      ]
+    },
+    {
+      "title": "Se déplacer",
+      "text": "Ir est irrégulier : vou, vais, vai, vamos, vão ; a gente vai. Ir a ou para indique une destination : vou ao centro, vou para casa. À pied se dit a pé, sans accent grave. Pour le moyen de transport, de ônibus, de metrô, de carro ; pegar o ônibus signifie prendre le bus. Pegar est régulier au présent. Sair de indique le point de départ ; eu saio, tu sais, você sai, nós saímos, vocês saem.",
+      "audioExamples": [
+        "Vou de metrô.",
+        "A gente vai a pé.",
+        "Saio da estação."
+      ],
+      "audioTranslations": [
+        "Je vais en métro.",
+        "Nous allons à pied.",
+        "Je sors de la gare."
+      ]
+    },
+    {
+      "title": "Demander et suivre un chemin",
+      "text": "Com licença introduit une question à un inconnu. Como chego à estação? signifie comment arriver à la gare. Pour les indications, mémorise les formes de consigne avec você : siga em frente, vire à direita, vire à esquerda, atravesse a rua. Elles ne sont pas les formes du présent indicatif. Na próxima esquina signifie au prochain coin de rue. Dans de nombreux accents, le s final de ônibus peut varier ; le r initial de rua est souvent produit au fond de la gorge. Écoute les exemples sans imposer un accent régional unique.\n\nSiga, vire et atravesse sont des consignes adressées à você. Avec tu, les formes affirmatives standard sont segue, vira et atravessa. À l’oral brésilien, les usages varient selon la région. Ne confonds pas Você vira (indicatif : tu tournes) et Vire! (consigne : tournez !).",
+      "audioExamples": [
+        "Com licença, como chego à estação?",
+        "Siga em frente.",
+        "Vire à esquerda na próxima esquina."
+      ],
+      "audioTranslations": [
+        "Excusez-moi, comment arriver à la gare ?",
+        "Continuez tout droit.",
+        "Tournez à gauche au prochain coin de rue."
+      ]
+    },
+    {
+      "title": "Dialogue : demander son chemin",
+      "text": "A : Com licença, onde fica o mercado? B : Fica perto da praça. Siga em frente e vire à direita. A : É longe? B : Não, fica a cinco minutos a pé. A : Obrigado! Les indications de durée utilisent a cinco minutos, sans accent grave. É longe? demande si c’est loin.",
+      "audioExamples": [
+        "Onde fica o mercado?",
+        "Siga em frente e vire à direita.",
+        "Fica a cinco minutos a pé."
+      ],
+      "audioTranslations": [
+        "Où se trouve le marché ?",
+        "Continuez tout droit et tournez à droite.",
+        "C’est à cinq minutes à pied."
+      ]
+    },
+    {
+      "title": "Dialogue : prendre les transports",
+      "text": "A : Qual ônibus vai para o centro? B : O ônibus número dez. A : Onde desço? B : No próximo ponto. Descer signifie descendre : eu desço, você desce. Ponto de ônibus désigne un arrêt de bus. Les systèmes de paiement et de validation varient selon les villes brésiliennes ; demande sur place.",
+      "audioExamples": [
+        "Qual ônibus vai para o centro?",
+        "Onde desço?",
+        "No próximo ponto."
+      ],
+      "audioTranslations": [
+        "Quel bus va au centre-ville ?",
+        "Où dois-je descendre ?",
+        "Au prochain arrêt."
+      ]
+    },
+    {
+      "title": "Dialogue : acheter un billet",
+      "text": "A : Queria uma passagem para o centro, por favor. B : São seis reais e cinquenta centavos. A : A que horas sai o ônibus? B : Às oito da manhã. A : Posso pagar com cartão? Passagem désigne un billet de transport ; bilhete est également utilisé selon le réseau. Revois les heures du M3 et les prix du M4 : R$ 6,50 = seis reais e cinquenta centavos.",
+      "audioExamples": [
+        "Queria uma passagem para o centro.",
+        "São seis reais e cinquenta centavos.",
+        "O ônibus sai às oito da manhã."
+      ],
+      "audioTranslations": [
+        "Je voudrais un billet pour le centre-ville.",
+        "Cela fait six reais et cinquante centavos.",
+        "Le bus part à huit heures du matin."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "a cidade",
+      "fr": "la ville",
+      "targetVariants": [
+        "cidade"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "a rua",
+      "fr": "la rue",
+      "targetVariants": [
+        "rua"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "a avenida",
+      "fr": "l’avenue",
+      "targetVariants": [
+        "avenida"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "a praça",
+      "fr": "la place",
+      "targetVariants": [
+        "praça"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "o centro",
+      "fr": "le centre-ville",
+      "targetVariants": [
+        "centro"
+      ],
+      "frVariants": [
+        "le centre"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "o bairro",
+      "fr": "le quartier",
+      "targetVariants": [
+        "bairro"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "a esquina",
+      "fr": "le coin de rue",
+      "targetVariants": [
+        "esquina"
+      ],
+      "frVariants": [
+        "le coin"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "o cruzamento",
+      "fr": "le carrefour",
+      "targetVariants": [
+        "cruzamento"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "a ponte",
+      "fr": "le pont",
+      "targetVariants": [
+        "ponte"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "o parque",
+      "fr": "le parc",
+      "targetVariants": [
+        "parque"
+      ],
+      "reviewOf": "pt-BR-A1-3"
+    },
+    {
+      "id": "v11",
+      "target": "o mercado",
+      "fr": "le marché",
+      "targetVariants": [
+        "mercado"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "o supermercado",
+      "fr": "le supermarché",
+      "targetVariants": [
+        "supermercado"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "a farmácia",
+      "fr": "la pharmacie",
+      "targetVariants": [
+        "farmácia"
+      ]
+    },
+    {
+      "id": "v14",
+      "target": "o hospital",
+      "fr": "l’hôpital",
+      "targetVariants": [
+        "hospital"
+      ]
+    },
+    {
+      "id": "v15",
+      "target": "o banco",
+      "fr": "la banque",
+      "targetVariants": [
+        "banco"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "a escola",
+      "fr": "l’école",
+      "targetVariants": [
+        "escola"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "o hotel",
+      "fr": "l’hôtel",
+      "targetVariants": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "v18",
+      "target": "a estação",
+      "fr": "la gare",
+      "targetVariants": [
+        "estação"
+      ],
+      "frVariants": [
+        "la station"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "o aeroporto",
+      "fr": "l’aéroport",
+      "targetVariants": [
+        "aeroporto"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "a rodoviária",
+      "fr": "la gare routière",
+      "targetVariants": [
+        "rodoviária"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "o ponto de ônibus",
+      "fr": "l’arrêt de bus",
+      "targetVariants": [
+        "ponto de ônibus"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "o ônibus",
+      "fr": "le bus",
+      "targetVariants": [
+        "ônibus"
+      ],
+      "frVariants": [
+        "l’autobus"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "o metrô",
+      "fr": "le métro",
+      "targetVariants": [
+        "metrô"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "o trem",
+      "fr": "le train",
+      "targetVariants": [
+        "trem"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "o táxi",
+      "fr": "le taxi",
+      "targetVariants": [
+        "táxi"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "o carro",
+      "fr": "la voiture",
+      "targetVariants": [
+        "carro"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "a bicicleta",
+      "fr": "le vélo",
+      "targetVariants": [
+        "bicicleta"
+      ],
+      "frVariants": [
+        "la bicyclette"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "a passagem",
+      "fr": "le billet de transport",
+      "targetVariants": [
+        "passagem"
+      ],
+      "frVariants": [
+        "le billet"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "o bilhete",
+      "fr": "le ticket",
+      "targetVariants": [
+        "bilhete"
+      ],
+      "frVariants": [
+        "le billet"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "a entrada",
+      "fr": "l’entrée",
+      "targetVariants": [
+        "entrada"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "a saída",
+      "fr": "la sortie",
+      "targetVariants": [
+        "saída"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "a direita",
+      "fr": "la droite",
+      "targetVariants": [
+        "direita"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "a esquerda",
+      "fr": "la gauche",
+      "targetVariants": [
+        "esquerda"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "em frente",
+      "fr": "tout droit",
+      "frVariants": [
+        "en face"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "perto de",
+      "fr": "près de",
+      "frVariants": [
+        "à proximité de"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "longe de",
+      "fr": "loin de"
+    },
+    {
+      "id": "v37",
+      "target": "ao lado de",
+      "fr": "à côté de"
+    },
+    {
+      "id": "v38",
+      "target": "atrás de",
+      "fr": "derrière"
+    },
+    {
+      "id": "v39",
+      "target": "entre",
+      "fr": "entre"
+    },
+    {
+      "id": "v40",
+      "target": "aqui",
+      "fr": "ici",
+      "reviewOf": "pt-BR-A1-1"
+    },
+    {
+      "id": "v41",
+      "target": "ali",
+      "fr": "là"
+    },
+    {
+      "id": "v42",
+      "target": "a pé",
+      "fr": "à pied"
+    },
+    {
+      "id": "v43",
+      "target": "ficar",
+      "fr": "se trouver",
+      "frVariants": [
+        "être situé"
+      ]
+    },
+    {
+      "id": "v44",
+      "target": "pegar",
+      "fr": "prendre"
+    },
+    {
+      "id": "v45",
+      "target": "sair",
+      "fr": "sortir",
+      "frVariants": [
+        "partir"
+      ]
+    },
+    {
+      "id": "v46",
+      "target": "chegar",
+      "fr": "arriver"
+    },
+    {
+      "id": "v47",
+      "target": "descer",
+      "fr": "descendre"
+    },
+    {
+      "id": "v48",
+      "target": "atravessar",
+      "fr": "traverser"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Ir — aller",
+      "forms": [
+        {
+          "target": "Eu vou",
+          "fr": "Je vais"
+        },
+        {
+          "target": "Tu vais",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "Você / Ele / Ela vai",
+          "fr": "Tu vas / Il ou elle va"
+        },
+        {
+          "target": "Nós vamos",
+          "fr": "Nous allons"
+        },
+        {
+          "target": "Vocês / Eles / Elas vão",
+          "fr": "Vous allez / Ils ou elles vont"
+        },
+        {
+          "target": "A gente vai",
+          "fr": "Nous allons"
+        }
+      ]
+    },
+    {
+      "title": "Ficar — se trouver",
+      "forms": [
+        {
+          "target": "Eu fico",
+          "fr": "Je me trouve"
+        },
+        {
+          "target": "Tu ficas",
+          "fr": "Tu te trouves"
+        },
+        {
+          "target": "Você / Ele / Ela fica",
+          "fr": "Tu te trouves / Il ou elle se trouve"
+        },
+        {
+          "target": "Nós ficamos",
+          "fr": "Nous nous trouvons"
+        },
+        {
+          "target": "Vocês / Eles / Elas ficam",
+          "fr": "Vous vous trouvez / Ils ou elles se trouvent"
+        },
+        {
+          "target": "A gente fica",
+          "fr": "Nous nous trouvons"
+        }
+      ]
+    },
+    {
+      "title": "Pegar — prendre",
+      "forms": [
+        {
+          "target": "Eu pego",
+          "fr": "Je prends"
+        },
+        {
+          "target": "Tu pegas",
+          "fr": "Tu prends"
+        },
+        {
+          "target": "Você / Ele / Ela pega",
+          "fr": "Tu prends / Il ou elle prend"
+        },
+        {
+          "target": "Nós pegamos",
+          "fr": "Nous prenons"
+        },
+        {
+          "target": "Vocês / Eles / Elas pegam",
+          "fr": "Vous prenez / Ils ou elles prennent"
+        },
+        {
+          "target": "A gente pega",
+          "fr": "Nous prenons"
+        }
+      ]
+    },
+    {
+      "title": "Sair — sortir",
+      "forms": [
+        {
+          "target": "Eu saio",
+          "fr": "Je sors"
+        },
+        {
+          "target": "Tu sais",
+          "fr": "Tu sors"
+        },
+        {
+          "target": "Você / Ele / Ela sai",
+          "fr": "Tu sors / Il ou elle sort"
+        },
+        {
+          "target": "Nós saímos",
+          "fr": "Nous sortons"
+        },
+        {
+          "target": "Vocês / Eles / Elas saem",
+          "fr": "Vous sortez / Ils ou elles sortent"
+        },
+        {
+          "target": "A gente sai",
+          "fr": "Nous sortons"
+        }
+      ]
+    },
+    {
+      "title": "Chegar — arriver",
+      "forms": [
+        {
+          "target": "Eu chego",
+          "fr": "J’arrive"
+        },
+        {
+          "target": "Tu chegas",
+          "fr": "Tu arrives"
+        },
+        {
+          "target": "Você / Ele / Ela chega",
+          "fr": "Tu arrives / Il ou elle arrive"
+        },
+        {
+          "target": "Nós chegamos",
+          "fr": "Nous arrivons"
+        },
+        {
+          "target": "Vocês / Eles / Elas chegam",
+          "fr": "Vous arrivez / Ils ou elles arrivent"
+        },
+        {
+          "target": "A gente chega",
+          "fr": "Nous arrivons"
+        }
+      ]
+    },
+    {
+      "title": "Descer — descendre",
+      "forms": [
+        {
+          "target": "Eu desço",
+          "fr": "Je descends"
+        },
+        {
+          "target": "Tu desces",
+          "fr": "Tu descends"
+        },
+        {
+          "target": "Você / Ele / Ela desce",
+          "fr": "Tu descends / Il ou elle descend"
+        },
+        {
+          "target": "Nós descemos",
+          "fr": "Nous descendons"
+        },
+        {
+          "target": "Vocês / Eles / Elas descem",
+          "fr": "Vous descendez / Ils ou elles descendent"
+        },
+        {
+          "target": "A gente desce",
+          "fr": "Nous descendons"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "activities-grammar-1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Où se trouve la gare ?",
+      "answers": [
+        "Onde fica a estação?",
+        "Onde está a estação?"
+      ],
+      "explanation": "Ficar ou estar pour localiser."
+    },
+    {
+      "id": "activities-grammar-2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : La banque est près de la place.",
+      "answers": [
+        "O banco fica perto da praça.",
+        "O banco está perto da praça."
+      ],
+      "explanation": "De + a = da."
+    },
+    {
+      "id": "activities-grammar-3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je suis à la pharmacie.",
+      "answers": [
+        "Estou na farmácia.",
+        "Eu estou na farmácia."
+      ],
+      "explanation": "Em + a = na."
+    },
+    {
+      "id": "activities-grammar-4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le marché est à côté de l’hôtel.",
+      "answers": [
+        "O mercado fica ao lado do hotel.",
+        "O mercado está ao lado do hotel."
+      ],
+      "explanation": "De + o = do."
+    },
+    {
+      "id": "activities-grammar-5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : L’école est en face de la place.",
+      "answers": [
+        "A escola fica em frente à praça.",
+        "A escola está em frente à praça."
+      ],
+      "explanation": "A + a = à."
+    },
+    {
+      "id": "activities-grammar-6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je vais au centre-ville.",
+      "answers": [
+        "Vou ao centro.",
+        "Eu vou ao centro.",
+        "Vou para o centro.",
+        "Eu vou para o centro.",
+        "Vou pro centro."
+      ],
+      "explanation": "Ao ou para o indiquent la destination."
+    },
+    {
+      "id": "activities-grammar-7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tu prends le bus (tu).",
+      "answers": [
+        "Tu pegas o ônibus.",
+        "Pegas o ônibus."
+      ],
+      "explanation": "Tu pegas au présent standard."
+    },
+    {
+      "id": "activities-grammar-8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle va en métro.",
+      "answers": [
+        "Ela vai de metrô."
+      ],
+      "explanation": "De indique le moyen de transport."
+    },
+    {
+      "id": "activities-grammar-9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous allons à pied.",
+      "answers": [
+        "Vamos a pé.",
+        "Nós vamos a pé.",
+        "A gente vai a pé."
+      ],
+      "explanation": "A pé sans accent grave."
+    },
+    {
+      "id": "activities-grammar-10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Vous sortez de la gare (vocês).",
+      "answers": [
+        "Vocês saem da estação."
+      ],
+      "explanation": "Saem au pluriel."
+    },
+    {
+      "id": "activities-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous arrivons à huit heures (a gente).",
+      "answers": [
+        "A gente chega às oito.",
+        "A gente chega às oito horas."
+      ],
+      "explanation": "A gente au singulier ; às pour l’heure."
+    },
+    {
+      "id": "activities-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je descends au prochain arrêt.",
+      "answers": [
+        "Desço no próximo ponto.",
+        "Eu desço no próximo ponto."
+      ],
+      "explanation": "Desço est irrégulier à la première personne."
+    },
+    {
+      "id": "activities-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Continuez tout droit.",
+      "answers": [
+        "Siga em frente.",
+        "Siga reto."
+      ],
+      "explanation": "Consigne polie avec você."
+    },
+    {
+      "id": "activities-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tournez à droite.",
+      "answers": [
+        "Vire à direita."
+      ],
+      "explanation": "Vire est une consigne."
+    },
+    {
+      "id": "activities-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tournez à gauche.",
+      "answers": [
+        "Vire à esquerda."
+      ],
+      "explanation": "À esquerda indique la direction."
+    },
+    {
+      "id": "activities-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Traversez la rue.",
+      "answers": [
+        "Atravesse a rua."
+      ],
+      "explanation": "Atravesse est une consigne."
+    },
+    {
+      "id": "activities-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Y a-t-il une pharmacie ici ?",
+      "answers": [
+        "Tem uma farmácia aqui?",
+        "Há uma farmácia aqui?"
+      ],
+      "explanation": "Tem existentiel est courant au Brésil."
+    },
+    {
+      "id": "activities-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le parc est loin de la gare.",
+      "answers": [
+        "O parque fica longe da estação.",
+        "O parque está longe da estação."
+      ],
+      "explanation": "Longe de + a = longe da."
+    },
+    {
+      "id": "activities-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : La banque est derrière l’hôtel.",
+      "answers": [
+        "O banco fica atrás do hotel.",
+        "O banco está atrás do hotel."
+      ],
+      "explanation": "Atrás de indique derrière."
+    },
+    {
+      "id": "activities-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le marché est entre la banque et la place.",
+      "answers": [
+        "O mercado fica entre o banco e a praça.",
+        "O mercado está entre o banco e a praça."
+      ],
+      "explanation": "Entre ne prend pas de."
+    },
+    {
+      "id": "activities-grammar-21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je voudrais un billet.",
+      "answers": [
+        "Queria uma passagem.",
+        "Eu queria uma passagem.",
+        "Gostaria de uma passagem.",
+        "Queria um bilhete.",
+        "Gostaria de um bilhete."
+      ],
+      "explanation": "Formules polies du M4."
+    },
+    {
+      "id": "activities-grammar-22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Puis-je payer par carte ?",
+      "answers": [
+        "Posso pagar com cartão?",
+        "Eu posso pagar com cartão?"
+      ],
+      "explanation": "Réemploi du M4."
+    },
+    {
+      "id": "activities-grammar-23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : À quelle heure part le bus ?",
+      "answers": [
+        "A que horas sai o ônibus?",
+        "A que horas o ônibus sai?"
+      ],
+      "explanation": "Sai est la troisième personne."
+    },
+    {
+      "id": "activities-grammar-24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Cela fait six reais et cinquante centavos.",
+      "answers": [
+        "São seis reais e cinquenta centavos.",
+        "Dá seis reais e cinquenta centavos.",
+        "Fica seis reais e cinquenta centavos."
+      ],
+      "explanation": "Prix décimal du M4."
+    },
+    {
+      "id": "activities-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Eu ___ (ir).",
+      "answers": [
+        "vou"
+      ],
+      "explanation": "Eu vou : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Tu ___ (ir).",
+      "answers": [
+        "vais"
+      ],
+      "explanation": "Tu vais : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Ela ___ (ir).",
+      "answers": [
+        "vai"
+      ],
+      "explanation": "Ela vai : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Nós ___ (ir).",
+      "answers": [
+        "vamos"
+      ],
+      "explanation": "Nós vamos : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Vocês ___ (ir).",
+      "answers": [
+        "vão"
+      ],
+      "explanation": "Vocês vão : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : A gente ___ (ir).",
+      "answers": [
+        "vai"
+      ],
+      "explanation": "A gente vai : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Eu ___ (ficar).",
+      "answers": [
+        "fico"
+      ],
+      "explanation": "Eu fico : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Tu ___ (ficar).",
+      "answers": [
+        "ficas"
+      ],
+      "explanation": "Tu ficas : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Ela ___ (ficar).",
+      "answers": [
+        "fica"
+      ],
+      "explanation": "Ela fica : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Nós ___ (ficar).",
+      "answers": [
+        "ficamos"
+      ],
+      "explanation": "Nós ficamos : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Vocês ___ (ficar).",
+      "answers": [
+        "ficam"
+      ],
+      "explanation": "Vocês ficam : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : A gente ___ (ficar).",
+      "answers": [
+        "fica"
+      ],
+      "explanation": "A gente fica : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-37",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Eu ___ (pegar).",
+      "answers": [
+        "pego"
+      ],
+      "explanation": "Eu pego : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-38",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Tu ___ (pegar).",
+      "answers": [
+        "pegas"
+      ],
+      "explanation": "Tu pegas : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-39",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Ela ___ (pegar).",
+      "answers": [
+        "pega"
+      ],
+      "explanation": "Ela pega : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-40",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Nós ___ (pegar).",
+      "answers": [
+        "pegamos"
+      ],
+      "explanation": "Nós pegamos : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-41",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Vocês ___ (pegar).",
+      "answers": [
+        "pegam"
+      ],
+      "explanation": "Vocês pegam : forme du présent."
+    },
+    {
+      "id": "activities-conjugation-42",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : A gente ___ (pegar).",
+      "answers": [
+        "pega"
+      ],
+      "explanation": "A gente pega : forme du présent."
+    },
+    {
+      "id": "activities-listening-43",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où est la pharmacie ? Réponds en français.",
+      "answers": [
+        "À côté de la banque",
+        "Elle est à côté de la banque"
+      ],
+      "explanation": "Ao lado do banco = à côté de la banque.",
+      "audio": "A farmácia fica ao lado do banco."
+    },
+    {
+      "id": "activities-listening-44",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "À quelle heure part le bus ? Réponds en français.",
+      "answers": [
+        "À neuf heures du matin",
+        "Neuf heures du matin",
+        "9 h",
+        "À 9 h"
+      ],
+      "explanation": "Nove da manhã = 9 h.",
+      "audio": "O ônibus sai às nove da manhã."
+    },
+    {
+      "id": "activities-listening-45",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Dans quelle direction tourner ? Réponds en français.",
+      "answers": [
+        "À gauche",
+        "Gauche",
+        "Vers la gauche"
+      ],
+      "explanation": "À esquerda = à gauche.",
+      "audio": "Vire à esquerda."
+    },
+    {
+      "id": "activities-listening-46",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel transport utilise la personne ? Réponds en français.",
+      "answers": [
+        "La voiture",
+        "En voiture",
+        "Une voiture"
+      ],
+      "explanation": "De carro = en voiture.",
+      "audio": "Vou de carro."
+    },
+    {
+      "id": "activities-listening-47",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le prix du billet ? Réponds en français.",
+      "answers": [
+        "8 reais",
+        "Huit reais",
+        "8 réais",
+        "Huit réais"
+      ],
+      "explanation": "Oito reais = huit reais.",
+      "audio": "A passagem custa oito reais."
+    },
+    {
+      "id": "activities-listening-48",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "De quel lieu l’hôtel est-il éloigné ? Réponds en français.",
+      "answers": [
+        "De l’aéroport",
+        "L’aéroport",
+        "Aéroport"
+      ],
+      "explanation": "Longe do aeroporto = loin de l’aéroport.",
+      "audio": "O hotel fica longe do aeroporto."
+    },
+    {
+      "id": "activities-listening-49",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où descend la personne ? Réponds en français.",
+      "answers": [
+        "Au prochain arrêt",
+        "Le prochain arrêt"
+      ],
+      "explanation": "No próximo ponto = au prochain arrêt.",
+      "audio": "Desço no próximo ponto."
+    },
+    {
+      "id": "activities-listening-50",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Comment se déplacent-ils ? Réponds en français.",
+      "answers": [
+        "À pied",
+        "Ils vont à pied"
+      ],
+      "explanation": "A pé = à pied.",
+      "audio": "A gente vai a pé."
+    },
+    {
+      "id": "activities-listening-51",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où est la gare ? Réponds en français.",
+      "answers": [
+        "Derrière le marché",
+        "Elle est derrière le marché"
+      ],
+      "explanation": "Atrás do mercado = derrière le marché.",
+      "audio": "A estação fica atrás do mercado."
+    },
+    {
+      "id": "activities-listening-52",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "À quelle heure arrive le train ? Réponds en français.",
+      "answers": [
+        "À 14 h",
+        "14 h",
+        "À deux heures de l’après-midi",
+        "Deux heures de l’après-midi",
+        "À quatorze heures"
+      ],
+      "explanation": "Duas da tarde = 14 h.",
+      "audio": "O trem chega às duas da tarde."
+    },
+    {
+      "id": "activities-speaking-53",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Où se trouve la gare ?",
+      "answers": [
+        "Onde fica a estação?",
+        "Onde está a estação?"
+      ],
+      "explanation": "Onde demande le lieu."
+    },
+    {
+      "id": "activities-speaking-54",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tournez à droite.",
+      "answers": [
+        "Vire à direita."
+      ],
+      "explanation": "Consigne de direction."
+    },
+    {
+      "id": "activities-speaking-55",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je vais en bus.",
+      "answers": [
+        "Vou de ônibus.",
+        "Eu vou de ônibus."
+      ],
+      "explanation": "De ônibus indique le transport."
+    },
+    {
+      "id": "activities-speaking-56",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle arrive à midi.",
+      "answers": [
+        "Ela chega ao meio-dia."
+      ],
+      "explanation": "Ao meio-dia = à midi."
+    },
+    {
+      "id": "activities-speaking-57",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous prenons le métro.",
+      "answers": [
+        "Pegamos o metrô.",
+        "Nós pegamos o metrô.",
+        "A gente pega o metrô."
+      ],
+      "explanation": "Pegar + article."
+    },
+    {
+      "id": "activities-speaking-58",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le parc est à côté de l’école.",
+      "answers": [
+        "O parque fica ao lado da escola.",
+        "O parque está ao lado da escola."
+      ],
+      "explanation": "Da = de + a."
+    },
+    {
+      "id": "activities-speaking-59",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Excusez-moi, où est le marché ?",
+      "answers": [
+        "Com licença, onde fica o mercado?",
+        "Com licença, onde está o mercado?"
+      ],
+      "explanation": "Com licença pour interpeller."
+    },
+    {
+      "id": "activities-speaking-60",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je voudrais deux billets.",
+      "answers": [
+        "Queria duas passagens.",
+        "Eu queria duas passagens.",
+        "Gostaria de duas passagens.",
+        "Queria dois bilhetes.",
+        "Gostaria de dois bilhetes."
+      ],
+      "explanation": "Duas avec passagens, dois avec bilhetes."
+    },
+    {
+      "id": "activities-writing-61",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Je vais au parc. Je vais à pied.",
+      "answers": [
+        "Vou ao parque. Vou a pé."
+      ],
+      "explanation": "Destination avec ao ou para ; a pé pour le déplacement.",
+      "units": [
+        [
+          "Vou ao parque",
+          "Eu vou ao parque",
+          "Vou para o parque",
+          "Eu vou para o parque"
+        ],
+        [
+          "Vou a pé",
+          "Eu vou a pé"
+        ]
+      ]
+    },
+    {
+      "id": "activities-writing-62",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Elle prend le bus. Elle descend au prochain arrêt.",
+      "answers": [
+        "Ela pega o ônibus. Ela desce no próximo ponto."
+      ],
+      "explanation": "Pega et desce à la troisième personne.",
+      "units": [
+        [
+          "Ela pega o ônibus"
+        ],
+        [
+          "Ela desce no próximo ponto",
+          "Desce no próximo ponto"
+        ]
+      ]
+    },
+    {
+      "id": "rc6-conj-3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue sair au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "saio"
+      ],
+      "explanation": "Eu saio — Je sors"
+    },
+    {
+      "id": "rc6-conj-3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue sair au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "sais"
+      ],
+      "explanation": "Tu sais — Tu sors"
+    },
+    {
+      "id": "rc6-conj-3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue sair au présent avec Você (forme verbale seule).",
+      "answers": [
+        "sai"
+      ],
+      "explanation": "Você / Ele / Ela sai — Tu sors / Il ou elle sort"
+    },
+    {
+      "id": "rc6-conj-3-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue sair au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "saímos"
+      ],
+      "explanation": "Nós saímos — Nous sortons"
+    },
+    {
+      "id": "rc6-conj-3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue sair au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "saem"
+      ],
+      "explanation": "Vocês / Eles / Elas saem — Vous sortez / Ils ou elles sortent"
+    },
+    {
+      "id": "rc6-conj-3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue sair au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "sai"
+      ],
+      "explanation": "A gente sai — Nous sortons"
+    },
+    {
+      "id": "rc6-conj-4-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue chegar au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "chego"
+      ],
+      "explanation": "Eu chego — J’arrive"
+    },
+    {
+      "id": "rc6-conj-4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue chegar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "chegas"
+      ],
+      "explanation": "Tu chegas — Tu arrives"
+    },
+    {
+      "id": "rc6-conj-4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue chegar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "chega"
+      ],
+      "explanation": "Você / Ele / Ela chega — Tu arrives / Il ou elle arrive"
+    },
+    {
+      "id": "rc6-conj-4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue chegar au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "chegamos"
+      ],
+      "explanation": "Nós chegamos — Nous arrivons"
+    },
+    {
+      "id": "rc6-conj-4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue chegar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "chegam"
+      ],
+      "explanation": "Vocês / Eles / Elas chegam — Vous arrivez / Ils ou elles arrivent"
+    },
+    {
+      "id": "rc6-conj-4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue chegar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "chega"
+      ],
+      "explanation": "A gente chega — Nous arrivons"
+    },
+    {
+      "id": "rc6-conj-5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue descer au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "desço"
+      ],
+      "explanation": "Eu desço — Je descends"
+    },
+    {
+      "id": "rc6-conj-5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue descer au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "desces"
+      ],
+      "explanation": "Tu desces — Tu descends"
+    },
+    {
+      "id": "rc6-conj-5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue descer au présent avec Você (forme verbale seule).",
+      "answers": [
+        "desce"
+      ],
+      "explanation": "Você / Ele / Ela desce — Tu descends / Il ou elle descend"
+    },
+    {
+      "id": "rc6-conj-5-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue descer au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "descemos"
+      ],
+      "explanation": "Nós descemos — Nous descendons"
+    },
+    {
+      "id": "rc6-conj-5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue descer au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "descem"
+      ],
+      "explanation": "Vocês / Eles / Elas descem — Vous descendez / Ils ou elles descendent"
+    },
+    {
+      "id": "rc6-conj-5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue descer au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "desce"
+      ],
+      "explanation": "A gente desce — Nous descendons"
+    }
+  ],
+  "exam": [
+    {
+      "id": "exam-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : l’avenue",
+      "answers": [
+        "a avenida",
+        "avenida"
+      ],
+      "explanation": "a avenida = l’avenue"
+    },
+    {
+      "id": "exam-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le coin de rue",
+      "answers": [
+        "a esquina",
+        "esquina"
+      ],
+      "explanation": "a esquina = le coin de rue"
+    },
+    {
+      "id": "exam-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : la pharmacie",
+      "answers": [
+        "a farmácia",
+        "farmácia"
+      ],
+      "explanation": "a farmácia = la pharmacie"
+    },
+    {
+      "id": "exam-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : l’arrêt de bus",
+      "answers": [
+        "o ponto de ônibus",
+        "ponto de ônibus"
+      ],
+      "explanation": "o ponto de ônibus = l’arrêt de bus"
+    },
+    {
+      "id": "exam-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le billet de transport",
+      "answers": [
+        "a passagem",
+        "passagem"
+      ],
+      "explanation": "a passagem = le billet de transport"
+    },
+    {
+      "id": "exam-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : a ponte",
+      "answers": [
+        "le pont"
+      ],
+      "explanation": "a ponte = le pont"
+    },
+    {
+      "id": "exam-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : a estação",
+      "answers": [
+        "la gare",
+        "la station"
+      ],
+      "explanation": "a estação = la gare"
+    },
+    {
+      "id": "exam-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : o metrô",
+      "answers": [
+        "le métro"
+      ],
+      "explanation": "o metrô = le métro"
+    },
+    {
+      "id": "exam-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : a saída",
+      "answers": [
+        "la sortie"
+      ],
+      "explanation": "a saída = la sortie"
+    },
+    {
+      "id": "exam-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : atrás de",
+      "answers": [
+        "derrière"
+      ],
+      "explanation": "atrás de = derrière"
+    },
+    {
+      "id": "exam-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le musée est près de la gare.",
+      "answers": [
+        "O museu fica perto da estação.",
+        "O museu está perto da estação."
+      ],
+      "explanation": "Perto de + a = perto da. Museu signifie musée."
+    },
+    {
+      "id": "exam-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je vais à l’aéroport.",
+      "answers": [
+        "Vou ao aeroporto.",
+        "Eu vou ao aeroporto.",
+        "Vou para o aeroporto.",
+        "Eu vou para o aeroporto.",
+        "Vou pro aeroporto.",
+        "Eu vou pro aeroporto"
+      ],
+      "explanation": "Ao ou para o."
+    },
+    {
+      "id": "exam-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tu prends le métro (tu).",
+      "answers": [
+        "Tu pegas o metrô.",
+        "Pegas o metrô."
+      ],
+      "explanation": "Tu pegas."
+    },
+    {
+      "id": "exam-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle sort de l’hôtel.",
+      "answers": [
+        "Ela sai do hotel."
+      ],
+      "explanation": "De + o = do."
+    },
+    {
+      "id": "exam-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous allons en train.",
+      "answers": [
+        "Vamos de trem.",
+        "Nós vamos de trem.",
+        "A gente vai de trem."
+      ],
+      "explanation": "De trem indique le moyen."
+    },
+    {
+      "id": "exam-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Vous arrivez à midi (vocês).",
+      "answers": [
+        "Vocês chegam ao meio-dia."
+      ],
+      "explanation": "Chegam au pluriel."
+    },
+    {
+      "id": "exam-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous descendons ici (a gente).",
+      "answers": [
+        "A gente desce aqui."
+      ],
+      "explanation": "A gente prend le singulier."
+    },
+    {
+      "id": "exam-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le supermarché est en face de l’école.",
+      "answers": [
+        "O supermercado fica em frente à escola.",
+        "O supermercado está em frente à escola."
+      ],
+      "explanation": "A + a = à."
+    },
+    {
+      "id": "exam-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Y a-t-il un taxi ici ?",
+      "answers": [
+        "Tem um táxi aqui?",
+        "Há um táxi aqui?"
+      ],
+      "explanation": "Tem ou há pour la présence."
+    },
+    {
+      "id": "exam-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tournez à gauche au prochain coin de rue.",
+      "answers": [
+        "Vire à esquerda na próxima esquina."
+      ],
+      "explanation": "Na = em + a."
+    },
+    {
+      "id": "exam-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Marina sai de casa às sete da manhã. Ela pega o metrô para o centro. Desce na estação perto do banco. Depois vai a pé ao mercado. Compra pão e paga com cartão.\nÀ quelle heure part-elle de chez elle ? Réponds en français.",
+      "answers": [
+        "À sept heures du matin",
+        "Sept heures du matin",
+        "7 h",
+        "À 7 h",
+        "Elle part à sept heures du matin"
+      ],
+      "explanation": "Indice : « sai de casa às sete da manhã » signifie sept heures du matin."
+    },
+    {
+      "id": "exam-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Marina sai de casa às sete da manhã. Ela pega o metrô para o centro. Desce na estação perto do banco. Depois vai a pé ao mercado. Compra pão e paga com cartão.\nQuel transport prend-elle ? Réponds en français.",
+      "answers": [
+        "Le métro",
+        "Métro",
+        "Elle prend le métro"
+      ],
+      "explanation": "Indice : « pega o metrô » signifie prendre le métro."
+    },
+    {
+      "id": "exam-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Marina sai de casa às sete da manhã. Ela pega o metrô para o centro. Desce na estação perto do banco. Depois vai a pé ao mercado. Compra pão e paga com cartão.\nPrès de quel lieu se trouve la station ? Réponds en français.",
+      "answers": [
+        "De la banque",
+        "La banque",
+        "Banque",
+        "Près de la banque"
+      ],
+      "explanation": "Indice : « perto do banco » signifie près de la banque."
+    },
+    {
+      "id": "exam-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Marina sai de casa às sete da manhã. Ela pega o metrô para o centro. Desce na estação perto do banco. Depois vai a pé ao mercado. Compra pão e paga com cartão.\nComment rejoint-elle le marché ? Réponds en français.",
+      "answers": [
+        "À pied",
+        "Elle y va à pied",
+        "Elle va à pied"
+      ],
+      "explanation": "Indice : « vai a pé ao mercado » signifie aller à pied."
+    },
+    {
+      "id": "exam-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Marina sai de casa às sete da manhã. Ela pega o metrô para o centro. Desce na estação perto do banco. Depois vai a pé ao mercado. Compra pão e paga com cartão.\nComment paie-t-elle ? Réponds en français.",
+      "answers": [
+        "Par carte",
+        "Par carte bancaire",
+        "Avec une carte",
+        "Elle paie par carte"
+      ],
+      "explanation": "Indice : « paga com cartão » signifie payer par carte."
+    },
+    {
+      "id": "exam-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Rafael está no hotel. A farmácia fica em frente ao hotel. Ele vai à farmácia de manhã. À tarde, pega um ônibus para o parque. A passagem custa sete reais e cinquenta centavos.\nOù est Rafael au début ? Réponds en français.",
+      "answers": [
+        "À l’hôtel",
+        "Dans l’hôtel",
+        "Il est à l’hôtel"
+      ],
+      "explanation": "Indice : « está no hotel » signifie être à l’hôtel."
+    },
+    {
+      "id": "exam-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Rafael está no hotel. A farmácia fica em frente ao hotel. Ele vai à farmácia de manhã. À tarde, pega um ônibus para o parque. A passagem custa sete reais e cinquenta centavos.\nOù est la pharmacie par rapport à l’hôtel ? Réponds en français.",
+      "answers": [
+        "En face de l’hôtel",
+        "Elle est en face de l’hôtel"
+      ],
+      "explanation": "Indice : « em frente ao hotel » signifie en face de l’hôtel."
+    },
+    {
+      "id": "exam-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Rafael está no hotel. A farmácia fica em frente ao hotel. Ele vai à farmácia de manhã. À tarde, pega um ônibus para o parque. A passagem custa sete reais e cinquenta centavos.\nQuand va-t-il à la pharmacie ? Réponds en français.",
+      "answers": [
+        "Le matin",
+        "Matin",
+        "Dans la matinée",
+        "Il y va le matin"
+      ],
+      "explanation": "Indice : « de manhã » signifie le matin."
+    },
+    {
+      "id": "exam-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Rafael está no hotel. A farmácia fica em frente ao hotel. Ele vai à farmácia de manhã. À tarde, pega um ônibus para o parque. A passagem custa sete reais e cinquenta centavos.\nOù va-t-il l’après-midi ? Réponds en français.",
+      "answers": [
+        "Au parc",
+        "Le parc",
+        "Il va au parc"
+      ],
+      "explanation": "Indice : « para o parque » signifie vers le parc."
+    },
+    {
+      "id": "exam-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Rafael está no hotel. A farmácia fica em frente ao hotel. Ele vai à farmácia de manhã. À tarde, pega um ônibus para o parque. A passagem custa sete reais e cinquenta centavos.\nQuel est le prix du billet ? Réponds en français.",
+      "answers": [
+        "7,50 reais",
+        "7,50 réais",
+        "Sept reais et cinquante centavos",
+        "7 reais et 50 centavos",
+        "7,5 reais",
+        "7.50 reais",
+        "R$ 7,50"
+      ],
+      "explanation": "Indice : « sete reais e cinquenta centavos » signifie sept reais et cinquante centavos."
+    },
+    {
+      "id": "exam-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Je vais au centre-ville. Je prends le bus.",
+      "answers": [
+        "Vou ao centro. Pego o ônibus."
+      ],
+      "explanation": "Ao/para o pour la destination ; pego pour prendre.",
+      "units": [
+        [
+          "Vou ao centro",
+          "Eu vou ao centro",
+          "Vou para o centro",
+          "Eu vou para o centro",
+          "Vou pro centro"
+        ],
+        [
+          "Pego o ônibus",
+          "Eu pego o ônibus"
+        ]
+      ]
+    },
+    {
+      "id": "exam-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Elle arrive à la gare. Elle va à pied au parc.",
+      "answers": [
+        "Ela chega à estação. Ela vai a pé ao parque."
+      ],
+      "explanation": "Chegar a est standard ; chegar em est courant au Brésil. A pé indique le moyen.",
+      "units": [
+        [
+          "Ela chega à estação",
+          "Ela chega na estação"
+        ],
+        [
+          "Ela vai a pé ao parque",
+          "Vai a pé ao parque",
+          "Ela vai a pé para o parque",
+          "Vai a pé para o parque"
+        ]
+      ]
+    },
+    {
+      "id": "exam-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "À quelle heure part le train ? Réponds en français.",
+      "answers": [
+        "18 h",
+        "À 18 h",
+        "À dix-huit heures",
+        "Dix-huit heures",
+        "Six heures du soir",
+        "À six heures du soir"
+      ],
+      "explanation": "Seis da tarde = 18 h.",
+      "audio": "O trem sai às seis da tarde."
+    },
+    {
+      "id": "exam-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "De quel côté est la sortie ? Réponds en français.",
+      "answers": [
+        "À droite",
+        "Droite",
+        "Sur la droite"
+      ],
+      "explanation": "À direita = à droite.",
+      "audio": "A saída fica à direita."
+    },
+    {
+      "id": "exam-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel moyen de transport utilise la personne ? Réponds en français.",
+      "answers": [
+        "Le taxi",
+        "En taxi",
+        "Un taxi"
+      ],
+      "explanation": "De táxi = en taxi.",
+      "audio": "Vou ao aeroporto de táxi."
+    },
+    {
+      "id": "exam-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le prix du billet ? Réponds en français.",
+      "answers": [
+        "12,50 reais",
+        "12,50 réais",
+        "12.50 reais",
+        "12,5 reais",
+        "Douze reais et cinquante centavos",
+        "12 reais et 50 centavos"
+      ],
+      "explanation": "Doze reais e cinquenta centavos = 12,50 reais.",
+      "audio": "A passagem custa doze reais e cinquenta centavos."
+    },
+    {
+      "id": "exam-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où se trouve l’école ? Réponds en français.",
+      "answers": [
+        "À côté du parc",
+        "Elle est à côté du parc"
+      ],
+      "explanation": "Ao lado do parque = à côté du parc.",
+      "audio": "A escola fica ao lado do parque."
+    },
+    {
+      "id": "exam-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Excusez-moi, où est la pharmacie ?",
+      "answers": [
+        "Com licença, onde fica a farmácia?",
+        "Com licença, onde está a farmácia?"
+      ],
+      "explanation": "Com licença introduit la question."
+    },
+    {
+      "id": "exam-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je voudrais un billet pour le centre-ville.",
+      "answers": [
+        "Queria uma passagem para o centro.",
+        "Eu queria uma passagem para o centro.",
+        "Gostaria de uma passagem para o centro.",
+        "Queria um bilhete para o centro."
+      ],
+      "explanation": "Queria ou gostaria de."
+    },
+    {
+      "id": "exam-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le train arrive à neuf heures du matin.",
+      "answers": [
+        "O trem chega às nove da manhã.",
+        "O trem chega às nove horas da manhã."
+      ],
+      "explanation": "Às nove da manhã = 9 h."
+    },
+    {
+      "id": "rc6-exam-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous allons à la station de métro.",
+      "answers": [
+        "Vamos à estação de metrô.",
+        "Nós vamos à estação de metrô.",
+        "A gente vai à estação de metrô.",
+        "Vamos para a estação de metrô.",
+        "A gente vai para a estação de metrô.",
+        "Nós vamos para a estação de metrô"
+      ],
+      "explanation": "À la station de métro : à estação de metrô ou para a estação de metrô. Pour dire que le trajet se fait en métro, on emploie ir de metrô."
+    },
+    {
+      "id": "exam-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Pouvez-vous traverser la rue ?",
+      "answers": [
+        "Pode atravessar a rua?",
+        "Você pode atravessar a rua?"
+      ],
+      "explanation": "Pode + infinitif."
+    }
+  ]
+}

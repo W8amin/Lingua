@@ -7,7 +7,7 @@ const cases=[['ex-reading-21','Clara se réveille à sept heures','Clara se rév
 const responses=Object.fromEntries(m.exam.map(a=>[a.id,a.answers[0]]));
 for(const [id,yes,no] of cases){const a=[...m.activities,...m.exam].find(a=>a.id===id);assert.equal(assess(a,yes).status,'correct',id);assert.equal(assess(a,no).status,'incorrect',id);if(id.startsWith('ex-'))responses[id]=yes;}
 assert.equal(gradeExam(m.exam,responses,m).total,100);
-const c=m.activities.filter(a=>a.section==='conjugation');const counts={};for(const a of c){const s=a.prompt.split(' avec ')[1].split(' (')[0];counts[s]=(counts[s]||0)+1;}assert.equal(Object.keys(counts).length,6);assert.ok(Object.values(counts).every(n=>n===3));
+const c=m.activities.filter(a=>a.section==='conjugation'&&a.id.startsWith('rc21-'));const counts={};for(const a of c){const s=a.prompt.split(' avec ')[1].split(' (')[0];counts[s]=(counts[s]||0)+1;}assert.equal(Object.keys(counts).length,6);assert.ok(Object.values(counts).every(n=>n===3));
 const g=new Set(m.activities.filter(a=>a.section==='grammar').map(a=>a.prompt.split(' : ')[1]));assert.equal(m.activities.filter(a=>a.section==='speaking'&&g.has(a.prompt.split(' : ')[1])).length,2);
 assert.ok(!JSON.stringify(m).includes('Je étudie')&&!JSON.stringify(m).includes('Je ouvre'));
 console.log('RC2.1: 10 variantes indépendantes, 10 contresens, examen 100/100, 6 pronoms × 3, 2 répétitions orales intentionnelles');
