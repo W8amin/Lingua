@@ -1,10 +1,10 @@
 {
   "name": "lingua-preview",
-  "version": "0.80.0-rc.1",
+  "version": "0.80.0-rc.2.1",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/validate.js && node tests/engines.js && node tests/storage.js && node tests/pedagogy.js && node tests/pilot-exam.js && node tests/japanese-writing.js && node tests/pilot-storage.js && node tests/review.js && node tests/pilot-ux.js && node tests/professional.js && node tests/unified-storage.js && node tests/stabilization.js && node tests/audit-791.js && node tests/correction-router.js && node tests/pilot-progression.js && node tests/industrialization.js && node tests/history-796.js && node tests/pilot-797.js && node tests/registry.js && node tests/clean-architecture.js && node tests/pt-module2.js && node tests/es-module2.js && node tests/en-module2.js && node tests/ja-module2.js && node tests/audit-core.js && node tests/quality-core.js && node tests/standard-core.js && node tests/audit-pt.js && node tests/audit-es.js && node tests/ux2.js && node tests/audit-en.js && node tests/ux3.js && node tests/audit-ja.js && node tests/ux4.js && node tests/stabilisation-v80.js && node tests/recette-v80.js",
+    "test": "node tests/validate.js && node tests/engines.js && node tests/storage.js && node tests/pedagogy.js && node tests/pilot-exam.js && node tests/japanese-writing.js && node tests/pilot-storage.js && node tests/review.js && node tests/pilot-ux.js && node tests/professional.js && node tests/unified-storage.js && node tests/stabilization.js && node tests/audit-791.js && node tests/correction-router.js && node tests/pilot-progression.js && node tests/industrialization.js && node tests/history-796.js && node tests/pilot-797.js && node tests/registry.js && node tests/clean-architecture.js && node tests/pt-module2.js && node tests/es-module2.js && node tests/en-module2.js && node tests/ja-module2.js && node tests/audit-core.js && node tests/quality-core.js && node tests/standard-core.js && node tests/audit-pt.js && node tests/audit-es.js && node tests/ux2.js && node tests/audit-en.js && node tests/ux3.js && node tests/audit-ja.js && node tests/ux4.js && node tests/stabilisation-v80.js && node tests/recette-v80.js && node tests/pt-module3.js && node tests/pt3-rc21.js",
     "test:browser": "playwright test"
   },
   "devDependencies": {

@@ -19,4 +19,4 @@ for(const x of m.exam.filter(a=>['reading','listening'].includes(a.section)))if(
 for(const x of [...m.activities,...m.exam])if(x.kind!=='open')for(const v of x.answers)assert.equal(assess(x,v).status,'correct',id+' '+x.id);
 assert.equal(gradeExam(m.exam,Object.fromEntries(m.exam.map(a=>[a.id,a.answers[0]])),m).total,100);
 report.push({id,fr,target,vocabularyQuestions:vocab.length,repeated,warnings});}
-fs.writeFileSync('QUALITY-REPORT.json',JSON.stringify(report,null,2)+'\n');console.log('Core 2: 4 orthography assertions, all declared activity/exam answers, '+report.length+' reference exams; '+report.reduce((s,m)=>s+m.warnings.length,0)+' review warnings');
+fs.writeFileSync('docs/reports/v0.80/QUALITY-REPORT.json',JSON.stringify(report,null,2)+'\n');console.log('Core 2: 4 orthography assertions, all declared activity/exam answers, '+report.length+' reference exams; '+report.reduce((s,m)=>s+m.warnings.length,0)+' review warnings');

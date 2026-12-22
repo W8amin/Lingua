@@ -80,7 +80,7 @@ Quatre modules 2 sur la famille : 4 leçons, 20 mots, 17 activités et 26 questi
 Le manifeste `content/enriched-manifest.js` déclare les huit modules enrichis et leurs prérequis. Les identifiants et clés de certification existants sont conservés. Les transitions entre niveaux sont testées avec des contenus synthétiques, pas avec un parcours A2 réel. Les anciens fichiers `content/pilot/` restent présents pour compatibilité mais ne sont plus nécessaires aux tests ni au précache. La navigation historique et ses validations restent en coexistence avec la certification enrichie. Playwright doit être exécuté sur GitHub ; aucune nouvelle leçon n'est incluse.
 
 ### V0.80 — étape 1, nettoyage intermédiaire
-Le manifeste enrichi est la seule source des modules accessibles et de leur validation. Les anciens catalogues JSON/JS et les quatre copies `content/pilot` ont été retirés. `REMOVALS.txt` indique les suppressions à reproduire dans Git (un simple upload ne les supprime pas). Les anciens champs de sauvegarde sont conservés sans donner accès aux modules enrichis. Les anciennes récompenses portugaises de parcours sont conservées via leur compteur historique; la conservation exhaustive des anciennes récompenses espagnoles/anglaises n'est pas garantie. Des fonctions historiques et données intégrées restent dans app.js pour éviter une suppression risquée des dépendances de l'avatar; elles ne constituent plus le parcours Formation. Les tests de parité des catalogues retirés sont remplacés par un contrôle de source unique. Tests navigateur à exécuter. Répartition japonaise provisoire 20/30/30/40/40 pour l'affichage des places futures.
+Le manifeste enrichi est la seule source des modules accessibles et de leur validation. Les anciens catalogues JSON/JS et les quatre copies `content/pilot` ont été retirés. `docs/releases/v0.80/REMOVALS.txt` indique les suppressions à reproduire dans Git (un simple upload ne les supprime pas). Les anciens champs de sauvegarde sont conservés sans donner accès aux modules enrichis. Les anciennes récompenses portugaises de parcours sont conservées via leur compteur historique; la conservation exhaustive des anciennes récompenses espagnoles/anglaises n'est pas garantie. Des fonctions historiques et données intégrées restent dans app.js pour éviter une suppression risquée des dépendances de l'avatar; elles ne constituent plus le parcours Formation. Les tests de parité des catalogues retirés sont remplacés par un contrôle de source unique. Tests navigateur à exécuter. Répartition japonaise provisoire 20/30/30/40/40 pour l'affichage des places futures.
 
 ### V0.80 — étape 2, lot portugais
 Module A1-02 enrichi : 7 leçons, 48 mots, 24 exercices de grammaire, 18 de conjugaison, 10 d'écoute, 8 d'oral, 2 productions libres, 42 questions d'examen. Nouveaux identifiants d'examen ; anciennes réponses d'examen non réutilisées, certification existante conservée. Tests Node exécutés ; Playwright et relecture indépendante non effectués. Archive intermédiaire, pas une release.
@@ -95,14 +95,14 @@ Module famille enrichi : 7 leçons, 48 mots, 62 activités, 42 questions. 23 sui
 Module JA A1-02 enrichi : 7 leçons, 48 mots, 24 exercices de grammaire, 10 écoute, 8 oral, 15 hiragana et 2 productions libres, 42 questions. Nouveaux identifiants pour les examens. Tests Node exécutés ; Playwright et relecture indépendante non réalisés.
 
 ## Audit Core (intermédiaire)
-Voir AUDIT-CORE.md. Les contenus restent inchangés.
+Voir docs/audits/v0.80/AUDIT-CORE.md. Les contenus restent inchangés.
 
 ### V0.80 Audit Core — lot 2
-Voir AUDIT-CORE.md et QUALITY-REPORT.json. Orthographe : variantes explicitement autorisées. Les avertissements de qualité sont des candidats à la revue, pas des erreurs confirmées. `npm test` régénère le rapport. Version intermédiaire, ne pas déployer.
+Voir docs/audits/v0.80/AUDIT-CORE.md et docs/reports/v0.80/QUALITY-REPORT.json. Orthographe : variantes explicitement autorisées. Les avertissements de qualité sont des candidats à la revue, pas des erreurs confirmées. `npm test` régénère le rapport. Version intermédiaire, ne pas déployer.
 
-Core 3 : voir PEDAGOGICAL-STANDARD.md et STANDARD-REPORT.json. Version intermédiaire non destinée au déploiement.
+Core 3 : voir docs/standards/PEDAGOGICAL-STANDARD.md et docs/reports/v0.80/STANDARD-REPORT.json. Version intermédiaire non destinée au déploiement.
 
-Audit ES : voir AUDIT-ES.md et TEST-REPORT-ES.txt.
+Audit ES : voir docs/audits/v0.80/AUDIT-ES.md et docs/reports/v0.80/TEST-REPORT-ES.txt.
 # UX-09 à UX-12
 - Exemples audio compacts, libellés accessibles, traductions françaises alignées dans les huit modules, aides japonaises conservées.
 - Grammaire : règles repliables et exercices accessibles directement.
@@ -110,16 +110,18 @@ Audit ES : voir AUDIT-ES.md et TEST-REPORT-ES.txt.
 - Examen du module : barre de progression par compétence (pas par réponse), barème inchangé.
 - Cache renouvelé. Scénarios navigateur adaptés et ajoutés. Node : 30 suites réussies. Playwright non exécuté : commande test indisponible dans cet environnement. Pas de capture réelle ni validation linguistique indépendante des nouvelles traductions.
 
-Audit EN : voir AUDIT-EN.md et TEST-REPORT-EN.txt.
+Audit EN : voir docs/audits/v0.80/AUDIT-EN.md et docs/reports/v0.80/TEST-REPORT-EN.txt.
 
-UX3 : voir AUDIT-UX3.md ; 32 suites Node réussies, navigateur non vérifié.
+UX3 : voir docs/audits/v0.80/AUDIT-UX3.md ; 32 suites Node réussies, navigateur non vérifié.
 
-Audit JA: see AUDIT-JA.md; 33 Node suites passed.
+Audit JA: see docs/audits/v0.80/AUDIT-JA.md; 33 Node suites passed.
 
-UX4 : voir AUDIT-UX4.md.
+UX4 : voir docs/audits/v0.80/AUDIT-UX4.md.
 
 ## Stabilisation V0.80
-Voir AUDIT-STABILISATION.md et TEST-REPORT-STABILISATION.txt.
+Voir docs/audits/v0.80/AUDIT-STABILISATION.md et docs/reports/v0.80/TEST-REPORT-STABILISATION.txt.
 
 ## V0.80 RC1
-Voir RECETTE-RC1.md et TEST-REPORT-RC1.txt.
+Voir docs/reports/v0.80/RECETTE-RC1.md et docs/reports/v0.80/TEST-REPORT-RC1.txt.
+
+RC2 : module PT A1-03, spécialisation masquée au A1, documentation dans docs/. Voir docs/audits/v0.80/AUDIT-PT3.md.

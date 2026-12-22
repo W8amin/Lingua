@@ -1,0 +1,23 @@
+# Standard pédagogique Core 3
+Applicable aux modules enrichis. Les seuils de volume A1 sont des cibles, non des preuves de qualité.
+
+## Rédaction et revue obligatoire
+- COM-02/06 : inventorier les notions nouvelles et reprises, associer chaque notion évaluée à une leçon ou à un prérequis du manifeste. Vérifier manuellement chaque question; une correspondance lexicale ne prouve pas la maîtrise.
+- COM-07 : séparer les verbes proches, expliquer sens, contexte, exceptions, exemples traduits. PT-BR : eu, tu (usage régional), você, ele/ela, nós, a gente, vocês, eles/elas; distinguer registre et accord. ES : yo, tú, vos (régional), él/ella/usted, nosotros/as, vosotros/as, ellos/ellas/ustedes; traduire usted/ustedes par vous. EN : distinguer you singulier/pluriel, he/she/it. JA : formes, temps, polarité et politesse, pas de flexion par personne.
+- COM-08 : expliquer articulation, rythme, contrastes et erreurs francophones; exemples audio et aides de lecture alignées. Ne pas prétendre évaluer la prononciation via transcription.
+- COM-09 : à partir du A2 uniquement, quatre profils data/IA, art, commerce/marketing, finance; situations adaptées au thème et au niveau, facultatives et sans incidence sur certification. Ne pas recycler uniquement une présentation de métier.
+- COM-05/12/15 : indiquer langue de réponse, objectif et contraintes réellement évaluées; viser 5 questions de vocabulaire par direction sur 10; diversifier les contextes de l'examen, conserver la répétition intentionnelle en entraînement.
+- COM-01/03/04/13/14/16/17/18/19 : déclarer les variantes contextuelles, tester des formulations indépendantes positives et négatives, y compris négation, nombre, personne, registre, contractions, écritures japonaises. Orthographe valide != reproduction exacte. Imposer une forme seulement si explicitement demandée. Rejouer les examens avec variantes correctes.
+- COM-10/11 : production libre non certifiée automatiquement et transcription orale distincte de prononciation; pas d'IA ni API payante.
+
+## Porte de validation
+A1 : cible 7 leçons, 48 entrées vocabulaire, 42 questions examen, six compétences. Revue de chaque leçon, exercice et examen; documenter preuves et limites, P0/P1 bloquants, P2 cumulables, P3 mineurs. Objectif interne 90/100, aucun P0/P1 ouvert, tests réussis, contrôle navigateur avant livraison finale. Les avertissements automatiques ne sont pas des erreurs confirmées. Ne pas attribuer automatiquement une note pédagogique.
+
+## Fiche de revue par module
+ID, notions nouvelles, notions reprises et prérequis, correspondance questions/leçons, conjugaison et variantes régionales, phonétique et audio, situations professionnelles, consignes et langue attendue, variantes positives/négatives indépendantes, diversité examen, anomalies spécifiques, anomalies communes (ID COM), gravité, preuves, décision GO/NO GO. Chaque rubrique doit être vérifiée manuellement avant certification qualité.
+
+## Règle RC2 prioritaire
+A1 : apprentissage général uniquement, aucune activité sectorielle ni évaluation professionnelle. Spécialisation à partir du A2 ; volumes et certification à définir. Les données professionnelles existantes sont conservées.
+
+## Contrôles RC2.1
+COM-07 : contrôler les élisions françaises et couvrir les six groupes de pronoms dans les exercices de conjugaison PT lorsque pertinents. COM-15 : distinguer répétitions intentionnelles et nouveaux contextes oraux. COM-18 : accepter les heures numériques équivalentes uniquement si le contexte fixe le moment de la journée. COM-12 : contextualiser les questions et citer les indices de compréhension dans les corrections.
