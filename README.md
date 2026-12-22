@@ -29,3 +29,6 @@ Laboratoires japonais facultatifs : 46 hiragana, 46 katakana, 5 kanji introducti
 
 ### V0.73
 Pilot answers and exam drafts persist in a separate versioned localStorage key, scoped like historical storage. Japanese laboratory XP persist across reopening. Historical progression is untouched. No official module migration, backup export integration, cross-device sync or handwriting persistence yet. Storage errors are displayed; invalid stored data is not overwritten.
+
+### V0.74
+Révisions locales par activité fermée vérifiée : erreurs et accents à revoir immédiatement, réussites espacées de 1, 3, 7, 14 et 30 jours. Onglet Révisions par module, carnet d’erreurs et sauvegarde isolée. Aucun import des anciennes réponses, aucun changement des examens, XP ou progression officielle. Les réponses de révision ne remplacent pas les brouillons. Export historique non intégré.
