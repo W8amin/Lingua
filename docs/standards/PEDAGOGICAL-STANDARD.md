@@ -33,3 +33,6 @@ Sept groupes de personnes par tableau, gustar au singulier et au pluriel. Préci
 
 ## RC8 — Anglais
 Six groupes de personnes par tableau, y compris you singulier et pluriel. Les modaux sont travaillés dans les constructions grammaticales, sans paradigme artificiel. Accepter les formats numériques équivalents lorsque la devise et le moment sont établis ; ne pas accepter une précision non attestée par le texte. Distinguer have et have got, questions directes et indirectes, et contextualiser les variantes régionales.
+
+### Japonais
+Séparer les transformations grammaticales des exercices de graphie imposée. Accepter les variantes numériques et mixtes explicitement vérifiées, sans équivalence globale des écritures.

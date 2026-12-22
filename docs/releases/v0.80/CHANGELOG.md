@@ -30,3 +30,12 @@ ES4–5 et harmonisation ES1–5 ; 217 conjugaisons, 15 variantes ciblées, 47 s
 
 ## RC8 finale
 EN4–5 et harmonisation EN1–5 : 162 exercices de conjugaison, 14 faux négatifs corrigés, une question clarifiée, huit reprises lexicales identifiées, 50 suites Node. Recette navigateur non exécutée.
+
+## RC9.1
+JA4 : alimentation, compteurs, quinze katakana, examen et tests.
+
+## RC9.2 — JA5
+Module ville et transports, 16 katakana, 52 suites Node, audit transversal restant.
+
+## RC9
+JA4/JA5 et corrections JA1–5, 96 transformations, variantes explicites et tests indépendants.

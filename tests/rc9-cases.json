@@ -1,0 +1,135 @@
+[
+  [
+    1,
+    "exam-r2",
+    "Elle est française",
+    "Elle est japonaise",
+    true
+  ],
+  [
+    1,
+    "exam-r5",
+    "Non, elle est étudiante",
+    "Oui",
+    true
+  ],
+  [
+    1,
+    "exam-l3",
+    "Je suis japonais moi aussi",
+    "Je suis français",
+    true
+  ],
+  [
+    2,
+    "ja80-er0",
+    "Deux sœurs aînées",
+    "Trois",
+    true
+  ],
+  [
+    2,
+    "ja80-er3",
+    "Le petit frère",
+    "La sœur aînée",
+    true
+  ],
+  [
+    2,
+    "ja80-el4",
+    "Non, elle n’a pas de chien",
+    "Oui",
+    true
+  ],
+  [
+    3,
+    "ja3-e21",
+    "7:00",
+    "8:00",
+    true
+  ],
+  [
+    3,
+    "ja3-e24",
+    "19:00",
+    "7:00",
+    true
+  ],
+  [
+    3,
+    "ja3-e37",
+    "10h30",
+    "11h30",
+    true
+  ],
+  [
+    4,
+    "ja4-e24",
+    "３",
+    "２",
+    true
+  ],
+  [
+    4,
+    "ja4-e35",
+    "１５００",
+    "１５０",
+    true
+  ],
+  [
+    4,
+    "ja4-e29",
+    "Elle paie en espèces",
+    "Par carte",
+    true
+  ],
+  [
+    5,
+    "ja5-e22",
+    "Un commerce de proximité",
+    "Une banque",
+    false
+  ],
+  [
+    5,
+    "ja5-e33",
+    "La voie numéro 5",
+    "La voie numéro 6",
+    true
+  ],
+  [
+    5,
+    "ja5-e35",
+    "1 500 JPY",
+    "1 500 USD",
+    true
+  ],
+  [
+    2,
+    "ja80-es4",
+    "お父さんは学生ですか。",
+    "おちちさんは学生ですか。",
+    true
+  ],
+  [
+    3,
+    "ja3-e38",
+    "７時に朝ご飯を食べます。",
+    "８時に朝ご飯を食べます。",
+    true
+  ],
+  [
+    4,
+    "ja4-e39",
+    "お茶を１杯ください。",
+    "お茶を２杯ください。",
+    true
+  ],
+  [
+    5,
+    "ja5-e41",
+    "東京までの切符を２枚ください。",
+    "東京までの切符を３枚ください。",
+    true
+  ]
+]

@@ -1,0 +1,2319 @@
+{
+  "schemaVersion": 2,
+  "id": "ja-A1-5",
+  "language": "ja",
+  "level": "A1",
+  "title": "La ville et les transports",
+  "objectives": [
+    "Demander son chemin et localiser un lieu.",
+    "Utiliser les transports et comprendre les horaires.",
+    "Lire seize nouveaux katakana."
+  ],
+  "lessons": [
+    {
+      "title": "街 — La ville",
+      "text": "駅 signifie gare, 地下鉄 métro. ここ désigne ici, そこ près de l’interlocuteur, あそこ un lieu éloigné des deux. どこ demande où. Les nouveaux katakana sont タ チ ツ テ ト ナ ニ ヌ ネ ノ ハ ヒ フ ヘ ホ マ. チ se lit chi, ツ tsu, フ fu (souffle entre les lèvres). Distinguez シ et ツ par l’orientation des traits. Le petit ッ double la consonne suivante : チケット. Les caractères non encore étudiés restent accompagnés de lectures.",
+      "audioExamples": [
+        "駅はどこですか。",
+        "ここは公園です。",
+        "あそこは銀行です。"
+      ],
+      "audioReadings": [
+        "えきはどこですか。",
+        "ここはこうえんです。",
+        "あそこはぎんこうです。"
+      ],
+      "audioTranslations": [
+        "Où est la gare ?",
+        "Ici, c’est un parc.",
+        "Là-bas, c’est une banque."
+      ]
+    },
+    {
+      "title": "場所 — Localiser",
+      "text": "あります indique la présence d’un objet ou lieu ; います celle d’une personne ou d’un animal. Lieu + に + nom + が + あります introduit une existence. Nom + は + lieu + に + あります localise un élément connu. 駅の前 signifie devant la gare : の relie le repère au nom de position. 右, 左, 隣, 近く, 前, 後ろ sont des noms de position.",
+      "audioExamples": [
+        "駅の前に銀行があります。",
+        "ホテルは駅の隣にあります。",
+        "公園に人がいます。"
+      ],
+      "audioReadings": [
+        "えきのまえにぎんこうがあります。",
+        "ホテルはえきのとなりにあります。",
+        "こうえんにひとがいます。"
+      ],
+      "audioTranslations": [
+        "Il y a une banque devant la gare.",
+        "L’hôtel est à côté de la gare.",
+        "Il y a des gens dans le parc."
+      ]
+    },
+    {
+      "title": "交通 — Se déplacer",
+      "text": "に et へ indiquent la destination avec 行きます ; へ se prononce e comme particule. で marque le moyen de transport : 電車で. 徒歩で signifie à pied. バスに乗ります marque le véhicule dans lequel on monte ; バスを降ります celui dont on descend. 駅で降ります indique le lieu de descente. 道を渡ります utilise を pour le trajet traversé.",
+      "audioExamples": [
+        "電車で東京へ行きます。",
+        "バスに乗ります。",
+        "駅で降ります。"
+      ],
+      "audioReadings": [
+        "でんしゃでとうきょうへいきます。",
+        "バスにのります。",
+        "えきでおります。"
+      ],
+      "audioTranslations": [
+        "Je vais à Tokyo en train.",
+        "Je monte dans le bus.",
+        "Je descends à la gare."
+      ]
+    },
+    {
+      "title": "道案内 — Les directions",
+      "text": "Verbe en て + ください donne une instruction polie. 行きます → 行って (exception), 曲がります → 曲がって, 渡ります → 渡って, 降ります → 降りて, 乗ります → 乗って. Ces formes sont apprises comme expressions guidées. まっすぐ signifie tout droit. 右に曲がってください signifie tournez à droite. すみません introduit poliment une question.\n\nGodan : う・つ・る → って ; む・ぶ・ぬ → んで ; く → いて (行く → 行って exception) ; ぐ → いで ; す → して. Ichidan : retirer る et ajouter て. する→して、来る→来て（きて）. 降りる est ichidan, 乗る godan.",
+      "audioExamples": [
+        "まっすぐ行ってください。",
+        "右に曲がってください。",
+        "道を渡ってください。"
+      ],
+      "audioReadings": [
+        "まっすぐいってください。",
+        "みぎにまがってください。",
+        "みちをわたってください。"
+      ],
+      "audioTranslations": [
+        "Allez tout droit.",
+        "Tournez à droite.",
+        "Traversez la rue."
+      ]
+    },
+    {
+      "title": "駅への道 — Dans la rue",
+      "text": "Dialogue : le voyageur attire l’attention avec すみません, puis demande où se trouve la gare. Le passant indique un trajet. 次の signifie suivant ; 交差点 désigne un carrefour. ありがとうございます clôt poliment l’échange. Les directions sont données du point de vue du voyageur.",
+      "audioExamples": [
+        "すみません、駅はどこですか。",
+        "まっすぐ行ってください。",
+        "次の交差点で左に曲がってください。",
+        "ありがとうございます。"
+      ],
+      "audioReadings": [
+        "すみません、えきはどこですか。",
+        "まっすぐいってください。",
+        "つぎのこうさてんでひだりにまがってください。",
+        "ありがとうございます。"
+      ],
+      "audioTranslations": [
+        "Excusez-moi, où est la gare ?",
+        "Allez tout droit.",
+        "Tournez à gauche au prochain carrefour.",
+        "Merci beaucoup."
+      ]
+    },
+    {
+      "title": "電車 — Dans les transports",
+      "text": "Dialogue : 何番線 demande le numéro de voie. 番線 se lit ばんせん. 乗り換え signifie correspondance ; 乗り換えます changer de train. 次の駅 signifie prochaine gare. 午前 indique le matin (AM), 午後 l’après-midi ou le soir (PM). 六時半 signifie six heures et demie ; 七時 se lit しちじ, 四時 よじ, 九時 くじ. Dans les gares, suivez les indications et laissez descendre les voyageurs avant de monter.",
+      "audioExamples": [
+        "電車は何番線ですか。",
+        "三番線です。",
+        "次の駅で乗り換えます。",
+        "午後六時半に出ます。"
+      ],
+      "audioReadings": [
+        "でんしゃはなんばんせんですか。",
+        "さんばんせんです。",
+        "つぎのえきでのりかえます。",
+        "ごごろくじはんにでます。"
+      ],
+      "audioTranslations": [
+        "De quelle voie part le train ?",
+        "Voie trois.",
+        "Je change de train à la prochaine gare.",
+        "Il part à 18 h 30."
+      ]
+    },
+    {
+      "title": "切符 — Acheter un billet",
+      "text": "Dialogue : destination + まで signifie jusqu’à. 片道 est un aller simple, 往復 un aller-retour. 切符を一枚ください demande un billet ; 枚 compte les objets plats : 一枚 いちまい, 二枚 にまい, 三枚 さんまい. Les prix en 円 sont des yens. Les cartes de transport rechargeables sont courantes, mais ne remplacent pas nécessairement les billets ou réservations de tous les trains.\n\n客：京都までの切符を二枚ください。駅員：片道ですか。客：はい、片道でお願いします。 — Deux billets pour Kyoto. Aller simple ? Oui, aller simple.",
+      "audioExamples": [
+        "京都までの切符を一枚ください。",
+        "片道ですか。",
+        "はい、片道でお願いします。",
+        "千二百円です。"
+      ],
+      "audioReadings": [
+        "きょうとまでのきっぷをいちまいください。",
+        "かたみちですか。",
+        "はい、かたみちでおねがいします。",
+        "せんにひゃくえんです。"
+      ],
+      "audioTranslations": [
+        "Un billet pour Kyoto, s’il vous plaît.",
+        "Un aller simple ?",
+        "Oui, un aller simple, s’il vous plaît.",
+        "Cela coûte 1 200 yens."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "駅",
+      "reading": "えき",
+      "fr": "gare",
+      "targetVariants": [
+        "えき"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v2",
+      "target": "地下鉄",
+      "reading": "ちかてつ",
+      "fr": "métro",
+      "targetVariants": [
+        "ちかてつ"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "電車",
+      "reading": "でんしゃ",
+      "fr": "train",
+      "targetVariants": [
+        "でんしゃ"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "バス",
+      "reading": "バス",
+      "fr": "bus"
+    },
+    {
+      "id": "v5",
+      "target": "タクシー",
+      "reading": "タクシー",
+      "fr": "taxi"
+    },
+    {
+      "id": "v6",
+      "target": "自転車",
+      "reading": "じてんしゃ",
+      "fr": "vélo",
+      "targetVariants": [
+        "じてんしゃ"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "徒歩",
+      "reading": "とほ",
+      "fr": "à pied",
+      "targetVariants": [
+        "とほ"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "街",
+      "reading": "まち",
+      "fr": "ville",
+      "targetVariants": [
+        "まち"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "道",
+      "reading": "みち",
+      "fr": "chemin",
+      "targetVariants": [
+        "みち"
+      ],
+      "frVariants": [
+        "rue"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "交差点",
+      "reading": "こうさてん",
+      "fr": "carrefour",
+      "targetVariants": [
+        "こうさてん"
+      ]
+    },
+    {
+      "id": "v11",
+      "target": "信号",
+      "reading": "しんごう",
+      "fr": "feu de circulation",
+      "targetVariants": [
+        "しんごう"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "銀行",
+      "reading": "ぎんこう",
+      "fr": "banque",
+      "targetVariants": [
+        "ぎんこう"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "郵便局",
+      "reading": "ゆうびんきょく",
+      "fr": "bureau de poste",
+      "targetVariants": [
+        "ゆうびんきょく"
+      ]
+    },
+    {
+      "id": "v14",
+      "target": "病院",
+      "reading": "びょういん",
+      "fr": "hôpital",
+      "targetVariants": [
+        "びょういん"
+      ]
+    },
+    {
+      "id": "v15",
+      "target": "薬局",
+      "reading": "やっきょく",
+      "fr": "pharmacie",
+      "targetVariants": [
+        "やっきょく"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "公園",
+      "reading": "こうえん",
+      "fr": "parc",
+      "targetVariants": [
+        "こうえん"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v17",
+      "target": "ホテル",
+      "reading": "ホテル",
+      "fr": "hôtel"
+    },
+    {
+      "id": "v18",
+      "target": "コンビニ",
+      "reading": "コンビニ",
+      "fr": "supérette"
+    },
+    {
+      "id": "v19",
+      "target": "右",
+      "reading": "みぎ",
+      "fr": "droite",
+      "targetVariants": [
+        "みぎ"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "左",
+      "reading": "ひだり",
+      "fr": "gauche",
+      "targetVariants": [
+        "ひだり"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "前",
+      "reading": "まえ",
+      "fr": "devant",
+      "targetVariants": [
+        "まえ"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "後ろ",
+      "reading": "うしろ",
+      "fr": "derrière",
+      "targetVariants": [
+        "うしろ"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "隣",
+      "reading": "となり",
+      "fr": "à côté",
+      "targetVariants": [
+        "となり"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "近く",
+      "reading": "ちかく",
+      "fr": "près",
+      "targetVariants": [
+        "ちかく"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "まっすぐ",
+      "reading": "まっすぐ",
+      "fr": "tout droit"
+    },
+    {
+      "id": "v26",
+      "target": "ここ",
+      "reading": "ここ",
+      "fr": "ici",
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v27",
+      "target": "そこ",
+      "reading": "そこ",
+      "fr": "là",
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v28",
+      "target": "あそこ",
+      "reading": "あそこ",
+      "fr": "là-bas"
+    },
+    {
+      "id": "v29",
+      "target": "どこ",
+      "reading": "どこ",
+      "fr": "où",
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v30",
+      "target": "あります",
+      "reading": "あります",
+      "fr": "il y a (objet)"
+    },
+    {
+      "id": "v31",
+      "target": "います",
+      "reading": "います",
+      "fr": "il y a (être animé)",
+      "reviewOf": "ja-A1-2"
+    },
+    {
+      "id": "v32",
+      "target": "行きます",
+      "reading": "いきます",
+      "fr": "aller",
+      "targetVariants": [
+        "いきます"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v33",
+      "target": "乗ります",
+      "reading": "のります",
+      "fr": "monter dans un véhicule",
+      "targetVariants": [
+        "のります"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "降ります",
+      "reading": "おります",
+      "fr": "descendre d’un véhicule",
+      "targetVariants": [
+        "おります"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "曲がります",
+      "reading": "まがります",
+      "fr": "tourner",
+      "targetVariants": [
+        "まがります"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "渡ります",
+      "reading": "わたります",
+      "fr": "traverser",
+      "targetVariants": [
+        "わたります"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "乗り換えます",
+      "reading": "のりかえます",
+      "fr": "changer de train",
+      "targetVariants": [
+        "のりかえます"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "出ます",
+      "reading": "でます",
+      "fr": "partir",
+      "targetVariants": [
+        "でます"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "切符",
+      "reading": "きっぷ",
+      "fr": "billet",
+      "targetVariants": [
+        "きっぷ"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "片道",
+      "reading": "かたみち",
+      "fr": "aller simple",
+      "targetVariants": [
+        "かたみち"
+      ]
+    },
+    {
+      "id": "v41",
+      "target": "往復",
+      "reading": "おうふく",
+      "fr": "aller-retour",
+      "targetVariants": [
+        "おうふく"
+      ]
+    },
+    {
+      "id": "v42",
+      "target": "番線",
+      "reading": "ばんせん",
+      "fr": "voie de train",
+      "targetVariants": [
+        "ばんせん"
+      ]
+    },
+    {
+      "id": "v43",
+      "target": "次",
+      "reading": "つぎ",
+      "fr": "suivant",
+      "targetVariants": [
+        "つぎ"
+      ]
+    },
+    {
+      "id": "v44",
+      "target": "午前",
+      "reading": "ごぜん",
+      "fr": "matin (AM)",
+      "targetVariants": [
+        "ごぜん"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v45",
+      "target": "午後",
+      "reading": "ごご",
+      "fr": "après-midi (PM)",
+      "targetVariants": [
+        "ごご"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v46",
+      "target": "一枚",
+      "reading": "いちまい",
+      "fr": "un objet plat",
+      "targetVariants": [
+        "いちまい"
+      ]
+    },
+    {
+      "id": "v47",
+      "target": "二枚",
+      "reading": "にまい",
+      "fr": "deux objets plats",
+      "targetVariants": [
+        "にまい"
+      ]
+    },
+    {
+      "id": "v48",
+      "target": "入口",
+      "reading": "いりぐち",
+      "fr": "entrée",
+      "targetVariants": [
+        "いりぐち"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Existence et localisation",
+      "forms": [
+        {
+          "target": "銀行があります",
+          "fr": "Il y a une banque"
+        },
+        {
+          "target": "人がいます",
+          "fr": "Il y a des gens"
+        },
+        {
+          "target": "駅の前にあります",
+          "fr": "C’est devant la gare"
+        }
+      ]
+    },
+    {
+      "title": "Particules de déplacement",
+      "forms": [
+        {
+          "target": "東京に行きます",
+          "fr": "Je vais à Tokyo"
+        },
+        {
+          "target": "電車で行きます",
+          "fr": "Je vais en train"
+        },
+        {
+          "target": "バスに乗ります",
+          "fr": "Je monte dans le bus"
+        },
+        {
+          "target": "バスを降ります",
+          "fr": "Je descends du bus"
+        }
+      ]
+    },
+    {
+      "title": "Forme en て — instructions",
+      "forms": [
+        {
+          "target": "行ってください",
+          "fr": "Allez, s’il vous plaît"
+        },
+        {
+          "target": "曲がってください",
+          "fr": "Tournez, s’il vous plaît"
+        },
+        {
+          "target": "渡ってください",
+          "fr": "Traversez, s’il vous plaît"
+        },
+        {
+          "target": "降りてください",
+          "fr": "Descendez, s’il vous plaît"
+        },
+        {
+          "target": "乗ってください",
+          "fr": "Montez, s’il vous plaît"
+        }
+      ]
+    },
+    {
+      "title": "Billets et horaires",
+      "forms": [
+        {
+          "target": "一枚",
+          "fr": "Un objet plat"
+        },
+        {
+          "target": "二枚",
+          "fr": "Deux objets plats"
+        },
+        {
+          "target": "三枚",
+          "fr": "Trois objets plats"
+        },
+        {
+          "target": "午前九時",
+          "fr": "9 h"
+        },
+        {
+          "target": "午後九時",
+          "fr": "21 h"
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "symbol": "タ",
+      "reading": "ta",
+      "type": "katakana"
+    },
+    {
+      "symbol": "チ",
+      "reading": "chi",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ツ",
+      "reading": "tsu",
+      "type": "katakana"
+    },
+    {
+      "symbol": "テ",
+      "reading": "te",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ト",
+      "reading": "to",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ナ",
+      "reading": "na",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ニ",
+      "reading": "ni",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ヌ",
+      "reading": "nu",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ネ",
+      "reading": "ne",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ノ",
+      "reading": "no",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ハ",
+      "reading": "ha",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ヒ",
+      "reading": "hi",
+      "type": "katakana"
+    },
+    {
+      "symbol": "フ",
+      "reading": "fu",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ヘ",
+      "reading": "he",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ホ",
+      "reading": "ho",
+      "type": "katakana"
+    },
+    {
+      "symbol": "マ",
+      "reading": "ma",
+      "type": "katakana"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ja5-a1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Où est la pharmacie ?",
+      "answers": [
+        "薬局はどこですか。",
+        "やっきょくはどこですか。"
+      ],
+      "explanation": "どこ demande le lieu. Modèle : 薬局はどこですか。"
+    },
+    {
+      "id": "ja5-a2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il y a un parc.",
+      "answers": [
+        "公園があります。",
+        "こうえんがあります。"
+      ],
+      "explanation": "あります indique un lieu. Modèle : 公園があります。"
+    },
+    {
+      "id": "ja5-a3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il y a des gens.",
+      "answers": [
+        "人がいます。",
+        "ひとがいます。"
+      ],
+      "explanation": "います indique un être animé. Modèle : 人がいます。"
+    },
+    {
+      "id": "ja5-a4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il y a une banque devant la gare.",
+      "answers": [
+        "駅の前に銀行があります。",
+        "えきのまえにぎんこうがあります。"
+      ],
+      "explanation": "に marque le lieu d’existence. Modèle : 駅の前に銀行があります。"
+    },
+    {
+      "id": "ja5-a5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : L’hôtel est à côté de la gare.",
+      "answers": [
+        "ホテルは駅の隣にあります。",
+        "ホテルはえきのとなりにあります。"
+      ],
+      "explanation": "隣 signifie à côté. Modèle : ホテルは駅の隣にあります。"
+    },
+    {
+      "id": "ja5-a6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais à Kyoto.",
+      "answers": [
+        "京都に行きます。",
+        "きょうとにいきます。",
+        "京都へ行きます。",
+        "きょうとへいきます。"
+      ],
+      "explanation": "に marque la destination. Modèle : 京都に行きます。"
+    },
+    {
+      "id": "ja5-a7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais en métro.",
+      "answers": [
+        "地下鉄で行きます。",
+        "ちかてつでいきます。"
+      ],
+      "explanation": "で marque le moyen. Modèle : 地下鉄で行きます。"
+    },
+    {
+      "id": "ja5-a8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je monte dans le train.",
+      "answers": [
+        "電車に乗ります。",
+        "でんしゃにのります。"
+      ],
+      "explanation": "乗ります prend に. Modèle : 電車に乗ります。"
+    },
+    {
+      "id": "ja5-a9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je descends du bus.",
+      "answers": [
+        "バスを降ります。",
+        "バスをおります。"
+      ],
+      "explanation": "を marque le véhicule quitté. Modèle : バスを降ります。"
+    },
+    {
+      "id": "ja5-a10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je descends à la prochaine gare.",
+      "answers": [
+        "次の駅で降ります。",
+        "つぎのえきでおります。"
+      ],
+      "explanation": "で marque le lieu de descente. Modèle : 次の駅で降ります。"
+    },
+    {
+      "id": "ja5-a11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je traverse la rue.",
+      "answers": [
+        "道を渡ります。",
+        "みちをわたります。"
+      ],
+      "explanation": "を marque le trajet. Modèle : 道を渡ります。"
+    },
+    {
+      "id": "ja5-a12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Tournez à gauche, s’il vous plaît.",
+      "answers": [
+        "左に曲がってください。",
+        "ひだりにまがってください。"
+      ],
+      "explanation": "曲がって est la forme en て. Modèle : 左に曲がってください。"
+    },
+    {
+      "id": "ja5-a13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Traversez la rue, s’il vous plaît.",
+      "answers": [
+        "道を渡ってください。",
+        "みちをわたってください。"
+      ],
+      "explanation": "渡って est la forme en て. Modèle : 道を渡ってください。"
+    },
+    {
+      "id": "ja5-a14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Montez dans le bus, s’il vous plaît.",
+      "answers": [
+        "バスに乗ってください。",
+        "バスにのってください。"
+      ],
+      "explanation": "乗って est la forme en て. Modèle : バスに乗ってください。"
+    },
+    {
+      "id": "ja5-a15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Descendez à la gare, s’il vous plaît.",
+      "answers": [
+        "駅で降りてください。",
+        "えきでおりてください。"
+      ],
+      "explanation": "降りて est la forme en て. Modèle : 駅で降りてください。"
+    },
+    {
+      "id": "ja5-a16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Allez tout droit, s’il vous plaît.",
+      "answers": [
+        "まっすぐ行ってください。",
+        "まっすぐいってください。"
+      ],
+      "explanation": "行って est irrégulier. Modèle : まっすぐ行ってください。"
+    },
+    {
+      "id": "ja5-a17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je change de train à Tokyo.",
+      "answers": [
+        "東京で乗り換えます。",
+        "とうきょうでのりかえます。"
+      ],
+      "explanation": "で marque le lieu de correspondance. Modèle : 東京で乗り換えます。"
+    },
+    {
+      "id": "ja5-a18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : C’est la voie deux.",
+      "answers": [
+        "二番線です。",
+        "にばんせんです。",
+        "2番線です。",
+        "２番線です。"
+      ],
+      "explanation": "番線 indique la voie. Modèle : 二番線です。"
+    },
+    {
+      "id": "ja5-a19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Deux billets, s’il vous plaît.",
+      "answers": [
+        "切符を二枚ください。",
+        "きっぷをにまいください。",
+        "切符を2枚ください。",
+        "切符を２枚ください。",
+        "きっぷを二枚ください。",
+        "きっぷを2枚ください。",
+        "きっぷを２枚ください。"
+      ],
+      "explanation": "枚 compte les billets. Modèle : 切符を二枚ください。"
+    },
+    {
+      "id": "ja5-a20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Un aller-retour, s’il vous plaît.",
+      "answers": [
+        "往復でお願いします。",
+        "おうふくでおねがいします。"
+      ],
+      "explanation": "往復 signifie aller-retour. Modèle : 往復でお願いします。"
+    },
+    {
+      "id": "ja5-a21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il part à neuf heures du matin.",
+      "answers": [
+        "午前九時に出ます。",
+        "ごぜんくじにでます。"
+      ],
+      "explanation": "午前 indique AM. Modèle : 午前九時に出ます。"
+    },
+    {
+      "id": "ja5-a22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il part à quatre heures de l’après-midi.",
+      "answers": [
+        "午後四時に出ます。",
+        "ごごよじにでます。"
+      ],
+      "explanation": "午後 indique PM. Modèle : 午後四時に出ます。"
+    },
+    {
+      "id": "ja5-a23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Cela coûte 600 yens.",
+      "answers": [
+        "六百円です。",
+        "ろっぴゃくえんです。",
+        "600円です。",
+        "６００円です。"
+      ],
+      "explanation": "六百 se lit ろっぴゃく. Modèle : 六百円です。"
+    },
+    {
+      "id": "ja5-a24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais à pied.",
+      "answers": [
+        "徒歩で行きます。",
+        "とほでいきます。"
+      ],
+      "explanation": "徒歩で indique le moyen. Modèle : 徒歩で行きます。"
+    },
+    {
+      "id": "ja5-a25",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où est la banque ?",
+      "answers": [
+        "À droite de la gare",
+        "À droite"
+      ],
+      "explanation": "« 銀行は駅の右にあります。 » : 右 signifie droite.",
+      "audio": "銀行は駅の右にあります。"
+    },
+    {
+      "id": "ja5-a26",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel moyen de transport ?",
+      "answers": [
+        "En bus",
+        "Bus",
+        "Le bus"
+      ],
+      "explanation": "« バスで行きます。 » : バスで indique le moyen.",
+      "audio": "バスで行きます。"
+    },
+    {
+      "id": "ja5-a27",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure au format 24 h ?",
+      "answers": [
+        "15 h",
+        "15:00",
+        "15h00",
+        "15 heures",
+        "１５ h",
+        "１５:００",
+        "１５h００",
+        "１５ heures"
+      ],
+      "explanation": "« 午後三時に出ます。 » : 午後三時 signifie 15 h.",
+      "audio": "午後三時に出ます。"
+    },
+    {
+      "id": "ja5-a28",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle voie ?",
+      "answers": [
+        "2",
+        "Deux",
+        "Voie 2",
+        "２",
+        "Voie ２"
+      ],
+      "explanation": "« 二番線です。 » : 二番線 indique la voie deux.",
+      "audio": "二番線です。"
+    },
+    {
+      "id": "ja5-a29",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Combien de billets ?",
+      "answers": [
+        "3",
+        "Trois",
+        "Trois billets",
+        "３"
+      ],
+      "explanation": "« 切符を三枚ください。 » : 三枚 compte trois billets.",
+      "audio": "切符を三枚ください。"
+    },
+    {
+      "id": "ja5-a30",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel bâtiment est devant le parc ?",
+      "answers": [
+        "Un hôtel",
+        "L’hôtel",
+        "Hôtel"
+      ],
+      "explanation": "« 公園の前にホテルがあります。 » : ホテル signifie hôtel.",
+      "audio": "公園の前にホテルがあります。"
+    },
+    {
+      "id": "ja5-a31",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où a lieu la correspondance ?",
+      "answers": [
+        "À la prochaine gare",
+        "À la gare suivante"
+      ],
+      "explanation": "« 次の駅で乗り換えます。 » : 次の駅 signifie prochaine gare.",
+      "audio": "次の駅で乗り換えます。"
+    },
+    {
+      "id": "ja5-a32",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel type de billet ?",
+      "answers": [
+        "Aller-retour",
+        "Un aller-retour"
+      ],
+      "explanation": "« 往復でお願いします。 » : 往復 signifie aller-retour.",
+      "audio": "往復でお願いします。"
+    },
+    {
+      "id": "ja5-a33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel prix en yens ?",
+      "answers": [
+        "1000",
+        "1 000",
+        "1000 yens",
+        "1 000 yens",
+        "1000 JPY",
+        "¥1000",
+        "１０００",
+        "１ ０００",
+        "１０００ yens",
+        "１ ０００ yens",
+        "１０００ JPY",
+        "¥１０００"
+      ],
+      "explanation": "« 千円です。 » : 千円 signifie mille yens.",
+      "audio": "千円です。"
+    },
+    {
+      "id": "ja5-a34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Dans quelle direction tourner ?",
+      "answers": [
+        "À droite",
+        "Droite"
+      ],
+      "explanation": "« 右に曲がってください。 » : 右 signifie droite.",
+      "audio": "右に曲がってください。"
+    },
+    {
+      "id": "ja5-a35",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Où est le métro ?",
+      "answers": [
+        "地下鉄はどこですか。",
+        "ちかてつはどこですか。"
+      ],
+      "explanation": "どこ demande le lieu. Modèle : 地下鉄はどこですか。"
+    },
+    {
+      "id": "ja5-a36",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je vais en taxi.",
+      "answers": [
+        "タクシーで行きます。",
+        "タクシーでいきます。"
+      ],
+      "explanation": "で marque le moyen. Modèle : タクシーで行きます。"
+    },
+    {
+      "id": "ja5-a37",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Tournez à droite, s’il vous plaît.",
+      "answers": [
+        "右に曲がってください。",
+        "みぎにまがってください。"
+      ],
+      "explanation": "Forme en て + ください. Modèle : 右に曲がってください。"
+    },
+    {
+      "id": "ja5-a38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Un billet, s’il vous plaît.",
+      "answers": [
+        "切符を一枚ください。",
+        "きっぷをいちまいください。",
+        "切符を1枚ください。",
+        "切符を１枚ください。",
+        "きっぷを一枚ください。",
+        "きっぷを1枚ください。",
+        "きっぷを１枚ください。"
+      ],
+      "explanation": "一枚 compte un billet. Modèle : 切符を一枚ください。"
+    },
+    {
+      "id": "ja5-a39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Un aller simple, s’il vous plaît.",
+      "answers": [
+        "片道でお願いします。",
+        "かたみちでおねがいします。"
+      ],
+      "explanation": "片道 signifie aller simple. Modèle : 片道でお願いします。"
+    },
+    {
+      "id": "ja5-a40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : C’est la voie quatre.",
+      "answers": [
+        "四番線です。",
+        "よんばんせんです。",
+        "4番線です。",
+        "４番線です。"
+      ],
+      "explanation": "四番線 se lit よんばんせん. Modèle : 四番線です。"
+    },
+    {
+      "id": "ja5-a41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je monte dans le train.",
+      "answers": [
+        "電車に乗ります。",
+        "でんしゃにのります。"
+      ],
+      "explanation": "に marque le véhicule. Modèle : 電車に乗ります。"
+    },
+    {
+      "id": "ja5-a42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je vais à pied.",
+      "answers": [
+        "徒歩で行きます。",
+        "とほでいきます。"
+      ],
+      "explanation": "徒歩で indique le moyen. Modèle : 徒歩で行きます。"
+    },
+    {
+      "id": "ja5-a43",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : タ",
+      "answers": [
+        "ta"
+      ],
+      "explanation": "Lecture : ta",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a44",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : チ",
+      "answers": [
+        "chi"
+      ],
+      "explanation": "Lecture : chi",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a45",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ツ",
+      "answers": [
+        "tsu"
+      ],
+      "explanation": "Lecture : tsu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a46",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : テ",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Lecture : te",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a47",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ト",
+      "answers": [
+        "to"
+      ],
+      "explanation": "Lecture : to",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a48",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ナ",
+      "answers": [
+        "na"
+      ],
+      "explanation": "Lecture : na",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a49",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ニ",
+      "answers": [
+        "ni"
+      ],
+      "explanation": "Lecture : ni",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a50",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ヌ",
+      "answers": [
+        "nu"
+      ],
+      "explanation": "Lecture : nu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a51",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ネ",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Lecture : ne",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a52",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ノ",
+      "answers": [
+        "no"
+      ],
+      "explanation": "Lecture : no",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a53",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ハ",
+      "answers": [
+        "ha"
+      ],
+      "explanation": "Lecture : ha",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a54",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ヒ",
+      "answers": [
+        "hi"
+      ],
+      "explanation": "Lecture : hi",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a55",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : フ",
+      "answers": [
+        "fu"
+      ],
+      "explanation": "Lecture : fu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a56",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ヘ",
+      "answers": [
+        "he"
+      ],
+      "explanation": "Lecture : he",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a57",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ホ",
+      "answers": [
+        "ho"
+      ],
+      "explanation": "Lecture : ho",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a58",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : マ",
+      "answers": [
+        "ma"
+      ],
+      "explanation": "Lecture : ma",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja5-a59",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je vais à Tokyo. Je prends le train.",
+      "answers": [
+        "東京に行きます。電車に乗ります。",
+        "東京に行きます。でんしゃにのります。",
+        "とうきょうにいきます。電車に乗ります。",
+        "とうきょうにいきます。でんしゃにのります。",
+        "東京へ行きます。電車に乗ります。",
+        "東京へ行きます。でんしゃにのります。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 東京に行きます。電車に乗ります。",
+      "units": [
+        [
+          "東京に行きます",
+          "とうきょうにいきます",
+          "東京へ行きます"
+        ],
+        [
+          "電車に乗ります",
+          "でんしゃにのります"
+        ]
+      ]
+    },
+    {
+      "id": "ja5-a60",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Où est la banque ? Il y a une banque devant la gare.",
+      "answers": [
+        "銀行はどこですか。駅の前に銀行があります。",
+        "銀行はどこですか。えきのまえにぎんこうがあります。",
+        "ぎんこうはどこですか。駅の前に銀行があります。",
+        "ぎんこうはどこですか。えきのまえにぎんこうがあります。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 銀行はどこですか。駅の前に銀行があります。",
+      "units": [
+        [
+          "銀行はどこですか",
+          "ぎんこうはどこですか"
+        ],
+        [
+          "駅の前に銀行があります",
+          "えきのまえにぎんこうがあります"
+        ]
+      ]
+    },
+    {
+      "id": "ja-A1-5-lab-01",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "行く : écris la forme en て seule.",
+      "answers": [
+        "行って",
+        "いって"
+      ],
+      "explanation": "Forme en て : 行って ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-02",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "行く : écris la demande polie en てください.",
+      "answers": [
+        "行ってください",
+        "いってください"
+      ],
+      "explanation": "Forme en て : 行って ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-03",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "曲がる : écris la forme en て seule.",
+      "answers": [
+        "曲がって",
+        "まがって"
+      ],
+      "explanation": "Forme en て : 曲がって ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-04",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "曲がる : écris la demande polie en てください.",
+      "answers": [
+        "曲がってください",
+        "まがってください"
+      ],
+      "explanation": "Forme en て : 曲がって ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-05",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "渡る : écris la forme en て seule.",
+      "answers": [
+        "渡って",
+        "わたって"
+      ],
+      "explanation": "Forme en て : 渡って ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-06",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "渡る : écris la demande polie en てください.",
+      "answers": [
+        "渡ってください",
+        "わたってください"
+      ],
+      "explanation": "Forme en て : 渡って ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-07",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "乗る : écris la forme en て seule.",
+      "answers": [
+        "乗って",
+        "のって"
+      ],
+      "explanation": "Forme en て : 乗って ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-08",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "乗る : écris la demande polie en てください.",
+      "answers": [
+        "乗ってください",
+        "のってください"
+      ],
+      "explanation": "Forme en て : 乗って ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-09",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "降りる : écris la forme en て seule.",
+      "answers": [
+        "降りて",
+        "おりて"
+      ],
+      "explanation": "Forme en て : 降りて ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-10",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "降りる : écris la demande polie en てください.",
+      "answers": [
+        "降りてください",
+        "おりてください"
+      ],
+      "explanation": "Forme en て : 降りて ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-11",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "食べる : écris la forme en て seule.",
+      "answers": [
+        "食べて",
+        "たべて"
+      ],
+      "explanation": "Forme en て : 食べて ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-12",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "食べる : écris la demande polie en てください.",
+      "answers": [
+        "食べてください",
+        "たべてください"
+      ],
+      "explanation": "Forme en て : 食べて ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-13",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "飲む : écris la forme en て seule.",
+      "answers": [
+        "飲んで",
+        "のんで"
+      ],
+      "explanation": "Forme en て : 飲んで ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-14",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "飲む : écris la demande polie en てください.",
+      "answers": [
+        "飲んでください",
+        "のんでください"
+      ],
+      "explanation": "Forme en て : 飲んで ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-15",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "読む : écris la forme en て seule.",
+      "answers": [
+        "読んで",
+        "よんで"
+      ],
+      "explanation": "Forme en て : 読んで ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-16",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "読む : écris la demande polie en てください.",
+      "answers": [
+        "読んでください",
+        "よんでください"
+      ],
+      "explanation": "Forme en て : 読んで ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-17",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "聞く : écris la forme en て seule.",
+      "answers": [
+        "聞いて",
+        "きいて"
+      ],
+      "explanation": "Forme en て : 聞いて ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-18",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "聞く : écris la demande polie en てください.",
+      "answers": [
+        "聞いてください",
+        "きいてください"
+      ],
+      "explanation": "Forme en て : 聞いて ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-19",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "見る : écris la forme en て seule.",
+      "answers": [
+        "見て",
+        "みて"
+      ],
+      "explanation": "Forme en て : 見て ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-20",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "見る : écris la demande polie en てください.",
+      "answers": [
+        "見てください",
+        "みてください"
+      ],
+      "explanation": "Forme en て : 見て ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-21",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "する : écris la forme en て seule.",
+      "answers": [
+        "して"
+      ],
+      "explanation": "Forme en て : して ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-22",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "する : écris la demande polie en てください.",
+      "answers": [
+        "してください"
+      ],
+      "explanation": "Forme en て : して ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-23",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "来る : écris la forme en て seule.",
+      "answers": [
+        "来て",
+        "きて"
+      ],
+      "explanation": "Forme en て : 来て ; ください ajoute une demande polie."
+    },
+    {
+      "id": "ja-A1-5-lab-24",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "来る : écris la demande polie en てください.",
+      "answers": [
+        "来てください",
+        "きてください"
+      ],
+      "explanation": "Forme en て : 来て ; ください ajoute une demande polie."
+    }
+  ],
+  "exam": [
+    {
+      "id": "ja5-e1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : métro",
+      "answers": [
+        "地下鉄",
+        "ちかてつ"
+      ],
+      "explanation": "地下鉄 (ちかてつ) : métro"
+    },
+    {
+      "id": "ja5-e2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : banque",
+      "answers": [
+        "銀行",
+        "ぎんこう"
+      ],
+      "explanation": "銀行 (ぎんこう) : banque"
+    },
+    {
+      "id": "ja5-e3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : droite",
+      "answers": [
+        "右",
+        "みぎ"
+      ],
+      "explanation": "右 (みぎ) : droite"
+    },
+    {
+      "id": "ja5-e4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : billet",
+      "answers": [
+        "切符",
+        "きっぷ"
+      ],
+      "explanation": "切符 (きっぷ) : billet"
+    },
+    {
+      "id": "ja5-e5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : entrée",
+      "answers": [
+        "入口",
+        "いりぐち"
+      ],
+      "explanation": "入口 (いりぐち) : entrée"
+    },
+    {
+      "id": "ja5-e6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 自転車",
+      "answers": [
+        "vélo"
+      ],
+      "explanation": "自転車 (じてんしゃ) : vélo"
+    },
+    {
+      "id": "ja5-e7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 郵便局",
+      "answers": [
+        "bureau de poste"
+      ],
+      "explanation": "郵便局 (ゆうびんきょく) : bureau de poste"
+    },
+    {
+      "id": "ja5-e8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 隣",
+      "answers": [
+        "à côté"
+      ],
+      "explanation": "隣 (となり) : à côté"
+    },
+    {
+      "id": "ja5-e9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 片道",
+      "answers": [
+        "aller simple"
+      ],
+      "explanation": "片道 (かたみち) : aller simple"
+    },
+    {
+      "id": "ja5-e10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 次",
+      "answers": [
+        "suivant"
+      ],
+      "explanation": "次 (つぎ) : suivant"
+    },
+    {
+      "id": "ja5-e11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Où est l’hôpital ?",
+      "answers": [
+        "病院はどこですか。",
+        "びょういんはどこですか。"
+      ],
+      "explanation": "どこ demande le lieu. Modèle : 病院はどこですか。"
+    },
+    {
+      "id": "ja5-e12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il y a un hôtel.",
+      "answers": [
+        "ホテルがあります。"
+      ],
+      "explanation": "あります indique l’existence. Modèle : ホテルがあります。"
+    },
+    {
+      "id": "ja5-e13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il y a des gens dans le parc.",
+      "answers": [
+        "公園に人がいます。",
+        "こうえんにひとがいます。"
+      ],
+      "explanation": "います pour les êtres animés. Modèle : 公園に人がいます。"
+    },
+    {
+      "id": "ja5-e14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais à Osaka.",
+      "answers": [
+        "大阪に行きます。",
+        "おおさかにいきます。",
+        "大阪へ行きます。",
+        "おおさかへいきます。"
+      ],
+      "explanation": "に marque la destination. Modèle : 大阪に行きます。"
+    },
+    {
+      "id": "ja5-e15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais en bus.",
+      "answers": [
+        "バスで行きます。",
+        "バスでいきます。"
+      ],
+      "explanation": "で marque le moyen. Modèle : バスで行きます。"
+    },
+    {
+      "id": "ja5-e16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je monte dans le métro.",
+      "answers": [
+        "地下鉄に乗ります。",
+        "ちかてつにのります。"
+      ],
+      "explanation": "に marque le véhicule. Modèle : 地下鉄に乗ります。"
+    },
+    {
+      "id": "ja5-e17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je descends du train.",
+      "answers": [
+        "電車を降ります。",
+        "でんしゃをおります。"
+      ],
+      "explanation": "を marque le véhicule quitté. Modèle : 電車を降ります。"
+    },
+    {
+      "id": "ja5-e18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Descendez du bus, s’il vous plaît.",
+      "answers": [
+        "バスを降りてください。",
+        "バスをおりてください。"
+      ],
+      "explanation": "降りて + ください. Modèle : バスを降りてください。"
+    },
+    {
+      "id": "ja5-e19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Trois billets, s’il vous plaît.",
+      "answers": [
+        "切符を三枚ください。",
+        "きっぷをさんまいください。",
+        "切符を3枚ください。",
+        "切符を３枚ください。",
+        "きっぷを三枚ください。",
+        "きっぷを3枚ください。",
+        "きっぷを３枚ください。"
+      ],
+      "explanation": "三枚 compte trois billets. Modèle : 切符を三枚ください。"
+    },
+    {
+      "id": "ja5-e20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Il part à sept heures du matin.",
+      "answers": [
+        "午前七時に出ます。",
+        "ごぜんしちじにでます。",
+        "ごぜんななじにでます。"
+      ],
+      "explanation": "午前 indique AM. Modèle : 午前七時に出ます。"
+    },
+    {
+      "id": "ja5-e21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "駅の左に薬局があります。ホテルの隣にコンビニがあります。東京へ地下鉄で行きます。午後八時に出ます。\nRéponds en français : Où est la pharmacie ?",
+      "answers": [
+        "À gauche de la gare",
+        "À gauche"
+      ],
+      "explanation": "Indice : 駅の左に薬局があります。 — Réponse : À gauche de la gare. « 駅の左に薬局があります。 » : 左 signifie gauche."
+    },
+    {
+      "id": "ja5-e22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "駅の左に薬局があります。ホテルの隣にコンビニがあります。東京へ地下鉄で行きます。午後八時に出ます。\nRéponds en français : Quel commerce est à côté de l’hôtel ?",
+      "answers": [
+        "Une supérette",
+        "Supérette",
+        "Un konbini"
+      ],
+      "explanation": "Indice : ホテルの隣にコンビニがあります。 — Réponse : Une supérette. « ホテルの隣にコンビニがあります。 » : コンビニ signifie supérette."
+    },
+    {
+      "id": "ja5-e23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "駅の左に薬局があります。ホテルの隣にコンビニがあります。東京へ地下鉄で行きます。午後八時に出ます。\nRéponds en français : Quel moyen de transport ?",
+      "answers": [
+        "En métro",
+        "Métro",
+        "Le métro"
+      ],
+      "explanation": "Indice : 東京へ地下鉄で行きます。 — Réponse : En métro. « 東京へ地下鉄で行きます。 » : 地下鉄で indique le moyen."
+    },
+    {
+      "id": "ja5-e24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "駅の左に薬局があります。ホテルの隣にコンビニがあります。東京へ地下鉄で行きます。午後八時に出ます。\nRéponds en français : Quelle destination ?",
+      "answers": [
+        "Tokyo",
+        "À Tokyo"
+      ],
+      "explanation": "Indice : 東京へ地下鉄で行きます。 — Réponse : Tokyo. « 東京へ地下鉄で行きます。 » : 東京へ indique la destination."
+    },
+    {
+      "id": "ja5-e25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "駅の左に薬局があります。ホテルの隣にコンビニがあります。東京へ地下鉄で行きます。午後八時に出ます。\nRéponds en français : À quelle heure au format 24 h ?",
+      "answers": [
+        "20 h",
+        "20:00",
+        "20h00",
+        "20 heures",
+        "２０ h",
+        "２０:００",
+        "２０h００",
+        "２０ heures"
+      ],
+      "explanation": "Indice : 午後八時に出ます。 — Réponse : 20 h. « 午後八時に出ます。 » : 午後八時 signifie 20 h."
+    },
+    {
+      "id": "ja5-e26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "京都までの切符を二枚ください。片道でお願いします。次の交差点で右に曲がってください。公園に人がいます。\nRéponds en français : Combien de billets ?",
+      "answers": [
+        "2",
+        "Deux",
+        "Deux billets",
+        "２"
+      ],
+      "explanation": "Indice : 京都までの切符を二枚ください。 — Réponse : 2. « 京都までの切符を二枚ください。 » : 二枚 compte deux billets."
+    },
+    {
+      "id": "ja5-e27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "京都までの切符を二枚ください。片道でお願いします。次の交差点で右に曲がってください。公園に人がいます。\nRéponds en français : Pour quelle ville ?",
+      "answers": [
+        "Kyoto",
+        "Pour Kyoto"
+      ],
+      "explanation": "Indice : 京都までの切符を二枚ください。 — Réponse : Kyoto. « 京都までの切符を二枚ください。 » : 京都まで signifie jusqu’à Kyoto."
+    },
+    {
+      "id": "ja5-e28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "京都までの切符を二枚ください。片道でお願いします。次の交差点で右に曲がってください。公園に人がいます。\nRéponds en français : Quel type de billet ?",
+      "answers": [
+        "Aller simple",
+        "Un aller simple"
+      ],
+      "explanation": "Indice : 片道でお願いします。 — Réponse : Aller simple. « 片道でお願いします。 » : 片道 signifie aller simple."
+    },
+    {
+      "id": "ja5-e29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "京都までの切符を二枚ください。片道でお願いします。次の交差点で右に曲がってください。公園に人がいます。\nRéponds en français : Dans quelle direction tourner ?",
+      "answers": [
+        "À droite",
+        "Droite"
+      ],
+      "explanation": "Indice : 次の交差点で右に曲がってください。 — Réponse : À droite. « 次の交差点で右に曲がってください。 » : 右 signifie droite."
+    },
+    {
+      "id": "ja5-e30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "京都までの切符を二枚ください。片道でお願いします。次の交差点で右に曲がってください。公園に人がいます。\nRéponds en français : Qui est dans le parc ?",
+      "answers": [
+        "Des gens",
+        "Des personnes",
+        "Une personne"
+      ],
+      "explanation": "Indice : 公園に人がいます。 — Réponse : Des gens. « 公園に人がいます。 » : 人 désigne une ou plusieurs personnes."
+    },
+    {
+      "id": "ja5-e31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je vais à Kyoto en train. Je descends à la gare.",
+      "answers": [
+        "電車で京都に行きます。駅で降ります。",
+        "電車で京都に行きます。えきでおります。",
+        "でんしゃできょうとにいきます。駅で降ります。",
+        "でんしゃできょうとにいきます。えきでおります。",
+        "電車で京都へ行きます。駅で降ります。",
+        "電車で京都へ行きます。えきでおります。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 電車で京都に行きます。駅で降ります。",
+      "units": [
+        [
+          "電車で京都に行きます",
+          "でんしゃできょうとにいきます",
+          "電車で京都へ行きます"
+        ],
+        [
+          "駅で降ります",
+          "えきでおります"
+        ]
+      ]
+    },
+    {
+      "id": "ja5-e32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Il y a un parc. Je vais au parc à pied.",
+      "answers": [
+        "公園があります。徒歩で公園に行きます。",
+        "公園があります。とほでこうえんにいきます。",
+        "公園があります。徒歩で公園へ行きます。",
+        "こうえんがあります。徒歩で公園に行きます。",
+        "こうえんがあります。とほでこうえんにいきます。",
+        "こうえんがあります。徒歩で公園へ行きます。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 公園があります。徒歩で公園に行きます。",
+      "units": [
+        [
+          "公園があります",
+          "こうえんがあります"
+        ],
+        [
+          "徒歩で公園に行きます",
+          "とほでこうえんにいきます",
+          "徒歩で公園へ行きます"
+        ]
+      ]
+    },
+    {
+      "id": "ja5-e33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle voie ?",
+      "answers": [
+        "5",
+        "Cinq",
+        "Voie 5",
+        "Voie cinq",
+        "５",
+        "Voie ５",
+        "La voie numéro 5",
+        "La voie numéro ５"
+      ],
+      "explanation": "« 五番線です。 » : 五番線 indique la voie cinq.",
+      "audio": "五番線です。"
+    },
+    {
+      "id": "ja5-e34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure au format 24 h ?",
+      "answers": [
+        "10 h",
+        "10:00",
+        "10h00",
+        "10 heures",
+        "Dix heures du matin",
+        "１０ h",
+        "１０:００",
+        "１０h００",
+        "１０ heures"
+      ],
+      "explanation": "« 午前十時に出ます。 » : 午前十時 signifie 10 h.",
+      "audio": "午前十時に出ます。"
+    },
+    {
+      "id": "ja5-e35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel prix en yens ?",
+      "answers": [
+        "1500",
+        "1 500",
+        "1500 yens",
+        "1 500 yens",
+        "1500 JPY",
+        "¥1500",
+        "１５００",
+        "１ ５００",
+        "１５００ yens",
+        "１ ５００ yens",
+        "１５００ JPY",
+        "¥１５００",
+        "1 500 JPY",
+        "１ ５００ JPY"
+      ],
+      "explanation": "« 千五百円です。 » : 千五百円 signifie 1500 yens.",
+      "audio": "千五百円です。"
+    },
+    {
+      "id": "ja5-e36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où est la banque ?",
+      "answers": [
+        "Derrière la gare",
+        "Derrière"
+      ],
+      "explanation": "« 駅の後ろに銀行があります。 » : 後ろ signifie derrière.",
+      "audio": "駅の後ろに銀行があります。"
+    },
+    {
+      "id": "ja5-e37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Dans quelle ville a lieu la correspondance ?",
+      "answers": [
+        "Osaka",
+        "À Osaka"
+      ],
+      "explanation": "« 大阪で乗り換えます。 » : 大阪で indique le lieu.",
+      "audio": "大阪で乗り換えます。"
+    },
+    {
+      "id": "ja5-e38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Où est le parc ?",
+      "answers": [
+        "公園はどこですか。",
+        "こうえんはどこですか。"
+      ],
+      "explanation": "どこ demande le lieu. Modèle : 公園はどこですか。"
+    },
+    {
+      "id": "ja5-e39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je vais en vélo.",
+      "answers": [
+        "自転車で行きます。",
+        "じてんしゃでいきます。"
+      ],
+      "explanation": "で marque le moyen. Modèle : 自転車で行きます。"
+    },
+    {
+      "id": "ja5-e40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : C’est la voie six.",
+      "answers": [
+        "六番線です。",
+        "ろくばんせんです。",
+        "6番線です。",
+        "６番線です。"
+      ],
+      "explanation": "六番線 indique la voie six. Modèle : 六番線です。"
+    },
+    {
+      "id": "ja5-e41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Deux billets pour Tokyo, s’il vous plaît.",
+      "answers": [
+        "東京までの切符を二枚ください。",
+        "とうきょうまでのきっぷをにまいください。",
+        "東京までの切符を2枚ください。",
+        "東京までの切符を２枚ください。",
+        "東京までのきっぷを二枚ください。",
+        "東京までのきっぷを2枚ください。",
+        "東京までのきっぷを２枚ください。"
+      ],
+      "explanation": "まで marque la destination finale. Modèle : 東京までの切符を二枚ください。"
+    },
+    {
+      "id": "ja5-e42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Tournez à gauche au carrefour, s’il vous plaît.",
+      "answers": [
+        "交差点で左に曲がってください。",
+        "こうさてんでひだりにまがってください。"
+      ],
+      "explanation": "で marque le lieu de l’action. Modèle : 交差点で左に曲がってください。"
+    }
+  ]
+}

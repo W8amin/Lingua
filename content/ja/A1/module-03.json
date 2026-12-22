@@ -13,7 +13,7 @@
   "lessons": [
     {
       "title": "Le présent poli : ます et ません",
-      "text": "Le japonais ne conjugue pas selon la personne : 私は食べます et 母は食べます ont la même terminaison. Le sujet est souvent omis lorsqu’il est évident. La forme en ます exprime une habitude ou un événement futur selon le contexte ; elle ne décrit pas nécessairement une action en cours. Pour les verbes ichidan comme 食べる et 起きる, on retire る puis ajoute ます. Pour les godan, la dernière mora passe à la série i : 飲む → 飲みます, 行く → 行きます, 帰る → 帰ります (malgré る). する → します et 来る → 来ます (きます) sont irréguliers. Pour nier poliment, remplacer ます par ません. La question ajoute か sans inversion. 寝る signifie se coucher ou dormir ; 起きる signifie se lever ou se réveiller selon le contexte. シャワーを浴びます signifie prendre une douche (expression à reconnaître).",
+      "text": "Le japonais ne conjugue pas selon la personne : 私は食べます et 母は食べます ont la même terminaison. Le sujet est souvent omis lorsqu’il est évident. La forme en ます exprime une habitude ou un événement futur selon le contexte ; elle ne décrit pas nécessairement une action en cours. Pour les verbes ichidan comme 食べる et 起きる, on retire る puis ajoute ます. Pour les godan, la dernière mora passe à la série i : 飲む → 飲みます, 行く → 行きます, 帰る → 帰ります (malgré る). する → します et 来る → 来ます (きます) sont irréguliers. Pour nier poliment, remplacer ます par ません. La question ajoute か sans inversion. 寝る signifie se coucher ou dormir ; 起きる signifie se lever ou se réveiller selon le contexte. シャワーを浴びます signifie prendre une douche (expression à reconnaître).\n\nPour les ichidan, retire る ; pour les godan, transforme la finale en rang i (飲む→飲み). する→し、来る→き. Ajoute ます ou ません.",
       "audioExamples": [
         "毎朝起きます。",
         "夜は働きません。",
@@ -51,7 +51,7 @@
     },
     {
       "title": "Heures et fréquence",
-      "text": "時 se lit じ pour les heures : 四時 よじ, 七時 しちじ, 九時 くじ. 半 はん signifie et demie. 分 se lit notamment ふん ou ぷん : 五分 ごふん, 十分 じゅっぷん (aussi じっぷん). 午前 = avant midi, 午後 = après midi. 七時に起きます : je me lève à sept heures. 毎日 et 今日 ne prennent normalement pas に. よく signifie souvent, ときどき parfois, あまり avec un verbe négatif signifie pas beaucoup / pas souvent. 全然 avec la négation signifie pas du tout. Pour les minutes, 分 peut aussi se lire ぷん selon le nombre. Les heures peuvent s’écrire en chiffres arabes (7時) ou en kanji (七時).",
+      "text": "時 se lit じ pour les heures : 四時 よじ, 七時 しちじ, 九時 くじ. 半 はん signifie et demie. 分 se lit notamment ふん ou ぷん : 五分 ごふん, 十分 じゅっぷん (aussi じっぷん). 午前 = avant midi, 午後 = après midi. 七時に起きます : je me lève à sept heures. 毎日 et 今日 ne prennent normalement pas に. よく signifie souvent, ときどき parfois, あまり avec un verbe négatif signifie pas beaucoup / pas souvent. 全然 avec la négation signifie pas du tout. Pour les minutes, 分 peut aussi se lire ぷん selon le nombre. Les heures peuvent s’écrire en chiffres arabes (7時) ou en kanji (七時).\n\nMinutes : 一分 いっぷん、二分 にふん、三分 さんぷん、四分 よんぷん、五分 ごふん、六分 ろっぷん、七分 ななふん、八分 はっぷん、九分 きゅうふん、十分 じゅっぷん ou じっぷん. 今日も働きます : も signifie aussi ou encore selon le contexte.",
       "audioExamples": [
         "午前七時半に起きます。",
         "毎日勉強します。",
@@ -1010,7 +1010,10 @@
         "私はくじにねません。",
         "わたしは九時に寝ません。",
         "わたしは9時に寝ません。",
-        "わたしはくじにねません。"
+        "わたしはくじにねません。",
+        "９時に寝ません。",
+        "私は９時に寝ません。",
+        "わたしは９時に寝ません。"
       ],
       "explanation": "« 九時に寝ません。 » signifie : Je ne me couche pas à neuf heures. La forme polie se termine par ます ou ません ; か marque une question."
     },
@@ -1119,7 +1122,10 @@
         "私はしちじにおきます。",
         "わたしは七時に起きます。",
         "わたしは7時に起きます。",
-        "わたしはしちじにおきます。"
+        "わたしはしちじにおきます。",
+        "７時に起きます。",
+        "私は７時に起きます。",
+        "わたしは７時に起きます。"
       ],
       "explanation": "« 七時に起きます。 » signifie : Je me lève à sept heures. La forme polie se termine par ます ou ません ; か marque une question."
     },
@@ -1481,7 +1487,10 @@
         "私はごごろくじにかえります。",
         "わたしは午後六時に帰ります。",
         "わたしは午後6時に帰ります。",
-        "わたしはごごろくじにかえります。"
+        "わたしはごごろくじにかえります。",
+        "午後６時に帰ります。",
+        "私は午後６時に帰ります。",
+        "わたしは午後６時に帰ります。"
       ],
       "explanation": "« 午後六時に帰ります。 » signifie : Je rentre à six heures du soir. La forme polie se termine par ます ou ません ; か marque une question."
     },
@@ -1536,7 +1545,9 @@
       "answers": [
         "À six heures",
         "6 h",
-        "À 6 h"
+        "À 6 h",
+        "６ h",
+        "À ６ h"
       ],
       "explanation": "« 毎朝六時に起きます。 » : À six heures.",
       "audio": "毎朝六時に起きます。"
@@ -1574,7 +1585,8 @@
       "answers": [
         "À 17 h",
         "À dix-sept heures",
-        "À cinq heures de l’après-midi"
+        "À cinq heures de l’après-midi",
+        "À １７ h"
       ],
       "explanation": "« 午後五時に帰ります。 » : À 17 h.",
       "audio": "午後五時に帰ります。"
@@ -1622,7 +1634,9 @@
       "answers": [
         "À 9 h",
         "À neuf heures du matin",
-        "9 h"
+        "9 h",
+        "À ９ h",
+        "９ h"
       ],
       "explanation": "« 午前九時に来ます。 » : À 9 h.",
       "audio": "午前九時に来ます。"
@@ -1665,14 +1679,18 @@
         "6時に起きます。水をのみます。",
         "ろくじにおきます。水を飲みます。",
         "ろくじにおきます。みずをのみます。",
-        "ろくじにおきます。水をのみます。"
+        "ろくじにおきます。水をのみます。",
+        "６時に起きます。水を飲みます。",
+        "６時に起きます。みずをのみます。",
+        "６時に起きます。水をのみます。"
       ],
       "explanation": "Modèle : 六時に起きます。水を飲みます。 Chaque phrase est évaluée séparément.",
       "units": [
         [
           "六時に起きます",
           "6時に起きます",
-          "ろくじにおきます"
+          "ろくじにおきます",
+          "６時に起きます"
         ],
         [
           "水を飲みます",
@@ -1710,6 +1728,268 @@
           "にちようびはやすみます"
         ]
       ]
+    },
+    {
+      "id": "ja-A1-3-lab-01",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "食べる : présent poli affirmatif en japonais.",
+      "answers": [
+        "食べます",
+        "たべます"
+      ],
+      "explanation": "Base polie 食べ + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-02",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "食べる : présent poli négatif en japonais.",
+      "answers": [
+        "食べません",
+        "たべません"
+      ],
+      "explanation": "Base polie 食べ + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-03",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "起きる : présent poli affirmatif en japonais.",
+      "answers": [
+        "起きます",
+        "おきます"
+      ],
+      "explanation": "Base polie 起き + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-04",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "起きる : présent poli négatif en japonais.",
+      "answers": [
+        "起きません",
+        "おきません"
+      ],
+      "explanation": "Base polie 起き + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-05",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "見る : présent poli affirmatif en japonais.",
+      "answers": [
+        "見ます",
+        "みます"
+      ],
+      "explanation": "Base polie 見 + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-06",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "見る : présent poli négatif en japonais.",
+      "answers": [
+        "見ません",
+        "みません"
+      ],
+      "explanation": "Base polie 見 + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-07",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "飲む : présent poli affirmatif en japonais.",
+      "answers": [
+        "飲みます",
+        "のみます"
+      ],
+      "explanation": "Base polie 飲み + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-08",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "飲む : présent poli négatif en japonais.",
+      "answers": [
+        "飲みません",
+        "のみません"
+      ],
+      "explanation": "Base polie 飲み + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-09",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "行く : présent poli affirmatif en japonais.",
+      "answers": [
+        "行きます",
+        "いきます"
+      ],
+      "explanation": "Base polie 行き + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-10",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "行く : présent poli négatif en japonais.",
+      "answers": [
+        "行きません",
+        "いきません"
+      ],
+      "explanation": "Base polie 行き + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-11",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "帰る : présent poli affirmatif en japonais.",
+      "answers": [
+        "帰ります",
+        "かえります"
+      ],
+      "explanation": "Base polie 帰り + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-12",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "帰る : présent poli négatif en japonais.",
+      "answers": [
+        "帰りません",
+        "かえりません"
+      ],
+      "explanation": "Base polie 帰り + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-13",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "読む : présent poli affirmatif en japonais.",
+      "answers": [
+        "読みます",
+        "よみます"
+      ],
+      "explanation": "Base polie 読み + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-14",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "読む : présent poli négatif en japonais.",
+      "answers": [
+        "読みません",
+        "よみません"
+      ],
+      "explanation": "Base polie 読み + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-15",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "する : présent poli affirmatif en japonais.",
+      "answers": [
+        "します"
+      ],
+      "explanation": "Base polie し + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-16",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "する : présent poli négatif en japonais.",
+      "answers": [
+        "しません"
+      ],
+      "explanation": "Base polie し + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-17",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "来る : présent poli affirmatif en japonais.",
+      "answers": [
+        "来ます",
+        "きます"
+      ],
+      "explanation": "Base polie 来 + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-18",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "来る : présent poli négatif en japonais.",
+      "answers": [
+        "来ません",
+        "きません"
+      ],
+      "explanation": "Base polie 来 + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-19",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "働く : présent poli affirmatif en japonais.",
+      "answers": [
+        "働きます",
+        "はたらきます"
+      ],
+      "explanation": "Base polie 働き + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-20",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "働く : présent poli négatif en japonais.",
+      "answers": [
+        "働きません",
+        "はたらきません"
+      ],
+      "explanation": "Base polie 働き + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-21",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "聞く : présent poli affirmatif en japonais.",
+      "answers": [
+        "聞きます",
+        "ききます"
+      ],
+      "explanation": "Base polie 聞き + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-22",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "聞く : présent poli négatif en japonais.",
+      "answers": [
+        "聞きません",
+        "ききません"
+      ],
+      "explanation": "Base polie 聞き + ません."
+    },
+    {
+      "id": "ja-A1-3-lab-23",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "書く : présent poli affirmatif en japonais.",
+      "answers": [
+        "書きます",
+        "かきます"
+      ],
+      "explanation": "Base polie 書き + ます."
+    },
+    {
+      "id": "ja-A1-3-lab-24",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "書く : présent poli négatif en japonais.",
+      "answers": [
+        "書きません",
+        "かきません"
+      ],
+      "explanation": "Base polie 書き + ません."
     }
   ],
   "exam": [
@@ -1834,7 +2114,10 @@
         "私はお茶をのみます。",
         "わたしはお茶を飲みます。",
         "わたしはおちゃをのみます。",
-        "わたしはお茶をのみます。"
+        "わたしはお茶をのみます。",
+        "おちゃを飲みます。",
+        "私はおちゃを飲みます。",
+        "わたしはおちゃを飲みます。"
       ],
       "explanation": "« お茶を飲みます。 » signifie : Je bois du thé. La forme polie se termine par ます ou ません ; か marque une question."
     },
@@ -1894,7 +2177,10 @@
         "わたしは八時に帰ります。",
         "わたしは8時に帰ります。",
         "わたしははちじにかえります。",
-        "わたしは八時にかえります。"
+        "わたしは八時にかえります。",
+        "８時に帰ります。",
+        "私は８時に帰ります。",
+        "わたしは８時に帰ります。"
       ],
       "explanation": "« 八時に帰ります。 » signifie : Je rentre à huit heures. La forme polie se termine par ます ou ません ; か marque une question."
     },
@@ -2005,9 +2291,13 @@
         "À sept heures",
         "7 h",
         "À 7 h",
-        "Yuki se lève à sept heures"
+        "Yuki se lève à sept heures",
+        "7:00",
+        "７ h",
+        "À ７ h",
+        "７:００"
       ],
-      "explanation": "Indice : « 毎朝七時に起きます » — À sept heures."
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À sept heures. Indice : « 毎朝七時に起きます » — À sept heures."
     },
     {
       "id": "ja3-e22",
@@ -2019,7 +2309,7 @@
         "Chez elle",
         "Elle mange à la maison"
       ],
-      "explanation": "Indice : « 家で朝ご飯を食べます » — À la maison."
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À la maison. Indice : « 家で朝ご飯を食べます » — À la maison."
     },
     {
       "id": "ja3-e23",
@@ -2031,7 +2321,7 @@
         "Au travail",
         "À l’entreprise"
       ],
-      "explanation": "Indice : « 八時に会社に行きます » — À son entreprise."
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À son entreprise. Indice : « 八時に会社に行きます » — À son entreprise."
     },
     {
       "id": "ja3-e24",
@@ -2044,9 +2334,15 @@
         "À dix-neuf heures",
         "À sept heures du soir",
         "Elle rentre à 19 h",
-        "À 19 heures"
+        "À 19 heures",
+        "19:00",
+        "À １９ h",
+        "１９ h",
+        "Elle rentre à １９ h",
+        "À １９ heures",
+        "１９:００"
       ],
-      "explanation": "Indice : « 午後七時に帰ります » — À 19 h."
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À 19 h. Indice : « 午後七時に帰ります » — À 19 h."
     },
     {
       "id": "ja3-e25",
@@ -2058,7 +2354,7 @@
         "Elle lit",
         "Elle lit des livres"
       ],
-      "explanation": "Indice : « 夜は本を読みます » — Elle lit un livre."
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : Elle lit un livre. Indice : « 夜は本を読みます » — Elle lit un livre."
     },
     {
       "id": "ja3-e26",
@@ -2070,7 +2366,7 @@
         "Sa mère",
         "Il va au parc avec sa mère"
       ],
-      "explanation": "Indice : « 母と公園に行きます » — Avec sa mère."
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Avec sa mère. Indice : « 母と公園に行きます » — Avec sa mère."
     },
     {
       "id": "ja3-e27",
@@ -2081,7 +2377,7 @@
         "Souvent",
         "Il se promène souvent"
       ],
-      "explanation": "Indice : « よく散歩します » — Souvent."
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Souvent. Indice : « よく散歩します » — Souvent."
     },
     {
       "id": "ja3-e28",
@@ -2093,7 +2389,7 @@
         "Non, il ne travaille pas",
         "Il ne travaille pas le dimanche"
       ],
-      "explanation": "Indice : « 日曜日は働きません » — Non."
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Non. Indice : « 日曜日は働きません » — Non."
     },
     {
       "id": "ja3-e29",
@@ -2105,7 +2401,7 @@
         "La musique",
         "Il écoute de la musique"
       ],
-      "explanation": "Indice : « 家で音楽を聞きます » — De la musique."
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : De la musique. Indice : « 家で音楽を聞きます » — De la musique."
     },
     {
       "id": "ja3-e30",
@@ -2117,7 +2413,7 @@
         "Non, pas beaucoup",
         "Il ne regarde pas beaucoup la télévision"
       ],
-      "explanation": "Indice : « あまりテレビを見ません » — Non."
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Non. Indice : « あまりテレビを見ません » — Non."
     },
     {
       "id": "ja3-e31",
@@ -2140,7 +2436,11 @@
         "私は八時に起きます。新聞を読みます。",
         "私は八時に起きます。しんぶんをよみます。",
         "私は八時に起きます。新聞をよみます。",
-        "私は八時に起きます。私は新聞を読みます。"
+        "私は八時に起きます。私は新聞を読みます。",
+        "８時に起きます。新聞を読みます。",
+        "８時に起きます。しんぶんをよみます。",
+        "８時に起きます。新聞をよみます。",
+        "８時に起きます。私は新聞を読みます。"
       ],
       "explanation": "Modèle : 八時に起きます。新聞を読みます。 Chaque phrase est évaluée séparément.",
       "units": [
@@ -2148,7 +2448,8 @@
           "八時に起きます",
           "8時に起きます",
           "はちじにおきます",
-          "私は八時に起きます"
+          "私は八時に起きます",
+          "８時に起きます"
         ],
         [
           "新聞を読みます",
@@ -2208,7 +2509,11 @@
         "À vingt heures",
         "À huit heures du soir",
         "Elle dîne à 20 h",
-        "À 20 heures"
+        "À 20 heures",
+        "À ２０ h",
+        "２０ h",
+        "Elle dîne à ２０ h",
+        "À ２０ heures"
       ],
       "explanation": "« 午後八時に晩ご飯を食べます。 » : À 20 h.",
       "audio": "午後八時に晩ご飯を食べます。"
@@ -2257,7 +2562,11 @@
       "answers": [
         "À 10 h 30",
         "10 h 30",
-        "À dix heures et demie du matin"
+        "À dix heures et demie du matin",
+        "10h30",
+        "À １０ h ３０",
+        "１０ h ３０",
+        "１０h３０"
       ],
       "explanation": "« 午前十時半に来ます。 » : À 10 h 30.",
       "audio": "午前十時半に来ます。"
@@ -2276,7 +2585,19 @@
         "私はしちじにあさごはんをたべます。",
         "わたしは七時に朝ご飯を食べます。",
         "わたしは7時に朝ご飯を食べます。",
-        "わたしはしちじにあさごはんをたべます。"
+        "わたしはしちじにあさごはんをたべます。",
+        "７時に朝ご飯を食べます。",
+        "私は７時に朝ご飯を食べます。",
+        "わたしは７時に朝ご飯を食べます。",
+        "七時に朝ごはんを食べます。",
+        "7時に朝ごはんを食べます。",
+        "私は七時に朝ごはんを食べます。",
+        "私は7時に朝ごはんを食べます。",
+        "わたしは七時に朝ごはんを食べます。",
+        "わたしは7時に朝ごはんを食べます。",
+        "７時に朝ごはんを食べます。",
+        "私は７時に朝ごはんを食べます。",
+        "わたしは７時に朝ごはんを食べます。"
       ],
       "explanation": "« 七時に朝ご飯を食べます。 » signifie : Je prends mon petit-déjeuner à sept heures. La forme polie se termine par ます ou ません ; か marque une question."
     },

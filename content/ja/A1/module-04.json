@@ -1,0 +1,2329 @@
+{
+  "schemaVersion": 2,
+  "id": "ja-A1-4",
+  "language": "ja",
+  "level": "A1",
+  "title": "Alimentation et restaurants",
+  "objectives": [
+    "Commander poliment un repas.",
+    "Exprimer ses goûts et comprendre les prix en yens.",
+    "Lire les quinze premiers katakana.",
+    "Utiliser les compteurs génériques et de boissons."
+  ],
+  "lessons": [
+    {
+      "title": "食べ物 — Les aliments",
+      "text": "Les noms japonais ne prennent généralement ni article ni marque de pluriel. ご飯 signifie riz cuit ou repas selon le contexte. 朝ご飯, 昼ご飯 et 晩ご飯 désignent les trois repas. を marque l’objet de 食べます ou 飲みます ; で indique le lieu de l’action. Les katakana servent notamment aux emprunts : ア イ ウ エ オ, カ キ ク ケ コ, サ シ ス セ ソ. シ se lit shi, pas si. Le signe ー prolonge la voyelle précédente : コーヒー comporte quatre mores. Les autres katakana des menus sont donnés en lecture accompagnée.",
+      "audioExamples": [
+        "魚を食べます。",
+        "水を飲みます。",
+        "店で昼ご飯を食べます。"
+      ],
+      "audioReadings": [
+        "さかなをたべます。",
+        "みずをのみます。",
+        "みせでひるごはんをたべます。"
+      ],
+      "audioTranslations": [
+        "Je mange du poisson.",
+        "Je bois de l’eau.",
+        "Je déjeune au restaurant ou dans un établissement."
+      ]
+    },
+    {
+      "title": "好きです — Les goûts",
+      "text": "好き est un adjectif en な, pas un verbe. Dans 私は魚が好きです, は introduit le thème et が marque ce qui plaît. 好きではありません ou 好きじゃありません expriment la négation polie. 苦手です indique une difficulté ou une aversion, souvent plus douce que 嫌いです. 大好きです signifie adorer. おいしい est un adjectif en い : おいしいです, おいしくないです. Ne dites pas 好きます.\n\n嫌い exprime une aversion plus directe que 苦手, qui peut exprimer une difficulté ou un manque de goût. 大好き renforce 好き. Les adjectifs en い perdent い devant くないです.",
+      "audioExamples": [
+        "魚が好きです。",
+        "肉は苦手です。",
+        "このカレーはおいしいです。"
+      ],
+      "audioReadings": [
+        "さかながすきです。",
+        "にくはにがてです。",
+        "このカレーはおいしいです。"
+      ],
+      "audioTranslations": [
+        "J’aime le poisson.",
+        "Je n’aime pas trop la viande.",
+        "Ce curry est délicieux."
+      ]
+    },
+    {
+      "title": "注文 — Commander",
+      "text": "Nom + をください demande un objet. Nom + をお願いします est également poli et naturel au restaurant. すみません attire l’attention sans crier. これ et それ désignent respectivement ce qui est près du locuteur et de l’interlocuteur. 何にしますか demande ce que l’on choisit ; カレーにします signifie je prends le curry. Ne confondez pas cette construction avec le lieu en に. Pour signaler une allergie, 卵アレルギーがあります signifie j’ai une allergie aux œufs ; en situation réelle, faites confirmer les ingrédients.",
+      "audioExamples": [
+        "水をください。",
+        "コーヒーをお願いします。",
+        "カレーにします。"
+      ],
+      "audioReadings": [
+        "みずをください。",
+        "コーヒーをおねがいします。",
+        "カレーにします。"
+      ],
+      "audioTranslations": [
+        "De l’eau, s’il vous plaît.",
+        "Un café, s’il vous plaît.",
+        "Je prends le curry."
+      ]
+    },
+    {
+      "title": "数と値段 — Quantités et prix",
+      "text": "Le compteur générique つ utilise 一つ ひとつ, 二つ ふたつ, 三つ みっつ, 四つ よっつ, 五つ いつつ. Pour les boissons : 一杯 いっぱい, 二杯 にはい, 三杯 さんばい, 四杯 よんはい, 五杯 ごはい. Le petit っ marque une pause consonantique, une more entière. Placez la quantité après l’objet marqué par を : コーヒーを二杯ください. 円 se lit えん. 百 ひゃく, 三百 さんびゃく, 六百 ろっぴゃく, 八百 はっぴゃく ; 千 せん, 三千 さんぜん, 八千 はっせん. Les prix ordinaires sont exprimés en yens entiers. いくらですか demande le prix.\n\n四つ よっつ、五つ いつつ、六つ むっつ ; 四杯 よんはい、五杯 ごはい、六杯 ろっぱい. Le petit っ marque une fermeture consonantique d’une more.",
+      "audioExamples": [
+        "お茶を一杯ください。",
+        "パンを二つください。",
+        "八百円です。"
+      ],
+      "audioReadings": [
+        "おちゃをいっぱいください。",
+        "パンをふたつください。",
+        "はっぴゃくえんです。"
+      ],
+      "audioTranslations": [
+        "Une tasse de thé, s’il vous plaît.",
+        "Deux pains, s’il vous plaît.",
+        "Cela coûte 800 yens."
+      ]
+    },
+    {
+      "title": "カフェ — Au café",
+      "text": "Dialogue : le personnel accueille avec いらっしゃいませ, auquel il n’est pas nécessaire de répondre. 店内で signifie sur place, 持ち帰り signifie à emporter. Le client peut répondre simplement avec お願いします. アイスコーヒー est un café froid, ホットコーヒー un café chaud.",
+      "audioExamples": [
+        "いらっしゃいませ。",
+        "アイスコーヒーを一杯お願いします。",
+        "店内ですか。",
+        "はい、店内でお願いします。"
+      ],
+      "audioReadings": [
+        "いらっしゃいませ。",
+        "アイスコーヒーをいっぱいおねがいします。",
+        "てんないですか。",
+        "はい、てんないでおねがいします。"
+      ],
+      "audioTranslations": [
+        "Bienvenue.",
+        "Un café glacé, s’il vous plaît.",
+        "Sur place ?",
+        "Oui, sur place, s’il vous plaît."
+      ]
+    },
+    {
+      "title": "レストラン — Au restaurant",
+      "text": "Dialogue : 何にしますか invite à choisir. 入っています indique qu’un ingrédient est présent ; la forme en ています est ici une expression à reconnaître, pas un nouveau paradigme à mémoriser. 卵が入っていますか demande si le plat contient des œufs. いただきます se dit avant de manger ; ごちそうさまでした après le repas. Ces expressions ne sont pas des traductions littérales de bon appétit. La négation de 入っています est 入っていません : l’ingrédient est absent.\n\n客：卵は入っていますか。店員：はい、入っています。客：では、カレーにします。 — Client : Y a-t-il des œufs ? Serveur : Oui. Client : Alors je prends le curry.",
+      "audioExamples": [
+        "何にしますか。",
+        "ラーメンをお願いします。",
+        "卵が入っていますか。",
+        "はい、入っています。"
+      ],
+      "audioReadings": [
+        "なににしますか。",
+        "ラーメンをおねがいします。",
+        "たまごがはいっていますか。",
+        "はい、はいっています。"
+      ],
+      "audioTranslations": [
+        "Que prenez-vous ?",
+        "Des ramen, s’il vous plaît.",
+        "Y a-t-il des œufs dedans ?",
+        "Oui, il y en a."
+      ]
+    },
+    {
+      "title": "お会計 — Payer",
+      "text": "Dialogue : お会計お願いします permet de demander l’addition. カードで払います utilise で pour le moyen de paiement, comme 現金で. Certains établissements demandent de payer à la caisse ; le pourboire n’est généralement pas attendu au Japon. ありがとうございます remercie poliment. Pour les nombres, écoutez la longueur des voyelles et les consonnes doubles plutôt que de calquer la prononciation française.",
+      "audioExamples": [
+        "お会計お願いします。",
+        "千二百円です。",
+        "カードで払います。",
+        "ごちそうさまでした。"
+      ],
+      "audioReadings": [
+        "おかいけいおねがいします。",
+        "せんにひゃくえんです。",
+        "カードではらいます。",
+        "ごちそうさまでした。"
+      ],
+      "audioTranslations": [
+        "L’addition, s’il vous plaît.",
+        "Cela coûte 1 200 yens.",
+        "Je paie par carte.",
+        "Merci pour le repas."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "魚",
+      "reading": "さかな",
+      "fr": "poisson",
+      "targetVariants": [
+        "さかな"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "肉",
+      "reading": "にく",
+      "fr": "viande",
+      "targetVariants": [
+        "にく"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "野菜",
+      "reading": "やさい",
+      "fr": "légumes",
+      "targetVariants": [
+        "やさい"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "果物",
+      "reading": "くだもの",
+      "fr": "fruits",
+      "targetVariants": [
+        "くだもの"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "卵",
+      "reading": "たまご",
+      "fr": "œuf",
+      "targetVariants": [
+        "たまご"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "米",
+      "reading": "こめ",
+      "fr": "riz cru",
+      "targetVariants": [
+        "こめ"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "ご飯",
+      "reading": "ごはん",
+      "fr": "riz cuit",
+      "targetVariants": [
+        "ごはん"
+      ],
+      "frVariants": [
+        "repas"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "パン",
+      "reading": "パン",
+      "fr": "pain"
+    },
+    {
+      "id": "v9",
+      "target": "水",
+      "reading": "みず",
+      "fr": "eau",
+      "targetVariants": [
+        "みず"
+      ],
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v10",
+      "target": "お茶",
+      "reading": "おちゃ",
+      "fr": "thé",
+      "targetVariants": [
+        "おちゃ"
+      ],
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v11",
+      "target": "コーヒー",
+      "reading": "コーヒー",
+      "fr": "café",
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v12",
+      "target": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "fr": "lait",
+      "targetVariants": [
+        "ぎゅうにゅう"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "ジュース",
+      "reading": "ジュース",
+      "fr": "jus"
+    },
+    {
+      "id": "v14",
+      "target": "朝ご飯",
+      "reading": "あさごはん",
+      "fr": "petit-déjeuner",
+      "targetVariants": [
+        "あさごはん"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v15",
+      "target": "昼ご飯",
+      "reading": "ひるごはん",
+      "fr": "déjeuner",
+      "targetVariants": [
+        "ひるごはん"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v16",
+      "target": "晩ご飯",
+      "reading": "ばんごはん",
+      "fr": "dîner",
+      "targetVariants": [
+        "ばんごはん"
+      ],
+      "reviewOf": "ja-A1-3"
+    },
+    {
+      "id": "v17",
+      "target": "カレー",
+      "reading": "カレー",
+      "fr": "curry"
+    },
+    {
+      "id": "v18",
+      "target": "ラーメン",
+      "reading": "ラーメン",
+      "fr": "ramen"
+    },
+    {
+      "id": "v19",
+      "target": "すし",
+      "reading": "すし",
+      "fr": "sushi"
+    },
+    {
+      "id": "v20",
+      "target": "うどん",
+      "reading": "うどん",
+      "fr": "udon"
+    },
+    {
+      "id": "v21",
+      "target": "そば",
+      "reading": "そば",
+      "fr": "nouilles soba"
+    },
+    {
+      "id": "v22",
+      "target": "サラダ",
+      "reading": "サラダ",
+      "fr": "salade"
+    },
+    {
+      "id": "v23",
+      "target": "スープ",
+      "reading": "スープ",
+      "fr": "soupe"
+    },
+    {
+      "id": "v24",
+      "target": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "fr": "glace"
+    },
+    {
+      "id": "v25",
+      "target": "メニュー",
+      "reading": "メニュー",
+      "fr": "menu"
+    },
+    {
+      "id": "v26",
+      "target": "店",
+      "reading": "みせ",
+      "fr": "établissement",
+      "targetVariants": [
+        "みせ"
+      ],
+      "frVariants": [
+        "magasin"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "レストラン",
+      "reading": "レストラン",
+      "fr": "restaurant"
+    },
+    {
+      "id": "v28",
+      "target": "カフェ",
+      "reading": "カフェ",
+      "fr": "café (établissement)"
+    },
+    {
+      "id": "v29",
+      "target": "好き",
+      "reading": "すき",
+      "fr": "aimer",
+      "targetVariants": [
+        "すき"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "大好き",
+      "reading": "だいすき",
+      "fr": "adorer",
+      "targetVariants": [
+        "だいすき"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "苦手",
+      "reading": "にがて",
+      "fr": "ne pas aimer beaucoup",
+      "targetVariants": [
+        "にがて"
+      ],
+      "frVariants": [
+        "avoir du mal avec"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "おいしい",
+      "reading": "おいしい",
+      "fr": "délicieux"
+    },
+    {
+      "id": "v33",
+      "target": "注文",
+      "reading": "ちゅうもん",
+      "fr": "commande",
+      "targetVariants": [
+        "ちゅうもん"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "値段",
+      "reading": "ねだん",
+      "fr": "prix",
+      "targetVariants": [
+        "ねだん"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "円",
+      "reading": "えん",
+      "fr": "yen",
+      "targetVariants": [
+        "えん"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "一つ",
+      "reading": "ひとつ",
+      "fr": "un objet",
+      "targetVariants": [
+        "ひとつ"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "二つ",
+      "reading": "ふたつ",
+      "fr": "deux objets",
+      "targetVariants": [
+        "ふたつ"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "三つ",
+      "reading": "みっつ",
+      "fr": "trois objets",
+      "targetVariants": [
+        "みっつ"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "一杯",
+      "reading": "いっぱい",
+      "fr": "une tasse",
+      "targetVariants": [
+        "いっぱい"
+      ],
+      "frVariants": [
+        "un verre"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "二杯",
+      "reading": "にはい",
+      "fr": "deux tasses",
+      "targetVariants": [
+        "にはい"
+      ],
+      "frVariants": [
+        "deux verres"
+      ]
+    },
+    {
+      "id": "v41",
+      "target": "三杯",
+      "reading": "さんばい",
+      "fr": "trois tasses",
+      "targetVariants": [
+        "さんばい"
+      ],
+      "frVariants": [
+        "trois verres"
+      ]
+    },
+    {
+      "id": "v42",
+      "target": "店内",
+      "reading": "てんない",
+      "fr": "sur place",
+      "targetVariants": [
+        "てんない"
+      ]
+    },
+    {
+      "id": "v43",
+      "target": "持ち帰り",
+      "reading": "もちかえり",
+      "fr": "à emporter",
+      "targetVariants": [
+        "もちかえり"
+      ]
+    },
+    {
+      "id": "v44",
+      "target": "お会計",
+      "reading": "おかいけい",
+      "fr": "addition",
+      "targetVariants": [
+        "おかいけい"
+      ]
+    },
+    {
+      "id": "v45",
+      "target": "現金",
+      "reading": "げんきん",
+      "fr": "espèces",
+      "targetVariants": [
+        "げんきん"
+      ],
+      "frVariants": [
+        "argent liquide"
+      ]
+    },
+    {
+      "id": "v46",
+      "target": "カード",
+      "reading": "カード",
+      "fr": "carte"
+    },
+    {
+      "id": "v47",
+      "target": "払います",
+      "reading": "はらいます",
+      "fr": "payer",
+      "targetVariants": [
+        "はらいます"
+      ]
+    },
+    {
+      "id": "v48",
+      "target": "アレルギー",
+      "reading": "アレルギー",
+      "fr": "allergie"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Goûts — 好き / 苦手",
+      "forms": [
+        {
+          "target": "魚が好きです",
+          "fr": "J’aime le poisson"
+        },
+        {
+          "target": "肉が好きじゃありません",
+          "fr": "Je n’aime pas la viande"
+        },
+        {
+          "target": "野菜が大好きです",
+          "fr": "J’adore les légumes"
+        },
+        {
+          "target": "卵は苦手です",
+          "fr": "Je n’aime pas trop les œufs"
+        }
+      ]
+    },
+    {
+      "title": "Adjectif en い — おいしい",
+      "forms": [
+        {
+          "target": "おいしいです",
+          "fr": "C’est délicieux"
+        },
+        {
+          "target": "おいしくないです",
+          "fr": "Ce n’est pas délicieux"
+        }
+      ]
+    },
+    {
+      "title": "Demandes et choix",
+      "forms": [
+        {
+          "target": "水をください",
+          "fr": "De l’eau, s’il vous plaît"
+        },
+        {
+          "target": "お茶をお願いします",
+          "fr": "Du thé, s’il vous plaît"
+        },
+        {
+          "target": "すしにします",
+          "fr": "Je prends des sushis"
+        }
+      ]
+    },
+    {
+      "title": "Compteurs",
+      "forms": [
+        {
+          "target": "一つ",
+          "fr": "Un objet"
+        },
+        {
+          "target": "二つ",
+          "fr": "Deux objets"
+        },
+        {
+          "target": "三つ",
+          "fr": "Trois objets"
+        },
+        {
+          "target": "一杯",
+          "fr": "Une tasse"
+        },
+        {
+          "target": "二杯",
+          "fr": "Deux tasses"
+        },
+        {
+          "target": "三杯",
+          "fr": "Trois tasses"
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "symbol": "ア",
+      "reading": "a",
+      "type": "katakana"
+    },
+    {
+      "symbol": "イ",
+      "reading": "i",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ウ",
+      "reading": "u",
+      "type": "katakana"
+    },
+    {
+      "symbol": "エ",
+      "reading": "e",
+      "type": "katakana"
+    },
+    {
+      "symbol": "オ",
+      "reading": "o",
+      "type": "katakana"
+    },
+    {
+      "symbol": "カ",
+      "reading": "ka",
+      "type": "katakana"
+    },
+    {
+      "symbol": "キ",
+      "reading": "ki",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ク",
+      "reading": "ku",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ケ",
+      "reading": "ke",
+      "type": "katakana"
+    },
+    {
+      "symbol": "コ",
+      "reading": "ko",
+      "type": "katakana"
+    },
+    {
+      "symbol": "サ",
+      "reading": "sa",
+      "type": "katakana"
+    },
+    {
+      "symbol": "シ",
+      "reading": "shi",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ス",
+      "reading": "su",
+      "type": "katakana"
+    },
+    {
+      "symbol": "セ",
+      "reading": "se",
+      "type": "katakana"
+    },
+    {
+      "symbol": "ソ",
+      "reading": "so",
+      "type": "katakana"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ja4-a1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : J’aime les légumes.",
+      "answers": [
+        "野菜が好きです。",
+        "やさいがすきです。",
+        "私は野菜が好きです。",
+        "わたしは野菜が好きです。",
+        "私はやさいがすきです。",
+        "わたしはやさいがすきです。"
+      ],
+      "explanation": "が marque ce qui plaît. Modèle : 野菜が好きです。"
+    },
+    {
+      "id": "ja4-a2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : J’adore le curry.",
+      "answers": [
+        "カレーが大好きです。",
+        "カレーがだいすきです。",
+        "私はカレーが大好きです。",
+        "わたしはカレーが大好きです。",
+        "私はカレーがだいすきです。",
+        "わたしはカレーがだいすきです。"
+      ],
+      "explanation": "大好き renforce le goût. Modèle : カレーが大好きです。"
+    },
+    {
+      "id": "ja4-a3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je n’aime pas le poisson.",
+      "answers": [
+        "魚が好きじゃありません。",
+        "さかながすきじゃありません。",
+        "魚が好きではありません。",
+        "さかながすきではありません。",
+        "私は魚が好きじゃありません。",
+        "わたしは魚が好きじゃありません。",
+        "私はさかながすきじゃありません。",
+        "わたしはさかながすきじゃありません。",
+        "私は魚が好きではありません。",
+        "わたしは魚が好きではありません。",
+        "私はさかながすきではありません。",
+        "わたしはさかながすきではありません。"
+      ],
+      "explanation": "じゃありません nie poliment. Modèle : 魚が好きじゃありません。"
+    },
+    {
+      "id": "ja4-a4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je n’aime pas trop les œufs.",
+      "answers": [
+        "卵は苦手です。",
+        "たまごはにがてです。",
+        "私は卵は苦手です。",
+        "わたしは卵は苦手です。",
+        "私はたまごはにがてです。",
+        "わたしはたまごはにがてです。"
+      ],
+      "explanation": "苦手 exprime une aversion modérée. Modèle : 卵は苦手です。"
+    },
+    {
+      "id": "ja4-a5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Cette soupe est délicieuse.",
+      "answers": [
+        "このスープはおいしいです。"
+      ],
+      "explanation": "この précède le nom. Modèle : このスープはおいしいです。"
+    },
+    {
+      "id": "ja4-a6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Ce curry n’est pas délicieux.",
+      "answers": [
+        "このカレーはおいしくないです。"
+      ],
+      "explanation": "い devient くない au négatif. Modèle : このカレーはおいしくないです。"
+    },
+    {
+      "id": "ja4-a7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Du lait, s’il vous plaît (ください).",
+      "answers": [
+        "牛乳をください。",
+        "ぎゅうにゅうをください。"
+      ],
+      "explanation": "を marque l’objet demandé. Modèle : 牛乳をください。"
+    },
+    {
+      "id": "ja4-a8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Du thé, s’il vous plaît (お願いします).",
+      "answers": [
+        "お茶をお願いします。",
+        "おちゃをおねがいします。",
+        "おちゃをお願いします。"
+      ],
+      "explanation": "お願いします est une demande polie. Modèle : お茶をお願いします。"
+    },
+    {
+      "id": "ja4-a9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je prends des udon.",
+      "answers": [
+        "うどんにします。",
+        "私はうどんにします。",
+        "わたしはうどんにします。"
+      ],
+      "explanation": "にします indique le choix. Modèle : うどんにします。"
+    },
+    {
+      "id": "ja4-a10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je mange du riz.",
+      "answers": [
+        "ご飯を食べます。",
+        "ごはんをたべます。",
+        "私はご飯を食べます。",
+        "わたしはご飯を食べます。",
+        "私はごはんをたべます。",
+        "わたしはごはんをたべます。"
+      ],
+      "explanation": "を marque l’objet de 食べます. Modèle : ご飯を食べます。"
+    },
+    {
+      "id": "ja4-a11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je bois du lait.",
+      "answers": [
+        "牛乳を飲みます。",
+        "ぎゅうにゅうをのみます。",
+        "私は牛乳を飲みます。",
+        "わたしは牛乳を飲みます。",
+        "私はぎゅうにゅうをのみます。",
+        "わたしはぎゅうにゅうをのみます。"
+      ],
+      "explanation": "飲みます est la forme polie de 飲む. Modèle : 牛乳を飲みます。"
+    },
+    {
+      "id": "ja4-a12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je mange au café.",
+      "answers": [
+        "カフェで食べます。",
+        "カフェでたべます。",
+        "私はカフェで食べます。",
+        "わたしはカフェで食べます。",
+        "私はカフェでたべます。",
+        "わたしはカフェでたべます。"
+      ],
+      "explanation": "で indique le lieu de l’action. Modèle : カフェで食べます。"
+    },
+    {
+      "id": "ja4-a13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Deux pains, s’il vous plaît.",
+      "answers": [
+        "パンを二つください。",
+        "パンをふたつください。",
+        "パンを2つください。",
+        "パンを２つください。"
+      ],
+      "explanation": "二つ compte les objets génériques. Modèle : パンを二つください。"
+    },
+    {
+      "id": "ja4-a14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Trois salades, s’il vous plaît.",
+      "answers": [
+        "サラダを三つください。",
+        "サラダをみっつください。",
+        "サラダを3つください。",
+        "サラダを３つください。"
+      ],
+      "explanation": "三つ se lit みっつ. Modèle : サラダを三つください。"
+    },
+    {
+      "id": "ja4-a15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Une tasse de café, s’il vous plaît.",
+      "answers": [
+        "コーヒーを一杯ください。",
+        "コーヒーをいっぱいください。",
+        "コーヒーを1杯ください。",
+        "コーヒーを１杯ください。"
+      ],
+      "explanation": "一杯 compte les boissons. Modèle : コーヒーを一杯ください。"
+    },
+    {
+      "id": "ja4-a16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Deux verres de jus, s’il vous plaît.",
+      "answers": [
+        "ジュースを二杯ください。",
+        "ジュースをにはいください。",
+        "ジュースを2杯ください。",
+        "ジュースを２杯ください。"
+      ],
+      "explanation": "二杯 se lit にはい. Modèle : ジュースを二杯ください。"
+    },
+    {
+      "id": "ja4-a17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Combien cela coûte-t-il ?",
+      "answers": [
+        "これはいくらですか。"
+      ],
+      "explanation": "いくら demande le prix. Modèle : これはいくらですか。"
+    },
+    {
+      "id": "ja4-a18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Cela coûte 300 yens.",
+      "answers": [
+        "三百円です。",
+        "さんびゃくえんです。",
+        "300円です。",
+        "３００円です。"
+      ],
+      "explanation": "三百 se lit さんびゃく. Modèle : 三百円です。"
+    },
+    {
+      "id": "ja4-a19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Cela coûte 600 yens.",
+      "answers": [
+        "六百円です。",
+        "ろっぴゃくえんです。",
+        "600円です。",
+        "６００円です。"
+      ],
+      "explanation": "六百 se lit ろっぴゃく. Modèle : 六百円です。"
+    },
+    {
+      "id": "ja4-a20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je paie en espèces.",
+      "answers": [
+        "現金で払います。",
+        "げんきんではらいます。",
+        "私は現金で払います。",
+        "わたしは現金で払います。",
+        "私はげんきんではらいます。",
+        "わたしはげんきんではらいます。"
+      ],
+      "explanation": "で indique le moyen. Modèle : 現金で払います。"
+    },
+    {
+      "id": "ja4-a21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je paie par carte.",
+      "answers": [
+        "カードで払います。",
+        "カードではらいます。",
+        "私はカードで払います。",
+        "わたしはカードで払います。",
+        "私はカードではらいます。",
+        "わたしはカードではらいます。"
+      ],
+      "explanation": "で indique le moyen. Modèle : カードで払います。"
+    },
+    {
+      "id": "ja4-a22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : À emporter, s’il vous plaît.",
+      "answers": [
+        "持ち帰りでお願いします。",
+        "もちかえりでおねがいします。"
+      ],
+      "explanation": "持ち帰り signifie à emporter. Modèle : 持ち帰りでお願いします。"
+    },
+    {
+      "id": "ja4-a23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Y a-t-il des œufs dedans ?",
+      "answers": [
+        "卵が入っていますか。",
+        "たまごがはいっていますか。"
+      ],
+      "explanation": "入っています indique la présence d’un ingrédient. Modèle : 卵が入っていますか。"
+    },
+    {
+      "id": "ja4-a24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : J’ai une allergie aux œufs.",
+      "answers": [
+        "卵アレルギーがあります。",
+        "たまごアレルギーがあります。",
+        "私は卵アレルギーがあります。",
+        "わたしは卵アレルギーがあります。",
+        "私はたまごアレルギーがあります。",
+        "わたしはたまごアレルギーがあります。"
+      ],
+      "explanation": "あります indique l’existence de l’allergie. Modèle : 卵アレルギーがあります。"
+    },
+    {
+      "id": "ja4-a25",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel aliment aime la personne ?",
+      "answers": [
+        "La viande",
+        "Viande"
+      ],
+      "explanation": "« 肉が好きです。 » : 肉 signifie viande.",
+      "audio": "肉が好きです。"
+    },
+    {
+      "id": "ja4-a26",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Combien de tasses de thé ?",
+      "answers": [
+        "Deux",
+        "2",
+        "Deux tasses",
+        "２"
+      ],
+      "explanation": "« お茶を二杯ください。 » : 二杯 indique deux tasses.",
+      "audio": "お茶を二杯ください。"
+    },
+    {
+      "id": "ja4-a27",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en yens ?",
+      "answers": [
+        "500",
+        "500 yens",
+        "500 ¥",
+        "５００",
+        "５００ yens",
+        "５００ ¥"
+      ],
+      "explanation": "« 五百円です。 » : 五百円 signifie 500 yens.",
+      "audio": "五百円です。"
+    },
+    {
+      "id": "ja4-a28",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Sur place ou à emporter ?",
+      "answers": [
+        "Sur place"
+      ],
+      "explanation": "« 店内でお願いします。 » : 店内 désigne l’intérieur du restaurant.",
+      "audio": "店内でお願いします。"
+    },
+    {
+      "id": "ja4-a29",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel aliment la personne n’aime-t-elle pas trop ?",
+      "answers": [
+        "Le poisson",
+        "Poisson"
+      ],
+      "explanation": "« 魚は苦手です。 » : 魚 est le poisson.",
+      "audio": "魚は苦手です。"
+    },
+    {
+      "id": "ja4-a30",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel moyen de paiement ?",
+      "answers": [
+        "Par carte",
+        "Carte"
+      ],
+      "explanation": "« カードで払います。 » : カードで indique le paiement par carte.",
+      "audio": "カードで払います。"
+    },
+    {
+      "id": "ja4-a31",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Combien de pains ?",
+      "answers": [
+        "Un",
+        "1",
+        "Un pain",
+        "１"
+      ],
+      "explanation": "« パンを一つください。 » : 一つ signifie un objet.",
+      "audio": "パンを一つください。"
+    },
+    {
+      "id": "ja4-a32",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel plat est choisi ?",
+      "answers": [
+        "Le curry",
+        "Curry"
+      ],
+      "explanation": "« カレーにします。 » : にします indique le choix.",
+      "audio": "カレーにします。"
+    },
+    {
+      "id": "ja4-a33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel ingrédient est présent ?",
+      "answers": [
+        "Des œufs",
+        "Œufs",
+        "Un œuf",
+        "Œuf"
+      ],
+      "explanation": "« 卵が入っています。 » : 卵 signifie œuf.",
+      "audio": "卵が入っています。"
+    },
+    {
+      "id": "ja4-a34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle boisson la personne ne boit-elle pas ?",
+      "answers": [
+        "Le lait",
+        "Lait",
+        "Du lait"
+      ],
+      "explanation": "« 牛乳を飲みません。 » : ません marque la négation.",
+      "audio": "牛乳を飲みません。"
+    },
+    {
+      "id": "ja4-a35",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Du lait, s’il vous plaît (ください).",
+      "answers": [
+        "牛乳をください。",
+        "ぎゅうにゅうをください。"
+      ],
+      "explanation": "Demande polie avec ください. Modèle : 牛乳をください。"
+    },
+    {
+      "id": "ja4-a36",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je prends des udon.",
+      "answers": [
+        "うどんにします。",
+        "私はうどんにします。",
+        "わたしはうどんにします。"
+      ],
+      "explanation": "Choix avec にします. Modèle : うどんにします。"
+    },
+    {
+      "id": "ja4-a37",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : J’aime les fruits.",
+      "answers": [
+        "果物が好きです。",
+        "くだものがすきです。",
+        "私は果物が好きです。",
+        "わたしは果物が好きです。",
+        "私はくだものがすきです。",
+        "わたしはくだものがすきです。"
+      ],
+      "explanation": "が marque l’objet du goût. Modèle : 果物が好きです。"
+    },
+    {
+      "id": "ja4-a38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Un verre de jus, s’il vous plaît.",
+      "answers": [
+        "ジュースを一杯ください。",
+        "ジュースをいっぱいください。",
+        "ジュースを1杯ください。",
+        "ジュースを１杯ください。"
+      ],
+      "explanation": "一杯 compte un verre. Modèle : ジュースを一杯ください。"
+    },
+    {
+      "id": "ja4-a39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Sur place, s’il vous plaît.",
+      "answers": [
+        "店内でお願いします。",
+        "てんないでおねがいします。"
+      ],
+      "explanation": "店内 signifie sur place. Modèle : 店内でお願いします。"
+    },
+    {
+      "id": "ja4-a40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : L’addition, s’il vous plaît.",
+      "answers": [
+        "お会計お願いします。",
+        "おかいけいおねがいします。"
+      ],
+      "explanation": "Formule courante pour demander l’addition. Modèle : お会計お願いします。"
+    },
+    {
+      "id": "ja4-a41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Cela coûte 800 yens.",
+      "answers": [
+        "八百円です。",
+        "はっぴゃくえんです。",
+        "800円です。",
+        "８００円です。"
+      ],
+      "explanation": "八百 se lit はっぴゃく. Modèle : 八百円です。"
+    },
+    {
+      "id": "ja4-a42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je mange des sushis.",
+      "answers": [
+        "すしを食べます。",
+        "すしをたべます。",
+        "私はすしを食べます。",
+        "わたしはすしを食べます。",
+        "私はすしをたべます。",
+        "わたしはすしをたべます。"
+      ],
+      "explanation": "を marque l’objet. Modèle : すしを食べます。"
+    },
+    {
+      "id": "ja4-a43",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ア",
+      "answers": [
+        "a"
+      ],
+      "explanation": "Lecture : a",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a44",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : イ",
+      "answers": [
+        "i"
+      ],
+      "explanation": "Lecture : i",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a45",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ウ",
+      "answers": [
+        "u"
+      ],
+      "explanation": "Lecture : u",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a46",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : エ",
+      "answers": [
+        "e"
+      ],
+      "explanation": "Lecture : e",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a47",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : オ",
+      "answers": [
+        "o"
+      ],
+      "explanation": "Lecture : o",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a48",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : カ",
+      "answers": [
+        "ka"
+      ],
+      "explanation": "Lecture : ka",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a49",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : キ",
+      "answers": [
+        "ki"
+      ],
+      "explanation": "Lecture : ki",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a50",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ク",
+      "answers": [
+        "ku"
+      ],
+      "explanation": "Lecture : ku",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a51",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ケ",
+      "answers": [
+        "ke"
+      ],
+      "explanation": "Lecture : ke",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a52",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : コ",
+      "answers": [
+        "ko"
+      ],
+      "explanation": "Lecture : ko",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a53",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : サ",
+      "answers": [
+        "sa"
+      ],
+      "explanation": "Lecture : sa",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a54",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : シ",
+      "answers": [
+        "shi"
+      ],
+      "explanation": "Lecture : shi",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a55",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ス",
+      "answers": [
+        "su"
+      ],
+      "explanation": "Lecture : su",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a56",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : セ",
+      "answers": [
+        "se"
+      ],
+      "explanation": "Lecture : se",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a57",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ソ",
+      "answers": [
+        "so"
+      ],
+      "explanation": "Lecture : so",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja4-a58",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : J’aime le thé. Je bois du thé.",
+      "answers": [
+        "お茶が好きです。お茶を飲みます。",
+        "お茶が好きです。おちゃをのみます。",
+        "おちゃがすきです。お茶を飲みます。",
+        "おちゃがすきです。おちゃをのみます。",
+        "おちゃが好きです。おちゃを飲みます。",
+        "おちゃが好きです。おちゃをのみます。",
+        "おちゃがすきです。おちゃを飲みます。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : お茶が好きです。お茶を飲みます。",
+      "units": [
+        [
+          "お茶が好きです",
+          "おちゃがすきです",
+          "おちゃが好きです"
+        ],
+        [
+          "お茶を飲みます",
+          "おちゃをのみます",
+          "おちゃを飲みます"
+        ]
+      ]
+    },
+    {
+      "id": "ja4-a59",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je prends du curry. Je paie par carte.",
+      "answers": [
+        "カレーにします。カードで払います。",
+        "カレーにします。カードではらいます。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : カレーにします。カードで払います。",
+      "units": [
+        [
+          "カレーにします"
+        ],
+        [
+          "カードで払います",
+          "カードではらいます"
+        ]
+      ]
+    },
+    {
+      "id": "ja-A1-4-lab-01",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "おいしい : adjectif au présent poli affirmatif.",
+      "answers": [
+        "おいしいです"
+      ],
+      "explanation": "Adjectif en い : おいしいです"
+    },
+    {
+      "id": "ja-A1-4-lab-02",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "おいしい : adjectif au présent poli négatif.",
+      "answers": [
+        "おいしくないです"
+      ],
+      "explanation": "Adjectif en い : おいしくないです"
+    },
+    {
+      "id": "ja-A1-4-lab-03",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "高い : adjectif au présent poli affirmatif.",
+      "answers": [
+        "高いです",
+        "たかいです"
+      ],
+      "explanation": "Adjectif en い : 高いです"
+    },
+    {
+      "id": "ja-A1-4-lab-04",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "高い : adjectif au présent poli négatif.",
+      "answers": [
+        "高くないです",
+        "たかくないです"
+      ],
+      "explanation": "Adjectif en い : 高くないです"
+    },
+    {
+      "id": "ja-A1-4-lab-05",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "安い : adjectif au présent poli affirmatif.",
+      "answers": [
+        "安いです",
+        "やすいです"
+      ],
+      "explanation": "Adjectif en い : 安いです"
+    },
+    {
+      "id": "ja-A1-4-lab-06",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "安い : adjectif au présent poli négatif.",
+      "answers": [
+        "安くないです",
+        "やすくないです"
+      ],
+      "explanation": "Adjectif en い : 安くないです"
+    },
+    {
+      "id": "ja-A1-4-lab-07",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "辛い : adjectif au présent poli affirmatif.",
+      "answers": [
+        "辛いです",
+        "からいです"
+      ],
+      "explanation": "Adjectif en い : 辛いです"
+    },
+    {
+      "id": "ja-A1-4-lab-08",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "辛い : adjectif au présent poli négatif.",
+      "answers": [
+        "辛くないです",
+        "からくないです"
+      ],
+      "explanation": "Adjectif en い : 辛くないです"
+    },
+    {
+      "id": "ja-A1-4-lab-09",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "甘い : adjectif au présent poli affirmatif.",
+      "answers": [
+        "甘いです",
+        "あまいです"
+      ],
+      "explanation": "Adjectif en い : 甘いです"
+    },
+    {
+      "id": "ja-A1-4-lab-10",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "甘い : adjectif au présent poli négatif.",
+      "answers": [
+        "甘くないです",
+        "あまくないです"
+      ],
+      "explanation": "Adjectif en い : 甘くないです"
+    },
+    {
+      "id": "ja-A1-4-lab-11",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "熱い : adjectif au présent poli affirmatif.",
+      "answers": [
+        "熱いです",
+        "あついです"
+      ],
+      "explanation": "Adjectif en い : 熱いです"
+    },
+    {
+      "id": "ja-A1-4-lab-12",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "熱い : adjectif au présent poli négatif.",
+      "answers": [
+        "熱くないです",
+        "あつくないです"
+      ],
+      "explanation": "Adjectif en い : 熱くないです"
+    },
+    {
+      "id": "ja-A1-4-lab-13",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 一つ.",
+      "answers": [
+        "ひとつ"
+      ],
+      "explanation": "Lecture du compteur : ひとつ"
+    },
+    {
+      "id": "ja-A1-4-lab-14",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 二つ.",
+      "answers": [
+        "ふたつ"
+      ],
+      "explanation": "Lecture du compteur : ふたつ"
+    },
+    {
+      "id": "ja-A1-4-lab-15",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 三つ.",
+      "answers": [
+        "みっつ"
+      ],
+      "explanation": "Lecture du compteur : みっつ"
+    },
+    {
+      "id": "ja-A1-4-lab-16",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 四つ.",
+      "answers": [
+        "よっつ"
+      ],
+      "explanation": "Lecture du compteur : よっつ"
+    },
+    {
+      "id": "ja-A1-4-lab-17",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 五つ.",
+      "answers": [
+        "いつつ"
+      ],
+      "explanation": "Lecture du compteur : いつつ"
+    },
+    {
+      "id": "ja-A1-4-lab-18",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 六つ.",
+      "answers": [
+        "むっつ"
+      ],
+      "explanation": "Lecture du compteur : むっつ"
+    },
+    {
+      "id": "ja-A1-4-lab-19",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 一杯.",
+      "answers": [
+        "いっぱい"
+      ],
+      "explanation": "Lecture du compteur : いっぱい"
+    },
+    {
+      "id": "ja-A1-4-lab-20",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 二杯.",
+      "answers": [
+        "にはい"
+      ],
+      "explanation": "Lecture du compteur : にはい"
+    },
+    {
+      "id": "ja-A1-4-lab-21",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 三杯.",
+      "answers": [
+        "さんばい"
+      ],
+      "explanation": "Lecture du compteur : さんばい"
+    },
+    {
+      "id": "ja-A1-4-lab-22",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 四杯.",
+      "answers": [
+        "よんはい"
+      ],
+      "explanation": "Lecture du compteur : よんはい"
+    },
+    {
+      "id": "ja-A1-4-lab-23",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 五杯.",
+      "answers": [
+        "ごはい"
+      ],
+      "explanation": "Lecture du compteur : ごはい"
+    },
+    {
+      "id": "ja-A1-4-lab-24",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris en hiragana la lecture de 六杯.",
+      "answers": [
+        "ろっぱい"
+      ],
+      "explanation": "Lecture du compteur : ろっぱい"
+    }
+  ],
+  "exam": [
+    {
+      "id": "ja4-e1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : poisson",
+      "answers": [
+        "魚",
+        "さかな"
+      ],
+      "explanation": "魚 (さかな) : poisson"
+    },
+    {
+      "id": "ja4-e2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : œuf",
+      "answers": [
+        "卵",
+        "たまご"
+      ],
+      "explanation": "卵 (たまご) : œuf"
+    },
+    {
+      "id": "ja4-e3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : lait",
+      "answers": [
+        "牛乳",
+        "ぎゅうにゅう"
+      ],
+      "explanation": "牛乳 (ぎゅうにゅう) : lait"
+    },
+    {
+      "id": "ja4-e4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : menu",
+      "answers": [
+        "メニュー"
+      ],
+      "explanation": "メニュー (メニュー) : menu"
+    },
+    {
+      "id": "ja4-e5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : espèces",
+      "answers": [
+        "現金",
+        "げんきん"
+      ],
+      "explanation": "現金 (げんきん) : espèces"
+    },
+    {
+      "id": "ja4-e6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : カレー",
+      "answers": [
+        "curry"
+      ],
+      "explanation": "カレー (カレー) : curry"
+    },
+    {
+      "id": "ja4-e7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : そば",
+      "answers": [
+        "nouilles soba"
+      ],
+      "explanation": "そば (そば) : nouilles soba"
+    },
+    {
+      "id": "ja4-e8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 大好き",
+      "answers": [
+        "adorer"
+      ],
+      "explanation": "大好き (だいすき) : adorer"
+    },
+    {
+      "id": "ja4-e9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 円",
+      "answers": [
+        "yen"
+      ],
+      "explanation": "円 (えん) : yen"
+    },
+    {
+      "id": "ja4-e10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 持ち帰り",
+      "answers": [
+        "à emporter"
+      ],
+      "explanation": "持ち帰り (もちかえり) : à emporter"
+    },
+    {
+      "id": "ja4-e11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : J’aime le lait.",
+      "answers": [
+        "牛乳が好きです。",
+        "ぎゅうにゅうがすきです。",
+        "私は牛乳が好きです。",
+        "わたしは牛乳が好きです。",
+        "私はぎゅうにゅうがすきです。",
+        "わたしはぎゅうにゅうがすきです。"
+      ],
+      "explanation": "が marque ce qui plaît. Modèle : 牛乳が好きです。"
+    },
+    {
+      "id": "ja4-e12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je n’aime pas les légumes.",
+      "answers": [
+        "野菜が好きじゃありません。",
+        "やさいがすきじゃありません。",
+        "野菜が好きではありません。",
+        "やさいがすきではありません。",
+        "私は野菜が好きじゃありません。",
+        "わたしは野菜が好きじゃありません。",
+        "私はやさいがすきじゃありません。",
+        "わたしはやさいがすきじゃありません。",
+        "私は野菜が好きではありません。",
+        "わたしは野菜が好きではありません。",
+        "私はやさいがすきではありません。",
+        "わたしはやさいがすきではありません。"
+      ],
+      "explanation": "Négation polie de 好き. Modèle : 野菜が好きじゃありません。"
+    },
+    {
+      "id": "ja4-e13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Ce poisson est délicieux.",
+      "answers": [
+        "この魚はおいしいです。",
+        "このさかなはおいしいです。"
+      ],
+      "explanation": "この précède le nom. Modèle : この魚はおいしいです。"
+    },
+    {
+      "id": "ja4-e14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Du jus, s’il vous plaît (ください).",
+      "answers": [
+        "ジュースをください。"
+      ],
+      "explanation": "を marque l’objet demandé. Modèle : ジュースをください。"
+    },
+    {
+      "id": "ja4-e15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je prends une salade.",
+      "answers": [
+        "サラダにします。",
+        "私はサラダにします。",
+        "わたしはサラダにします。"
+      ],
+      "explanation": "にします exprime le choix. Modèle : サラダにします。"
+    },
+    {
+      "id": "ja4-e16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Trois pains, s’il vous plaît.",
+      "answers": [
+        "パンを三つください。",
+        "パンをみっつください。",
+        "パンを3つください。",
+        "パンを３つください。"
+      ],
+      "explanation": "三つ compte trois objets. Modèle : パンを三つください。"
+    },
+    {
+      "id": "ja4-e17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Deux tasses de thé, s’il vous plaît.",
+      "answers": [
+        "お茶を二杯ください。",
+        "おちゃをにはいください。",
+        "お茶を2杯ください。",
+        "お茶を２杯ください。",
+        "おちゃを二杯ください。",
+        "おちゃを2杯ください。",
+        "おちゃを２杯ください。"
+      ],
+      "explanation": "二杯 compte deux tasses. Modèle : お茶を二杯ください。"
+    },
+    {
+      "id": "ja4-e18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Cela coûte 900 yens.",
+      "answers": [
+        "九百円です。",
+        "きゅうひゃくえんです。",
+        "900円です。",
+        "９００円です。"
+      ],
+      "explanation": "九百 signifie neuf cents. Modèle : 九百円です。"
+    },
+    {
+      "id": "ja4-e19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je bois du café au restaurant.",
+      "answers": [
+        "レストランでコーヒーを飲みます。",
+        "レストランでコーヒーをのみます。",
+        "私はレストランでコーヒーを飲みます。",
+        "わたしはレストランでコーヒーを飲みます。",
+        "私はレストランでコーヒーをのみます。",
+        "わたしはレストランでコーヒーをのみます。"
+      ],
+      "explanation": "で indique le lieu, を l’objet. Modèle : レストランでコーヒーを飲みます。"
+    },
+    {
+      "id": "ja4-e20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne mange pas de viande.",
+      "answers": [
+        "肉を食べません。",
+        "にくをたべません。",
+        "私は肉を食べません。",
+        "わたしは肉を食べません。",
+        "私はにくをたべません。",
+        "わたしはにくをたべません。"
+      ],
+      "explanation": "ません marque la négation. Modèle : 肉を食べません。"
+    },
+    {
+      "id": "ja4-e21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "朝ご飯にパンを食べます。魚が好きです。肉は苦手です。カフェでコーヒーを三杯お願いします。サラダは四百円です。\nRéponds en français : Que mange la personne au petit-déjeuner ?",
+      "answers": [
+        "Du pain",
+        "Pain"
+      ],
+      "explanation": "Indice : 朝ご飯にパンを食べます。 — Réponse : Du pain. « 朝ご飯にパンを食べます。 » : パン signifie pain."
+    },
+    {
+      "id": "ja4-e22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "朝ご飯にパンを食べます。魚が好きです。肉は苦手です。カフェでコーヒーを三杯お願いします。サラダは四百円です。\nRéponds en français : Quel aliment aime la personne ?",
+      "answers": [
+        "Le poisson",
+        "Poisson"
+      ],
+      "explanation": "Indice : 魚が好きです。肉は苦手です。 — Réponse : Le poisson. « 魚が好きです。肉は苦手です。 » : 魚が好き indique le goût pour le poisson."
+    },
+    {
+      "id": "ja4-e23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "朝ご飯にパンを食べます。魚が好きです。肉は苦手です。カフェでコーヒーを三杯お願いします。サラダは四百円です。\nRéponds en français : Quel aliment aime-t-elle moins ?",
+      "answers": [
+        "La viande",
+        "Viande"
+      ],
+      "explanation": "Indice : 魚が好きです。肉は苦手です。 — Réponse : La viande. « 魚が好きです。肉は苦手です。 » : 肉は苦手 indique une aversion."
+    },
+    {
+      "id": "ja4-e24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "朝ご飯にパンを食べます。魚が好きです。肉は苦手です。カフェでコーヒーを三杯お願いします。サラダは四百円です。\nRéponds en français : Combien de tasses de café ?",
+      "answers": [
+        "3",
+        "Trois",
+        "Trois tasses",
+        "３"
+      ],
+      "explanation": "Indice : コーヒーを三杯お願いします。 — Réponse : 3. « コーヒーを三杯お願いします。 » : 三杯 signifie trois tasses."
+    },
+    {
+      "id": "ja4-e25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "朝ご飯にパンを食べます。魚が好きです。肉は苦手です。カフェでコーヒーを三杯お願いします。サラダは四百円です。\nRéponds en français : Quel est le prix en yens ?",
+      "answers": [
+        "400",
+        "400 yens",
+        "400 ¥",
+        "¥400",
+        "400 JPY",
+        "４００",
+        "４００ yens",
+        "４００ ¥",
+        "¥４００",
+        "４００ JPY"
+      ],
+      "explanation": "Indice : サラダは四百円です。 — Réponse : 400. « サラダは四百円です。 » : 四百円 signifie 400 yens."
+    },
+    {
+      "id": "ja4-e26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "レストランでカレーにします。持ち帰りでお願いします。水を飲みます。現金で払います。卵アレルギーがあります。\nRéponds en français : Sur place ou à emporter ?",
+      "answers": [
+        "À emporter",
+        "A emporter"
+      ],
+      "explanation": "Indice : 持ち帰りでお願いします。 — Réponse : À emporter. « 持ち帰りでお願いします。 » : 持ち帰り signifie à emporter."
+    },
+    {
+      "id": "ja4-e27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "レストランでカレーにします。持ち帰りでお願いします。水を飲みます。現金で払います。卵アレルギーがあります。\nRéponds en français : Quel plat est choisi ?",
+      "answers": [
+        "Le curry",
+        "Curry"
+      ],
+      "explanation": "Indice : カレーにします。水を飲みます。 — Réponse : Le curry. « カレーにします。水を飲みます。 » : カレーにします indique le choix."
+    },
+    {
+      "id": "ja4-e28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "レストランでカレーにします。持ち帰りでお願いします。水を飲みます。現金で払います。卵アレルギーがあります。\nRéponds en français : Quelle boisson est mentionnée ?",
+      "answers": [
+        "De l’eau",
+        "Eau",
+        "L’eau"
+      ],
+      "explanation": "Indice : カレーにします。水を飲みます。 — Réponse : De l’eau. « カレーにします。水を飲みます。 » : 水 signifie eau, sans précision sur le gaz."
+    },
+    {
+      "id": "ja4-e29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "レストランでカレーにします。持ち帰りでお願いします。水を飲みます。現金で払います。卵アレルギーがあります。\nRéponds en français : Comment la personne paie-t-elle ?",
+      "answers": [
+        "En espèces",
+        "En liquide",
+        "Avec de l’argent liquide",
+        "Elle paie en espèces"
+      ],
+      "explanation": "Indice : 現金で払います。 — Réponse : En espèces. « 現金で払います。 » : 現金 signifie espèces."
+    },
+    {
+      "id": "ja4-e30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "レストランでカレーにします。持ち帰りでお願いします。水を飲みます。現金で払います。卵アレルギーがあります。\nRéponds en français : À quel aliment la personne est-elle allergique ?",
+      "answers": [
+        "Aux œufs",
+        "Œufs",
+        "Les œufs",
+        "À l’œuf"
+      ],
+      "explanation": "Indice : 卵アレルギーがあります。 — Réponse : Aux œufs. « 卵アレルギーがあります。 » : 卵 signifie œuf."
+    },
+    {
+      "id": "ja4-e31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : J’adore le poisson. Je prends des ramen.",
+      "answers": [
+        "魚が大好きです。ラーメンにします。",
+        "さかながだいすきです。ラーメンにします。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 魚が大好きです。ラーメンにします。",
+      "units": [
+        [
+          "魚が大好きです",
+          "さかながだいすきです"
+        ],
+        [
+          "ラーメンにします"
+        ]
+      ]
+    },
+    {
+      "id": "ja4-e32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je bois du lait. Je paie en espèces.",
+      "answers": [
+        "牛乳を飲みます。現金で払います。",
+        "牛乳を飲みます。げんきんではらいます。",
+        "ぎゅうにゅうをのみます。現金で払います。",
+        "ぎゅうにゅうをのみます。げんきんではらいます。"
+      ],
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 牛乳を飲みます。現金で払います。",
+      "units": [
+        [
+          "牛乳を飲みます",
+          "ぎゅうにゅうをのみます"
+        ],
+        [
+          "現金で払います",
+          "げんきんではらいます"
+        ]
+      ]
+    },
+    {
+      "id": "ja4-e33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel aliment la personne adore-t-elle ?",
+      "answers": [
+        "Les légumes",
+        "Légumes"
+      ],
+      "explanation": "« 野菜が大好きです。 » : 野菜 signifie légumes.",
+      "audio": "野菜が大好きです。"
+    },
+    {
+      "id": "ja4-e34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Combien de verres de jus ?",
+      "answers": [
+        "3",
+        "Trois",
+        "Trois verres",
+        "３"
+      ],
+      "explanation": "« ジュースを三杯ください。 » : 三杯 indique trois verres.",
+      "audio": "ジュースを三杯ください。"
+    },
+    {
+      "id": "ja4-e35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en yens ?",
+      "answers": [
+        "1500",
+        "1 500",
+        "1500 yens",
+        "1 500 yens",
+        "¥1500",
+        "1500 JPY",
+        "１５００",
+        "１ ５００",
+        "１５００ yens",
+        "１ ５００ yens",
+        "¥１５００",
+        "１５００ JPY"
+      ],
+      "explanation": "« 千五百円です。 » : 千五百円 signifie 1500 yens.",
+      "audio": "千五百円です。"
+    },
+    {
+      "id": "ja4-e36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où la personne boit-elle son café ?",
+      "answers": [
+        "Sur place",
+        "Dans l’établissement",
+        "Dans le café"
+      ],
+      "explanation": "« 店内でコーヒーを飲みます。 » : 店内で indique le lieu.",
+      "audio": "店内でコーヒーを飲みます。"
+    },
+    {
+      "id": "ja4-e37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel ingrédient est absent ?",
+      "answers": [
+        "Les œufs",
+        "Œufs",
+        "L’œuf"
+      ],
+      "explanation": "« 卵が入っていません。 » : 入っていません nie la présence.",
+      "audio": "卵が入っていません。"
+    },
+    {
+      "id": "ja4-e38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je prends du curry.",
+      "answers": [
+        "カレーにします。",
+        "私はカレーにします。",
+        "わたしはカレーにします。"
+      ],
+      "explanation": "にします indique le choix. Modèle : カレーにします。"
+    },
+    {
+      "id": "ja4-e39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Une tasse de thé, s’il vous plaît.",
+      "answers": [
+        "お茶を一杯ください。",
+        "おちゃをいっぱいください。",
+        "お茶を1杯ください。",
+        "お茶を１杯ください。",
+        "おちゃを一杯ください。",
+        "おちゃを1杯ください。",
+        "おちゃを１杯ください。"
+      ],
+      "explanation": "一杯 compte une tasse. Modèle : お茶を一杯ください。"
+    },
+    {
+      "id": "ja4-e40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : J’adore les sushis.",
+      "answers": [
+        "すしが大好きです。",
+        "すしがだいすきです。",
+        "私はすしが大好きです。",
+        "わたしはすしが大好きです。",
+        "私はすしがだいすきです。",
+        "わたしはすしがだいすきです。"
+      ],
+      "explanation": "大好き renforce le goût. Modèle : すしが大好きです。"
+    },
+    {
+      "id": "ja4-e41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Cela coûte 700 yens.",
+      "answers": [
+        "七百円です。",
+        "ななひゃくえんです。",
+        "700円です。",
+        "７００円です。"
+      ],
+      "explanation": "七百 signifie sept cents. Modèle : 七百円です。"
+    },
+    {
+      "id": "ja4-e42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : De l’eau, s’il vous plaît (お願いします).",
+      "answers": [
+        "水をお願いします。",
+        "みずをおねがいします。"
+      ],
+      "explanation": "Demande polie. Modèle : 水をお願いします。"
+    }
+  ]
+}
