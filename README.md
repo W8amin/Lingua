@@ -75,3 +75,51 @@ Validation persistante du module 1 via le registre pilote existant. PT/ES/EN : p
 
 ## V0.79.7 — pilote réduit
 Quatre modules 2 sur la famille : 4 leçons, 20 mots, 17 activités et 26 questions chacun. Navigation A1 1–2. Pas de transition A2 ni de parcours japonais au-delà de 2. Examens réutilisant des phrases du cours, pas de validation linguistique indépendante. Les modules 2 nécessitent une certification enrichie du module 1, même si une ancienne validation existe.
+
+## V0.80 — chantier 1 (archive de travail, non release)
+Le manifeste `content/enriched-manifest.js` déclare les huit modules enrichis et leurs prérequis. Les identifiants et clés de certification existants sont conservés. Les transitions entre niveaux sont testées avec des contenus synthétiques, pas avec un parcours A2 réel. Les anciens fichiers `content/pilot/` restent présents pour compatibilité mais ne sont plus nécessaires aux tests ni au précache. La navigation historique et ses validations restent en coexistence avec la certification enrichie. Playwright doit être exécuté sur GitHub ; aucune nouvelle leçon n'est incluse.
+
+### V0.80 — étape 1, nettoyage intermédiaire
+Le manifeste enrichi est la seule source des modules accessibles et de leur validation. Les anciens catalogues JSON/JS et les quatre copies `content/pilot` ont été retirés. `REMOVALS.txt` indique les suppressions à reproduire dans Git (un simple upload ne les supprime pas). Les anciens champs de sauvegarde sont conservés sans donner accès aux modules enrichis. Les anciennes récompenses portugaises de parcours sont conservées via leur compteur historique; la conservation exhaustive des anciennes récompenses espagnoles/anglaises n'est pas garantie. Des fonctions historiques et données intégrées restent dans app.js pour éviter une suppression risquée des dépendances de l'avatar; elles ne constituent plus le parcours Formation. Les tests de parité des catalogues retirés sont remplacés par un contrôle de source unique. Tests navigateur à exécuter. Répartition japonaise provisoire 20/30/30/40/40 pour l'affichage des places futures.
+
+### V0.80 — étape 2, lot portugais
+Module A1-02 enrichi : 7 leçons, 48 mots, 24 exercices de grammaire, 18 de conjugaison, 10 d'écoute, 8 d'oral, 2 productions libres, 42 questions d'examen. Nouveaux identifiants d'examen ; anciennes réponses d'examen non réutilisées, certification existante conservée. Tests Node exécutés ; Playwright et relecture indépendante non effectués. Archive intermédiaire, pas une release.
+
+### V0.80 — étape 2, lot ES
+ES A1-02 enrichi : 7 leçons, 48 mots, 3 dialogues, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 expressions orales, 2 productions libres, 42 questions d’examen. Identifiants d’examen renouvelés ; certifications conservées. Tests Node ajoutés ; Playwright et relecture indépendante restent à réaliser. Archive intermédiaire, pas une release finale.
+
+### V0.80 — lot EN A1-02
+Module famille enrichi : 7 leçons, 48 mots, 62 activités, 42 questions. 23 suites Node.js ; Playwright non exécuté. Relecture indépendante restante.
+
+### V0.80 — étape 2, japonais
+Module JA A1-02 enrichi : 7 leçons, 48 mots, 24 exercices de grammaire, 10 écoute, 8 oral, 15 hiragana et 2 productions libres, 42 questions. Nouveaux identifiants pour les examens. Tests Node exécutés ; Playwright et relecture indépendante non réalisés.
+
+## Audit Core (intermédiaire)
+Voir AUDIT-CORE.md. Les contenus restent inchangés.
+
+### V0.80 Audit Core — lot 2
+Voir AUDIT-CORE.md et QUALITY-REPORT.json. Orthographe : variantes explicitement autorisées. Les avertissements de qualité sont des candidats à la revue, pas des erreurs confirmées. `npm test` régénère le rapport. Version intermédiaire, ne pas déployer.
+
+Core 3 : voir PEDAGOGICAL-STANDARD.md et STANDARD-REPORT.json. Version intermédiaire non destinée au déploiement.
+
+Audit ES : voir AUDIT-ES.md et TEST-REPORT-ES.txt.
+# UX-09 à UX-12
+- Exemples audio compacts, libellés accessibles, traductions françaises alignées dans les huit modules, aides japonaises conservées.
+- Grammaire : règles repliables et exercices accessibles directement.
+- Vocabulaire : intitulés localisés, clés de sauvegarde inchangées.
+- Examen du module : barre de progression par compétence (pas par réponse), barème inchangé.
+- Cache renouvelé. Scénarios navigateur adaptés et ajoutés. Node : 30 suites réussies. Playwright non exécuté : commande test indisponible dans cet environnement. Pas de capture réelle ni validation linguistique indépendante des nouvelles traductions.
+
+Audit EN : voir AUDIT-EN.md et TEST-REPORT-EN.txt.
+
+UX3 : voir AUDIT-UX3.md ; 32 suites Node réussies, navigateur non vérifié.
+
+Audit JA: see AUDIT-JA.md; 33 Node suites passed.
+
+UX4 : voir AUDIT-UX4.md.
+
+## Stabilisation V0.80
+Voir AUDIT-STABILISATION.md et TEST-REPORT-STABILISATION.txt.
+
+## V0.80 RC1
+Voir RECETTE-RC1.md et TEST-REPORT-RC1.txt.

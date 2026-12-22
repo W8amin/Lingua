@@ -11,34 +11,109 @@
   ],
   "lessons": [
     {
-      "title": "Ter et les possessifs",
-      "text": "Ter : eu tenho, você tem, nós temos, vocês têm. Meu/minha s’accordent avec le nom possédé. Dois devient duas devant un nom féminin."
+      "title": "Ter — avoir",
+      "text": "Ter exprime la possession, les liens familiaux et l’âge. Au présent : eu tenho, você/ele/ela tem, nós temos, vocês/eles/elas têm. Le circonflexe distingue le pluriel têm du singulier tem. A gente tem signifie nous avons dans la conversation. Pour l’âge, on dit Tenho vinte anos, jamais sou vinte anos. Le sujet eu peut être omis si le contexte est clair.\nCompare morar (habiter) et viver (vivre) : Moro em Recife / Vivo em Recife. Viver au présent : eu vivo, tu vives, você/ele/ela vive, nós vivemos, vocês/eles/elas vivem, a gente vive. Conhecer signifie connaître ou faire connaissance : Conheço sua irmã (je connais ta sœur).",
+      "audioExamples": [
+        "Eu tenho uma irmã.",
+        "Eles têm dois filhos.",
+        "A gente tem uma família grande."
+      ],
+      "audioTranslations": [
+        "J’ai une sœur.",
+        "Ils ont deux enfants.",
+        "Nous avons une grande famille."
+      ]
     },
     {
-      "title": "Décrire sa famille",
-      "text": "Tenho dois irmãos. — J’ai deux frères.\nEla tem uma irmã. — Elle a une sœur.\nMinha mãe mora aqui. — Ma mère habite ici.\nMeu pai trabalha. — Mon père travaille.",
+      "title": "Les possessifs",
+      "text": "Meu, minha, meus, minhas s’accordent avec ce qui est possédé, non avec le sexe du possesseur : Ana dit meu pai et Pedro dit minha mãe. Nosso/nossa/nossos/nossas signifient notre/nos. Seu/sua peut désigner votre ou son ; dele/dela après le nom précise le possesseur : a irmã dela. Au Brésil, l’article devant le possessif est souvent facultatif : minha mãe ou a minha mãe.",
       "audioExamples": [
-        "Tenho dois irmãos.",
-        "Ela tem uma irmã.",
-        "Minha mãe mora aqui.",
-        "Meu pai trabalha."
+        "Meu tio mora aqui.",
+        "Nossa avó fala português.",
+        "A irmã dela trabalha."
+      ],
+      "audioTranslations": [
+        "Mon oncle habite ici.",
+        "Notre grand-mère parle portugais.",
+        "Sa sœur travaille."
+      ]
+    },
+    {
+      "title": "Genre, pluriel et nombres",
+      "text": "Un frère : um irmão ; une sœur : uma irmã. Les pluriels sont irmãos et irmãs. Deux devient dois devant un masculin et duas devant un féminin. Les adjectifs pequeno/pequena et casado/casada s’accordent ; grande ne change pas au singulier selon le genre, mais devient grandes au pluriel. Os pais désigne les parents ; parentes désigne la parenté au sens large.\nNombres de zéro à dix : zero (0), um/uma (1), dois/duas (2), três (3), quatro (4), cinco (5), seis (6), sete (7), oito (8), nove (9), dez (10). Vinte = vingt. Exemples : uma filha, dois filhos, duas filhas. Pour demander l’âge : Quantos anos você tem?",
+      "audioExamples": [
+        "Tenho duas irmãs.",
+        "Meus pais são casados.",
+        "Minhas tias são altas."
+      ],
+      "audioTranslations": [
+        "J’ai deux sœurs.",
+        "Mes parents sont mariés.",
+        "Mes tantes sont grandes."
       ]
     },
     {
       "title": "Questions et négation",
-      "text": "Não tenho filhos. — Je n’ai pas d’enfants.\nVocê tem irmãos? — As-tu des frères ou sœurs ?\nMinha família é pequena. — Ma famille est petite.",
+      "text": "La négation não précède le verbe conjugué : não tenho filhos. Une question fermée conserve généralement l’ordre des mots, avec une intonation interrogative : Você tem irmãos? Quantos/quantas s’accorde avec le nom : Quantas irmãs você tem? Quem signifie qui. Répondre Tenho ou Não tenho est naturel lorsque le complément est connu.",
       "audioExamples": [
-        "Não tenho filhos.",
-        "Você tem irmãos?",
-        "Minha família é pequena."
+        "Quantos filhos você tem?",
+        "Quem é ela?",
+        "Não, não tenho irmãos."
+      ],
+      "audioTranslations": [
+        "Combien d’enfants as-tu ?",
+        "Qui est-elle ?",
+        "Non, je n’ai pas de frères et sœurs."
       ]
     },
     {
-      "title": "Dialogue",
-      "text": "Você tem irmãos?\nTenho dois irmãos.\nAs-tu des frères ou sœurs ?\nJ’ai deux frères.",
+      "title": "Dialogue 1 — Faire connaissance",
+      "text": "Lia : Oi! Você tem irmãos? — Salut ! As-tu des frères ou sœurs ?\nRui : Tenho uma irmã. E você? — J’ai une sœur. Et toi ?\nLia : Tenho dois irmãos. — J’ai deux frères.\nÀ retenir : irmãos peut désigner un groupe mixte ; irmãs désigne uniquement des sœurs.",
       "audioExamples": [
-        "Você tem irmãos?",
+        "Oi! Você tem irmãos?",
+        "Tenho uma irmã. E você?",
         "Tenho dois irmãos."
+      ],
+      "audioTranslations": [
+        "Salut ! As-tu des frères et sœurs ?",
+        "J’ai une sœur. Et toi ?",
+        "J’ai deux frères."
+      ]
+    },
+    {
+      "title": "Dialogue 2 — Une photo de famille",
+      "text": "Bia : Quem é ele? — Qui est-ce ?\nLeo : É meu avô. Ele mora em Recife. — C’est mon grand-père. Il habite à Recife.\nBia : E ela? — Et elle ?\nLeo : É minha tia. — C’est ma tante.\nPrononciation : avô a un o fermé, avó un o ouvert ; écoute la différence.",
+      "audioExamples": [
+        "Quem é ele?",
+        "É meu avô. Ele mora em Recife.",
+        "E ela?",
+        "É minha tia.",
+        "avô",
+        "avó"
+      ],
+      "audioTranslations": [
+        "Qui est-il ?",
+        "C’est mon grand-père. Il habite à Recife.",
+        "Et elle ?",
+        "C’est ma tante.",
+        "Grand-père",
+        "Grand-mère"
+      ]
+    },
+    {
+      "title": "Dialogue 3 — Au travail",
+      "text": "Nina : Você mora com sua família? — Tu habites avec ta famille ?\nCaio : Não, moro sozinho. Minha família mora em Salvador. — Non, je vis seul. Ma famille habite à Salvador.\nNina : Entendi. — Je comprends.\nAu Brésil, você est courant entre collègues ; dans un contexte plus formel, o senhor/a senhora peut convenir. Parler de sa famille reste facultatif.\nSituation professionnelle : lors d’une présentation d’équipe, Este é meu colega. Ele trabalha com dados (Voici mon collègue. Il travaille dans les données). Dans un commerce : Você conhece a gerente? (Connais-tu la responsable ?). Ne demande pas de renseignements familiaux personnels sans raison.",
+      "audioExamples": [
+        "Você mora com sua família?",
+        "Não, moro sozinho.",
+        "Minha família mora em Salvador.",
+        "Entendi."
+      ],
+      "audioTranslations": [
+        "Vis-tu avec ta famille ?",
+        "Non, je vis seul.",
+        "Ma famille habite à Salvador.",
+        "J’ai compris."
       ]
     }
   ],
@@ -46,72 +121,117 @@
     {
       "id": "v1",
       "target": "a família",
-      "fr": "la famille"
+      "fr": "la famille",
+      "targetVariants": [
+        "família"
+      ]
     },
     {
       "id": "v2",
       "target": "a mãe",
-      "fr": "la mère"
+      "fr": "la mère",
+      "targetVariants": [
+        "mãe"
+      ]
     },
     {
       "id": "v3",
       "target": "o pai",
-      "fr": "le père"
+      "fr": "le père",
+      "targetVariants": [
+        "pai"
+      ]
     },
     {
       "id": "v4",
       "target": "o irmão",
-      "fr": "le frère"
+      "fr": "le frère",
+      "targetVariants": [
+        "irmão"
+      ]
     },
     {
       "id": "v5",
       "target": "a irmã",
-      "fr": "la sœur"
+      "fr": "la sœur",
+      "targetVariants": [
+        "irmã"
+      ]
     },
     {
       "id": "v6",
       "target": "os pais",
-      "fr": "les parents"
+      "fr": "les parents",
+      "targetVariants": [
+        "pais"
+      ],
+      "frVariants": [
+        "le père et la mère"
+      ]
     },
     {
       "id": "v7",
       "target": "o filho",
-      "fr": "le fils"
+      "fr": "le fils",
+      "targetVariants": [
+        "filho"
+      ]
     },
     {
       "id": "v8",
       "target": "a filha",
-      "fr": "la fille"
+      "fr": "la fille",
+      "targetVariants": [
+        "filha"
+      ]
     },
     {
       "id": "v9",
       "target": "o avô",
-      "fr": "le grand-père"
+      "fr": "le grand-père",
+      "targetVariants": [
+        "avô"
+      ]
     },
     {
       "id": "v10",
       "target": "a avó",
-      "fr": "la grand-mère"
+      "fr": "la grand-mère",
+      "targetVariants": [
+        "avó"
+      ]
     },
     {
       "id": "v11",
       "target": "o bebê",
-      "fr": "le bébé"
+      "fr": "le bébé",
+      "targetVariants": [
+        "bebê"
+      ]
     },
     {
       "id": "v12",
       "target": "a casa",
-      "fr": "la maison"
+      "fr": "la maison",
+      "targetVariants": [
+        "casa"
+      ]
     },
     {
       "id": "v13",
       "target": "um amigo",
-      "fr": "un ami"
+      "fr": "un ami",
+      "targetVariants": [
+        "amigo"
+      ]
     },
     {
       "id": "v14",
       "target": "uma criança",
-      "fr": "un enfant"
+      "fr": "un enfant",
+      "targetVariants": [
+        "criança"
+      ]
     },
     {
       "id": "v15",
@@ -142,43 +262,313 @@
       "id": "v20",
       "target": "pequeno",
       "fr": "petit"
+    },
+    {
+      "id": "v21",
+      "target": "o tio",
+      "fr": "l’oncle",
+      "targetVariants": [
+        "tio"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "a tia",
+      "fr": "la tante",
+      "targetVariants": [
+        "tia"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "o primo",
+      "fr": "le cousin",
+      "targetVariants": [
+        "primo"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "a prima",
+      "fr": "la cousine",
+      "targetVariants": [
+        "prima"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "o marido",
+      "fr": "le mari",
+      "targetVariants": [
+        "marido"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "a esposa",
+      "fr": "l’épouse",
+      "targetVariants": [
+        "esposa"
+      ],
+      "frVariants": [
+        "la femme (épouse)",
+        "la femme"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "o casal",
+      "fr": "le couple",
+      "targetVariants": [
+        "casal"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "os parentes",
+      "fr": "les membres de la famille",
+      "targetVariants": [
+        "parentes"
+      ],
+      "frVariants": [
+        "la parenté",
+        "les proches parents"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "o neto",
+      "fr": "le petit-fils",
+      "targetVariants": [
+        "neto"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "a neta",
+      "fr": "la petite-fille",
+      "targetVariants": [
+        "neta"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "a amiga",
+      "fr": "l’amie",
+      "targetVariants": [
+        "amiga"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "o vizinho",
+      "fr": "le voisin",
+      "targetVariants": [
+        "vizinho"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "a vizinha",
+      "fr": "la voisine",
+      "targetVariants": [
+        "vizinha"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "o colega",
+      "fr": "le collègue",
+      "targetVariants": [
+        "colega"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "a colega",
+      "fr": "la collègue",
+      "targetVariants": [
+        "colega"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "casado",
+      "fr": "marié"
+    },
+    {
+      "id": "v37",
+      "target": "solteiro",
+      "fr": "célibataire"
+    },
+    {
+      "id": "v38",
+      "target": "sozinho",
+      "fr": "seul"
+    },
+    {
+      "id": "v39",
+      "target": "juntos",
+      "fr": "ensemble"
+    },
+    {
+      "id": "v40",
+      "target": "com",
+      "fr": "avec"
+    },
+    {
+      "id": "v41",
+      "target": "sem",
+      "fr": "sans"
+    },
+    {
+      "id": "v42",
+      "target": "quem",
+      "fr": "qui"
+    },
+    {
+      "id": "v43",
+      "target": "quantos",
+      "fr": "combien (masculin pluriel)"
+    },
+    {
+      "id": "v44",
+      "target": "quantas",
+      "fr": "combien (féminin pluriel)"
+    },
+    {
+      "id": "v45",
+      "target": "seis",
+      "fr": "six"
+    },
+    {
+      "id": "v46",
+      "target": "sete",
+      "fr": "sept"
+    },
+    {
+      "id": "v47",
+      "target": "oito",
+      "fr": "huit"
+    },
+    {
+      "id": "v48",
+      "target": "a foto",
+      "fr": "la photo",
+      "targetVariants": [
+        "foto"
+      ]
     }
   ],
   "grammar": [
     {
-      "title": "Ter et les possessifs",
+      "title": "Ter — avoir",
       "forms": [
         {
-          "target": "Tenho dois irmãos.",
-          "fr": "J’ai deux frères."
+          "target": "Eu tenho",
+          "fr": "J’ai"
         },
         {
-          "target": "Ela tem uma irmã.",
-          "fr": "Elle a une sœur."
+          "target": "Tu tens",
+          "fr": "Tu as"
         },
         {
-          "target": "Minha mãe mora aqui.",
-          "fr": "Ma mère habite ici."
+          "target": "Você tem",
+          "fr": "Tu as / Vous avez"
         },
         {
-          "target": "Meu pai trabalha.",
-          "fr": "Mon père travaille."
+          "target": "Nós temos",
+          "fr": "Nous avons"
         },
         {
-          "target": "Somos quatro em casa.",
-          "fr": "Nous sommes quatre à la maison."
+          "target": "Vocês têm",
+          "fr": "Vous avez"
         },
         {
-          "target": "Não tenho filhos.",
-          "fr": "Je n’ai pas d’enfants."
+          "target": "Ele / Ela tem",
+          "fr": "Il / Elle a"
         },
         {
-          "target": "Você tem irmãos?",
-          "fr": "As-tu des frères ou sœurs ?"
+          "target": "Eles / Elas têm",
+          "fr": "Ils / Elles ont"
         },
         {
-          "target": "Minha família é pequena.",
-          "fr": "Ma famille est petite."
+          "target": "A gente tem",
+          "fr": "Nous avons"
+        }
+      ]
+    },
+    {
+      "title": "Morar — habiter",
+      "forms": [
+        {
+          "target": "Eu moro",
+          "fr": "J’habite"
+        },
+        {
+          "target": "Tu moras",
+          "fr": "Tu habites"
+        },
+        {
+          "target": "Você mora",
+          "fr": "Tu habites / Vous habitez"
+        },
+        {
+          "target": "Nós moramos",
+          "fr": "Nous habitons"
+        },
+        {
+          "target": "Vocês moram",
+          "fr": "Vous habitez"
+        },
+        {
+          "target": "Ele / Ela mora",
+          "fr": "Il / Elle habite"
+        },
+        {
+          "target": "Eles / Elas moram",
+          "fr": "Ils / Elles habitent"
+        },
+        {
+          "target": "A gente mora",
+          "fr": "Nous habitons"
+        }
+      ]
+    },
+    {
+      "title": "Ser — être",
+      "forms": [
+        {
+          "target": "Eu sou",
+          "fr": "Je suis"
+        },
+        {
+          "target": "Tu és",
+          "fr": "Tu es"
+        },
+        {
+          "target": "Você é",
+          "fr": "Tu es / Vous êtes"
+        },
+        {
+          "target": "Nós somos",
+          "fr": "Nous sommes"
+        },
+        {
+          "target": "Vocês são",
+          "fr": "Vous êtes"
+        },
+        {
+          "target": "Ele / Ela é",
+          "fr": "Il / Elle est"
+        },
+        {
+          "target": "Eles / Elas são",
+          "fr": "Ils / Elles sont"
+        },
+        {
+          "target": "A gente é",
+          "fr": "Nous sommes"
         }
       ]
     }
@@ -191,9 +581,10 @@
       "kind": "text",
       "prompt": "Traduis : J’ai deux frères.",
       "answers": [
-        "Tenho dois irmãos."
+        "Tenho dois irmãos.",
+        "Eu tenho dois irmãos."
       ],
-      "explanation": "Tenho dois irmãos. — J’ai deux frères."
+      "explanation": "Tenho est la forme de ter avec eu ; dois accompagne irmãos."
     },
     {
       "id": "g1",
@@ -211,9 +602,10 @@
       "kind": "text",
       "prompt": "Traduis : Ma mère habite ici.",
       "answers": [
-        "Minha mãe mora aqui."
+        "Minha mãe mora aqui.",
+        "A minha mãe mora aqui."
       ],
-      "explanation": "Minha mãe mora aqui. — Ma mère habite ici."
+      "explanation": "Minha s’accorde avec mãe ; article facultatif."
     },
     {
       "id": "g3",
@@ -221,7 +613,8 @@
       "kind": "text",
       "prompt": "Traduis : Mon père travaille.",
       "answers": [
-        "Meu pai trabalha."
+        "Meu pai trabalha.",
+        "O meu pai trabalha."
       ],
       "explanation": "Meu pai trabalha. — Mon père travaille."
     },
@@ -231,7 +624,9 @@
       "kind": "text",
       "prompt": "Traduis : Nous sommes quatre à la maison.",
       "answers": [
-        "Somos quatro em casa."
+        "Somos quatro em casa.",
+        "Nós somos quatro em casa.",
+        "A gente é quatro em casa."
       ],
       "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
     },
@@ -241,7 +636,8 @@
       "kind": "text",
       "prompt": "Traduis : Je n’ai pas d’enfants.",
       "answers": [
-        "Não tenho filhos."
+        "Não tenho filhos.",
+        "Eu não tenho filhos."
       ],
       "explanation": "Não tenho filhos. — Je n’ai pas d’enfants."
     },
@@ -251,7 +647,8 @@
       "kind": "text",
       "prompt": "Traduis : As-tu des frères ou sœurs ?",
       "answers": [
-        "Você tem irmãos?"
+        "Você tem irmãos?",
+        "Tu tens irmãos?"
       ],
       "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
     },
@@ -261,7 +658,8 @@
       "kind": "text",
       "prompt": "Traduis : Ma famille est petite.",
       "answers": [
-        "Minha família é pequena."
+        "Minha família é pequena.",
+        "A minha família é pequena."
       ],
       "explanation": "Minha família é pequena. — Ma famille est petite."
     },
@@ -315,7 +713,9 @@
       "kind": "text",
       "prompt": "Traduis : Nous sommes quatre à la maison.",
       "answers": [
-        "Somos quatro em casa."
+        "Somos quatro em casa.",
+        "Nós somos quatro em casa.",
+        "A gente é quatro em casa."
       ],
       "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
     },
@@ -335,7 +735,8 @@
       "kind": "text",
       "prompt": "Traduis : As-tu des frères ou sœurs ?",
       "answers": [
-        "Você tem irmãos?"
+        "Você tem irmãos?",
+        "Tu tens irmãos?"
       ],
       "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
     },
@@ -345,7 +746,8 @@
       "kind": "text",
       "prompt": "Traduis : Ma famille est petite.",
       "answers": [
-        "Minha família é pequena."
+        "Minha família é pequena.",
+        "A minha família é pequena."
       ],
       "explanation": "Minha família é pequena. — Ma famille est petite."
     },
@@ -355,271 +757,967 @@
       "kind": "open",
       "prompt": "Présente ta famille en trois phrases.",
       "reference": "Tenho dois irmãos. Ela tem uma irmã. Minha mãe mora aqui."
+    },
+    {
+      "id": "g8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Eu ___ uma tia.",
+      "answers": [
+        "tenho"
+      ],
+      "explanation": "Ter à la première personne : tenho."
+    },
+    {
+      "id": "g9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Elas ___ três filhos.",
+      "answers": [
+        "têm"
+      ],
+      "explanation": "Le pluriel exige têm avec circonflexe."
+    },
+    {
+      "id": "g10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ avó (mon).",
+      "answers": [
+        "minha"
+      ],
+      "explanation": "Avó est féminin."
+    },
+    {
+      "id": "g11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ primos (mes).",
+      "answers": [
+        "meus"
+      ],
+      "explanation": "Primos est masculin pluriel."
+    },
+    {
+      "id": "g12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Tenho ___ irmãs (deux).",
+      "answers": [
+        "duas"
+      ],
+      "explanation": "Duas accompagne un féminin."
+    },
+    {
+      "id": "g13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Tenho ___ tios (deux).",
+      "answers": [
+        "dois"
+      ],
+      "explanation": "Dois accompagne un masculin."
+    },
+    {
+      "id": "g14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Nossa família é ___ (petite).",
+      "answers": [
+        "pequena"
+      ],
+      "explanation": "Accord féminin singulier."
+    },
+    {
+      "id": "g15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Meus pais são ___ (mariés).",
+      "answers": [
+        "casados"
+      ],
+      "explanation": "Accord masculin pluriel."
+    },
+    {
+      "id": "g16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je vis seul (homme).",
+      "answers": [
+        "Moro sozinho.",
+        "Eu moro sozinho.",
+        "Vivo sozinho.",
+        "Eu vivo sozinho."
+      ],
+      "explanation": "Sozinho s’accorde avec le sujet."
+    },
+    {
+      "id": "g17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Nous avons une tante.",
+      "answers": [
+        "Temos uma tia.",
+        "Nós temos uma tia.",
+        "A gente tem uma tia."
+      ],
+      "explanation": "Temos avec nós, tem avec a gente."
+    },
+    {
+      "id": "g18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ irmãs você tem ? (combien)",
+      "answers": [
+        "Quantas"
+      ],
+      "explanation": "Quantas devant un féminin pluriel."
+    },
+    {
+      "id": "g19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ é ela ? (qui)",
+      "answers": [
+        "Quem"
+      ],
+      "explanation": "Quem interroge sur une personne."
+    },
+    {
+      "id": "g20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas de cousins.",
+      "answers": [
+        "Não tenho primos.",
+        "Eu não tenho primos."
+      ],
+      "explanation": "Não précède tenho."
+    },
+    {
+      "id": "g21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Notre maison est grande.",
+      "answers": [
+        "Nossa casa é grande.",
+        "A nossa casa é grande."
+      ],
+      "explanation": "Nossa s’accorde avec casa."
+    },
+    {
+      "id": "g22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "A gente ___ uma foto.",
+      "answers": [
+        "tem"
+      ],
+      "explanation": "A gente commande le singulier."
+    },
+    {
+      "id": "g23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : La sœur de lui (sa sœur à lui).",
+      "answers": [
+        "A irmã dele"
+      ],
+      "explanation": "Dele précise le possesseur masculin."
+    },
+    {
+      "id": "c2-0-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ter : Eu ___",
+      "answers": [
+        "tenho"
+      ],
+      "explanation": "Eu se conjugue avec tenho au présent."
+    },
+    {
+      "id": "c2-0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ter : Você ___",
+      "answers": [
+        "tem"
+      ],
+      "explanation": "Você se conjugue avec tem au présent."
+    },
+    {
+      "id": "c2-0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ter : Nós ___",
+      "answers": [
+        "temos"
+      ],
+      "explanation": "Nós se conjugue avec temos au présent."
+    },
+    {
+      "id": "c2-0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ter : Vocês ___",
+      "answers": [
+        "têm"
+      ],
+      "explanation": "Vocês se conjugue avec têm au présent."
+    },
+    {
+      "id": "c2-0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ter : Ele / Ela ___",
+      "answers": [
+        "tem"
+      ],
+      "explanation": "Ele / Ela se conjugue avec tem au présent."
+    },
+    {
+      "id": "c2-0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ter : Eles / Elas ___",
+      "answers": [
+        "têm"
+      ],
+      "explanation": "Eles / Elas se conjugue avec têm au présent."
+    },
+    {
+      "id": "c2-1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Morar : Eu ___",
+      "answers": [
+        "moro"
+      ],
+      "explanation": "Eu se conjugue avec moro au présent."
+    },
+    {
+      "id": "c2-1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Morar : Você ___",
+      "answers": [
+        "mora"
+      ],
+      "explanation": "Você se conjugue avec mora au présent."
+    },
+    {
+      "id": "c2-1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Morar : Nós ___",
+      "answers": [
+        "moramos"
+      ],
+      "explanation": "Nós se conjugue avec moramos au présent."
+    },
+    {
+      "id": "c2-1-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Morar : Vocês ___",
+      "answers": [
+        "moram"
+      ],
+      "explanation": "Vocês se conjugue avec moram au présent."
+    },
+    {
+      "id": "c2-1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Morar : Ele / Ela ___",
+      "answers": [
+        "mora"
+      ],
+      "explanation": "Ele / Ela se conjugue avec mora au présent."
+    },
+    {
+      "id": "c2-1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Morar : Eles / Elas ___",
+      "answers": [
+        "moram"
+      ],
+      "explanation": "Eles / Elas se conjugue avec moram au présent."
+    },
+    {
+      "id": "c2-2-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ser : Eu ___",
+      "answers": [
+        "sou"
+      ],
+      "explanation": "Eu se conjugue avec sou au présent."
+    },
+    {
+      "id": "c2-2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ser : Você ___",
+      "answers": [
+        "é"
+      ],
+      "explanation": "Você se conjugue avec é au présent."
+    },
+    {
+      "id": "c2-2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ser : Nós ___",
+      "answers": [
+        "somos"
+      ],
+      "explanation": "Nós se conjugue avec somos au présent."
+    },
+    {
+      "id": "c2-2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ser : Vocês ___",
+      "answers": [
+        "são"
+      ],
+      "explanation": "Vocês se conjugue avec são au présent."
+    },
+    {
+      "id": "c2-2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ser : Ele / Ela ___",
+      "answers": [
+        "é"
+      ],
+      "explanation": "Ele / Ela se conjugue avec é au présent."
+    },
+    {
+      "id": "c2-2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ser : Eles / Elas ___",
+      "answers": [
+        "são"
+      ],
+      "explanation": "Eles / Elas se conjugue avec são au présent."
+    },
+    {
+      "id": "l4",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Ma cousine habite à Natal."
+      ],
+      "explanation": "Minha prima mora em Natal. — Ma cousine habite à Natal.",
+      "audio": "Minha prima mora em Natal."
+    },
+    {
+      "id": "l5",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Ils ont trois petits-enfants.",
+        "Ils ont trois petits-fils."
+      ],
+      "explanation": "Eles têm três netos. — Ils ont trois petits-enfants.",
+      "audio": "Eles têm três netos."
+    },
+    {
+      "id": "l6",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Notre voisine est mariée."
+      ],
+      "explanation": "Nossa vizinha é casada. — Notre voisine est mariée.",
+      "audio": "Nossa vizinha é casada."
+    },
+    {
+      "id": "l7",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Je vis avec mes parents.",
+        "J’habite avec mes parents."
+      ],
+      "explanation": "Moro com meus pais. — Je vis avec mes parents.",
+      "audio": "Moro com meus pais."
+    },
+    {
+      "id": "l8",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Qui est ton collègue ?",
+        "Qui est votre collègue ?"
+      ],
+      "explanation": "Quem é seu colega? — Qui est ton collègue ?",
+      "audio": "Quem é seu colega?"
+    },
+    {
+      "id": "l9",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Nous avons une petite maison.",
+        "On a une petite maison."
+      ],
+      "explanation": "A gente tem uma casa pequena. — Nous avons une petite maison.",
+      "audio": "A gente tem uma casa pequena."
+    },
+    {
+      "id": "s8",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : Ma tante habite à Rio.",
+      "answers": [
+        "Minha tia mora no Rio.",
+        "A minha tia mora no Rio."
+      ],
+      "explanation": "Modèle : Minha tia mora no Rio."
+    },
+    {
+      "id": "s9",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : J’ai deux sœurs.",
+      "answers": [
+        "Tenho duas irmãs.",
+        "Eu tenho duas irmãs."
+      ],
+      "explanation": "Modèle : Tenho duas irmãs."
+    },
+    {
+      "id": "s10",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : Qui est-elle ?",
+      "answers": [
+        "Quem é ela?"
+      ],
+      "explanation": "Modèle : Quem é ela?"
+    },
+    {
+      "id": "s11",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : Nous vivons ensemble.",
+      "answers": [
+        "Moramos juntos.",
+        "Nós moramos juntos.",
+        "Moramos juntas.",
+        "Nós moramos juntas."
+      ],
+      "explanation": "Modèle : Moramos juntos."
+    },
+    {
+      "id": "w2",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Présente deux proches fictifs : lien familial, ville, puis une phrase négative.",
+      "reference": "Meu tio mora em Recife. Minha prima mora em Natal. Ela não tem filhos."
     }
   ],
   "exam": [
     {
-      "id": "ev0",
+      "id": "v80-ev0-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la famille",
+      "prompt": "Traduis en portugais : le petit-fils",
       "answers": [
-        "a família"
+        "o neto",
+        "neto"
       ],
-      "explanation": "a família — la famille"
+      "explanation": "o neto — le petit-fils"
     },
     {
-      "id": "ev1",
+      "id": "v80-ev1-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la mère",
+      "prompt": "Traduis en portugais : la tante",
       "answers": [
-        "a mãe"
+        "a tia",
+        "tia"
       ],
-      "explanation": "a mãe — la mère"
+      "explanation": "a tia — la tante"
     },
     {
-      "id": "ev2",
+      "id": "v80-ev2-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le père",
+      "prompt": "Traduis en portugais : le couple",
       "answers": [
-        "o pai"
+        "o casal",
+        "casal"
       ],
-      "explanation": "o pai — le père"
+      "explanation": "o casal — le couple"
     },
     {
-      "id": "ev3",
+      "id": "v80-ev3-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le frère",
+      "prompt": "Traduis en portugais : la voisine",
       "answers": [
-        "o irmão"
+        "a vizinha",
+        "vizinha"
       ],
-      "explanation": "o irmão — le frère"
+      "explanation": "a vizinha — la voisine"
     },
     {
-      "id": "ev4",
+      "id": "v80-ev4",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la sœur",
+      "prompt": "Traduis en français : a esposa",
       "answers": [
-        "a irmã"
+        "l’épouse",
+        "la femme"
       ],
-      "explanation": "a irmã — la sœur"
+      "explanation": "a esposa — l’épouse"
     },
     {
-      "id": "ev5",
+      "id": "v80-ev5",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : les parents",
+      "prompt": "Traduis en français : sete",
       "answers": [
-        "os pais"
+        "sept"
       ],
-      "explanation": "os pais — les parents"
+      "explanation": "sete — sept"
     },
     {
-      "id": "ev6",
+      "id": "v80-ev6",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le fils",
+      "prompt": "Traduis en français : sem",
       "answers": [
-        "o filho"
+        "sans"
       ],
-      "explanation": "o filho — le fils"
+      "explanation": "sem — sans"
     },
     {
-      "id": "ev7",
+      "id": "v80-ev7",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la fille",
+      "prompt": "Traduis en français : a foto",
       "answers": [
-        "a filha"
+        "la photo"
       ],
-      "explanation": "a filha — la fille"
+      "explanation": "a foto — la photo"
     },
     {
-      "id": "ev8",
+      "id": "v80-ev8",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le grand-père",
+      "prompt": "Traduis en français : solteiro",
       "answers": [
-        "o avô"
+        "célibataire"
       ],
-      "explanation": "o avô — le grand-père"
+      "explanation": "solteiro — célibataire"
     },
     {
-      "id": "ev9",
+      "id": "v80-ev9-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la grand-mère",
+      "prompt": "Traduis en portugais : le cousin",
       "answers": [
-        "a avó"
+        "o primo",
+        "primo"
       ],
-      "explanation": "a avó — la grand-mère"
+      "explanation": "o primo — le cousin"
     },
     {
-      "id": "eg1",
+      "id": "v80-eg0",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Elle a une sœur.",
+      "prompt": "Vocês ___ uma prima.",
       "answers": [
-        "Ela tem uma irmã."
+        "têm"
       ],
-      "explanation": "Ela tem uma irmã. — Elle a une sœur."
+      "explanation": "Vocês exige têm."
     },
     {
-      "id": "eg3",
+      "id": "v80-eg1",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Mon père travaille.",
+      "prompt": "___ netas (nos).",
       "answers": [
-        "Meu pai trabalha."
+        "nossas"
       ],
-      "explanation": "Meu pai trabalha. — Mon père travaille."
+      "explanation": "Féminin pluriel."
     },
     {
-      "id": "eg5",
+      "id": "v80-eg2",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "prompt": "___ marido (mon).",
       "answers": [
-        "Não tenho filhos."
+        "meu"
       ],
-      "explanation": "Não tenho filhos. — Je n’ai pas d’enfants."
+      "explanation": "Masculin singulier."
     },
     {
-      "id": "eg7",
+      "id": "v80-eg3",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "Ela tem ___ filhas (deux).",
       "answers": [
-        "Minha família é pequena."
+        "duas"
       ],
-      "explanation": "Minha família é pequena. — Ma famille est petite."
+      "explanation": "Féminin pluriel."
     },
     {
-      "id": "er0",
+      "id": "v80-eg4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "O casal ___ em Brasília (morar).",
+      "answers": [
+        "mora"
+      ],
+      "explanation": "Sujet singulier."
+    },
+    {
+      "id": "v80-eg5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Meus tios são ___ (célibataires).",
+      "answers": [
+        "solteiros"
+      ],
+      "explanation": "Masculin pluriel."
+    },
+    {
+      "id": "v80-eg6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Il n’a pas de sœur.",
+      "answers": [
+        "Ele não tem irmã.",
+        "Ele não tem uma irmã.",
+        "Ele não tem irmãs.",
+        "Não tem irmã.",
+        "Não tem irmãs."
+      ],
+      "explanation": "Não avant tem."
+    },
+    {
+      "id": "v80-eg7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ primos você tem ? (combien)",
+      "answers": [
+        "Quantos"
+      ],
+      "explanation": "Masculin pluriel."
+    },
+    {
+      "id": "v80-eg8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Nós ___ três em casa (ser).",
+      "answers": [
+        "somos"
+      ],
+      "explanation": "Nós exige somos."
+    },
+    {
+      "id": "v80-eg9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "A mãe ___ (de lui).",
+      "answers": [
+        "dele"
+      ],
+      "explanation": "Dele indique le possesseur."
+    },
+    {
+      "id": "v80-er0",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Tenho dois irmãos.",
+      "prompt": "Paula mora em Belém com a mãe.\nDans quelle ville habite Paula ? Réponds en français.",
       "answers": [
-        "J’ai deux frères."
+        "Belém"
       ],
-      "explanation": "Tenho dois irmãos. — J’ai deux frères."
+      "explanation": "Le texte indique : Paula mora em Belém com a mãe. Réponse : Belém"
     },
     {
-      "id": "er2",
+      "id": "v80-er1",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Minha mãe mora aqui.",
+      "prompt": "Rafael tem uma filha e dois filhos.\nCombien a-t-il d’enfants ? Réponds en français.",
       "answers": [
-        "Ma mère habite ici."
+        "trois",
+        "3"
       ],
-      "explanation": "Minha mãe mora aqui. — Ma mère habite ici."
+      "explanation": "Le texte indique : Rafael tem uma filha e dois filhos. Réponse : trois"
     },
     {
-      "id": "er4",
+      "id": "v80-er2",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Somos quatro em casa.",
+      "prompt": "A tia de Bruno é casada.\nQuel est son état civil ? Réponds en français.",
       "answers": [
-        "Nous sommes quatre à la maison."
+        "mariée",
+        "elle est mariée"
       ],
-      "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
+      "explanation": "Le texte indique : A tia de Bruno é casada. Réponse : mariée"
     },
     {
-      "id": "er6",
+      "id": "v80-er3",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Você tem irmãos?",
+      "prompt": "Lúcia não tem irmãos.\nA-t-elle des frères ou sœurs ? Réponds en français.",
       "answers": [
-        "As-tu des frères ou sœurs ?"
+        "non",
+        "non, elle n’en a pas"
       ],
-      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+      "explanation": "Le texte indique : Lúcia não tem irmãos. Réponse : non"
     },
     {
-      "id": "ew0",
+      "id": "v80-er4",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "O avô de Eva mora sozinho.\nAvec qui vit son grand-père ? Réponds en français.",
+      "answers": [
+        "seul",
+        "il vit seul",
+        "personne"
+      ],
+      "explanation": "Le texte indique : O avô de Eva mora sozinho. Réponse : seul"
+    },
+    {
+      "id": "v80-er5",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Marcos e Ana são vizinhos.\nQuel est leur lien ? Réponds en français.",
+      "answers": [
+        "voisins",
+        "ils sont voisins"
+      ],
+      "explanation": "Le texte indique : Marcos e Ana são vizinhos. Réponse : voisins"
+    },
+    {
+      "id": "v80-er6",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Clara tem duas primas em Recife.\nCombien de cousines à Recife ? Réponds en français.",
+      "answers": [
+        "deux",
+        "2"
+      ],
+      "explanation": "Le texte indique : Clara tem duas primas em Recife. Réponse : deux"
+    },
+    {
+      "id": "v80-er7",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Meu pai fala francês e minha mãe fala português.\nQuelle langue parle la mère ? Réponds en français.",
+      "answers": [
+        "portugais",
+        "le portugais"
+      ],
+      "explanation": "Le texte indique : Meu pai fala francês e minha mãe fala português. Réponse : portugais"
+    },
+    {
+      "id": "v80-er8",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Pedro mora com a esposa.\nAvec qui vit Pedro ? Réponds en français.",
+      "answers": [
+        "sa femme",
+        "son épouse"
+      ],
+      "explanation": "Le texte indique : Pedro mora com a esposa. Réponse : sa femme"
+    },
+    {
+      "id": "v80-er9",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "A família de Joana tem seis pessoas.\nCombien de personnes ? Réponds en français.",
+      "answers": [
+        "six",
+        "6"
+      ],
+      "explanation": "Le texte indique : A família de Joana tem seis pessoas. Réponse : six"
+    },
+    {
+      "id": "v80-ew0",
       "section": "writing",
       "kind": "text",
-      "prompt": "Traduis : J’ai deux frères.",
+      "prompt": "Traduis en deux phrases : J’ai une cousine. Elle habite à São Paulo.",
       "answers": [
-        "Tenho dois irmãos."
+        "Tenho uma prima. Ela mora em São Paulo.",
+        "Eu tenho uma prima. Ela vive em São Paulo."
       ],
-      "explanation": "Tenho dois irmãos. — J’ai deux frères."
+      "explanation": "Modèle : Tenho uma prima. Ela mora em São Paulo.",
+      "units": [
+        [
+          "Tenho uma prima",
+          "Eu tenho uma prima"
+        ],
+        [
+          "Ela mora em São Paulo",
+          "Ela vive em São Paulo",
+          "Vive em São Paulo",
+          "Mora em São Paulo"
+        ]
+      ]
     },
     {
-      "id": "ew4",
+      "id": "v80-ew1",
       "section": "writing",
       "kind": "text",
-      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "prompt": "Traduis en deux phrases : Notre grand-mère parle français. Elle vit seule.",
       "answers": [
-        "Somos quatro em casa."
+        "Nossa avó fala francês. Ela mora sozinha.",
+        "A nossa avó fala francês. Vive sozinha."
       ],
-      "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
+      "explanation": "Modèle : Nossa avó fala francês. Ela mora sozinha.",
+      "units": [
+        [
+          "Nossa avó fala francês",
+          "A nossa avó fala francês"
+        ],
+        [
+          "Ela mora sozinha",
+          "Mora sozinha",
+          "Ela vive sozinha",
+          "Vive sozinha"
+        ]
+      ]
     },
     {
-      "id": "el1",
+      "id": "v80-el0",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et traduis en français.",
+      "prompt": "Écoute puis réponds en français : Dans quelle ville ?",
       "answers": [
-        "Elle a une sœur."
+        "Fortaleza"
       ],
-      "explanation": "Ela tem uma irmã. — Elle a une sœur.",
-      "audio": "Ela tem uma irmã."
+      "explanation": "Meu irmão mora em Fortaleza. — Fortaleza",
+      "audio": "Meu irmão mora em Fortaleza."
     },
     {
-      "id": "el3",
+      "id": "v80-el1",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et traduis en français.",
+      "prompt": "Écoute puis réponds en français : Combien de cousins ?",
       "answers": [
-        "Mon père travaille."
+        "quatre",
+        "4"
       ],
-      "explanation": "Meu pai trabalha. — Mon père travaille.",
-      "audio": "Meu pai trabalha."
+      "explanation": "Tenho quatro primos. — quatre",
+      "audio": "Tenho quatro primos."
     },
     {
-      "id": "el5",
+      "id": "v80-el2",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et traduis en français.",
+      "prompt": "Écoute puis réponds en français : Quelle langue ?",
       "answers": [
-        "Je n’ai pas d’enfants."
+        "portugais",
+        "le portugais"
       ],
-      "explanation": "Não tenho filhos. — Je n’ai pas d’enfants.",
-      "audio": "Não tenho filhos."
+      "explanation": "Minha neta fala português. — portugais",
+      "audio": "Minha neta fala português."
     },
     {
-      "id": "es2",
-      "section": "speaking",
-      "kind": "text",
-      "prompt": "Traduis : Ma mère habite ici.",
+      "id": "v80-el3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute puis réponds en français : Avec qui ?",
       "answers": [
-        "Minha mãe mora aqui."
+        "son mari",
+        "Avec son mari",
+        "Avec son époux",
+        "Son époux",
+        "Elle vit avec son mari"
       ],
-      "explanation": "Minha mãe mora aqui. — Ma mère habite ici."
+      "explanation": "Ana mora com o marido. — son mari",
+      "audio": "Ana mora com o marido."
     },
     {
-      "id": "es6",
-      "section": "speaking",
-      "kind": "text",
-      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "id": "v80-el4",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute puis réponds en français : La personne a-t-elle des petits-enfants ?",
       "answers": [
-        "Você tem irmãos?"
+        "non",
+        "non, elle n’en a pas"
       ],
-      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+      "explanation": "Não tenho netos. — non",
+      "audio": "Não tenho netos."
     },
     {
-      "id": "es7",
+      "id": "v80-es0",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "Dis à voix haute puis transcris : Mon cousin est célibataire.",
       "answers": [
-        "Minha família é pequena."
+        "Meu primo é solteiro.",
+        "O meu primo é solteiro."
       ],
-      "explanation": "Minha família é pequena. — Ma famille est petite."
+      "explanation": "Modèle : Meu primo é solteiro."
+    },
+    {
+      "id": "v80-es1",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : As-tu des enfants ?",
+      "answers": [
+        "Você tem filhos?",
+        "Tu tens filhos?"
+      ],
+      "explanation": "Modèle : Você tem filhos?"
+    },
+    {
+      "id": "v80-es2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : Mes grands-parents habitent à Salvador.",
+      "answers": [
+        "Meus avós moram em Salvador.",
+        "Os meus avós moram em Salvador."
+      ],
+      "explanation": "Modèle : Meus avós moram em Salvador."
+    },
+    {
+      "id": "v80-es3",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : Nous avons trois voisins.",
+      "answers": [
+        "Temos três vizinhos.",
+        "Nós temos três vizinhos.",
+        "A gente tem três vizinhos."
+      ],
+      "explanation": "Modèle : Temos três vizinhos."
+    },
+    {
+      "id": "v80-es4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris : Je vis avec ma sœur.",
+      "answers": [
+        "Moro com minha irmã.",
+        "Eu moro com minha irmã.",
+        "Moro com a minha irmã.",
+        "Vivo com minha irmã.",
+        "Eu moro com a minha irmã.",
+        "Vivo com a minha irmã.",
+        "Eu vivo com minha irmã.",
+        "Eu vivo com a minha irmã."
+      ],
+      "explanation": "Modèle : Moro com minha irmã."
     }
   ]
 }

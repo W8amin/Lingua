@@ -1,0 +1,42 @@
+export const entries = [
+  {
+    "id": "pt-BR-A1-1",
+    "title": "Premiers pas",
+    "prerequisite": null
+  },
+  {
+    "id": "pt-BR-A1-2",
+    "title": "La famille",
+    "prerequisite": "pt-BR-A1-1"
+  },
+  {
+    "id": "es-A1-1",
+    "title": "Premiers pas",
+    "prerequisite": null
+  },
+  {
+    "id": "es-A1-2",
+    "title": "La famille",
+    "prerequisite": "es-A1-1"
+  },
+  {
+    "id": "en-A1-1",
+    "title": "Premiers pas",
+    "prerequisite": null
+  },
+  {
+    "id": "en-A1-2",
+    "title": "La famille",
+    "prerequisite": "en-A1-1"
+  },
+  {
+    "id": "ja-A1-1",
+    "title": "Premiers pas",
+    "prerequisite": null
+  },
+  {
+    "id": "ja-A1-2",
+    "title": "La famille",
+    "prerequisite": "ja-A1-1"
+  }
+];

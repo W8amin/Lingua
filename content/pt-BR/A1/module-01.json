@@ -23,11 +23,21 @@
         "Tudo bem?",
         "Obrigado",
         "Obrigada"
+      ],
+      "audioTranslations": [
+        "Bonjour",
+        "Salut",
+        "Bonjour (matin)",
+        "Bonjour (après-midi)",
+        "Bonsoir / bonne nuit",
+        "Ça va ?",
+        "Merci (locuteur masculin)",
+        "Merci (locutrice féminine)"
       ]
     },
     {
       "title": "2. Sons et alphabet",
-      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).\nLe ç se prononce comme s dans açúcar. Les lettres k, w et y sont notamment utilisées dans des noms et emprunts.\n\nÀ retenir : Le h initial est muet dans hoje (aujourd’hui). Le son de r varie selon sa position et la région.",
+      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).\nLe ç se prononce comme s dans açúcar. Les lettres k, w et y sont notamment utilisées dans des noms et emprunts.\n\nÀ retenir : Le h initial est muet dans hoje (aujourd’hui). Le son de r varie selon sa position et la région.\n\nEntraîne-toi à opposer avó (grand-mère, voyelle ouverte) et avô (grand-père, voyelle fermée). Pour pão, laisse résonner la voyelle par le nez sans ajouter un n final. Dans banho, nh forme un seul son, proche de gn dans montagne. Écoute puis répète lentement.",
       "audioExamples": [
         "banho",
         "filho",
@@ -39,6 +49,18 @@
         "dia",
         "tia",
         "á, bê, cê, dê, é, efe, gê, agá, i, jota, cá, ele, eme, ene, ó, pê, quê, erre, esse, tê, u, vê, dáblio, xis, ípsilon, zê"
+      ],
+      "audioTranslations": [
+        "Bain",
+        "Fils",
+        "Pluie",
+        "Fenêtre",
+        "Pain",
+        "Non",
+        "Ami",
+        "Jour",
+        "Tante",
+        "Noms des 26 lettres de l’alphabet"
       ]
     },
     {
@@ -49,16 +71,28 @@
         "Sou estudante",
         "Estou bem",
         "Estou em casa"
+      ],
+      "audioTranslations": [
+        "Je suis français",
+        "Je suis étudiant",
+        "Je vais bien",
+        "Je suis chez moi"
       ]
     },
     {
       "title": "4. Pronoms et présent",
-      "text": "Eu = je ; você = tu/vous singulier avec la troisième personne ; nós = nous ; vocês = vous pluriel. Ele/ela = il/elle ; eles/elas = ils/elles. A gente signifie nous dans la conversation et prend le singulier : A gente fala. Le sujet peut être omis si le contexte est clair. Les verbes réguliers en -ar suivent falar : falo, fala, falamos, falam.\n\nÀ retenir : Avec você, utilise fala et non falas dans le modèle brésilien enseigné ici. A gente fala signifie couramment nous parlons.",
+      "text": "Eu = je ; você = tu/vous singulier avec la troisième personne ; nós = nous ; vocês = vous pluriel. Ele/ela = il/elle ; eles/elas = ils/elles. A gente signifie nous dans la conversation et prend le singulier : A gente fala. Le sujet peut être omis si le contexte est clair. Les verbes réguliers en -ar suivent falar : falo, fala, falamos, falam.\n\nÀ retenir : Avec você, utilise fala et non falas dans le modèle brésilien enseigné ici. A gente fala signifie couramment nous parlons.\nTu falas est la forme standard avec tu ; selon les régions brésiliennes, tu fala existe aussi à l’oral familier. Pour les exercices de conjugaison standard, utilise tu falas. Você et a gente prennent la troisième personne du singulier.",
       "audioExamples": [
         "Eu falo",
         "Você fala",
         "Nós falamos",
         "A gente fala"
+      ],
+      "audioTranslations": [
+        "Je parle",
+        "Tu parles / vous parlez",
+        "Nous parlons",
+        "Nous parlons (courant)"
       ]
     },
     {
@@ -68,6 +102,11 @@
         "Tenho 25 anos",
         "Não falo espanhol",
         "Quero aprender"
+      ],
+      "audioTranslations": [
+        "J’ai 25 ans",
+        "Je ne parle pas espagnol",
+        "Je veux apprendre"
       ]
     },
     {
@@ -78,6 +117,12 @@
         "Tudo bem, e você?",
         "Bem, obrigada. De onde você é?",
         "Sou da França. Moro em Paris."
+      ],
+      "audioTranslations": [
+        "Salut ! Ça va ?",
+        "Ça va, et toi ?",
+        "Bien, merci. D’où viens-tu ?",
+        "Je viens de France. J’habite à Paris."
       ]
     },
     {
@@ -90,6 +135,14 @@
         "Você gosta de café?",
         "Sim, gosto muito.",
         "Até logo!"
+      ],
+      "audioTranslations": [
+        "Que fais-tu dans la vie ?",
+        "Je travaille dans la data.",
+        "Parles-tu anglais ?",
+        "Aimes-tu le café ?",
+        "Oui, beaucoup.",
+        "À bientôt !"
       ]
     }
   ],
@@ -425,8 +478,12 @@
           "fr": "Je suis"
         },
         {
-          "target": "Você é",
+          "target": "Tu és",
           "fr": "Tu es"
+        },
+        {
+          "target": "Você é",
+          "fr": "Tu es / Vous êtes"
         },
         {
           "target": "Nós somos",
@@ -443,6 +500,10 @@
         {
           "target": "Eles / Elas são",
           "fr": "Ils / Elles sont"
+        },
+        {
+          "target": "A gente é",
+          "fr": "Nous sommes"
         }
       ]
     },
@@ -454,8 +515,12 @@
           "fr": "Je suis"
         },
         {
-          "target": "Você está",
+          "target": "Tu estás",
           "fr": "Tu es"
+        },
+        {
+          "target": "Você está",
+          "fr": "Tu es / Vous êtes"
         },
         {
           "target": "Nós estamos",
@@ -472,6 +537,10 @@
         {
           "target": "Eles / Elas estão",
           "fr": "Ils / Elles sont"
+        },
+        {
+          "target": "A gente está",
+          "fr": "Nous sommes"
         }
       ]
     },
@@ -483,8 +552,12 @@
           "fr": "J’ai"
         },
         {
-          "target": "Você tem",
+          "target": "Tu tens",
           "fr": "Tu as"
+        },
+        {
+          "target": "Você tem",
+          "fr": "Tu as / Vous avez"
         },
         {
           "target": "Nós temos",
@@ -501,6 +574,10 @@
         {
           "target": "Eles / Elas têm",
           "fr": "Ils / Elles ont"
+        },
+        {
+          "target": "A gente tem",
+          "fr": "Nous avons"
         }
       ]
     },
@@ -512,8 +589,12 @@
           "fr": "Je parle"
         },
         {
-          "target": "Você fala",
+          "target": "Tu falas",
           "fr": "Tu parles"
+        },
+        {
+          "target": "Você fala",
+          "fr": "Tu parles / Vous parlez"
         },
         {
           "target": "Nós falamos",
@@ -530,6 +611,10 @@
         {
           "target": "Eles / Elas falam",
           "fr": "Ils / Elles parlent"
+        },
+        {
+          "target": "A gente fala",
+          "fr": "Nous parlons"
         }
       ]
     },
@@ -538,11 +623,15 @@
       "forms": [
         {
           "target": "Eu moro",
-          "fr": "Je habite"
+          "fr": "J’habite"
+        },
+        {
+          "target": "Tu moras",
+          "fr": "Tu habites"
         },
         {
           "target": "Você mora",
-          "fr": "Tu habites"
+          "fr": "Tu habites / Vous habitez"
         },
         {
           "target": "Nós moramos",
@@ -559,6 +648,10 @@
         {
           "target": "Eles / Elas moram",
           "fr": "Ils / Elles habitent"
+        },
+        {
+          "target": "A gente mora",
+          "fr": "Nous habitons"
         }
       ]
     },
@@ -570,8 +663,12 @@
           "fr": "Je travaille"
         },
         {
-          "target": "Você trabalha",
+          "target": "Tu trabalhas",
           "fr": "Tu travailles"
+        },
+        {
+          "target": "Você trabalha",
+          "fr": "Tu travailles / Vous travaillez"
         },
         {
           "target": "Nós trabalhamos",
@@ -588,6 +685,10 @@
         {
           "target": "Eles / Elas trabalham",
           "fr": "Ils / Elles travaillent"
+        },
+        {
+          "target": "A gente trabalha",
+          "fr": "Nous travaillons"
         }
       ]
     },
@@ -599,8 +700,12 @@
           "fr": "J’aime"
         },
         {
-          "target": "Você gosta",
+          "target": "Tu gostas",
           "fr": "Tu aimes"
+        },
+        {
+          "target": "Você gosta",
+          "fr": "Tu aimes / Vous aimez"
         },
         {
           "target": "Nós gostamos",
@@ -617,6 +722,10 @@
         {
           "target": "Eles / Elas gostam",
           "fr": "Ils / Elles aiment"
+        },
+        {
+          "target": "A gente gosta",
+          "fr": "Nous aimons"
         }
       ]
     },
@@ -628,8 +737,12 @@
           "fr": "J’apprends"
         },
         {
-          "target": "Você aprende",
+          "target": "Tu aprendes",
           "fr": "Tu apprends"
+        },
+        {
+          "target": "Você aprende",
+          "fr": "Tu apprends / Vous apprenez"
         },
         {
           "target": "Nós aprendemos",
@@ -646,6 +759,10 @@
         {
           "target": "Eles / Elas aprendem",
           "fr": "Ils / Elles apprennent"
+        },
+        {
+          "target": "A gente aprende",
+          "fr": "Nous apprenons"
         }
       ]
     },
@@ -657,8 +774,12 @@
           "fr": "Je veux"
         },
         {
-          "target": "Você quer",
+          "target": "Tu queres",
           "fr": "Tu veux"
+        },
+        {
+          "target": "Você quer",
+          "fr": "Tu veux / Vous voulez"
         },
         {
           "target": "Nós queremos",
@@ -675,6 +796,10 @@
         {
           "target": "Eles / Elas querem",
           "fr": "Ils / Elles veulent"
+        },
+        {
+          "target": "A gente quer",
+          "fr": "Nous voulons"
         }
       ]
     }
@@ -1298,7 +1423,7 @@
       "id": "exam-v1",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : eau",
+      "prompt": "Traduis en portugais : eau",
       "answers": [
         "Água"
       ],
@@ -1308,7 +1433,7 @@
       "id": "exam-v2",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : demain",
+      "prompt": "Traduis en portugais : demain",
       "answers": [
         "Amanhã"
       ],
@@ -1318,7 +1443,7 @@
       "id": "exam-v3",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : ville",
+      "prompt": "Traduis en portugais : ville",
       "answers": [
         "Cidade"
       ],
@@ -1328,7 +1453,7 @@
       "id": "exam-v4",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : argent",
+      "prompt": "Traduis en portugais : argent",
       "answers": [
         "Dinheiro"
       ],
@@ -1338,7 +1463,7 @@
       "id": "exam-v5",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : s’il vous plaît",
+      "prompt": "Traduis en portugais : s’il vous plaît",
       "answers": [
         "Por favor"
       ],
@@ -1348,7 +1473,7 @@
       "id": "exam-v6",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Que signifie pessoa ?",
+      "prompt": "Traduis en français : pessoa",
       "answers": [
         "Personne"
       ],
@@ -1358,7 +1483,7 @@
       "id": "exam-v7",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Que signifie pouco ?",
+      "prompt": "Traduis en français : pouco",
       "answers": [
         "Peu"
       ],
@@ -1368,7 +1493,7 @@
       "id": "exam-v8",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Que signifie agora ?",
+      "prompt": "Traduis en français : agora",
       "answers": [
         "Maintenant"
       ],
@@ -1378,7 +1503,7 @@
       "id": "exam-v9",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Que signifie comida ?",
+      "prompt": "Traduis en français : comida",
       "answers": [
         "Nourriture"
       ],
@@ -1388,7 +1513,7 @@
       "id": "exam-v10",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Que signifie boa tarde ?",
+      "prompt": "Traduis en français : boa tarde",
       "answers": [
         "Bonjour l’après-midi",
         "Bon après-midi"
@@ -1499,7 +1624,7 @@
       "id": "exam-r1",
       "kind": "text",
       "section": "reading",
-      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nQuel est son prénom ?",
+      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nQuel est son prénom ? Réponds en français.",
       "answers": [
         "Marina"
       ],
@@ -1509,9 +1634,11 @@
       "id": "exam-r2",
       "kind": "text",
       "section": "reading",
-      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nQuelle est sa nationalité ?",
+      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nQuelle est sa nationalité ? Réponds en français.",
       "answers": [
-        "Brésilienne"
+        "Brésilienne",
+        "Elle est brésilienne",
+        "Du Brésil"
       ],
       "explanation": "Réponse : Brésilienne"
     },
@@ -1519,7 +1646,7 @@
       "id": "exam-r3",
       "kind": "text",
       "section": "reading",
-      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nOù habite-t-elle ?",
+      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nOù habite-t-elle ? Réponds en français.",
       "answers": [
         "Recife"
       ],
@@ -1529,7 +1656,7 @@
       "id": "exam-r4",
       "kind": "text",
       "section": "reading",
-      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nDans quel domaine travaille-t-elle ?",
+      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nDans quel domaine travaille-t-elle ? Réponds en français.",
       "answers": [
         "Musique",
         "La musique"
@@ -1540,7 +1667,7 @@
       "id": "exam-r5",
       "kind": "text",
       "section": "reading",
-      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nOù est-elle aujourd’hui ?",
+      "prompt": "Oi! Sou Marina. Sou brasileira e moro em Recife. Trabalho com música. Falo português e inglês. Hoje estou em casa.\nOù est-elle aujourd’hui ? Réponds en français.",
       "answers": [
         "Chez elle",
         "À la maison"
@@ -1551,7 +1678,7 @@
       "id": "exam-r6",
       "kind": "text",
       "section": "reading",
-      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuel est son prénom ?",
+      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuel est son prénom ? Réponds en français.",
       "answers": [
         "Paulo"
       ],
@@ -1561,7 +1688,7 @@
       "id": "exam-r7",
       "kind": "text",
       "section": "reading",
-      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nOù habite-t-il ?",
+      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nOù habite-t-il ? Réponds en français.",
       "answers": [
         "Curitiba"
       ],
@@ -1571,7 +1698,7 @@
       "id": "exam-r8",
       "kind": "text",
       "section": "reading",
-      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuel est son statut ?",
+      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuel est son statut ? Réponds en français.",
       "answers": [
         "Étudiant"
       ],
@@ -1581,7 +1708,7 @@
       "id": "exam-r9",
       "kind": "text",
       "section": "reading",
-      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuelle est la nationalité de son ami ?",
+      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuelle est la nationalité de son ami ? Réponds en français.",
       "answers": [
         "Français"
       ],
@@ -1591,7 +1718,7 @@
       "id": "exam-r10",
       "kind": "text",
       "section": "reading",
-      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuelle langue ne parle-t-il pas ?",
+      "prompt": "Bom dia! Sou Paulo. Moro em Curitiba. Sou estudante. Tenho um amigo francês. Gosto de café e não falo inglês.\nQuelle langue ne parle-t-il pas ? Réponds en français.",
       "answers": [
         "Anglais",
         "L’anglais"
@@ -1665,7 +1792,7 @@
       "id": "exam-l1",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Elle habite à Salvador",
         "Elle vit à Salvador"
@@ -1677,10 +1804,11 @@
       "id": "exam-l2",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Aujourd’hui je ne travaille pas",
-        "Aujourd’hui, je ne travaille pas"
+        "Aujourd’hui, je ne travaille pas",
+        "Je ne travaille pas aujourd’hui."
       ],
       "explanation": "Hoje não trabalho. — Aujourd’hui je ne travaille pas",
       "audio": "Hoje não trabalho."
@@ -1689,7 +1817,7 @@
       "id": "exam-l3",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Nous aimons le café",
         "On aime le café"
@@ -1701,9 +1829,10 @@
       "id": "exam-l4",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
-        "J’ai une amie brésilienne"
+        "J’ai une amie brésilienne",
+        "J’ai une amie du Brésil."
       ],
       "explanation": "Tenho uma amiga brasileira. — J’ai une amie brésilienne",
       "audio": "Tenho uma amiga brasileira."
@@ -1712,10 +1841,11 @@
       "id": "exam-l5",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Tu veux apprendre le portugais ?",
-        "Voulez-vous apprendre le portugais ?"
+        "Voulez-vous apprendre le portugais ?",
+        "Vous voulez apprendre le portugais ?"
       ],
       "explanation": "Você quer aprender português? — Tu veux apprendre le portugais ?",
       "audio": "Você quer aprender português?"

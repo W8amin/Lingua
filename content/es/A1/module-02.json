@@ -11,34 +11,113 @@
   ],
   "lessons": [
     {
-      "title": "Tener et les possessifs",
-      "text": "Tener : tengo, tienes, tiene, tenemos, tenéis, tienen. Mi ne varie pas selon le genre, mais mis est pluriel. No précède le verbe."
+      "title": "Tener — avoir",
+      "text": "Tener exprime la possession, les relations familiales et l’âge. Au présent, tengo est irrégulier à la première personne ; tienes, tiene et tienen changent e en ie. Tenemos et tenéis gardent e. Pour dire son âge, on emploie tener et non ser : Tengo veinte años. Le sujet peut être omis quand la terminaison suffit. Avec usted, on utilise tiene ; avec ustedes, tienen. Dans les régions de voseo, vos tenés est courant.\n\nNombres utiles : diez (10), veinte (20), treinta (30), cuarenta (40), cincuenta (50), sesenta (60), setenta (70), ochenta (80), noventa (90). Entre 31 et 99, on relie dizaines et unités par y : treinta y dos (32).",
+      "audioExamples": [
+        "Tengo veinte años.",
+        "¿Tiene usted hijos?",
+        "Vos tenés una hermana.",
+        "setenta años",
+        "cuarenta años",
+        "treinta y dos años"
+      ],
+      "audioTranslations": [
+        "J’ai vingt ans.",
+        "Avez-vous des enfants ?",
+        "Tu as une sœur.",
+        "Soixante-dix ans",
+        "Quarante ans",
+        "Trente-deux ans"
+      ]
     },
     {
-      "title": "Décrire sa famille",
-      "text": "Tengo dos hermanos. — J’ai deux frères.\nElla tiene una hermana. — Elle a une sœur.\nMi madre vive aquí. — Ma mère habite ici.\nMi padre trabaja. — Mon père travaille.",
+      "title": "Les possessifs",
+      "text": "Mi et tu ne changent pas selon le genre : mi padre, mi madre. Ils prennent un s devant un nom pluriel : mis padres, tus hermanas. Su et sus peuvent désigner son, sa, ses, votre ou leur selon le contexte. Nuestro et vuestro s’accordent en genre et en nombre avec le nom possédé, pas avec le possesseur. On ne met normalement pas d’article devant ces possessifs courts : mi casa, non la mi casa. Pour lever une ambiguïté, on peut dire la madre de Ana.",
       "audioExamples": [
-        "Tengo dos hermanos.",
-        "Ella tiene una hermana.",
         "Mi madre vive aquí.",
-        "Mi padre trabaja."
+        "Nuestras primas estudian.",
+        "Sus hijos trabajan."
+      ],
+      "audioTranslations": [
+        "Ma mère vit ici.",
+        "Nos cousines étudient.",
+        "Ses enfants travaillent."
+      ]
+    },
+    {
+      "title": "Genre, nombre et description",
+      "text": "Les noms de parenté distinguent souvent le masculin en -o et le féminin en -a : abuelo, abuela. Les pluriels se forment généralement avec -s après une voyelle et -es après une consonne. Los padres désigne les parents ; los hermanos peut désigner les frères ou une fratrie mixte. Grande garde la même forme au masculin et au féminin ; pequeño devient pequeña avec familia. Ser décrit une caractéristique, vivir indique le lieu de résidence.",
+      "audioExamples": [
+        "Mis abuelos viven en Lima.",
+        "Mi familia es pequeña.",
+        "Tenemos dos primas."
+      ],
+      "audioTranslations": [
+        "Mes grands-parents vivent à Lima.",
+        "Ma famille est petite.",
+        "Nous avons deux cousines."
       ]
     },
     {
       "title": "Questions et négation",
-      "text": "No tengo hijos. — Je n’ai pas d’enfants.\n¿Tienes hermanos? — As-tu des frères ou sœurs ?\nMi familia es pequeña. — Ma famille est petite.",
+      "text": "No se place devant le verbe conjugué : No tengo hijos. Pour demander un nombre, cuánto s’accorde avec le nom : ¿Cuántos hermanos tienes? ¿Cuántas hijas tiene? Quién sert à identifier une personne ; quiénes est son pluriel. Les interrogatifs portent un accent écrit et les questions directes commencent par ¿. Une réponse courte peut suffire : Sí, tengo dos. En Espagne, vosotros est courant entre proches ; en Amérique latine, ustedes est la forme habituelle du pluriel.",
       "audioExamples": [
-        "No tengo hijos.",
-        "¿Tienes hermanos?",
-        "Mi familia es pequeña."
+        "¿Quién es ella?",
+        "¿Cuántas hermanas tienes?",
+        "No vivimos juntos."
+      ],
+      "audioTranslations": [
+        "Qui est-elle ?",
+        "Combien de sœurs as-tu ?",
+        "Nous ne vivons pas ensemble."
       ]
     },
     {
-      "title": "Dialogue",
-      "text": "¿Tienes hermanos?\nTengo dos hermanos.\nAs-tu des frères ou sœurs ?\nJ’ai deux frères.",
+      "title": "Dialogue — Faire connaissance",
+      "text": "Lucía : ¡Hola! ¿Tienes hermanos?\nMateo : Sí, tengo una hermana. Se llama Elena. ¿Y tú?\nLucía : Soy hija única. Vivo con mis padres.\nMateo : ¿Dónde viven?\nLucía : En Sevilla.\nTraduction : As-tu des frères ou sœurs ? Oui, une sœur, elle s’appelle Elena. Et toi ? Je suis fille unique. Je vis avec mes parents. Où habitent-ils ? À Séville. Hijo único et hija única désignent un enfant unique.",
       "audioExamples": [
         "¿Tienes hermanos?",
-        "Tengo dos hermanos."
+        "Soy hija única.",
+        "Vivo con mis padres."
+      ],
+      "audioTranslations": [
+        "As-tu des frères et sœurs ?",
+        "Je suis fille unique.",
+        "Je vis avec mes parents."
+      ]
+    },
+    {
+      "title": "Dialogue — Une photo de famille",
+      "text": "Ana : Mira, esta es mi abuela.\nPablo : ¿Cómo se llama?\nAna : Carmen. Tiene setenta años. Estos son mis primos.\nPablo : ¡Qué familia tan grande!\nTraduction : Regarde, voici ma grand-mère. Comment s’appelle-t-elle ? Carmen. Elle a soixante-dix ans. Voici mes cousins. Quelle grande famille ! Esta et estos permettent ici de présenter des personnes sur une photo.\n\nDémonstratifs : este/esta/estos/estas pour ce qui est proche ; ese/esa/esos/esas pour ce qui est plus éloigné ou proche de l’interlocuteur ; aquel/aquella/aquellos/aquellas pour ce qui est lointain. Ils s’accordent avec le nom : esta foto, esos primos, aquella casa.",
+      "audioExamples": [
+        "Esta es mi abuela.",
+        "Tiene setenta años.",
+        "Estos son mis primos.",
+        "Esta foto",
+        "Esos primos",
+        "Aquella casa"
+      ],
+      "audioTranslations": [
+        "Voici ma grand-mère.",
+        "Elle a soixante-dix ans.",
+        "Voici mes cousins.",
+        "Cette photo-ci",
+        "Ces cousins-là",
+        "Cette maison là-bas"
+      ]
+    },
+    {
+      "title": "Dialogue — Au travail",
+      "text": "Eva : ¿Tu familia vive aquí?\nDiego : No, mis padres viven en Bogotá. Mi pareja trabaja aquí.\nEva : ¿Tienen hijos?\nDiego : No, no tenemos hijos.\nTraduction : Ta famille vit ici ? Non, mes parents vivent à Bogotá. Mon ou ma partenaire travaille ici. Vous avez des enfants ? Non. Pareja est un nom féminin qui peut désigner une personne de tout genre. Dans une conversation professionnelle, les questions personnelles restent facultatives ; on peut changer de sujet poliment.",
+      "audioExamples": [
+        "Mis padres viven en Bogotá.",
+        "Mi pareja trabaja aquí.",
+        "No tenemos hijos."
+      ],
+      "audioTranslations": [
+        "Mes parents vivent à Bogotá.",
+        "Mon ou ma partenaire travaille ici.",
+        "Nous n’avons pas d’enfants."
       ]
     }
   ],
@@ -46,139 +125,482 @@
     {
       "id": "v1",
       "target": "la familia",
-      "fr": "la famille"
+      "fr": "la famille",
+      "targetVariants": [
+        "familia"
+      ]
     },
     {
       "id": "v2",
       "target": "la madre",
-      "fr": "la mère"
+      "fr": "la mère",
+      "targetVariants": [
+        "madre"
+      ]
     },
     {
       "id": "v3",
       "target": "el padre",
-      "fr": "le père"
+      "fr": "le père",
+      "targetVariants": [
+        "padre"
+      ]
     },
     {
       "id": "v4",
       "target": "el hermano",
-      "fr": "le frère"
+      "fr": "le frère",
+      "targetVariants": [
+        "hermano"
+      ]
     },
     {
       "id": "v5",
       "target": "la hermana",
-      "fr": "la sœur"
+      "fr": "la sœur",
+      "targetVariants": [
+        "hermana"
+      ]
     },
     {
       "id": "v6",
       "target": "los padres",
-      "fr": "les parents"
+      "fr": "les parents",
+      "targetVariants": [
+        "padres"
+      ]
     },
     {
       "id": "v7",
       "target": "el hijo",
-      "fr": "le fils"
+      "fr": "le fils",
+      "targetVariants": [
+        "hijo"
+      ]
     },
     {
       "id": "v8",
       "target": "la hija",
-      "fr": "la fille"
+      "fr": "la fille",
+      "targetVariants": [
+        "hija"
+      ]
     },
     {
       "id": "v9",
       "target": "el abuelo",
-      "fr": "le grand-père"
+      "fr": "le grand-père",
+      "targetVariants": [
+        "abuelo"
+      ]
     },
     {
       "id": "v10",
       "target": "la abuela",
-      "fr": "la grand-mère"
+      "fr": "la grand-mère",
+      "targetVariants": [
+        "abuela"
+      ]
     },
     {
       "id": "v11",
       "target": "el bebé",
-      "fr": "le bébé"
+      "fr": "le bébé",
+      "targetVariants": [
+        "bebé"
+      ]
     },
     {
       "id": "v12",
       "target": "la casa",
-      "fr": "la maison"
+      "fr": "la maison",
+      "targetVariants": [
+        "casa"
+      ]
     },
     {
       "id": "v13",
       "target": "un amigo",
-      "fr": "un ami"
+      "fr": "un ami",
+      "targetVariants": [
+        "amigo"
+      ]
     },
     {
       "id": "v14",
       "target": "un niño",
-      "fr": "un enfant"
+      "fr": "un enfant",
+      "targetVariants": [
+        "niño"
+      ],
+      "frVariants": [
+        "un garçon",
+        "un petit garçon"
+      ]
     },
     {
       "id": "v15",
       "target": "dos",
-      "fr": "deux"
+      "fr": "deux",
+      "targetVariants": []
     },
     {
       "id": "v16",
       "target": "tres",
-      "fr": "trois"
+      "fr": "trois",
+      "targetVariants": []
     },
     {
       "id": "v17",
       "target": "cuatro",
-      "fr": "quatre"
+      "fr": "quatre",
+      "targetVariants": []
     },
     {
       "id": "v18",
       "target": "cinco",
-      "fr": "cinq"
+      "fr": "cinq",
+      "targetVariants": []
     },
     {
       "id": "v19",
       "target": "grande",
-      "fr": "grand"
+      "fr": "grand",
+      "targetVariants": []
     },
     {
       "id": "v20",
       "target": "pequeño",
-      "fr": "petit"
+      "fr": "petit",
+      "targetVariants": []
+    },
+    {
+      "id": "v21",
+      "target": "el tío",
+      "fr": "l’oncle",
+      "targetVariants": [
+        "tío"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "la tía",
+      "fr": "la tante",
+      "targetVariants": [
+        "tía"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "el primo",
+      "fr": "le cousin",
+      "targetVariants": [
+        "primo"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "la prima",
+      "fr": "la cousine",
+      "targetVariants": [
+        "prima"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "el nieto",
+      "fr": "le petit-fils",
+      "targetVariants": [
+        "nieto"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "la nieta",
+      "fr": "la petite-fille",
+      "targetVariants": [
+        "nieta"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "el marido",
+      "fr": "le mari",
+      "targetVariants": [
+        "marido"
+      ],
+      "frVariants": [
+        "l’époux"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "la esposa",
+      "fr": "l’épouse",
+      "targetVariants": [
+        "esposa"
+      ],
+      "frVariants": [
+        "la femme"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "la pareja",
+      "fr": "le ou la partenaire",
+      "targetVariants": [
+        "pareja"
+      ],
+      "frVariants": [
+        "le partenaire",
+        "la partenaire",
+        "le couple"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "el esposo",
+      "fr": "l’époux",
+      "targetVariants": [
+        "esposo"
+      ],
+      "frVariants": [
+        "le mari",
+        "le mari"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "la amiga",
+      "fr": "l’amie",
+      "targetVariants": [
+        "amiga"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "la niña",
+      "fr": "la fillette",
+      "targetVariants": [
+        "niña"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "el vecino",
+      "fr": "le voisin",
+      "targetVariants": [
+        "vecino"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "la vecina",
+      "fr": "la voisine",
+      "targetVariants": [
+        "vecina"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "el compañero",
+      "fr": "le collègue",
+      "targetVariants": [
+        "compañero"
+      ],
+      "frVariants": [
+        "le camarade"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "la compañera",
+      "fr": "la collègue",
+      "targetVariants": [
+        "compañera"
+      ],
+      "frVariants": [
+        "la camarade"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "el apellido",
+      "fr": "le nom de famille",
+      "targetVariants": [
+        "apellido"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "la foto",
+      "fr": "la photo",
+      "targetVariants": [
+        "foto"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "la edad",
+      "fr": "l’âge",
+      "targetVariants": [
+        "edad"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "los años",
+      "fr": "les années",
+      "targetVariants": [
+        "años"
+      ]
+    },
+    {
+      "id": "v41",
+      "target": "juntos",
+      "fr": "ensemble",
+      "targetVariants": []
+    },
+    {
+      "id": "v42",
+      "target": "casado",
+      "fr": "marié",
+      "targetVariants": []
+    },
+    {
+      "id": "v43",
+      "target": "soltero",
+      "fr": "célibataire",
+      "targetVariants": []
+    },
+    {
+      "id": "v44",
+      "target": "único",
+      "fr": "unique",
+      "targetVariants": []
+    },
+    {
+      "id": "v45",
+      "target": "seis",
+      "fr": "six",
+      "targetVariants": []
+    },
+    {
+      "id": "v46",
+      "target": "siete",
+      "fr": "sept",
+      "targetVariants": []
+    },
+    {
+      "id": "v47",
+      "target": "ocho",
+      "fr": "huit",
+      "targetVariants": []
+    },
+    {
+      "id": "v48",
+      "target": "nueve",
+      "fr": "neuf",
+      "targetVariants": []
     }
   ],
   "grammar": [
     {
-      "title": "Tener et les possessifs",
+      "title": "Tener — avoir",
       "forms": [
         {
-          "target": "Tengo dos hermanos.",
-          "fr": "J’ai deux frères."
+          "target": "Yo tengo",
+          "fr": "J’ai"
         },
         {
-          "target": "Ella tiene una hermana.",
-          "fr": "Elle a une sœur."
+          "target": "Tú tienes",
+          "fr": "Tu as"
         },
         {
-          "target": "Mi madre vive aquí.",
-          "fr": "Ma mère habite ici."
+          "target": "Vos tenés",
+          "fr": "Tu as (voseo)"
         },
         {
-          "target": "Mi padre trabaja.",
-          "fr": "Mon père travaille."
+          "target": "Él / Ella / Usted tiene",
+          "fr": "Il / Elle a, vous avez"
         },
         {
-          "target": "Somos cuatro en casa.",
-          "fr": "Nous sommes quatre à la maison."
+          "target": "Nosotros / Nosotras tenemos",
+          "fr": "Nous avons"
         },
         {
-          "target": "No tengo hijos.",
-          "fr": "Je n’ai pas d’enfants."
+          "target": "Vosotros / Vosotras tenéis",
+          "fr": "Vous avez"
         },
         {
-          "target": "¿Tienes hermanos?",
-          "fr": "As-tu des frères ou sœurs ?"
+          "target": "Ellos / Ellas / Ustedes tienen",
+          "fr": "Ils / Elles ont, vous avez"
+        }
+      ]
+    },
+    {
+      "title": "Vivir — vivre",
+      "forms": [
+        {
+          "target": "Yo vivo",
+          "fr": "Je vis"
         },
         {
-          "target": "Mi familia es pequeña.",
-          "fr": "Ma famille est petite."
+          "target": "Tú vives",
+          "fr": "Tu vis"
+        },
+        {
+          "target": "Vos vivís",
+          "fr": "Tu vis (voseo)"
+        },
+        {
+          "target": "Él / Ella / Usted vive",
+          "fr": "Il / Elle vit, vous vivez"
+        },
+        {
+          "target": "Nosotros / Nosotras vivimos",
+          "fr": "Nous vivons"
+        },
+        {
+          "target": "Vosotros / Vosotras vivís",
+          "fr": "Vous vivez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes viven",
+          "fr": "Ils / Elles vivent, vous vivez"
+        }
+      ]
+    },
+    {
+      "title": "Ser — être",
+      "forms": [
+        {
+          "target": "Yo soy",
+          "fr": "Je suis"
+        },
+        {
+          "target": "Tú eres",
+          "fr": "Tu es"
+        },
+        {
+          "target": "Vos sos",
+          "fr": "Tu es (voseo)"
+        },
+        {
+          "target": "Él / Ella / Usted es",
+          "fr": "Il / Elle est, vous êtes"
+        },
+        {
+          "target": "Nosotros / Nosotras somos",
+          "fr": "Nous sommes"
+        },
+        {
+          "target": "Vosotros / Vosotras sois",
+          "fr": "Vous êtes"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes son",
+          "fr": "Ils / Elles sont, vous êtes"
         }
       ]
     }
@@ -355,271 +777,928 @@
       "kind": "open",
       "prompt": "Présente ta famille en trois phrases.",
       "reference": "Tengo dos hermanos. Ella tiene una hermana. Mi madre vive aquí."
+    },
+    {
+      "id": "g8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Mi ___ vive aquí. (mère)",
+      "answers": [
+        "madre"
+      ],
+      "explanation": "Madre est féminin ; mi ne change pas selon le genre."
+    },
+    {
+      "id": "g9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ padres viven en Madrid. (mes)",
+      "answers": [
+        "Mis"
+      ],
+      "explanation": "Mis précède un nom pluriel."
+    },
+    {
+      "id": "g10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Nuestra ___ es grande. (famille)",
+      "answers": [
+        "familia"
+      ],
+      "explanation": "Nuestra s’accorde avec familia."
+    },
+    {
+      "id": "g11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ primas estudian. (nos)",
+      "answers": [
+        "Nuestras"
+      ],
+      "explanation": "Primas est féminin pluriel."
+    },
+    {
+      "id": "g12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Tu hermano ___ veinte años.",
+      "answers": [
+        "tiene"
+      ],
+      "explanation": "Tener exprime l’âge."
+    },
+    {
+      "id": "g13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Ellos ___ dos hijos.",
+      "answers": [
+        "tienen"
+      ],
+      "explanation": "Tienen est la troisième personne du pluriel."
+    },
+    {
+      "id": "g14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Nosotros ___ una hija.",
+      "answers": [
+        "tenemos"
+      ],
+      "explanation": "Tenemos ne subit pas la diphtongue."
+    },
+    {
+      "id": "g15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Yo ___ una prima.",
+      "answers": [
+        "tengo"
+      ],
+      "explanation": "Tengo est irrégulier."
+    },
+    {
+      "id": "g16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ tengo hermanos. (négation)",
+      "answers": [
+        "No"
+      ],
+      "explanation": "No précède le verbe."
+    },
+    {
+      "id": "g17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "¿Cuántas ___ tienes? (sœurs)",
+      "answers": [
+        "hermanas"
+      ],
+      "explanation": "Cuántas s’accorde au féminin pluriel."
+    },
+    {
+      "id": "g18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "¿Cuántos ___ tienes? (frères)",
+      "answers": [
+        "hermanos"
+      ],
+      "explanation": "Cuántos est masculin pluriel."
+    },
+    {
+      "id": "g19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "¿___ es ella? (qui)",
+      "answers": [
+        "Quién"
+      ],
+      "explanation": "L’interrogatif porte un accent."
+    },
+    {
+      "id": "g20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Mi familia es ___. (petite)",
+      "answers": [
+        "pequeña"
+      ],
+      "explanation": "Familia est féminin singulier."
+    },
+    {
+      "id": "g21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Mis abuelos son ___. (grands)",
+      "answers": [
+        "grandes"
+      ],
+      "explanation": "Grande prend s au pluriel."
+    },
+    {
+      "id": "g22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "La madre de Ana es ___ madre. (sa)",
+      "answers": [
+        "su"
+      ],
+      "explanation": "Su ne marque pas le genre du possesseur."
+    },
+    {
+      "id": "g23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Vosotros ___ tres primos.",
+      "answers": [
+        "tenéis"
+      ],
+      "explanation": "Tenéis correspond à vosotros."
+    },
+    {
+      "id": "c0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Yo — tener au présent (verbe seul)",
+      "answers": [
+        "tengo"
+      ],
+      "explanation": "Yo tengo."
+    },
+    {
+      "id": "c1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Tú — tener au présent (verbe seul)",
+      "answers": [
+        "tienes"
+      ],
+      "explanation": "Tú tienes."
+    },
+    {
+      "id": "c2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Él / Ella / Usted — tener au présent (verbe seul)",
+      "answers": [
+        "tiene"
+      ],
+      "explanation": "Él / Ella / Usted tiene."
+    },
+    {
+      "id": "c3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Nosotros / Nosotras — tener au présent (verbe seul)",
+      "answers": [
+        "tenemos"
+      ],
+      "explanation": "Nosotros / Nosotras tenemos."
+    },
+    {
+      "id": "c4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Vosotros / Vosotras — tener au présent (verbe seul)",
+      "answers": [
+        "tenéis"
+      ],
+      "explanation": "Vosotros / Vosotras tenéis."
+    },
+    {
+      "id": "c5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ellos / Ellas / Ustedes — tener au présent (verbe seul)",
+      "answers": [
+        "tienen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes tienen."
+    },
+    {
+      "id": "c6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Yo — vivir au présent (verbe seul)",
+      "answers": [
+        "vivo"
+      ],
+      "explanation": "Yo vivo."
+    },
+    {
+      "id": "c7",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Tú — vivir au présent (verbe seul)",
+      "answers": [
+        "vives"
+      ],
+      "explanation": "Tú vives."
+    },
+    {
+      "id": "c8",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Él / Ella / Usted — vivir au présent (verbe seul)",
+      "answers": [
+        "vive"
+      ],
+      "explanation": "Él / Ella / Usted vive."
+    },
+    {
+      "id": "c9",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Nosotros / Nosotras — vivir au présent (verbe seul)",
+      "answers": [
+        "vivimos"
+      ],
+      "explanation": "Nosotros / Nosotras vivimos."
+    },
+    {
+      "id": "c10",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Vosotros / Vosotras — vivir au présent (verbe seul)",
+      "answers": [
+        "vivís"
+      ],
+      "explanation": "Vosotros / Vosotras vivís."
+    },
+    {
+      "id": "c11",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ellos / Ellas / Ustedes — vivir au présent (verbe seul)",
+      "answers": [
+        "viven"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes viven."
+    },
+    {
+      "id": "c12",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Yo — ser au présent (verbe seul)",
+      "answers": [
+        "soy"
+      ],
+      "explanation": "Yo soy."
+    },
+    {
+      "id": "c13",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Tú — ser au présent (verbe seul)",
+      "answers": [
+        "eres"
+      ],
+      "explanation": "Tú eres."
+    },
+    {
+      "id": "c14",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Él / Ella / Usted — ser au présent (verbe seul)",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Él / Ella / Usted es."
+    },
+    {
+      "id": "c15",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Nosotros / Nosotras — ser au présent (verbe seul)",
+      "answers": [
+        "somos"
+      ],
+      "explanation": "Nosotros / Nosotras somos."
+    },
+    {
+      "id": "c16",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Vosotros / Vosotras — ser au présent (verbe seul)",
+      "answers": [
+        "sois"
+      ],
+      "explanation": "Vosotros / Vosotras sois."
+    },
+    {
+      "id": "c17",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Ellos / Ellas / Ustedes — ser au présent (verbe seul)",
+      "answers": [
+        "son"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes son."
+    },
+    {
+      "id": "l4",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Dans quelle ville vit la tante ?",
+      "answers": [
+        "Quito"
+      ],
+      "explanation": "Vive en Quito indique la résidence.",
+      "audio": "Mi tía vive en Quito."
+    },
+    {
+      "id": "l5",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de cousins ? (chiffre)",
+      "answers": [
+        "3"
+      ],
+      "explanation": "Tres signifie trois.",
+      "audio": "Tengo tres primos."
+    },
+    {
+      "id": "l6",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le prénom ?",
+      "answers": [
+        "Rosa"
+      ],
+      "explanation": "Se llama introduit le prénom.",
+      "audio": "Mi abuela se llama Rosa."
+    },
+    {
+      "id": "l7",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Ont-ils des enfants ? (oui/non)",
+      "answers": [
+        "non"
+      ],
+      "explanation": "No tenemos est négatif.",
+      "audio": "No tenemos hijos."
+    },
+    {
+      "id": "l8",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Dans quelle ville travaille la sœur ?",
+      "answers": [
+        "Lima"
+      ],
+      "explanation": "Trabaja en indique le lieu de travail.",
+      "audio": "Mi hermana trabaja en Lima."
+    },
+    {
+      "id": "l9",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de personnes ? (chiffre)",
+      "answers": [
+        "5"
+      ],
+      "explanation": "Cinco signifie cinq.",
+      "audio": "Somos cinco en casa."
+    },
+    {
+      "id": "s8",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Mon oncle vit à Madrid.",
+      "answers": [
+        "Mi tío vive en Madrid."
+      ],
+      "explanation": "Mi ne varie pas en genre."
+    },
+    {
+      "id": "s9",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Nous avons trois cousins.",
+      "answers": [
+        "Tenemos tres primos."
+      ],
+      "explanation": "Tenemos correspond à nosotros."
+    },
+    {
+      "id": "s10",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Ma grand-mère a 70 ans.",
+      "answers": [
+        "Mi abuela tiene setenta años.",
+        "Mi abuela tiene 70 años."
+      ],
+      "explanation": "Tener exprime l’âge."
+    },
+    {
+      "id": "s11",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Mes parents travaillent ici.",
+      "answers": [
+        "Mis padres trabajan aquí."
+      ],
+      "explanation": "Mis s’accorde en nombre."
+    },
+    {
+      "id": "w2",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Présente deux personnes sur une photo fictive : lien familial, prénom et lieu de résidence.",
+      "reference": "Esta es mi prima. Se llama Marta. Vive en Valencia. Este es mi tío. Se llama Luis. Vive en Madrid."
     }
   ],
   "exam": [
     {
-      "id": "ev0",
+      "id": "v80-ev0-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la famille",
+      "prompt": "Traduis en espagnol : l’oncle",
       "answers": [
-        "la familia"
+        "el tío",
+        "tío"
       ],
-      "explanation": "la familia — la famille"
+      "explanation": "el tío — l’oncle"
     },
     {
-      "id": "ev1",
+      "id": "v80-ev1-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la mère",
+      "prompt": "Traduis en espagnol : la tante",
       "answers": [
-        "la madre"
+        "la tía",
+        "tía"
       ],
-      "explanation": "la madre — la mère"
+      "explanation": "la tía — la tante"
     },
     {
-      "id": "ev2",
+      "id": "v80-ev2-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le père",
+      "prompt": "Traduis en espagnol : le cousin",
       "answers": [
-        "el padre"
+        "el primo",
+        "primo"
       ],
-      "explanation": "el padre — le père"
+      "explanation": "el primo — le cousin"
     },
     {
-      "id": "ev3",
+      "id": "v80-ev3-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le frère",
+      "prompt": "Traduis en espagnol : la cousine",
       "answers": [
-        "el hermano"
+        "la prima",
+        "prima"
       ],
-      "explanation": "el hermano — le frère"
+      "explanation": "la prima — la cousine"
     },
     {
-      "id": "ev4",
+      "id": "v80-ev4-reverse",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la sœur",
+      "prompt": "Traduis en espagnol : le petit-fils",
       "answers": [
-        "la hermana"
+        "el nieto",
+        "nieto"
       ],
-      "explanation": "la hermana — la sœur"
+      "explanation": "el nieto — le petit-fils"
     },
     {
-      "id": "ev5",
+      "id": "v80-ev5",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : les parents",
+      "prompt": "Traduis en français : la nieta",
       "answers": [
-        "los padres"
+        "la petite-fille"
       ],
-      "explanation": "los padres — les parents"
+      "explanation": "la nieta — la petite-fille"
     },
     {
-      "id": "ev6",
+      "id": "v80-ev6",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le fils",
+      "prompt": "Traduis en français : el marido",
       "answers": [
-        "el hijo"
+        "le mari"
       ],
-      "explanation": "el hijo — le fils"
+      "explanation": "el marido — le mari"
     },
     {
-      "id": "ev7",
+      "id": "v80-ev7",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la fille",
+      "prompt": "Traduis en français : la esposa",
       "answers": [
-        "la hija"
+        "l’épouse",
+        "la femme"
       ],
-      "explanation": "la hija — la fille"
+      "explanation": "la esposa — l’épouse"
     },
     {
-      "id": "ev8",
+      "id": "v80-ev8",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : le grand-père",
+      "prompt": "Traduis en français : la pareja",
       "answers": [
-        "el abuelo"
+        "le ou la partenaire",
+        "le partenaire",
+        "la partenaire",
+        "le couple"
       ],
-      "explanation": "el abuelo — le grand-père"
+      "explanation": "la pareja — le ou la partenaire"
     },
     {
-      "id": "ev9",
+      "id": "v80-ev9",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : la grand-mère",
+      "prompt": "Traduis en français : el esposo",
       "answers": [
-        "la abuela"
+        "l’époux",
+        "le mari"
       ],
-      "explanation": "la abuela — la grand-mère"
+      "explanation": "el esposo — l’époux"
     },
     {
-      "id": "eg1",
+      "id": "v80-eg0",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Elle a une sœur.",
+      "prompt": "Mis tíos ___ cuatro hijos.",
       "answers": [
-        "Ella tiene una hermana."
+        "tienen"
       ],
-      "explanation": "Ella tiene una hermana. — Elle a une sœur."
+      "explanation": "Tercera persona plural de tener."
     },
     {
-      "id": "eg3",
+      "id": "v80-eg1",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Mon père travaille.",
+      "prompt": "Yo ___ diecinueve años.",
       "answers": [
-        "Mi padre trabaja."
+        "tengo"
       ],
-      "explanation": "Mi padre trabaja. — Mon père travaille."
+      "explanation": "Tengo exprime l’âge."
     },
     {
-      "id": "eg5",
+      "id": "v80-eg2",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "prompt": "___ abuela vive en Chile. (notre)",
       "answers": [
-        "No tengo hijos."
+        "Nuestra"
       ],
-      "explanation": "No tengo hijos. — Je n’ai pas d’enfants."
+      "explanation": "Abuela est féminin singulier."
     },
     {
-      "id": "eg7",
+      "id": "v80-eg3",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "___ hermanos estudian. (tes)",
       "answers": [
-        "Mi familia es pequeña."
+        "Tus"
       ],
-      "explanation": "Mi familia es pequeña. — Ma famille est petite."
+      "explanation": "Tus est pluriel."
     },
     {
-      "id": "er0",
+      "id": "v80-eg4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "¿___ hijas tiene usted ? (combien)",
+      "answers": [
+        "Cuántas"
+      ],
+      "explanation": "Accord féminin pluriel et accent."
+    },
+    {
+      "id": "v80-eg5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Mi prima ___ de México. (ser)",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Ser exprime l’origine."
+    },
+    {
+      "id": "v80-eg6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Nosotras ___ en Granada. (vivir)",
+      "answers": [
+        "vivimos"
+      ],
+      "explanation": "Première personne plurielle."
+    },
+    {
+      "id": "v80-eg7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Vosotros ___ una familia grande. (tener)",
+      "answers": [
+        "tenéis"
+      ],
+      "explanation": "Accent de tenéis."
+    },
+    {
+      "id": "v80-eg8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ vivimos en casa. (négation)",
+      "answers": [
+        "No"
+      ],
+      "explanation": "No précède le verbe."
+    },
+    {
+      "id": "v80-eg9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Mis nietas son ___. (petites)",
+      "answers": [
+        "pequeñas"
+      ],
+      "explanation": "Accord féminin pluriel."
+    },
+    {
+      "id": "v80-er0",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Tengo dos hermanos.",
+      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara.\nComment s’appelle la mère ? (Réponds en français.)",
       "answers": [
-        "J’ai deux frères."
+        "Irene"
       ],
-      "explanation": "Tengo dos hermanos. — J’ai deux frères."
+      "explanation": "Irene se présente."
     },
     {
-      "id": "er2",
+      "id": "v80-er1",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Mi madre vive aquí.",
+      "prompt": "Mi padre vive en Málaga y mi madre en Córdoba.\nOù vit la mère ? (Réponds en français.)",
       "answers": [
-        "Ma mère habite ici."
+        "Córdoba"
       ],
-      "explanation": "Mi madre vive aquí. — Ma mère habite ici."
+      "explanation": "La mère vit à Córdoba."
     },
     {
-      "id": "er4",
+      "id": "v80-er2",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : Somos cuatro en casa.",
+      "prompt": "Somos tres hermanos. Yo soy Pablo.\nCombien de personnes dans la fratrie ? (chiffre) Réponds en français.",
       "answers": [
-        "Nous sommes quatre à la maison."
+        "3"
       ],
-      "explanation": "Somos cuatro en casa. — Nous sommes quatre à la maison."
+      "explanation": "Tres hermanos inclut Pablo."
     },
     {
-      "id": "er6",
+      "id": "v80-er3",
       "section": "reading",
       "kind": "text",
-      "prompt": "Traduis en français : ¿Tienes hermanos?",
+      "prompt": "Mi tía tiene una hija. Se llama Inés.\nQuel est le prénom de la cousine ? (Réponds en français.)",
       "answers": [
-        "As-tu des frères ou sœurs ?"
+        "Inés"
       ],
-      "explanation": "¿Tienes hermanos? — As-tu des frères ou sœurs ?"
+      "explanation": "La fille de la tante est la cousine."
     },
     {
-      "id": "ew0",
+      "id": "v80-er4",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Carlos no tiene hijos. Vive con su pareja.\nCarlos a-t-il des enfants ? (oui/non) Réponds en français.",
+      "answers": [
+        "non"
+      ],
+      "explanation": "No tiene hijos."
+    },
+    {
+      "id": "v80-er5",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Mis abuelos viven en Perú. Mi primo vive en Chile.\nDans quel pays vivent les grands-parents ? (Réponds en français.)",
+      "answers": [
+        "Pérou"
+      ],
+      "explanation": "Perú signifie Pérou."
+    },
+    {
+      "id": "v80-er6",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "La hermana de Julia trabaja en un hospital.\nOù travaille la sœur ? (Réponds en français.)",
+      "answers": [
+        "un hôpital",
+        "Dans un hôpital",
+        "À l’hôpital",
+        "Elle travaille dans un hôpital"
+      ],
+      "explanation": "Hospital signifie hôpital."
+    },
+    {
+      "id": "v80-er7",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Tengo una hermana y dos hermanos.\nCombien de frères ? (chiffre) Réponds en français.",
+      "answers": [
+        "2"
+      ],
+      "explanation": "Dos hermanos après una hermana désigne ici les frères."
+    },
+    {
+      "id": "v80-er8",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Mi vecino se llama Andrés. Su esposa es Laura.\nQuel est le prénom de son épouse ? (Réponds en français.)",
+      "answers": [
+        "Laura"
+      ],
+      "explanation": "Su esposa es Laura."
+    },
+    {
+      "id": "v80-er9",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "El hijo de Marta tiene seis años.\nQuel âge a son fils ? (chiffre) Réponds en français.",
+      "answers": [
+        "6"
+      ],
+      "explanation": "Seis signifie six."
+    },
+    {
+      "id": "v80-ew0",
       "section": "writing",
       "kind": "text",
-      "prompt": "Traduis : J’ai deux frères.",
+      "prompt": "Écris deux phrases : J’ai une tante. Elle vit à Séville.",
       "answers": [
-        "Tengo dos hermanos."
+        "Tengo una tía. Vive en Sevilla.",
+        "Tengo una tía. Ella vive en Sevilla.",
+        "Yo tengo una tía. Vive en Sevilla.",
+        "Yo tengo una tía. Ella vive en Sevilla."
       ],
-      "explanation": "Tengo dos hermanos. — J’ai deux frères."
+      "explanation": "Tengo exprime la parenté ; vive indique la résidence.",
+      "units": [
+        [
+          "Tengo una tía",
+          "Yo tengo una tía"
+        ],
+        [
+          "Vive en Sevilla",
+          "Ella vive en Sevilla"
+        ]
+      ]
     },
     {
-      "id": "ew4",
+      "id": "v80-ew1",
       "section": "writing",
       "kind": "text",
-      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "prompt": "Écris deux phrases : Nous sommes quatre. Notre famille est petite.",
       "answers": [
-        "Somos cuatro en casa."
+        "Somos cuatro. Nuestra familia es pequeña.",
+        "Nosotros somos cuatro. Nuestra familia es pequeña.",
+        "Nosotras somos cuatro. Nuestra familia es pequeña."
       ],
-      "explanation": "Somos cuatro en casa. — Nous sommes quatre à la maison."
+      "explanation": "Nuestra et pequeña s’accordent avec familia.",
+      "units": [
+        [
+          "Somos cuatro",
+          "Nosotros somos cuatro",
+          "Nosotras somos cuatro"
+        ],
+        [
+          "Nuestra familia es pequeña"
+        ]
+      ]
     },
     {
-      "id": "el1",
+      "id": "v80-el0",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et traduis en français.",
+      "prompt": "Quel est son prénom ? (Réponds en français.)",
       "answers": [
-        "Elle a une sœur."
+        "Javier"
       ],
-      "explanation": "Ella tiene una hermana. — Elle a une sœur.",
-      "audio": "Ella tiene una hermana."
+      "explanation": "Se llama Javier.",
+      "audio": "Mi hermano se llama Javier y vive en León."
     },
     {
-      "id": "el3",
+      "id": "v80-el1",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et traduis en français.",
+      "prompt": "Combien de petits-enfants ? (chiffre) Réponds en français.",
       "answers": [
-        "Mon père travaille."
+        "7"
       ],
-      "explanation": "Mi padre trabaja. — Mon père travaille.",
-      "audio": "Mi padre trabaja."
+      "explanation": "Siete signifie sept.",
+      "audio": "Tenemos siete nietos."
     },
     {
-      "id": "el5",
+      "id": "v80-el2",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et traduis en français.",
+      "prompt": "Où travaille-t-elle ? (Réponds en français.)",
       "answers": [
-        "Je n’ai pas d’enfants."
+        "une école"
       ],
-      "explanation": "No tengo hijos. — Je n’ai pas d’enfants.",
-      "audio": "No tengo hijos."
+      "explanation": "Escuela signifie école.",
+      "audio": "Mi prima trabaja en una escuela."
     },
     {
-      "id": "es2",
-      "section": "speaking",
-      "kind": "text",
-      "prompt": "Traduis : Ma mère habite ici.",
+      "id": "v80-el3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "De quelle ville vient la personne ? (Réponds en français.)",
       "answers": [
-        "Mi madre vive aquí."
+        "Toledo"
       ],
-      "explanation": "Mi madre vive aquí. — Ma mère habite ici."
+      "explanation": "Soy de Toledo indique l’origine.",
+      "audio": "No soy de Madrid, soy de Toledo."
     },
     {
-      "id": "es6",
-      "section": "speaking",
-      "kind": "text",
-      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "id": "v80-el4",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel âge a la mère ? (chiffre) Réponds en français.",
       "answers": [
-        "¿Tienes hermanos?"
+        "40"
       ],
-      "explanation": "¿Tienes hermanos? — As-tu des frères ou sœurs ?"
+      "explanation": "Cuarenta signifie quarante.",
+      "audio": "Mi madre tiene cuarenta años."
     },
     {
-      "id": "es7",
+      "id": "v80-es0",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "Dis : Ma cousine vit à Barcelone.",
       "answers": [
-        "Mi familia es pequeña."
+        "Mi prima vive en Barcelona."
       ],
-      "explanation": "Mi familia es pequeña. — Ma famille est petite."
+      "explanation": "Prima est féminin."
+    },
+    {
+      "id": "v80-es1",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Je n’ai pas de frères ni de sœurs.",
+      "answers": [
+        "No tengo hermanos.",
+        "No tengo hermanos ni hermanas.",
+        "Yo no tengo hermanos ni hermanas."
+      ],
+      "explanation": "Hermanos peut désigner la fratrie."
+    },
+    {
+      "id": "v80-es2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Notre père travaille à Bogotá.",
+      "answers": [
+        "Nuestro padre trabaja en Bogotá."
+      ],
+      "explanation": "Nuestro s’accorde avec padre."
+    },
+    {
+      "id": "v80-es3",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Elle a deux petits-fils.",
+      "answers": [
+        "Ella tiene dos nietos.",
+        "Tiene dos nietos."
+      ],
+      "explanation": "Tiene correspond à ella."
+    },
+    {
+      "id": "v80-es4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis : Mes tantes vivent ici.",
+      "answers": [
+        "Mis tías viven aquí."
+      ],
+      "explanation": "Mis et viven sont au pluriel."
     }
   ]
 }

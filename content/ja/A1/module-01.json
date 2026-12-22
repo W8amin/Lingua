@@ -27,11 +27,18 @@
         "こんばんは",
         "ありがとうございます",
         "すみません"
+      ],
+      "audioTranslations": [
+        "Bonjour (matin)",
+        "Bonjour",
+        "Bonsoir",
+        "Merci",
+        "Excusez-moi"
       ]
     },
     {
       "title": "Trois écritures",
-      "text": "Les hiragana et katakana représentent des mores. Les katakana servent notamment aux emprunts et noms étrangers. Les kanji portent des unités de sens et peuvent avoir plusieurs lectures. Exemple : わたし / 私 (je), フランス (France).\n\nÀ retenir : Les trois écritures peuvent coexister dans une même phrase. Les kanji portent souvent une information de sens.",
+      "text": "Les hiragana et katakana représentent des mores. Les katakana servent notamment aux emprunts et noms étrangers. Les kanji portent des unités de sens et peuvent avoir plusieurs lectures. Exemple : わたし / 私 (je), フランス (France).\n\nÀ retenir : Les trois écritures peuvent coexister dans une même phrase. Les kanji portent souvent une information de sens.\n日本 peut aussi s’écrire にっぽん ; 友達 peut s’écrire 友だち ou ともだち. Dans une traduction libre, ces graphies sont admises lorsqu’elles sont déclarées.",
       "audioExamples": [
         "わたし",
         "フランス"
@@ -39,11 +46,15 @@
       "audioReadings": [
         "わたし",
         "フランス"
+      ],
+      "audioTranslations": [
+        "Je / moi",
+        "France"
       ]
     },
     {
       "title": "Premiers hiragana",
-      "text": "Étudie les séries あいうえお、かきくけこ、さしすせそ. Chaque signe représente une more ici. Le rythme japonais repose sur ces unités. Les autres signes seront étudiés progressivement.\n\nÀ retenir : Entraîne-toi à reconnaître les signes dans un ordre différent, puis à les écrire de mémoire.",
+      "text": "Étudie les séries あいうえお、かきくけこ、さしすせそ. Chaque signe représente une more ici. Le rythme japonais repose sur ces unités. Les autres signes seront étudiés progressivement.\n\nÀ retenir : Entraîne-toi à reconnaître les signes dans un ordre différent, puis à les écrire de mémoire.\nUne more est une unité de rythme : une voyelle longue compte deux mores, tout comme une syllabe suivie de ん. Le petit っ compte aussi une more. Les autres kana et kanji présents dans les exemples sont des repères de lecture, pas des caractères à mémoriser tous dès maintenant. Les exercices de graphie imposée portent sur les quinze hiragana étudiés.",
       "audioExamples": [
         "あいうえお",
         "かきくけこ",
@@ -53,6 +64,11 @@
         "あいうえお",
         "かきくけこ",
         "さしすせそ"
+      ],
+      "audioTranslations": [
+        "Voyelles a i u e o",
+        "Série ka ki ku ke ko",
+        "Série sa shi su se so"
       ]
     },
     {
@@ -65,6 +81,10 @@
       "audioReadings": [
         "わたしは がくせいです。",
         "フランスじんです。"
+      ],
+      "audioTranslations": [
+        "Je suis étudiant.",
+        "Je suis français."
       ]
     },
     {
@@ -79,6 +99,11 @@
         "がくせいですか。",
         "にほんの だいがく",
         "わたしも がくせいです。"
+      ],
+      "audioTranslations": [
+        "Êtes-vous étudiant ?",
+        "Université japonaise",
+        "Moi aussi, je suis étudiant."
       ]
     },
     {
@@ -93,6 +118,11 @@
         "がくせいです。",
         "がくせいでは ありません。",
         "がくせいじゃ ありません。"
+      ],
+      "audioTranslations": [
+        "Je suis étudiant.",
+        "Je ne suis pas étudiant.",
+        "Je ne suis pas étudiant (forme moins formelle)."
       ]
     },
     {
@@ -119,6 +149,17 @@
         "いいえ、がくせいでは ありません。",
         "せんせいですか。",
         "はい、せんせいです。"
+      ],
+      "audioTranslations": [
+        "Enchanté.",
+        "Je suis Mari.",
+        "Ravi de faire votre connaissance (formule de politesse).",
+        "Êtes-vous salarié ?",
+        "Oui, je suis salarié.",
+        "Êtes-vous étudiant ?",
+        "Non, je ne suis pas étudiant.",
+        "Êtes-vous enseignant ?",
+        "Oui, je suis enseignant."
       ]
     }
   ],
@@ -313,7 +354,8 @@
       "target": "日本",
       "fr": "Japon",
       "targetVariants": [
-        "にほん"
+        "にほん",
+        "にっぽん"
       ],
       "frVariants": [],
       "reading": "にほん"
@@ -381,7 +423,8 @@
       "target": "友達",
       "fr": "Ami",
       "targetVariants": [
-        "ともだち"
+        "ともだち",
+        "友だち"
       ],
       "frVariants": [
         "Amie",
@@ -903,7 +946,10 @@
       "answers": [
         "あ"
       ],
-      "explanation": "あ est le hiragana a."
+      "explanation": "あ est le hiragana a.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k2",
@@ -913,7 +959,10 @@
       "answers": [
         "い"
       ],
-      "explanation": "い est le hiragana i."
+      "explanation": "い est le hiragana i.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k3",
@@ -923,7 +972,10 @@
       "answers": [
         "う"
       ],
-      "explanation": "う est le hiragana u."
+      "explanation": "う est le hiragana u.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k4",
@@ -933,7 +985,10 @@
       "answers": [
         "え"
       ],
-      "explanation": "え est le hiragana e."
+      "explanation": "え est le hiragana e.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k5",
@@ -943,7 +998,10 @@
       "answers": [
         "お"
       ],
-      "explanation": "お est le hiragana o."
+      "explanation": "お est le hiragana o.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k6",
@@ -953,7 +1011,10 @@
       "answers": [
         "か"
       ],
-      "explanation": "か est le hiragana ka."
+      "explanation": "か est le hiragana ka.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k7",
@@ -963,7 +1024,10 @@
       "answers": [
         "き"
       ],
-      "explanation": "き est le hiragana ki."
+      "explanation": "き est le hiragana ki.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k8",
@@ -973,7 +1037,10 @@
       "answers": [
         "く"
       ],
-      "explanation": "く est le hiragana ku."
+      "explanation": "く est le hiragana ku.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k9",
@@ -983,7 +1050,10 @@
       "answers": [
         "け"
       ],
-      "explanation": "け est le hiragana ke."
+      "explanation": "け est le hiragana ke.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k10",
@@ -993,7 +1063,10 @@
       "answers": [
         "こ"
       ],
-      "explanation": "こ est le hiragana ko."
+      "explanation": "こ est le hiragana ko.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k11",
@@ -1003,7 +1076,10 @@
       "answers": [
         "さ"
       ],
-      "explanation": "さ est le hiragana sa."
+      "explanation": "さ est le hiragana sa.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k12",
@@ -1013,7 +1089,10 @@
       "answers": [
         "し"
       ],
-      "explanation": "し est le hiragana shi."
+      "explanation": "し est le hiragana shi.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k13",
@@ -1023,7 +1102,10 @@
       "answers": [
         "す"
       ],
-      "explanation": "す est le hiragana su."
+      "explanation": "す est le hiragana su.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k14",
@@ -1033,7 +1115,10 @@
       "answers": [
         "せ"
       ],
-      "explanation": "せ est le hiragana se."
+      "explanation": "せ est le hiragana se.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "k15",
@@ -1043,13 +1128,16 @@
       "answers": [
         "そ"
       ],
-      "explanation": "そ est le hiragana so."
+      "explanation": "そ est le hiragana so.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
     },
     {
       "id": "l1",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Bonjour",
         "Bonjour le matin"
@@ -1061,7 +1149,7 @@
       "id": "l2",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Bonsoir"
       ],
@@ -1072,7 +1160,7 @@
       "id": "l3",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Je suis enseignant",
         "Je suis enseignante",
@@ -1085,7 +1173,7 @@
       "id": "l4",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Êtes-vous étudiant",
         "Êtes-vous étudiante",
@@ -1099,7 +1187,7 @@
       "id": "l5",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Je suis employé",
         "Je suis employée",
@@ -1114,7 +1202,7 @@
       "id": "l6",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Moi aussi je suis étudiant",
         "Moi aussi je suis étudiante"
@@ -1126,7 +1214,7 @@
       "id": "l7",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Je suis japonais",
         "Je suis japonaise"
@@ -1138,7 +1226,7 @@
       "id": "l8",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Excusez-moi",
         "Pardon"
@@ -1150,7 +1238,7 @@
       "id": "l9",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Je suis français",
         "Je suis française"
@@ -1162,7 +1250,7 @@
       "id": "l10",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Je ne suis pas étudiant",
         "Je ne suis pas étudiante"
@@ -1323,7 +1411,7 @@
       "id": "exam-v1",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : eau",
+      "prompt": "Traduis en japonais : eau",
       "answers": [
         "水",
         "みず"
@@ -1334,7 +1422,7 @@
       "id": "exam-v2",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : livre",
+      "prompt": "Traduis en japonais : livre",
       "answers": [
         "本",
         "ほん"
@@ -1345,7 +1433,7 @@
       "id": "exam-v3",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : université",
+      "prompt": "Traduis en japonais : université",
       "answers": [
         "大学",
         "だいがく"
@@ -1356,10 +1444,11 @@
       "id": "exam-v4",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : Japon",
+      "prompt": "Traduis en japonais : Japon",
       "answers": [
         "日本",
-        "にほん"
+        "にほん",
+        "にっぽん"
       ],
       "explanation": "Réponse : 日本"
     },
@@ -1367,10 +1456,11 @@
       "id": "exam-v5",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Traduis : ami",
+      "prompt": "Traduis en japonais : ami",
       "answers": [
         "友達",
-        "ともだち"
+        "ともだち",
+        "友だち"
       ],
       "explanation": "Réponse : 友達"
     },
@@ -1378,7 +1468,7 @@
       "id": "exam-v6",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Que signifie 仕事 ?",
+      "prompt": "Traduis en français : 仕事",
       "answers": [
         "Travail"
       ],
@@ -1388,7 +1478,7 @@
       "id": "exam-v7",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Que signifie 猫 ?",
+      "prompt": "Traduis en français : 猫",
       "answers": [
         "Chat",
         "Un chat"
@@ -1399,7 +1489,7 @@
       "id": "exam-v8",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Que signifie 明日 ?",
+      "prompt": "Traduis en français : 明日",
       "answers": [
         "Demain"
       ],
@@ -1409,7 +1499,7 @@
       "id": "exam-v9",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Que signifie 英語 ?",
+      "prompt": "Traduis en français : 英語",
       "answers": [
         "Anglais",
         "Langue anglaise"
@@ -1420,7 +1510,7 @@
       "id": "exam-v10",
       "section": "vocabulary",
       "kind": "text",
-      "prompt": "Que signifie 名前 ?",
+      "prompt": "Traduis en français : 名前",
       "answers": [
         "Nom",
         "Prénom"
@@ -1489,50 +1579,50 @@
       "explanation": "Réponse : ではありません"
     },
     {
-      "id": "exam-g7",
+      "id": "exam-g7-stab",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Quel hiragana correspond à ke ?",
+      "prompt": "田中___日本人です。 (particule de thème)",
       "answers": [
-        "け"
+        "は"
       ],
-      "explanation": "Réponse : け"
+      "explanation": "は introduit le thème."
     },
     {
-      "id": "exam-g8",
+      "id": "exam-g8-stab",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Quel hiragana correspond à so ?",
+      "prompt": "私___学生です。 (moi aussi)",
       "answers": [
-        "そ"
+        "も"
       ],
-      "explanation": "Réponse : そ"
+      "explanation": "も signifie aussi."
     },
     {
-      "id": "exam-g9",
+      "id": "exam-g9-stab",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Quel hiragana correspond à shi ?",
+      "prompt": "東京___大学 (lien entre noms)",
       "answers": [
-        "し"
+        "の"
       ],
-      "explanation": "Réponse : し"
+      "explanation": "の relie les noms."
     },
     {
-      "id": "exam-g10",
+      "id": "exam-g10-stab",
       "section": "grammar",
       "kind": "text",
-      "prompt": "Quel hiragana correspond à u ?",
+      "prompt": "会社員です___。 (question)",
       "answers": [
-        "う"
+        "か"
       ],
-      "explanation": "Réponse : う"
+      "explanation": "か marque la question."
     },
     {
       "id": "exam-r1",
       "section": "reading",
       "kind": "text",
-      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nQuel est son nom ?",
+      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nQuel est son nom ? Réponds en français.",
       "answers": [
         "Mari",
         "マリ"
@@ -1543,7 +1633,7 @@
       "id": "exam-r2",
       "section": "reading",
       "kind": "text",
-      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nQuelle est sa nationalité ?",
+      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nQuelle est sa nationalité ? Réponds en français.",
       "answers": [
         "Française",
         "Français"
@@ -1554,7 +1644,7 @@
       "id": "exam-r3",
       "section": "reading",
       "kind": "text",
-      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nQuel est son statut ?",
+      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nQuel est son statut ? Réponds en français.",
       "answers": [
         "Étudiante",
         "Étudiant"
@@ -1565,7 +1655,7 @@
       "id": "exam-r4",
       "section": "reading",
       "kind": "text",
-      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nDans quelle ville est son université ?",
+      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nDans quelle ville est son université ? Réponds en français.",
       "answers": [
         "Paris",
         "パリ"
@@ -1576,7 +1666,7 @@
       "id": "exam-r5",
       "section": "reading",
       "kind": "text",
-      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nLe texte indique-t-il qu’elle est employée d’entreprise ?",
+      "prompt": "はじめまして。マリです。フランス人です。学生です。パリの大学の学生です。\nLe texte indique-t-il qu’elle est employée d’entreprise ? Réponds en français.",
       "answers": [
         "Non"
       ],
@@ -1586,7 +1676,7 @@
       "id": "exam-r6",
       "section": "reading",
       "kind": "text",
-      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nQuel est son nom ?",
+      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nQuel est son nom ? Réponds en français.",
       "answers": [
         "Tanaka",
         "田中"
@@ -1597,7 +1687,7 @@
       "id": "exam-r7",
       "section": "reading",
       "kind": "text",
-      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nQuelle est sa nationalité ?",
+      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nQuelle est sa nationalité ? Réponds en français.",
       "answers": [
         "Japonaise",
         "Japonais"
@@ -1608,7 +1698,7 @@
       "id": "exam-r8",
       "section": "reading",
       "kind": "text",
-      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nQuel est son statut ?",
+      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nQuel est son statut ? Réponds en français.",
       "answers": [
         "Employé",
         "Employée",
@@ -1621,7 +1711,7 @@
       "id": "exam-r9",
       "section": "reading",
       "kind": "text",
-      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nDans quelle ville est son entreprise ?",
+      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nDans quelle ville est son entreprise ? Réponds en français.",
       "answers": [
         "Tokyo",
         "東京"
@@ -1632,7 +1722,7 @@
       "id": "exam-r10",
       "section": "reading",
       "kind": "text",
-      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nEst-ce un étudiant ?",
+      "prompt": "こんにちは。田中です。日本人です。会社員です。学生ではありません。東京の会社の会社員です。\nEst-ce un étudiant ? Réponds en français.",
       "answers": [
         "Non"
       ],
@@ -1645,7 +1735,17 @@
       "prompt": "Traduis à l’écrit : Je suis Ken. Je suis japonais. Je suis employé d’entreprise.",
       "answers": [
         "ケンです。日本人です。会社員です。",
-        "私はケンです。日本人です。会社員です。"
+        "私はケンです。日本人です。会社員です。",
+        "ケンです。日本人です。かいしゃいんです。",
+        "ケンです。にほんじんです。会社員です。",
+        "ケンです。にほんじんです。かいしゃいんです。",
+        "ケンです。日本じんです。会社員です。",
+        "ケンです。日本じんです。かいしゃいんです。",
+        "私はケンです。日本人です。かいしゃいんです。",
+        "私はケンです。にほんじんです。会社員です。",
+        "私はケンです。にほんじんです。かいしゃいんです。",
+        "私はケンです。日本じんです。会社員です。",
+        "私はケンです。日本じんです。かいしゃいんです。"
       ],
       "explanation": "Réponse attendue : ケンです。日本人です。会社員です。",
       "units": [
@@ -1654,10 +1754,18 @@
           "私はケンです"
         ],
         [
-          "日本人です"
+          "日本人です",
+          "にほんじんです",
+          "日本じんです",
+          "私は日本人です",
+          "私は日本じんです",
+          "わたしはにほんじんです"
         ],
         [
-          "会社員です"
+          "会社員です",
+          "かいしゃいんです",
+          "私は会社員です",
+          "わたしはかいしゃいんです"
         ]
       ]
     },
@@ -1668,53 +1776,75 @@
       "prompt": "Traduis à l’écrit : Êtes-vous japonais ? Non, je ne suis pas japonais.",
       "answers": [
         "日本人ですか。いいえ、日本人ではありません。",
-        "日本人ですか。いいえ、日本人じゃありません。"
+        "日本人ですか。いいえ、日本人じゃありません。",
+        "日本人ですか。いいえ、にほんじんではありません。",
+        "日本人ですか。いいえ、日本じんではありません。",
+        "にほんじんですか。いいえ、日本人ではありません。",
+        "にほんじんですか。いいえ、にほんじんではありません。",
+        "にほんじんですか。いいえ、日本じんではありません。",
+        "日本じんですか。いいえ、日本人ではありません。",
+        "日本じんですか。いいえ、にほんじんではありません。",
+        "日本じんですか。いいえ、日本じんではありません。",
+        "日本人ですか。いいえ、にほんじんじゃありません。",
+        "日本人ですか。いいえ、日本じんじゃありません。",
+        "にほんじんですか。いいえ、日本人じゃありません。",
+        "にほんじんですか。いいえ、にほんじんじゃありません。",
+        "にほんじんですか。いいえ、日本じんじゃありません。",
+        "日本じんですか。いいえ、日本人じゃありません。",
+        "日本じんですか。いいえ、にほんじんじゃありません。",
+        "日本じんですか。いいえ、日本じんじゃありません。"
       ],
       "explanation": "Réponse attendue : 日本人ですか。いいえ、日本人ではありません。",
       "units": [
         [
-          "日本人ですか"
+          "日本人ですか",
+          "にほんじんですか",
+          "日本じんですか"
         ],
         [
           "いいえ、日本人ではありません",
-          "いいえ、日本人じゃありません"
+          "いいえ、日本人じゃありません",
+          "いいえ、にほんじんではありません",
+          "いいえ、日本じんではありません",
+          "いいえ、にほんじんじゃありません",
+          "いいえ、日本じんじゃありません"
         ]
       ]
     },
     {
-      "id": "exam-l1",
+      "id": "exam-l1-stab",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Quel est le statut professionnel de la personne ? Réponds en français.",
       "answers": [
-        "Je suis employé",
-        "Je suis employée",
-        "Je suis employé d’entreprise",
-        "Je suis salarié",
-        "Je suis salariée"
+        "employé",
+        "employée",
+        "salarié",
+        "salariée",
+        "employé d’entreprise"
       ],
-      "explanation": "私は会社員です。 — Je suis employé",
+      "explanation": "会社員 désigne un salarié.",
       "audio": "私は会社員です。"
     },
     {
-      "id": "exam-l2",
+      "id": "exam-l2-stab",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Quel métier est évoqué ? Réponds en français.",
       "answers": [
-        "Êtes-vous enseignant",
-        "Êtes-vous enseignante",
-        "Es-tu enseignant",
-        "Es-tu enseignante"
+        "enseignant",
+        "enseignante",
+        "professeur",
+        "professeure"
       ],
-      "explanation": "先生ですか。 — Êtes-vous enseignant",
+      "explanation": "先生 désigne ici un enseignant.",
       "audio": "先生ですか。"
     },
     {
       "id": "exam-l3",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Moi aussi je suis japonais",
         "Moi aussi je suis japonaise"
@@ -1723,22 +1853,22 @@
       "audio": "私も日本人です。"
     },
     {
-      "id": "exam-l4",
+      "id": "exam-l4-stab",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Quelle nationalité la personne nie-t-elle avoir ? Réponds en français.",
       "answers": [
-        "Je ne suis pas français",
-        "Je ne suis pas française"
+        "français",
+        "française"
       ],
-      "explanation": "フランス人ではありません。 — Je ne suis pas français",
+      "explanation": "フランス人ではありません nie la nationalité française.",
       "audio": "フランス人ではありません。"
     },
     {
       "id": "exam-l5",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. Réponds en français.",
       "answers": [
         "Enchanté",
         "Enchantée"
@@ -1763,7 +1893,8 @@
       "kind": "text",
       "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Êtes-vous français ?",
       "answers": [
-        "フランス人ですか。"
+        "フランス人ですか。",
+        "フランスじんですか。"
       ],
       "explanation": "Réponse attendue : フランス人ですか。"
     },
@@ -1774,7 +1905,9 @@
       "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis aussi enseignant.",
       "answers": [
         "私も先生です。",
-        "私も教師です。"
+        "私も教師です。",
+        "私もせんせいです。",
+        "私もきょうしです。"
       ],
       "explanation": "Réponse attendue : 私も先生です。"
     },
@@ -1786,7 +1919,12 @@
       "answers": [
         "会社員ではありません。",
         "会社員じゃありません。",
-        "私は会社員ではありません。"
+        "私は会社員ではありません。",
+        "かいしゃいんではありません。",
+        "かいしゃいんじゃありません。",
+        "私はかいしゃいんではありません。",
+        "私は会社員じゃありません。",
+        "わたしはかいしゃいんじゃありません。"
       ],
       "explanation": "Réponse attendue : 会社員ではありません。"
     },

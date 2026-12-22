@@ -7,9 +7,10 @@ export function japaneseLab(panel,speak,store){
  const update=()=>score.textContent=`XP du laboratoire : ${earned.size*5} (sans effet sur la progression officielle)`;
  const award=(key)=>{store.award(key);earned=store.earned();update()};
  for(const [k,t] of Object.entries({hiragana:'Hiragana',katakana:'Katakana',kanji:'Kanji'}))btn(nav,t,()=>{group=k;index=0;render()});
- for(const [k,t] of Object.entries({study:'Étudier',visual:'Reconnaissance visuelle',audio:'Reconnaissance audio',draw:'Écriture manuscrite'}))btn(tools,t,()=>{mode=k;render()});
+ for(const [k,t] of Object.entries({study:'Lire et écouter',visual:'Reconnaître — lecture',audio:'Reconnaître — son',draw:'Tracer — non noté'}))btn(tools,t,()=>{mode=k;render()});
  btn(tools,'Afficher / masquer les aides',()=>{hints=!hints;render()});
  function render(){body.replaceChildren();const items=groups[group],item=items[index];el(body,'p',`${index+1} / ${items.length}`);const controls=el(body,'nav');btn(controls,'Précédent',()=>{index=(index+items.length-1)%items.length;render()});btn(controls,'Suivant',()=>{index=(index+1)%items.length;render()});
+ if(mode==='study'){const grid=el(body,'div');grid.className='kana-grid';items.forEach((c,i)=>{const b=btn(grid,'',()=>{index=i;render();speak(c.audio,'ja')});el(b,'span',c.symbol).className='kana-symbol';if(hints)el(b,'span',c.reading).className='kana-caption';b.setAttribute('aria-label','Écouter '+c.symbol);b.setAttribute('aria-pressed',String(i===index))});}
  if(mode!=='audio'){const h=el(body,'h2',item.symbol);h.style.fontSize='64px';}
  if(mode==='study'||mode==='draw'){if(hints)el(body,'p',item.reading+(item.meaning?' — '+item.meaning:''));btn(body,'Écouter le caractère',()=>speak(item.audio,'ja'));}
  if(mode==='visual'){const input=el(body,'input');input.setAttribute('aria-label','Lecture du caractère');const feedback=el(body,'p');btn(body,'Vérifier la lecture',()=>{const ok=matches(item,input.value);feedback.textContent=ok?'Correct.':'À revoir : '+item.reading;if(ok)award(group+index+mode)});}

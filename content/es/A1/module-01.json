@@ -21,18 +21,40 @@
         "Buenas noches",
         "¿Qué tal?",
         "Gracias"
+      ],
+      "audioTranslations": [
+        "Bonjour",
+        "Bonjour (matin)",
+        "Bonjour (après-midi)",
+        "Bonsoir / bonne nuit",
+        "Comment ça va ?",
+        "Merci"
       ]
     },
     {
       "title": "2. Sons et orthographe",
-      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?.\nDans la majeure partie de l’Amérique latine, s, z et c devant e/i se prononcent /s/ ; dans une grande partie de l’Espagne, z et c devant e/i se prononcent /θ/.\n\nÀ retenir : Le h est muet dans hola. Le ñ de español est distinct du n.",
+      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?.\nDans la majeure partie de l’Amérique latine, s, z et c devant e/i se prononcent /s/ ; dans une grande partie de l’Espagne, z et c devant e/i se prononcent /θ/.\n\nÀ retenir : Le h est muet dans hola. Le ñ de español est distinct du n.\n\nDans pero, la pointe de la langue touche brièvement les alvéoles derrière les dents supérieures ; dans perro, elle vibre plusieurs fois. En début de mot, le r est également fort, comme dans rojo.",
       "audioExamples": [
         "casa",
         "gente",
         "niño",
         "pero",
         "perro",
-        "hola"
+        "hola",
+        "pero",
+        "perro",
+        "rojo"
+      ],
+      "audioTranslations": [
+        "Maison",
+        "Gens",
+        "Enfant",
+        "Mais",
+        "Chien",
+        "Bonjour",
+        "Mais",
+        "Chien",
+        "Rouge"
       ]
     },
     {
@@ -42,6 +64,11 @@
         "Soy médica",
         "Estoy cansada",
         "Estoy en Madrid"
+      ],
+      "audioTranslations": [
+        "Je suis médecin",
+        "Je suis fatiguée",
+        "Je suis à Madrid"
       ]
     },
     {
@@ -52,16 +79,28 @@
         "Hablas",
         "Vivimos",
         "¿Hablas español?"
+      ],
+      "audioTranslations": [
+        "Je parle",
+        "Tu parles",
+        "Nous vivons",
+        "Parles-tu espagnol ?"
       ]
     },
     {
       "title": "5. Tener, articles et accords",
-      "text": "Tener exprime possession et âge : Tengo un libro. Tengo veinte años. Les articles el/la et un/una s’accordent avec le nom. Soy francesa / francés : la nationalité s’accorde avec la personne. Me llamo Ana signifie Je m’appelle Ana ; ¿Cómo te llamas? demande le prénom. El agua est féminin : el remplace la devant le a tonique au singulier. On dit el agua fría, las aguas.\n\nÀ retenir : Tengo hambre signifie j’ai faim. Hay un libro signifie il y a un livre : hay ne varie pas au pluriel.",
+      "text": "Tener exprime possession et âge : Tengo un libro. Tengo veinte años. Les articles el/la et un/una s’accordent avec le nom. Soy francesa / francés : la nationalité s’accorde avec la personne. Me llamo Ana signifie Je m’appelle Ana ; ¿Cómo te llamas? demande le prénom. El agua est féminin : el remplace la devant le a tonique au singulier. On dit el agua fría, las aguas.\n\nÀ retenir : Tengo hambre signifie j’ai faim. Hay un libro signifie il y a un livre : hay ne varie pas au pluriel.\n\nTener — possession, âge et sensations : Tengo hambre (j’ai faim).\n\nHaber — auxiliaire des temps composés : He comido (j’ai mangé). Il ne signifie pas posséder. Cette construction sera étudiée plus tard.\n\nHay — forme impersonnelle de haber : Hay un libro / Hay dos libros (il y a un livre / deux livres).",
       "audioExamples": [
         "Tengo un libro",
         "Tengo veinte años",
         "Me llamo Ana",
         "El agua"
+      ],
+      "audioTranslations": [
+        "J’ai un livre",
+        "J’ai vingt ans",
+        "Je m’appelle Ana",
+        "L’eau"
       ]
     },
     {
@@ -72,6 +111,12 @@
         "Me llamo Diego",
         "Soy Lucía, de Sevilla",
         "Mucho gusto"
+      ],
+      "audioTranslations": [
+        "Salut ! Comment t’appelles-tu ?",
+        "Je m’appelle Diego",
+        "Je suis Lucía, de Séville",
+        "Enchanté"
       ]
     },
     {
@@ -85,6 +130,15 @@
         "Un café, por favor",
         "Aquí tiene",
         "Muchas gracias"
+      ],
+      "audioTranslations": [
+        "Où travailles-tu ?",
+        "Je travaille dans un bureau",
+        "Parles-tu anglais ?",
+        "Oui, un peu",
+        "Un café, s’il vous plaît",
+        "Voici",
+        "Merci beaucoup"
       ]
     }
   ],
@@ -134,7 +188,9 @@
       "id": "v6",
       "target": "Adiós",
       "fr": "Au revoir",
-      "targetVariants": [],
+      "targetVariants": [
+        "Hasta luego"
+      ],
       "frVariants": []
     },
     {
@@ -171,7 +227,10 @@
       "id": "v11",
       "target": "Perdón",
       "fr": "Pardon",
-      "targetVariants": [],
+      "targetVariants": [
+        "Disculpa",
+        "Disculpe"
+      ],
       "frVariants": []
     },
     {
@@ -470,6 +529,10 @@
           "fr": "Tu es"
         },
         {
+          "target": "Vos sos",
+          "fr": "Tu es (voseo)"
+        },
+        {
           "target": "Él / Ella / Usted es",
           "fr": "Il/elle est, vous êtes (politesse)"
         },
@@ -497,6 +560,10 @@
         {
           "target": "Tú estás",
           "fr": "Tu es"
+        },
+        {
+          "target": "Vos estás",
+          "fr": "Tu es (voseo)"
         },
         {
           "target": "Él / Ella / Usted está",
@@ -528,6 +595,10 @@
           "fr": "Tu as"
         },
         {
+          "target": "Vos tenés",
+          "fr": "Tu as (voseo)"
+        },
+        {
           "target": "Él / Ella / Usted tiene",
           "fr": "Il/elle a, vous avez"
         },
@@ -555,6 +626,10 @@
         {
           "target": "Tú hablas",
           "fr": "Tu parles"
+        },
+        {
+          "target": "Vos hablás",
+          "fr": "Tu parles (voseo)"
         },
         {
           "target": "Él / Ella / Usted habla",
@@ -586,6 +661,10 @@
           "fr": "Tu vis"
         },
         {
+          "target": "Vos vivís",
+          "fr": "Tu vis (voseo)"
+        },
+        {
           "target": "Él / Ella / Usted vive",
           "fr": "Il/elle vit, vous vivez"
         },
@@ -613,6 +692,10 @@
         {
           "target": "Tú trabajas",
           "fr": "Tu travailles"
+        },
+        {
+          "target": "Vos trabajás",
+          "fr": "Tu travailles (voseo)"
         },
         {
           "target": "Él / Ella / Usted trabaja",
@@ -1251,47 +1334,48 @@
       "id": "exam-v1",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : au revoir",
+      "prompt": "Traduis en espagnol : au revoir",
       "answers": [
-        "Adiós"
+        "Adiós",
+        "Hasta luego"
       ],
       "explanation": "Adiós sert à prendre congé."
     },
     {
-      "id": "exam-v2",
+      "id": "exam-v2-stab",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : demain",
+      "prompt": "Traduis en français : Mañana",
       "answers": [
-        "Mañana"
+        "demain"
       ],
-      "explanation": "Mañana indique le lendemain."
+      "explanation": "Mañana — demain"
     },
     {
-      "id": "exam-v3",
+      "id": "exam-v3-stab",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : le pays",
+      "prompt": "Traduis en français : El país",
       "answers": [
-        "El país"
+        "le pays"
       ],
-      "explanation": "País porte un accent."
+      "explanation": "El país — le pays"
     },
     {
-      "id": "exam-v4",
+      "id": "exam-v4-stab",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : le livre",
+      "prompt": "Traduis en français : El libro",
       "answers": [
-        "El libro"
+        "le livre"
       ],
-      "explanation": "Libro est masculin."
+      "explanation": "El libro — le livre"
     },
     {
       "id": "exam-v5",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : de rien",
+      "prompt": "Traduis en espagnol : de rien",
       "answers": [
         "De nada"
       ],
@@ -1301,37 +1385,37 @@
       "id": "exam-v6",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : maintenant",
+      "prompt": "Traduis en espagnol : maintenant",
       "answers": [
         "Ahora"
       ],
       "explanation": "Ahora indique le moment présent."
     },
     {
-      "id": "exam-v7",
+      "id": "exam-v7-stab",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : le travail",
+      "prompt": "Traduis en français : El trabajo",
       "answers": [
-        "El trabajo"
+        "le travail"
       ],
-      "explanation": "Trabajo est masculin."
+      "explanation": "El trabajo — le travail"
     },
     {
-      "id": "exam-v8",
+      "id": "exam-v8-stab",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : l’eau",
+      "prompt": "Traduis en français : El agua",
       "answers": [
-        "El agua"
+        "l’eau"
       ],
-      "explanation": "Agua prend el au singulier malgré son genre féminin."
+      "explanation": "El agua — l’eau"
     },
     {
       "id": "exam-v9",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : la ville",
+      "prompt": "Traduis en espagnol : la ville",
       "answers": [
         "La ciudad"
       ],
@@ -1341,9 +1425,11 @@
       "id": "exam-v10",
       "kind": "text",
       "section": "vocabulary",
-      "prompt": "Traduis : pardon",
+      "prompt": "Traduis en espagnol : pardon",
       "answers": [
-        "Perdón"
+        "Perdón",
+        "Disculpa",
+        "Disculpe"
       ],
       "explanation": "Perdón porte un accent."
     },
@@ -1451,7 +1537,7 @@
       "id": "exam-r1",
       "kind": "text",
       "section": "reading",
-      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nQuel est son prénom ?",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nQuel est son prénom ? (Réponds en français.)",
       "answers": [
         "Elena"
       ],
@@ -1461,7 +1547,7 @@
       "id": "exam-r2",
       "kind": "text",
       "section": "reading",
-      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDe quel pays vient-elle ?",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDe quel pays vient-elle ? (Réponds en français.)",
       "answers": [
         "Chili"
       ],
@@ -1471,7 +1557,7 @@
       "id": "exam-r3",
       "kind": "text",
       "section": "reading",
-      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDans quelle ville vit-elle ?",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDans quelle ville vit-elle ? (Réponds en français.)",
       "answers": [
         "Madrid"
       ],
@@ -1481,7 +1567,7 @@
       "id": "exam-r4",
       "kind": "text",
       "section": "reading",
-      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù travaille-t-elle ?",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù travaille-t-elle ? (Réponds en français.)",
       "answers": [
         "Dans un bureau"
       ],
@@ -1491,7 +1577,7 @@
       "id": "exam-r5",
       "kind": "text",
       "section": "reading",
-      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù est-elle aujourd’hui ?",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù est-elle aujourd’hui ? (Réponds en français.)",
       "answers": [
         "À la maison"
       ],
@@ -1501,7 +1587,7 @@
       "id": "exam-r6",
       "kind": "text",
       "section": "reading",
-      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son prénom ?",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son prénom ? (Réponds en français.)",
       "answers": [
         "Andrés"
       ],
@@ -1511,7 +1597,7 @@
       "id": "exam-r7",
       "kind": "text",
       "section": "reading",
-      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nDe quel pays vient-il ?",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nDe quel pays vient-il ? (Réponds en français.)",
       "answers": [
         "Colombie"
       ],
@@ -1521,7 +1607,7 @@
       "id": "exam-r8",
       "kind": "text",
       "section": "reading",
-      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nOù habite-t-il ?",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nOù habite-t-il ? (Réponds en français.)",
       "answers": [
         "Málaga"
       ],
@@ -1531,7 +1617,7 @@
       "id": "exam-r9",
       "kind": "text",
       "section": "reading",
-      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son statut ?",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son statut ? (Réponds en français.)",
       "answers": [
         "Étudiant"
       ],
@@ -1541,7 +1627,7 @@
       "id": "exam-r10",
       "kind": "text",
       "section": "reading",
-      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nDe quelle langue est son livre ?",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nDe quelle langue est son livre ? (Réponds en français.)",
       "answers": [
         "Français"
       ],
@@ -1551,7 +1637,7 @@
       "id": "exam-l1",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. (Réponds en français.)",
       "answers": [
         "Elle habite à Grenade",
         "Elle vit à Grenade"
@@ -1563,7 +1649,7 @@
       "id": "exam-l2",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. (Réponds en français.)",
       "answers": [
         "Nous sommes d’Argentine"
       ],
@@ -1574,7 +1660,7 @@
       "id": "exam-l3",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. (Réponds en français.)",
       "answers": [
         "J’ai une amie"
       ],
@@ -1585,7 +1671,7 @@
       "id": "exam-l4",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. (Réponds en français.)",
       "answers": [
         "Aujourd’hui je travaille à la maison"
       ],
@@ -1596,7 +1682,7 @@
       "id": "exam-l5",
       "kind": "listen",
       "section": "listening",
-      "prompt": "Traduis la phrase entendue.",
+      "prompt": "Traduis la phrase entendue. (Réponds en français.)",
       "answers": [
         "Parles-tu français ?",
         "Parlez-vous français ?",
@@ -1612,22 +1698,28 @@
       "prompt": "Traduis à l’écrit : Je m’appelle Eva. Je viens de France. J’habite à Lyon. Je parle français.",
       "answers": [
         "Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
-        "Me llamo Eva. Vengo de Francia. Vivo en Lyon. Hablo francés."
+        "Me llamo Eva. Vengo de Francia. Vivo en Lyon. Hablo francés.",
+        "Yo me llamo Eva. Yo soy de Francia. Yo vivo en Lyon. Yo hablo francés."
       ],
       "explanation": "Réponse attendue : Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
       "units": [
         [
-          "Me llamo Eva"
+          "Me llamo Eva",
+          "Yo me llamo Eva"
         ],
         [
           "Soy de Francia",
-          "Vengo de Francia"
+          "Vengo de Francia",
+          "Yo soy de Francia",
+          "Yo vengo de Francia"
         ],
         [
-          "Vivo en Lyon"
+          "Vivo en Lyon",
+          "Yo vivo en Lyon"
         ],
         [
-          "Hablo francés"
+          "Hablo francés",
+          "Yo hablo francés"
         ]
       ]
     },
@@ -1638,7 +1730,8 @@
       "prompt": "Traduis à l’écrit : Où travailles-tu ? Je travaille dans un bureau.",
       "answers": [
         "¿Dónde trabajas? Trabajo en una oficina.",
-        "¿Dónde trabajas tú? Trabajo en una oficina."
+        "¿Dónde trabajas tú? Trabajo en una oficina.",
+        "¿Dónde trabajas? Yo trabajo en una oficina."
       ],
       "explanation": "Réponse attendue : ¿Dónde trabajas? Trabajo en una oficina.",
       "units": [
@@ -1647,7 +1740,8 @@
           "Dónde trabajas tú"
         ],
         [
-          "Trabajo en una oficina"
+          "Trabajo en una oficina",
+          "Yo trabajo en una oficina"
         ]
       ]
     },
