@@ -17,3 +17,6 @@ Le laboratoire propose neuf activités distinctes dans six compétences pour cha
 
 ## V0.69
 Module pilote portugais enrichi : 7 leçons, 48 entrées lexicales, 9 verbes, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 productions orales, 2 écrites et 42 questions d’examen. Parcours officiel et sauvegardes inchangés. Productions libres non notées.
+
+## V0.70
+Modules pilotes espagnol et anglais enrichis indépendamment : chacun 7 leçons, 48 entrées lexicales, 6 verbes, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 productions orales, 2 écrites et 42 activités d’examen. Portugais et japonais inchangés. Productions libres non notées, aucun déblocage officiel. 

@@ -5,41 +5,581 @@
   "level": "A1",
   "title": "Premiers pas",
   "objectives": [
-    "Saluer",
-    "Se présenter simplement"
+    "Saluer et prendre congé selon le contexte",
+    "Se présenter et poser des questions simples",
+    "Utiliser les verbes essentiels au présent",
+    "Comprendre une courte présentation"
   ],
   "lessons": [
     {
-      "title": "Première présentation",
-      "text": "I am a student. — Je suis étudiant."
+      "title": "1. Greetings and introductions",
+      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis."
     },
     {
-      "title": "Saluer et remercier",
-      "text": "Hello — Bonjour. Thank you — Merci."
+      "title": "2. Sons et orthographe",
+      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t."
+    },
+    {
+      "title": "3. To be — être",
+      "text": "I am, you are, he/she/it is. We are, you are, they are. Le verbe be exprime identité, état, âge et lieu : I am a student. I am tired. I am twenty. I am in London. Négation : I am not. Question : Are you a student? Le verbe précède le sujet."
+    },
+    {
+      "title": "4. Présent simple",
+      "text": "Pour les habitudes et faits : I work, you work, we work, they work. He works, she works. À la troisième personne, on ajoute généralement -s ; study devient studies, go devient goes. Les questions utilisent do/does : Do you work? Does she work? Après does, le verbe reste à la base."
+    },
+    {
+      "title": "5. Have, articles et négation",
+      "text": "Have exprime la possession : I have a book. She has a book. L’âge utilise be, pas have. A devant un son consonne, an devant un son voyelle : a student, an engineer. Le présent simple négatif utilise don’t/doesn’t : I don’t speak German. She doesn’t work here."
+    },
+    {
+      "title": "6. Dialogue : first meeting",
+      "text": "Maya: Hi! What’s your name? — Salut ! Comment t’appelles-tu ?\nBen: I’m Ben. And you? — Je suis Ben. Et toi ?\nMaya: I’m Maya. I’m from Canada. — Je suis Maya. Je viens du Canada.\nBen: Nice to meet you. — Enchanté."
+    },
+    {
+      "title": "7. Dialogues : work and café",
+      "text": "A: What do you do? — Que fais-tu dans la vie ?\nB: I work in an office. — Je travaille dans un bureau.\nA: Do you speak French? — Parles-tu français ?\nB: Yes, a little. — Oui, un peu.\nAu café : A coffee, please. — Un café, s’il vous plaît.\nHere you are. — Voilà.\nThank you. — Merci."
     }
   ],
   "vocabulary": [
     {
-      "id": "hello",
+      "id": "v1",
       "target": "Hello",
-      "fr": "Bonjour"
+      "fr": "Bonjour",
+      "targetVariants": [
+        "Hi"
+      ],
+      "frVariants": [
+        "Salut"
+      ]
     },
     {
-      "id": "thanks",
+      "id": "v2",
+      "target": "Good morning",
+      "fr": "Bonjour le matin",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v3",
+      "target": "Good afternoon",
+      "fr": "Bonjour l’après-midi",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v4",
+      "target": "Good evening",
+      "fr": "Bonsoir",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v5",
+      "target": "Good night",
+      "fr": "Bonne nuit",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v6",
+      "target": "Goodbye",
+      "fr": "Au revoir",
+      "targetVariants": [
+        "Bye"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v7",
+      "target": "See you later",
+      "fr": "À plus tard",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v8",
       "target": "Thank you",
       "fr": "Merci",
       "targetVariants": [
         "Thanks"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v9",
+      "target": "You’re welcome",
+      "fr": "De rien",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v10",
+      "target": "Please",
+      "fr": "S’il vous plaît",
+      "targetVariants": [],
+      "frVariants": [
+        "S’il te plaît"
       ]
+    },
+    {
+      "id": "v11",
+      "target": "Sorry",
+      "fr": "Désolé",
+      "targetVariants": [],
+      "frVariants": [
+        "Désolée"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "Nice to meet you",
+      "fr": "Enchanté",
+      "targetVariants": [],
+      "frVariants": [
+        "Enchantée"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "Yes",
+      "fr": "Oui",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v14",
+      "target": "No",
+      "fr": "Non",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v15",
+      "target": "A little",
+      "fr": "Un peu",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v16",
+      "target": "Here",
+      "fr": "Ici",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v17",
+      "target": "There",
+      "fr": "Là",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v18",
+      "target": "Today",
+      "fr": "Aujourd’hui",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v19",
+      "target": "Tomorrow",
+      "fr": "Demain",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v20",
+      "target": "Now",
+      "fr": "Maintenant",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v21",
+      "target": "Name",
+      "fr": "Nom",
+      "targetVariants": [],
+      "frVariants": [
+        "Prénom"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "Country",
+      "fr": "Pays",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v23",
+      "target": "City",
+      "fr": "Ville",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v24",
+      "target": "Home",
+      "fr": "Chez soi",
+      "targetVariants": [],
+      "frVariants": [
+        "Domicile"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "Office",
+      "fr": "Bureau",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v26",
+      "target": "Job",
+      "fr": "Emploi",
+      "targetVariants": [],
+      "frVariants": [
+        "Travail"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "Student",
+      "fr": "Étudiant",
+      "targetVariants": [],
+      "frVariants": [
+        "Étudiante"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "Engineer",
+      "fr": "Ingénieur",
+      "targetVariants": [],
+      "frVariants": [
+        "Ingénieure"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "Friend",
+      "fr": "Ami",
+      "targetVariants": [],
+      "frVariants": [
+        "Amie"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "Book",
+      "fr": "Livre",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v31",
+      "target": "Coffee",
+      "fr": "Café",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v32",
+      "target": "Water",
+      "fr": "Eau",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v33",
+      "target": "English",
+      "fr": "Anglais",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v34",
+      "target": "French",
+      "fr": "Français",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v35",
+      "target": "Spanish",
+      "fr": "Espagnol",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v36",
+      "target": "France",
+      "fr": "France",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v37",
+      "target": "Canada",
+      "fr": "Canada",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v38",
+      "target": "Be",
+      "fr": "Être",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v39",
+      "target": "Have",
+      "fr": "Avoir",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v40",
+      "target": "Speak",
+      "fr": "Parler",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v41",
+      "target": "Live",
+      "fr": "Vivre",
+      "targetVariants": [],
+      "frVariants": [
+        "Habiter"
+      ]
+    },
+    {
+      "id": "v42",
+      "target": "Work",
+      "fr": "Travailler",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v43",
+      "target": "Study",
+      "fr": "Étudier",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v44",
+      "target": "Go",
+      "fr": "Aller",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v45",
+      "target": "Where?",
+      "fr": "Où ?",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v46",
+      "target": "What?",
+      "fr": "Quoi ?",
+      "targetVariants": [],
+      "frVariants": [
+        "Quel ?"
+      ]
+    },
+    {
+      "id": "v47",
+      "target": "How?",
+      "fr": "Comment ?",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v48",
+      "target": "My name is",
+      "fr": "Je m’appelle",
+      "targetVariants": [],
+      "frVariants": []
     }
   ],
   "grammar": [
     {
-      "title": "be",
+      "title": "Be — être",
       "forms": [
         {
           "target": "I am",
           "fr": "Je suis"
+        },
+        {
+          "target": "You are",
+          "fr": "Tu es"
+        },
+        {
+          "target": "He / She / It is",
+          "fr": "Il/elle est"
+        },
+        {
+          "target": "We are",
+          "fr": "Nous sommes"
+        },
+        {
+          "target": "You (pluriel) are",
+          "fr": "Vous êtes"
+        },
+        {
+          "target": "They are",
+          "fr": "Ils/elles sont"
+        }
+      ]
+    },
+    {
+      "title": "Have — avoir",
+      "forms": [
+        {
+          "target": "I have",
+          "fr": "J’ai"
+        },
+        {
+          "target": "You have",
+          "fr": "Tu as"
+        },
+        {
+          "target": "He / She / It has",
+          "fr": "Il/elle a"
+        },
+        {
+          "target": "We have",
+          "fr": "Nous avons"
+        },
+        {
+          "target": "You (pluriel) have",
+          "fr": "Vous avez"
+        },
+        {
+          "target": "They have",
+          "fr": "Ils/elles ont"
+        }
+      ]
+    },
+    {
+      "title": "Speak — parler",
+      "forms": [
+        {
+          "target": "I speak",
+          "fr": "Je parle"
+        },
+        {
+          "target": "You speak",
+          "fr": "Tu parles"
+        },
+        {
+          "target": "He / She / It speaks",
+          "fr": "Il/elle parle"
+        },
+        {
+          "target": "We speak",
+          "fr": "Nous parlons"
+        },
+        {
+          "target": "You (pluriel) speak",
+          "fr": "Vous parlez"
+        },
+        {
+          "target": "They speak",
+          "fr": "Ils/elles parlent"
+        }
+      ]
+    },
+    {
+      "title": "Live — vivre",
+      "forms": [
+        {
+          "target": "I live",
+          "fr": "Je vis"
+        },
+        {
+          "target": "You live",
+          "fr": "Tu vis"
+        },
+        {
+          "target": "He / She / It lives",
+          "fr": "Il/elle vit"
+        },
+        {
+          "target": "We live",
+          "fr": "Nous vivons"
+        },
+        {
+          "target": "You (pluriel) live",
+          "fr": "Vous vivez"
+        },
+        {
+          "target": "They live",
+          "fr": "Ils/elles vivent"
+        }
+      ]
+    },
+    {
+      "title": "Work — travailler",
+      "forms": [
+        {
+          "target": "I work",
+          "fr": "Je travaille"
+        },
+        {
+          "target": "You work",
+          "fr": "Tu travailles"
+        },
+        {
+          "target": "He / She / It works",
+          "fr": "Il/elle travaille"
+        },
+        {
+          "target": "We work",
+          "fr": "Nous travaillons"
+        },
+        {
+          "target": "You (pluriel) work",
+          "fr": "Vous travaillez"
+        },
+        {
+          "target": "They work",
+          "fr": "Ils/elles travaillent"
+        }
+      ]
+    },
+    {
+      "title": "Study — étudier",
+      "forms": [
+        {
+          "target": "I study",
+          "fr": "J’étudie"
+        },
+        {
+          "target": "You study",
+          "fr": "Tu étudies"
+        },
+        {
+          "target": "He / She / It studies",
+          "fr": "Il/elle étudie"
+        },
+        {
+          "target": "We study",
+          "fr": "Nous étudions"
+        },
+        {
+          "target": "You (pluriel) study",
+          "fr": "Vous étudiez"
+        },
+        {
+          "target": "They study",
+          "fr": "Ils/elles étudient"
         }
       ]
     }
@@ -49,128 +589,1017 @@
       "id": "g1",
       "kind": "text",
       "section": "grammar",
-      "prompt": "I ___ a student.",
+      "prompt": "I ___ a student. (be)",
       "answers": [
         "am"
       ],
-      "explanation": "I am — Je suis",
+      "explanation": "I prend am.",
       "errors": [
         {
           "response": "is",
-          "explanation": "Avec I, on utilise am."
+          "explanation": "I prend am, pas is."
         }
       ]
+    },
+    {
+      "id": "g2",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "She ___ from Canada. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "She prend is."
+    },
+    {
+      "id": "g3",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "We ___ at home. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "We prend are."
+    },
+    {
+      "id": "g4",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "He ___ a book. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "Have devient has avec he."
+    },
+    {
+      "id": "g5",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I ___ English. (speak)",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "Base verbale avec I."
+    },
+    {
+      "id": "g6",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "She ___ in London. (live)",
+      "answers": [
+        "lives"
+      ],
+      "explanation": "Troisième personne : -s."
+    },
+    {
+      "id": "g7",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "He ___ in an office. (work)",
+      "answers": [
+        "works"
+      ],
+      "explanation": "Troisième personne : -s."
+    },
+    {
+      "id": "g8",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "She ___ French. (study)",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "Study devient studies."
+    },
+    {
+      "id": "g9",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I ___ not tired. (be)",
+      "answers": [
+        "am"
+      ],
+      "explanation": "Am not est la négation de am."
+    },
+    {
+      "id": "g10",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ you a student? (be)",
+      "answers": [
+        "Are"
+      ],
+      "explanation": "Inversion avec be."
+    },
+    {
+      "id": "g11",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ she at home? (be)",
+      "answers": [
+        "Is"
+      ],
+      "explanation": "Inversion avec is."
+    },
+    {
+      "id": "g12",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ you speak English? (do)",
+      "answers": [
+        "Do"
+      ],
+      "explanation": "Do introduit la question."
+    },
+    {
+      "id": "g13",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ he work here? (do)",
+      "answers": [
+        "Does"
+      ],
+      "explanation": "Does avec he."
+    },
+    {
+      "id": "g14",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Does she ___ in Paris? (live)",
+      "answers": [
+        "live"
+      ],
+      "explanation": "Après does, base verbale."
+    },
+    {
+      "id": "g15",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I ___ speak German. (négation contractée)",
+      "answers": [
+        "don't"
+      ],
+      "explanation": "Don't avec I."
+    },
+    {
+      "id": "g16",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "He ___ work here. (négation contractée)",
+      "answers": [
+        "doesn't"
+      ],
+      "explanation": "Doesn't avec he."
+    },
+    {
+      "id": "g17",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ engineer (article indéfini)",
+      "answers": [
+        "an"
+      ],
+      "explanation": "An devant le son voyelle."
+    },
+    {
+      "id": "g18",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ student (article indéfini)",
+      "answers": [
+        "a"
+      ],
+      "explanation": "A devant le son consonne."
+    },
+    {
+      "id": "g19",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I am twenty ___ old.",
+      "answers": [
+        "years"
+      ],
+      "explanation": "Years old indique l’âge."
+    },
+    {
+      "id": "g20",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "My ___ is Alex.",
+      "answers": [
+        "name"
+      ],
+      "explanation": "My name is sert à se présenter."
+    },
+    {
+      "id": "g21",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ do you live? (où)",
+      "answers": [
+        "Where"
+      ],
+      "explanation": "Where demande le lieu."
+    },
+    {
+      "id": "g22",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ are you from? (d’où)",
+      "answers": [
+        "Where"
+      ],
+      "explanation": "Where ... from demande l’origine."
+    },
+    {
+      "id": "g23",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I live ___ London. (à)",
+      "answers": [
+        "in"
+      ],
+      "explanation": "In devant une ville."
+    },
+    {
+      "id": "g24",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I am ___ France. (de)",
+      "answers": [
+        "from"
+      ],
+      "explanation": "From indique l’origine."
+    },
+    {
+      "id": "c0-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Be: I ___",
+      "answers": [
+        "am"
+      ],
+      "explanation": "Je suis"
+    },
+    {
+      "id": "c0-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Be: He ___",
+      "answers": [
+        "is"
+      ],
+      "explanation": "Il/elle est"
+    },
+    {
+      "id": "c0-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Be: They ___",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Ils/elles sont"
+    },
+    {
+      "id": "c1-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Have: I ___",
+      "answers": [
+        "have"
+      ],
+      "explanation": "J’ai"
+    },
+    {
+      "id": "c1-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Have: He ___",
+      "answers": [
+        "has"
+      ],
+      "explanation": "Il/elle a"
+    },
+    {
+      "id": "c1-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Have: They ___",
+      "answers": [
+        "have"
+      ],
+      "explanation": "Ils/elles ont"
+    },
+    {
+      "id": "c2-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Speak: I ___",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "Je parle"
+    },
+    {
+      "id": "c2-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Speak: He ___",
+      "answers": [
+        "speaks"
+      ],
+      "explanation": "Il/elle parle"
+    },
+    {
+      "id": "c2-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Speak: They ___",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "Ils/elles parlent"
+    },
+    {
+      "id": "c3-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Live: I ___",
+      "answers": [
+        "live"
+      ],
+      "explanation": "Je vis"
+    },
+    {
+      "id": "c3-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Live: He ___",
+      "answers": [
+        "lives"
+      ],
+      "explanation": "Il/elle vit"
+    },
+    {
+      "id": "c3-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Live: They ___",
+      "answers": [
+        "live"
+      ],
+      "explanation": "Ils/elles vivent"
+    },
+    {
+      "id": "c4-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Work: I ___",
+      "answers": [
+        "work"
+      ],
+      "explanation": "Je travaille"
+    },
+    {
+      "id": "c4-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Work: He ___",
+      "answers": [
+        "works"
+      ],
+      "explanation": "Il/elle travaille"
+    },
+    {
+      "id": "c4-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Work: They ___",
+      "answers": [
+        "work"
+      ],
+      "explanation": "Ils/elles travaillent"
+    },
+    {
+      "id": "c5-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Study: I ___",
+      "answers": [
+        "study"
+      ],
+      "explanation": "J’étudie"
+    },
+    {
+      "id": "c5-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Study: He ___",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "Il/elle étudie"
+    },
+    {
+      "id": "c5-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Study: They ___",
+      "answers": [
+        "study"
+      ],
+      "explanation": "Ils/elles étudient"
     },
     {
       "id": "l1",
       "kind": "listen",
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
-      "audio": "I am a student.",
       "answers": [
-        "Je suis étudiant.",
-        "Je suis étudiante."
+        "Je viens du Canada",
+        "Je suis du Canada"
       ],
-      "explanation": "I am a student. — Je suis étudiant."
+      "explanation": "I am from Canada. — Je viens du Canada",
+      "audio": "I am from Canada."
+    },
+    {
+      "id": "l2",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Elle est à la maison"
+      ],
+      "explanation": "She is at home. — Elle est à la maison",
+      "audio": "She is at home."
+    },
+    {
+      "id": "l3",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "J’ai un livre"
+      ],
+      "explanation": "I have a book. — J’ai un livre",
+      "audio": "I have a book."
+    },
+    {
+      "id": "l4",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Il parle anglais"
+      ],
+      "explanation": "He speaks English. — Il parle anglais",
+      "audio": "He speaks English."
+    },
+    {
+      "id": "l5",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Nous habitons à Londres"
+      ],
+      "explanation": "We live in London. — Nous habitons à Londres",
+      "audio": "We live in London."
+    },
+    {
+      "id": "l6",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je travaille dans un bureau"
+      ],
+      "explanation": "I work in an office. — Je travaille dans un bureau",
+      "audio": "I work in an office."
+    },
+    {
+      "id": "l7",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je ne parle pas espagnol"
+      ],
+      "explanation": "I don't speak Spanish. — Je ne parle pas espagnol",
+      "audio": "I don't speak Spanish."
+    },
+    {
+      "id": "l8",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je m’appelle Emma"
+      ],
+      "explanation": "My name is Emma. — Je m’appelle Emma",
+      "audio": "My name is Emma."
+    },
+    {
+      "id": "l9",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Où habites-tu ?"
+      ],
+      "explanation": "Where do you live? — Où habites-tu ?",
+      "audio": "Where do you live?"
+    },
+    {
+      "id": "l10",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Un café, s’il vous plaît"
+      ],
+      "explanation": "A coffee, please. — Un café, s’il vous plaît",
+      "audio": "A coffee, please."
     },
     {
       "id": "s1",
       "kind": "open",
       "section": "speaking",
-      "prompt": "Présente-toi à voix haute.",
-      "reference": "I am a student."
+      "prompt": "Salue le matin.",
+      "reference": "Good morning."
+    },
+    {
+      "id": "s2",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Remercie.",
+      "reference": "Thank you."
+    },
+    {
+      "id": "s3",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Donne ton prénom.",
+      "reference": "My name is Sam."
+    },
+    {
+      "id": "s4",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Demande le prénom.",
+      "reference": "What's your name?"
+    },
+    {
+      "id": "s5",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Indique ton origine.",
+      "reference": "I'm from France."
+    },
+    {
+      "id": "s6",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Indique ton domicile.",
+      "reference": "I live in Paris."
+    },
+    {
+      "id": "s7",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Dis que tu ne parles pas allemand.",
+      "reference": "I don't speak German."
+    },
+    {
+      "id": "s8",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Commande un café.",
+      "reference": "A coffee, please."
+    },
+    {
+      "id": "w1",
+      "kind": "open",
+      "section": "writing",
+      "prompt": "Écris deux phrases sur ton identité et ton domicile.",
+      "reference": "I'm a student. I live in Paris."
+    },
+    {
+      "id": "w2",
+      "kind": "open",
+      "section": "writing",
+      "prompt": "Écris une question sur la langue et une réponse.",
+      "reference": "Do you speak English? Yes, a little."
     }
   ],
   "scripts": [],
   "exam": [
     {
       "id": "exam-v1",
-      "section": "vocabulary",
       "kind": "text",
-      "prompt": "Quelle expression signifie « merci » ?",
+      "section": "vocabulary",
+      "prompt": "Traduis : demain",
       "answers": [
-        "Thank you",
-        "Thanks"
+        "Tomorrow"
       ],
-      "explanation": "Réponse attendue : Thank you"
+      "explanation": "Tomorrow indique le lendemain."
     },
     {
       "id": "exam-v2",
-      "section": "vocabulary",
       "kind": "text",
-      "prompt": "Que signifie « Hello » ?",
+      "section": "vocabulary",
+      "prompt": "Traduis : maintenant",
       "answers": [
-        "Bonjour",
-        "Salut"
+        "Now"
       ],
-      "explanation": "Réponse attendue : Bonjour"
+      "explanation": "Now indique le présent."
+    },
+    {
+      "id": "exam-v3",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : eau",
+      "answers": [
+        "Water"
+      ],
+      "explanation": "Water est généralement indénombrable."
+    },
+    {
+      "id": "exam-v4",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : livre",
+      "answers": [
+        "Book"
+      ],
+      "explanation": "Book est un nom dénombrable."
+    },
+    {
+      "id": "exam-v5",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : pays",
+      "answers": [
+        "Country"
+      ],
+      "explanation": "Country signifie pays."
+    },
+    {
+      "id": "exam-v6",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : de rien",
+      "answers": [
+        "You're welcome"
+      ],
+      "explanation": "Réponse à thank you."
+    },
+    {
+      "id": "exam-v7",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : bonne nuit",
+      "answers": [
+        "Good night"
+      ],
+      "explanation": "Formule de départ le soir."
+    },
+    {
+      "id": "exam-v8",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : emploi",
+      "answers": [
+        "Job"
+      ],
+      "explanation": "Job désigne un emploi."
+    },
+    {
+      "id": "exam-v9",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : ville",
+      "answers": [
+        "City"
+      ],
+      "explanation": "City signifie ville."
+    },
+    {
+      "id": "exam-v10",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : à plus tard",
+      "answers": [
+        "See you later"
+      ],
+      "explanation": "Formule de départ."
     },
     {
       "id": "exam-g1",
-      "section": "grammar",
       "kind": "text",
-      "prompt": "Quel est le verbe ou la copule dans « I am a student. » ?",
+      "section": "grammar",
+      "prompt": "Tom ___ an engineer. (be)",
       "answers": [
-        "am"
+        "is"
       ],
-      "explanation": "Réponse attendue : am"
+      "explanation": "Tom prend is."
     },
     {
       "id": "exam-g2",
-      "section": "grammar",
       "kind": "text",
-      "prompt": "Traduis : Je suis étudiant.",
+      "section": "grammar",
+      "prompt": "Anna and I ___ at work. (be)",
       "answers": [
-        "I am a student.",
-        "I'm a student."
+        "are"
       ],
-      "explanation": "Réponse attendue : I am a student."
+      "explanation": "Anna and I équivaut à we."
+    },
+    {
+      "id": "exam-g3",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "My sister ___ a friend in Leeds. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "Have devient has."
+    },
+    {
+      "id": "exam-g4",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "They ___ in Bristol. (live)",
+      "answers": [
+        "live"
+      ],
+      "explanation": "They prend la base."
+    },
+    {
+      "id": "exam-g5",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Ben ___ in a café. (work)",
+      "answers": [
+        "works"
+      ],
+      "explanation": "Troisième personne : -s."
+    },
+    {
+      "id": "exam-g6",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ your brother speak French? (do)",
+      "answers": [
+        "Does"
+      ],
+      "explanation": "Does avec your brother."
+    },
+    {
+      "id": "exam-g7",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "She doesn't ___ here. (study)",
+      "answers": [
+        "study"
+      ],
+      "explanation": "Après doesn't, base verbale."
+    },
+    {
+      "id": "exam-g8",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ office (article indéfini)",
+      "answers": [
+        "an"
+      ],
+      "explanation": "Office commence par un son voyelle."
+    },
+    {
+      "id": "exam-g9",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ are you from? (d’où)",
+      "answers": [
+        "Where"
+      ],
+      "explanation": "Where ... from."
+    },
+    {
+      "id": "exam-g10",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "I ___ twenty-five years old. (be)",
+      "answers": [
+        "am"
+      ],
+      "explanation": "L’âge utilise be."
     },
     {
       "id": "exam-r1",
-      "section": "reading",
       "kind": "text",
-      "prompt": "Hello! I am a student. — La personne est-elle étudiante ?",
+      "section": "reading",
+      "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nQuel est son prénom ?",
       "answers": [
-        "Oui"
+        "Olivia"
       ],
-      "explanation": "Réponse attendue : Oui"
+      "explanation": "Réponse : Olivia"
     },
     {
       "id": "exam-r2",
-      "section": "reading",
       "kind": "text",
-      "prompt": "Hello! I am a student. — Quelle salutation utilise la personne ?",
+      "section": "reading",
+      "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nDe quel pays vient-elle ?",
       "answers": [
-        "Hello"
+        "Irlande"
       ],
-      "explanation": "Réponse attendue : Hello"
+      "explanation": "Réponse : Irlande"
     },
     {
-      "id": "exam-w1",
-      "section": "writing",
-      "kind": "open",
-      "prompt": "Écris une salutation suivie de ton statut étudiant (situation fictive).",
-      "reference": "Hello! I am a student."
+      "id": "exam-r3",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nDans quelle ville vit-elle ?",
+      "answers": [
+        "Manchester"
+      ],
+      "explanation": "Réponse : Manchester"
+    },
+    {
+      "id": "exam-r4",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nOù travaille-t-elle ?",
+      "answers": [
+        "Dans un café"
+      ],
+      "explanation": "Réponse : Dans un café"
+    },
+    {
+      "id": "exam-r5",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nOù est-elle aujourd’hui ?",
+      "answers": [
+        "À la maison"
+      ],
+      "explanation": "Réponse : À la maison"
+    },
+    {
+      "id": "exam-r6",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "My name is Noah. I’m from Australia. I live in Edinburgh. I’m a student. I have a Spanish book. I speak English and a little Spanish.\nQuel est son prénom ?",
+      "answers": [
+        "Noah"
+      ],
+      "explanation": "Réponse : Noah"
+    },
+    {
+      "id": "exam-r7",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "My name is Noah. I’m from Australia. I live in Edinburgh. I’m a student. I have a Spanish book. I speak English and a little Spanish.\nDe quel pays vient-il ?",
+      "answers": [
+        "Australie"
+      ],
+      "explanation": "Réponse : Australie"
+    },
+    {
+      "id": "exam-r8",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "My name is Noah. I’m from Australia. I live in Edinburgh. I’m a student. I have a Spanish book. I speak English and a little Spanish.\nOù habite-t-il ?",
+      "answers": [
+        "Edinburgh",
+        "Édimbourg"
+      ],
+      "explanation": "Réponse : Edinburgh"
+    },
+    {
+      "id": "exam-r9",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "My name is Noah. I’m from Australia. I live in Edinburgh. I’m a student. I have a Spanish book. I speak English and a little Spanish.\nQuel est son statut ?",
+      "answers": [
+        "Étudiant"
+      ],
+      "explanation": "Réponse : Étudiant"
+    },
+    {
+      "id": "exam-r10",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "My name is Noah. I’m from Australia. I live in Edinburgh. I’m a student. I have a Spanish book. I speak English and a little Spanish.\nDe quelle langue est son livre ?",
+      "answers": [
+        "Espagnol"
+      ],
+      "explanation": "Réponse : Espagnol"
     },
     {
       "id": "exam-l1",
-      "section": "listening",
       "kind": "listen",
-      "prompt": "Traduis le remerciement entendu.",
-      "audio": "Thank you!",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Merci",
-        "Merci beaucoup"
+        "Elle habite à Oxford",
+        "Elle vit à Oxford"
       ],
-      "explanation": "Thank you — Merci"
+      "explanation": "She lives in Oxford. — Elle habite à Oxford",
+      "audio": "She lives in Oxford."
+    },
+    {
+      "id": "exam-l2",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Nous venons d’Écosse"
+      ],
+      "explanation": "We are from Scotland. — Nous venons d’Écosse",
+      "audio": "We are from Scotland."
+    },
+    {
+      "id": "exam-l3",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "J’ai un nouvel emploi"
+      ],
+      "explanation": "I have a new job. — J’ai un nouvel emploi",
+      "audio": "I have a new job."
+    },
+    {
+      "id": "exam-l4",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Il travaille à la maison aujourd’hui"
+      ],
+      "explanation": "He works at home today. — Il travaille à la maison aujourd’hui",
+      "audio": "He works at home today."
+    },
+    {
+      "id": "exam-l5",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Parles-tu espagnol ?"
+      ],
+      "explanation": "Do you speak Spanish? — Parles-tu espagnol ?",
+      "audio": "Do you speak Spanish?"
+    },
+    {
+      "id": "exam-w1",
+      "kind": "open",
+      "section": "writing",
+      "prompt": "Présente-toi en quatre phrases : prénom, origine, domicile, langue.",
+      "reference": "My name is Mia. I'm from France. I live in Lyon. I speak French."
+    },
+    {
+      "id": "exam-w2",
+      "kind": "open",
+      "section": "writing",
+      "prompt": "Écris un échange de deux répliques sur le travail.",
+      "reference": "What do you do? I work in an office."
     },
     {
       "id": "exam-s1",
-      "section": "speaking",
       "kind": "open",
-      "prompt": "Salue puis présente-toi à voix haute. Transcris ensuite ce que tu as dit.",
-      "reference": "Hello! I am a student."
+      "section": "speaking",
+      "prompt": "Salue quelqu’un le soir en arrivant.",
+      "reference": "Good evening."
+    },
+    {
+      "id": "exam-s2",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Demande à quelqu’un d’où il vient.",
+      "reference": "Where are you from?"
+    },
+    {
+      "id": "exam-s3",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Dis que tu es à la maison.",
+      "reference": "I'm at home."
+    },
+    {
+      "id": "exam-s4",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Dis que tu as un ami.",
+      "reference": "I have a friend."
+    },
+    {
+      "id": "exam-s5",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Prends congé.",
+      "reference": "See you later."
     }
   ]
 }
