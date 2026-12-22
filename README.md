@@ -47,3 +47,9 @@ Export schema 3: réponses, XP pilote, révisions et voix inclus dans les snapsh
 - `tests/stabilization.js` vérifie les volumes, les variantes déclarées, les métadonnées audio et l'absence de réussite artificielle des examens.
 - Aucun changement des identifiants d'activité, du schéma de sauvegarde ou des récompenses officielles.
 - Limites : relecture linguistique non exhaustive, correction libre et migration officielle non résolues, concurrence transactionnelle non résolue, tests navigateur et appareils non exécutés localement. Pas de certification 90/100.
+
+## V0.79.1 — audit correctif
+- Relit les réponses sauvegardées avant la notation du pilote ; clavier accentué dans les examens.
+- Révisions des exercices professionnels fermés, fusion des préférences vocales lors des écritures successives, rejet des transcriptions obsolètes et des variantes mal formées.
+- Aucun changement des identifiants, du format de sauvegarde ou du barème.
+- Limites : pas de notation fiable des productions libres, pas de migration officielle ni de récompenses officielles, pas de verrou transactionnel multi-onglets. Relecture linguistique exhaustive et tests physiques non réalisés. Nouveau scénario Playwright à exécuter sur GitHub.
