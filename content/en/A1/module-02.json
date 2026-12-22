@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 2,
+  "id": "en-A1-2",
+  "language": "en",
+  "level": "A1",
+  "title": "La famille",
+  "objectives": [
+    "Nommer les membres de la famille",
+    "Décrire sa famille",
+    "Poser une question et formuler une négation"
+  ],
+  "lessons": [
+    {
+      "title": "Have et les possessifs",
+      "text": "Have devient has à la troisième personne du singulier. My ne varie pas selon le genre ou le nombre. Do you have introduit une question ; do not have une négation."
+    },
+    {
+      "title": "Décrire sa famille",
+      "text": "I have two brothers. — J’ai deux frères.\nShe has a sister. — Elle a une sœur.\nMy mother lives here. — Ma mère habite ici.\nMy father works. — Mon père travaille.",
+      "audioExamples": [
+        "I have two brothers.",
+        "She has a sister.",
+        "My mother lives here.",
+        "My father works."
+      ]
+    },
+    {
+      "title": "Questions et négation",
+      "text": "I do not have children. — Je n’ai pas d’enfants.\nDo you have siblings? — As-tu des frères ou sœurs ?\nMy family is small. — Ma famille est petite.",
+      "audioExamples": [
+        "I do not have children.",
+        "Do you have siblings?",
+        "My family is small."
+      ]
+    },
+    {
+      "title": "Dialogue",
+      "text": "Do you have siblings?\nI have two brothers.\nAs-tu des frères ou sœurs ?\nJ’ai deux frères.",
+      "audioExamples": [
+        "Do you have siblings?",
+        "I have two brothers."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "the family",
+      "fr": "la famille"
+    },
+    {
+      "id": "v2",
+      "target": "the mother",
+      "fr": "la mère"
+    },
+    {
+      "id": "v3",
+      "target": "the father",
+      "fr": "le père"
+    },
+    {
+      "id": "v4",
+      "target": "the brother",
+      "fr": "le frère"
+    },
+    {
+      "id": "v5",
+      "target": "the sister",
+      "fr": "la sœur"
+    },
+    {
+      "id": "v6",
+      "target": "the parents",
+      "fr": "les parents"
+    },
+    {
+      "id": "v7",
+      "target": "the son",
+      "fr": "le fils"
+    },
+    {
+      "id": "v8",
+      "target": "the daughter",
+      "fr": "la fille"
+    },
+    {
+      "id": "v9",
+      "target": "the grandfather",
+      "fr": "le grand-père"
+    },
+    {
+      "id": "v10",
+      "target": "the grandmother",
+      "fr": "la grand-mère"
+    },
+    {
+      "id": "v11",
+      "target": "the baby",
+      "fr": "le bébé"
+    },
+    {
+      "id": "v12",
+      "target": "the house",
+      "fr": "la maison"
+    },
+    {
+      "id": "v13",
+      "target": "a friend",
+      "fr": "un ami"
+    },
+    {
+      "id": "v14",
+      "target": "a child",
+      "fr": "un enfant"
+    },
+    {
+      "id": "v15",
+      "target": "two",
+      "fr": "deux"
+    },
+    {
+      "id": "v16",
+      "target": "three",
+      "fr": "trois"
+    },
+    {
+      "id": "v17",
+      "target": "four",
+      "fr": "quatre"
+    },
+    {
+      "id": "v18",
+      "target": "five",
+      "fr": "cinq"
+    },
+    {
+      "id": "v19",
+      "target": "big",
+      "fr": "grand"
+    },
+    {
+      "id": "v20",
+      "target": "small",
+      "fr": "petit"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Have et les possessifs",
+      "forms": [
+        {
+          "target": "I have two brothers.",
+          "fr": "J’ai deux frères."
+        },
+        {
+          "target": "She has a sister.",
+          "fr": "Elle a une sœur."
+        },
+        {
+          "target": "My mother lives here.",
+          "fr": "Ma mère habite ici."
+        },
+        {
+          "target": "My father works.",
+          "fr": "Mon père travaille."
+        },
+        {
+          "target": "There are four of us at home.",
+          "fr": "Nous sommes quatre à la maison."
+        },
+        {
+          "target": "I do not have children.",
+          "fr": "Je n’ai pas d’enfants."
+        },
+        {
+          "target": "Do you have siblings?",
+          "fr": "As-tu des frères ou sœurs ?"
+        },
+        {
+          "target": "My family is small.",
+          "fr": "Ma famille est petite."
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "g0",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères.",
+      "answers": [
+        "I have two brothers."
+      ],
+      "explanation": "I have two brothers. — J’ai deux frères."
+    },
+    {
+      "id": "g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Elle a une sœur.",
+      "answers": [
+        "She has a sister."
+      ],
+      "explanation": "She has a sister. — Elle a une sœur."
+    },
+    {
+      "id": "g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "My mother lives here."
+      ],
+      "explanation": "My mother lives here. — Ma mère habite ici."
+    },
+    {
+      "id": "g3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "My father works."
+      ],
+      "explanation": "My father works. — Mon père travaille."
+    },
+    {
+      "id": "g4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "There are four of us at home."
+      ],
+      "explanation": "There are four of us at home. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "g5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "I do not have children."
+      ],
+      "explanation": "I do not have children. — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "g6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "Do you have siblings?"
+      ],
+      "explanation": "Do you have siblings? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "g7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "My family is small."
+      ],
+      "explanation": "My family is small. — Ma famille est petite."
+    },
+    {
+      "id": "l0",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "J’ai deux frères."
+      ],
+      "explanation": "I have two brothers. — J’ai deux frères.",
+      "audio": "I have two brothers."
+    },
+    {
+      "id": "l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Elle a une sœur."
+      ],
+      "explanation": "She has a sister. — Elle a une sœur.",
+      "audio": "She has a sister."
+    },
+    {
+      "id": "l2",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Ma mère habite ici."
+      ],
+      "explanation": "My mother lives here. — Ma mère habite ici.",
+      "audio": "My mother lives here."
+    },
+    {
+      "id": "l3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Mon père travaille."
+      ],
+      "explanation": "My father works. — Mon père travaille.",
+      "audio": "My father works."
+    },
+    {
+      "id": "s4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "There are four of us at home."
+      ],
+      "explanation": "There are four of us at home. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "s5",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "I do not have children."
+      ],
+      "explanation": "I do not have children. — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "s6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "Do you have siblings?"
+      ],
+      "explanation": "Do you have siblings? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "s7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "My family is small."
+      ],
+      "explanation": "My family is small. — Ma famille est petite."
+    },
+    {
+      "id": "w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Présente ta famille en trois phrases.",
+      "reference": "I have two brothers. She has a sister. My mother lives here."
+    }
+  ],
+  "exam": [
+    {
+      "id": "ev0",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la famille",
+      "answers": [
+        "the family"
+      ],
+      "explanation": "the family — la famille"
+    },
+    {
+      "id": "ev1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la mère",
+      "answers": [
+        "the mother"
+      ],
+      "explanation": "the mother — la mère"
+    },
+    {
+      "id": "ev2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le père",
+      "answers": [
+        "the father"
+      ],
+      "explanation": "the father — le père"
+    },
+    {
+      "id": "ev3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le frère",
+      "answers": [
+        "the brother"
+      ],
+      "explanation": "the brother — le frère"
+    },
+    {
+      "id": "ev4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la sœur",
+      "answers": [
+        "the sister"
+      ],
+      "explanation": "the sister — la sœur"
+    },
+    {
+      "id": "ev5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : les parents",
+      "answers": [
+        "the parents"
+      ],
+      "explanation": "the parents — les parents"
+    },
+    {
+      "id": "ev6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le fils",
+      "answers": [
+        "the son"
+      ],
+      "explanation": "the son — le fils"
+    },
+    {
+      "id": "ev7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la fille",
+      "answers": [
+        "the daughter"
+      ],
+      "explanation": "the daughter — la fille"
+    },
+    {
+      "id": "ev8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le grand-père",
+      "answers": [
+        "the grandfather"
+      ],
+      "explanation": "the grandfather — le grand-père"
+    },
+    {
+      "id": "ev9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la grand-mère",
+      "answers": [
+        "the grandmother"
+      ],
+      "explanation": "the grandmother — la grand-mère"
+    },
+    {
+      "id": "eg1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Elle a une sœur.",
+      "answers": [
+        "She has a sister."
+      ],
+      "explanation": "She has a sister. — Elle a une sœur."
+    },
+    {
+      "id": "eg3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "My father works."
+      ],
+      "explanation": "My father works. — Mon père travaille."
+    },
+    {
+      "id": "eg5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "I do not have children."
+      ],
+      "explanation": "I do not have children. — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "eg7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "My family is small."
+      ],
+      "explanation": "My family is small. — Ma famille est petite."
+    },
+    {
+      "id": "er0",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : I have two brothers.",
+      "answers": [
+        "J’ai deux frères."
+      ],
+      "explanation": "I have two brothers. — J’ai deux frères."
+    },
+    {
+      "id": "er2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : My mother lives here.",
+      "answers": [
+        "Ma mère habite ici."
+      ],
+      "explanation": "My mother lives here. — Ma mère habite ici."
+    },
+    {
+      "id": "er4",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : There are four of us at home.",
+      "answers": [
+        "Nous sommes quatre à la maison."
+      ],
+      "explanation": "There are four of us at home. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "er6",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : Do you have siblings?",
+      "answers": [
+        "As-tu des frères ou sœurs ?"
+      ],
+      "explanation": "Do you have siblings? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "ew0",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères.",
+      "answers": [
+        "I have two brothers."
+      ],
+      "explanation": "I have two brothers. — J’ai deux frères."
+    },
+    {
+      "id": "ew4",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "There are four of us at home."
+      ],
+      "explanation": "There are four of us at home. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "el1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Elle a une sœur."
+      ],
+      "explanation": "She has a sister. — Elle a une sœur.",
+      "audio": "She has a sister."
+    },
+    {
+      "id": "el3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Mon père travaille."
+      ],
+      "explanation": "My father works. — Mon père travaille.",
+      "audio": "My father works."
+    },
+    {
+      "id": "el5",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Je n’ai pas d’enfants."
+      ],
+      "explanation": "I do not have children. — Je n’ai pas d’enfants.",
+      "audio": "I do not have children."
+    },
+    {
+      "id": "es2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "My mother lives here."
+      ],
+      "explanation": "My mother lives here. — Ma mère habite ici."
+    },
+    {
+      "id": "es6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "Do you have siblings?"
+      ],
+      "explanation": "Do you have siblings? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "es7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "My family is small."
+      ],
+      "explanation": "My family is small. — Ma famille est petite."
+    }
+  ]
+}

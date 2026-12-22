@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 2,
+  "id": "pt-BR-A1-2",
+  "language": "pt-BR",
+  "level": "A1",
+  "title": "La famille",
+  "objectives": [
+    "Nommer les membres de la famille",
+    "Décrire sa famille",
+    "Poser une question et formuler une négation"
+  ],
+  "lessons": [
+    {
+      "title": "Ter et les possessifs",
+      "text": "Ter : eu tenho, você tem, nós temos, vocês têm. Meu/minha s’accordent avec le nom possédé. Dois devient duas devant un nom féminin."
+    },
+    {
+      "title": "Décrire sa famille",
+      "text": "Tenho dois irmãos. — J’ai deux frères.\nEla tem uma irmã. — Elle a une sœur.\nMinha mãe mora aqui. — Ma mère habite ici.\nMeu pai trabalha. — Mon père travaille.",
+      "audioExamples": [
+        "Tenho dois irmãos.",
+        "Ela tem uma irmã.",
+        "Minha mãe mora aqui.",
+        "Meu pai trabalha."
+      ]
+    },
+    {
+      "title": "Questions et négation",
+      "text": "Não tenho filhos. — Je n’ai pas d’enfants.\nVocê tem irmãos? — As-tu des frères ou sœurs ?\nMinha família é pequena. — Ma famille est petite.",
+      "audioExamples": [
+        "Não tenho filhos.",
+        "Você tem irmãos?",
+        "Minha família é pequena."
+      ]
+    },
+    {
+      "title": "Dialogue",
+      "text": "Você tem irmãos?\nTenho dois irmãos.\nAs-tu des frères ou sœurs ?\nJ’ai deux frères.",
+      "audioExamples": [
+        "Você tem irmãos?",
+        "Tenho dois irmãos."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "a família",
+      "fr": "la famille"
+    },
+    {
+      "id": "v2",
+      "target": "a mãe",
+      "fr": "la mère"
+    },
+    {
+      "id": "v3",
+      "target": "o pai",
+      "fr": "le père"
+    },
+    {
+      "id": "v4",
+      "target": "o irmão",
+      "fr": "le frère"
+    },
+    {
+      "id": "v5",
+      "target": "a irmã",
+      "fr": "la sœur"
+    },
+    {
+      "id": "v6",
+      "target": "os pais",
+      "fr": "les parents"
+    },
+    {
+      "id": "v7",
+      "target": "o filho",
+      "fr": "le fils"
+    },
+    {
+      "id": "v8",
+      "target": "a filha",
+      "fr": "la fille"
+    },
+    {
+      "id": "v9",
+      "target": "o avô",
+      "fr": "le grand-père"
+    },
+    {
+      "id": "v10",
+      "target": "a avó",
+      "fr": "la grand-mère"
+    },
+    {
+      "id": "v11",
+      "target": "o bebê",
+      "fr": "le bébé"
+    },
+    {
+      "id": "v12",
+      "target": "a casa",
+      "fr": "la maison"
+    },
+    {
+      "id": "v13",
+      "target": "um amigo",
+      "fr": "un ami"
+    },
+    {
+      "id": "v14",
+      "target": "uma criança",
+      "fr": "un enfant"
+    },
+    {
+      "id": "v15",
+      "target": "dois",
+      "fr": "deux"
+    },
+    {
+      "id": "v16",
+      "target": "três",
+      "fr": "trois"
+    },
+    {
+      "id": "v17",
+      "target": "quatro",
+      "fr": "quatre"
+    },
+    {
+      "id": "v18",
+      "target": "cinco",
+      "fr": "cinq"
+    },
+    {
+      "id": "v19",
+      "target": "grande",
+      "fr": "grand"
+    },
+    {
+      "id": "v20",
+      "target": "pequeno",
+      "fr": "petit"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Ter et les possessifs",
+      "forms": [
+        {
+          "target": "Tenho dois irmãos.",
+          "fr": "J’ai deux frères."
+        },
+        {
+          "target": "Ela tem uma irmã.",
+          "fr": "Elle a une sœur."
+        },
+        {
+          "target": "Minha mãe mora aqui.",
+          "fr": "Ma mère habite ici."
+        },
+        {
+          "target": "Meu pai trabalha.",
+          "fr": "Mon père travaille."
+        },
+        {
+          "target": "Somos quatro em casa.",
+          "fr": "Nous sommes quatre à la maison."
+        },
+        {
+          "target": "Não tenho filhos.",
+          "fr": "Je n’ai pas d’enfants."
+        },
+        {
+          "target": "Você tem irmãos?",
+          "fr": "As-tu des frères ou sœurs ?"
+        },
+        {
+          "target": "Minha família é pequena.",
+          "fr": "Ma famille est petite."
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "g0",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères.",
+      "answers": [
+        "Tenho dois irmãos."
+      ],
+      "explanation": "Tenho dois irmãos. — J’ai deux frères."
+    },
+    {
+      "id": "g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Elle a une sœur.",
+      "answers": [
+        "Ela tem uma irmã."
+      ],
+      "explanation": "Ela tem uma irmã. — Elle a une sœur."
+    },
+    {
+      "id": "g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "Minha mãe mora aqui."
+      ],
+      "explanation": "Minha mãe mora aqui. — Ma mère habite ici."
+    },
+    {
+      "id": "g3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "Meu pai trabalha."
+      ],
+      "explanation": "Meu pai trabalha. — Mon père travaille."
+    },
+    {
+      "id": "g4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "Somos quatro em casa."
+      ],
+      "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "g5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "Não tenho filhos."
+      ],
+      "explanation": "Não tenho filhos. — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "g6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "Você tem irmãos?"
+      ],
+      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "g7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "Minha família é pequena."
+      ],
+      "explanation": "Minha família é pequena. — Ma famille est petite."
+    },
+    {
+      "id": "l0",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "J’ai deux frères."
+      ],
+      "explanation": "Tenho dois irmãos. — J’ai deux frères.",
+      "audio": "Tenho dois irmãos."
+    },
+    {
+      "id": "l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Elle a une sœur."
+      ],
+      "explanation": "Ela tem uma irmã. — Elle a une sœur.",
+      "audio": "Ela tem uma irmã."
+    },
+    {
+      "id": "l2",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Ma mère habite ici."
+      ],
+      "explanation": "Minha mãe mora aqui. — Ma mère habite ici.",
+      "audio": "Minha mãe mora aqui."
+    },
+    {
+      "id": "l3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Mon père travaille."
+      ],
+      "explanation": "Meu pai trabalha. — Mon père travaille.",
+      "audio": "Meu pai trabalha."
+    },
+    {
+      "id": "s4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "Somos quatro em casa."
+      ],
+      "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "s5",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "Não tenho filhos."
+      ],
+      "explanation": "Não tenho filhos. — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "s6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "Você tem irmãos?"
+      ],
+      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "s7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "Minha família é pequena."
+      ],
+      "explanation": "Minha família é pequena. — Ma famille est petite."
+    },
+    {
+      "id": "w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Présente ta famille en trois phrases.",
+      "reference": "Tenho dois irmãos. Ela tem uma irmã. Minha mãe mora aqui."
+    }
+  ],
+  "exam": [
+    {
+      "id": "ev0",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la famille",
+      "answers": [
+        "a família"
+      ],
+      "explanation": "a família — la famille"
+    },
+    {
+      "id": "ev1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la mère",
+      "answers": [
+        "a mãe"
+      ],
+      "explanation": "a mãe — la mère"
+    },
+    {
+      "id": "ev2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le père",
+      "answers": [
+        "o pai"
+      ],
+      "explanation": "o pai — le père"
+    },
+    {
+      "id": "ev3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le frère",
+      "answers": [
+        "o irmão"
+      ],
+      "explanation": "o irmão — le frère"
+    },
+    {
+      "id": "ev4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la sœur",
+      "answers": [
+        "a irmã"
+      ],
+      "explanation": "a irmã — la sœur"
+    },
+    {
+      "id": "ev5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : les parents",
+      "answers": [
+        "os pais"
+      ],
+      "explanation": "os pais — les parents"
+    },
+    {
+      "id": "ev6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le fils",
+      "answers": [
+        "o filho"
+      ],
+      "explanation": "o filho — le fils"
+    },
+    {
+      "id": "ev7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la fille",
+      "answers": [
+        "a filha"
+      ],
+      "explanation": "a filha — la fille"
+    },
+    {
+      "id": "ev8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le grand-père",
+      "answers": [
+        "o avô"
+      ],
+      "explanation": "o avô — le grand-père"
+    },
+    {
+      "id": "ev9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la grand-mère",
+      "answers": [
+        "a avó"
+      ],
+      "explanation": "a avó — la grand-mère"
+    },
+    {
+      "id": "eg1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Elle a une sœur.",
+      "answers": [
+        "Ela tem uma irmã."
+      ],
+      "explanation": "Ela tem uma irmã. — Elle a une sœur."
+    },
+    {
+      "id": "eg3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "Meu pai trabalha."
+      ],
+      "explanation": "Meu pai trabalha. — Mon père travaille."
+    },
+    {
+      "id": "eg5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "Não tenho filhos."
+      ],
+      "explanation": "Não tenho filhos. — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "eg7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "Minha família é pequena."
+      ],
+      "explanation": "Minha família é pequena. — Ma famille est petite."
+    },
+    {
+      "id": "er0",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : Tenho dois irmãos.",
+      "answers": [
+        "J’ai deux frères."
+      ],
+      "explanation": "Tenho dois irmãos. — J’ai deux frères."
+    },
+    {
+      "id": "er2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : Minha mãe mora aqui.",
+      "answers": [
+        "Ma mère habite ici."
+      ],
+      "explanation": "Minha mãe mora aqui. — Ma mère habite ici."
+    },
+    {
+      "id": "er4",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : Somos quatro em casa.",
+      "answers": [
+        "Nous sommes quatre à la maison."
+      ],
+      "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "er6",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : Você tem irmãos?",
+      "answers": [
+        "As-tu des frères ou sœurs ?"
+      ],
+      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "ew0",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères.",
+      "answers": [
+        "Tenho dois irmãos."
+      ],
+      "explanation": "Tenho dois irmãos. — J’ai deux frères."
+    },
+    {
+      "id": "ew4",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "Somos quatro em casa."
+      ],
+      "explanation": "Somos quatro em casa. — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "el1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Elle a une sœur."
+      ],
+      "explanation": "Ela tem uma irmã. — Elle a une sœur.",
+      "audio": "Ela tem uma irmã."
+    },
+    {
+      "id": "el3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Mon père travaille."
+      ],
+      "explanation": "Meu pai trabalha. — Mon père travaille.",
+      "audio": "Meu pai trabalha."
+    },
+    {
+      "id": "el5",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Je n’ai pas d’enfants."
+      ],
+      "explanation": "Não tenho filhos. — Je n’ai pas d’enfants.",
+      "audio": "Não tenho filhos."
+    },
+    {
+      "id": "es2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "Minha mãe mora aqui."
+      ],
+      "explanation": "Minha mãe mora aqui. — Ma mère habite ici."
+    },
+    {
+      "id": "es6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "Você tem irmãos?"
+      ],
+      "explanation": "Você tem irmãos? — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "es7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "Minha família é pequena."
+      ],
+      "explanation": "Minha família é pequena. — Ma famille est petite."
+    }
+  ]
+}

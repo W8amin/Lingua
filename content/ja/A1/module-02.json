@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 2,
+  "id": "ja-A1-2",
+  "language": "ja",
+  "level": "A1",
+  "title": "La famille",
+  "objectives": [
+    "Nommer les membres de la famille",
+    "Décrire sa famille",
+    "Poser une question et formuler une négation"
+  ],
+  "lessons": [
+    {
+      "title": "Famille et particule の",
+      "text": "Pour parler de sa propre famille : 母 (はは), 父 (ちち), 兄 (あに), 姉 (あね). の relie deux noms : 私の母. います indique la présence d’une personne. 一人 (ひとり), 二人 (ふたり), 四人 (よにん)."
+    },
+    {
+      "title": "Décrire sa famille",
+      "text": "兄が二人います。 — J’ai deux frères aînés.\n姉が一人います。 — J’ai une sœur aînée.\n母はここに住んでいます。 — Ma mère habite ici.\n父は働いています。 — Mon père travaille.",
+      "audioExamples": [
+        "兄が二人います。",
+        "姉が一人います。",
+        "母はここに住んでいます。",
+        "父は働いています。"
+      ]
+    },
+    {
+      "title": "Questions et négation",
+      "text": "子供はいません。 — Je n’ai pas d’enfants.\n兄弟はいますか。 — As-tu des frères ou sœurs ?\n家族は少ないです。 — Ma famille est petite.",
+      "audioExamples": [
+        "子供はいません。",
+        "兄弟はいますか。",
+        "家族は少ないです。"
+      ]
+    },
+    {
+      "title": "Dialogue",
+      "text": "兄弟はいますか。\n兄が二人います。\nAs-tu des frères ou sœurs ?\nJ’ai deux frères aînés.",
+      "audioExamples": [
+        "兄弟はいますか。",
+        "兄が二人います。"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "家族",
+      "fr": "la famille",
+      "reading": "かぞく"
+    },
+    {
+      "id": "v2",
+      "target": "母",
+      "fr": "la mère",
+      "reading": "はは"
+    },
+    {
+      "id": "v3",
+      "target": "父",
+      "fr": "le père",
+      "reading": "ちち"
+    },
+    {
+      "id": "v4",
+      "target": "兄",
+      "fr": "le frère aîné",
+      "reading": "あに"
+    },
+    {
+      "id": "v5",
+      "target": "姉",
+      "fr": "la sœur aînée",
+      "reading": "あね"
+    },
+    {
+      "id": "v6",
+      "target": "両親",
+      "fr": "les parents",
+      "reading": "りょうしん"
+    },
+    {
+      "id": "v7",
+      "target": "息子",
+      "fr": "le fils",
+      "reading": "むすこ"
+    },
+    {
+      "id": "v8",
+      "target": "娘",
+      "fr": "la fille",
+      "reading": "むすめ"
+    },
+    {
+      "id": "v9",
+      "target": "祖父",
+      "fr": "le grand-père",
+      "reading": "そふ"
+    },
+    {
+      "id": "v10",
+      "target": "祖母",
+      "fr": "la grand-mère",
+      "reading": "そぼ"
+    },
+    {
+      "id": "v11",
+      "target": "赤ちゃん",
+      "fr": "le bébé",
+      "reading": "あかちゃん"
+    },
+    {
+      "id": "v12",
+      "target": "家",
+      "fr": "la maison",
+      "reading": "いえ"
+    },
+    {
+      "id": "v13",
+      "target": "友達",
+      "fr": "un ami",
+      "reading": "ともだち"
+    },
+    {
+      "id": "v14",
+      "target": "子供",
+      "fr": "un enfant",
+      "reading": "こども"
+    },
+    {
+      "id": "v15",
+      "target": "二",
+      "fr": "deux",
+      "reading": "に"
+    },
+    {
+      "id": "v16",
+      "target": "三",
+      "fr": "trois",
+      "reading": "さん"
+    },
+    {
+      "id": "v17",
+      "target": "四",
+      "fr": "quatre",
+      "reading": "よん"
+    },
+    {
+      "id": "v18",
+      "target": "五",
+      "fr": "cinq",
+      "reading": "ご"
+    },
+    {
+      "id": "v19",
+      "target": "大きい",
+      "fr": "grand",
+      "reading": "おおきい"
+    },
+    {
+      "id": "v20",
+      "target": "小さい",
+      "fr": "petit",
+      "reading": "ちいさい"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Famille et particule の",
+      "forms": [
+        {
+          "target": "兄が二人います。",
+          "fr": "J’ai deux frères aînés."
+        },
+        {
+          "target": "姉が一人います。",
+          "fr": "J’ai une sœur aînée."
+        },
+        {
+          "target": "母はここに住んでいます。",
+          "fr": "Ma mère habite ici."
+        },
+        {
+          "target": "父は働いています。",
+          "fr": "Mon père travaille."
+        },
+        {
+          "target": "家族は四人です。",
+          "fr": "Nous sommes quatre à la maison."
+        },
+        {
+          "target": "子供はいません。",
+          "fr": "Je n’ai pas d’enfants."
+        },
+        {
+          "target": "兄弟はいますか。",
+          "fr": "As-tu des frères ou sœurs ?"
+        },
+        {
+          "target": "家族は少ないです。",
+          "fr": "Ma famille est petite."
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "g0",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères aînés.",
+      "answers": [
+        "兄が二人います。"
+      ],
+      "explanation": "兄が二人います。 — J’ai deux frères aînés."
+    },
+    {
+      "id": "g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai une sœur aînée.",
+      "answers": [
+        "姉が一人います。"
+      ],
+      "explanation": "姉が一人います。 — J’ai une sœur aînée."
+    },
+    {
+      "id": "g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "母はここに住んでいます。"
+      ],
+      "explanation": "母はここに住んでいます。 — Ma mère habite ici."
+    },
+    {
+      "id": "g3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "父は働いています。"
+      ],
+      "explanation": "父は働いています。 — Mon père travaille."
+    },
+    {
+      "id": "g4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "家族は四人です。"
+      ],
+      "explanation": "家族は四人です。 — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "g5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "子供はいません。"
+      ],
+      "explanation": "子供はいません。 — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "g6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "兄弟はいますか。"
+      ],
+      "explanation": "兄弟はいますか。 — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "g7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "家族は少ないです。"
+      ],
+      "explanation": "家族は少ないです。 — Ma famille est petite."
+    },
+    {
+      "id": "l0",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "J’ai deux frères aînés."
+      ],
+      "explanation": "兄が二人います。 — J’ai deux frères aînés.",
+      "audio": "兄が二人います。"
+    },
+    {
+      "id": "l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "J’ai une sœur aînée."
+      ],
+      "explanation": "姉が一人います。 — J’ai une sœur aînée.",
+      "audio": "姉が一人います。"
+    },
+    {
+      "id": "l2",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Ma mère habite ici."
+      ],
+      "explanation": "母はここに住んでいます。 — Ma mère habite ici.",
+      "audio": "母はここに住んでいます。"
+    },
+    {
+      "id": "l3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Mon père travaille."
+      ],
+      "explanation": "父は働いています。 — Mon père travaille.",
+      "audio": "父は働いています。"
+    },
+    {
+      "id": "s4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "家族は四人です。"
+      ],
+      "explanation": "家族は四人です。 — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "s5",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "子供はいません。"
+      ],
+      "explanation": "子供はいません。 — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "s6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "兄弟はいますか。"
+      ],
+      "explanation": "兄弟はいますか。 — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "s7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "家族は少ないです。"
+      ],
+      "explanation": "家族は少ないです。 — Ma famille est petite."
+    },
+    {
+      "id": "w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Présente ta famille en trois phrases.",
+      "reference": "兄が二人います。 姉が一人います。 母はここに住んでいます。"
+    }
+  ],
+  "exam": [
+    {
+      "id": "ev0",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la famille",
+      "answers": [
+        "家族"
+      ],
+      "explanation": "家族 — la famille"
+    },
+    {
+      "id": "ev1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la mère",
+      "answers": [
+        "母"
+      ],
+      "explanation": "母 — la mère"
+    },
+    {
+      "id": "ev2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le père",
+      "answers": [
+        "父"
+      ],
+      "explanation": "父 — le père"
+    },
+    {
+      "id": "ev3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le frère aîné",
+      "answers": [
+        "兄"
+      ],
+      "explanation": "兄 — le frère aîné"
+    },
+    {
+      "id": "ev4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la sœur aînée",
+      "answers": [
+        "姉"
+      ],
+      "explanation": "姉 — la sœur aînée"
+    },
+    {
+      "id": "ev5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : les parents",
+      "answers": [
+        "両親"
+      ],
+      "explanation": "両親 — les parents"
+    },
+    {
+      "id": "ev6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le fils",
+      "answers": [
+        "息子"
+      ],
+      "explanation": "息子 — le fils"
+    },
+    {
+      "id": "ev7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la fille",
+      "answers": [
+        "娘"
+      ],
+      "explanation": "娘 — la fille"
+    },
+    {
+      "id": "ev8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : le grand-père",
+      "answers": [
+        "祖父"
+      ],
+      "explanation": "祖父 — le grand-père"
+    },
+    {
+      "id": "ev9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis : la grand-mère",
+      "answers": [
+        "祖母"
+      ],
+      "explanation": "祖母 — la grand-mère"
+    },
+    {
+      "id": "eg1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai une sœur aînée.",
+      "answers": [
+        "姉が一人います。"
+      ],
+      "explanation": "姉が一人います。 — J’ai une sœur aînée."
+    },
+    {
+      "id": "eg3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "父は働いています。"
+      ],
+      "explanation": "父は働いています。 — Mon père travaille."
+    },
+    {
+      "id": "eg5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "子供はいません。"
+      ],
+      "explanation": "子供はいません。 — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "eg7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "家族は少ないです。"
+      ],
+      "explanation": "家族は少ないです。 — Ma famille est petite."
+    },
+    {
+      "id": "er0",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : 兄が二人います。",
+      "answers": [
+        "J’ai deux frères aînés."
+      ],
+      "explanation": "兄が二人います。 — J’ai deux frères aînés."
+    },
+    {
+      "id": "er2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : 母はここに住んでいます。",
+      "answers": [
+        "Ma mère habite ici."
+      ],
+      "explanation": "母はここに住んでいます。 — Ma mère habite ici."
+    },
+    {
+      "id": "er4",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : 家族は四人です。",
+      "answers": [
+        "Nous sommes quatre à la maison."
+      ],
+      "explanation": "家族は四人です。 — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "er6",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Traduis en français : 兄弟はいますか。",
+      "answers": [
+        "As-tu des frères ou sœurs ?"
+      ],
+      "explanation": "兄弟はいますか。 — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "ew0",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères aînés.",
+      "answers": [
+        "兄が二人います。"
+      ],
+      "explanation": "兄が二人います。 — J’ai deux frères aînés."
+    },
+    {
+      "id": "ew4",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "家族は四人です。"
+      ],
+      "explanation": "家族は四人です。 — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "el1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "J’ai une sœur aînée."
+      ],
+      "explanation": "姉が一人います。 — J’ai une sœur aînée.",
+      "audio": "姉が一人います。"
+    },
+    {
+      "id": "el3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Mon père travaille."
+      ],
+      "explanation": "父は働いています。 — Mon père travaille.",
+      "audio": "父は働いています。"
+    },
+    {
+      "id": "el5",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et traduis en français.",
+      "answers": [
+        "Je n’ai pas d’enfants."
+      ],
+      "explanation": "子供はいません。 — Je n’ai pas d’enfants.",
+      "audio": "子供はいません。"
+    },
+    {
+      "id": "es2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "母はここに住んでいます。"
+      ],
+      "explanation": "母はここに住んでいます。 — Ma mère habite ici."
+    },
+    {
+      "id": "es6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "兄弟はいますか。"
+      ],
+      "explanation": "兄弟はいますか。 — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "es7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis : Ma famille est petite.",
+      "answers": [
+        "家族は少ないです。"
+      ],
+      "explanation": "家族は少ないです。 — Ma famille est petite."
+    }
+  ]
+}

@@ -72,3 +72,6 @@ Validation persistante du module 1 via le registre pilote existant. PT/ES/EN : p
 
 ## V0.79.6
 28 compléments pédagogiques, historique des 100 dernières soumissions notées par module, conseils après échec par compétence, interface de correction asynchrone sans IA. Les anciennes validations sont conservées sans inventer de notes. Les soumissions ne sont pas des tentatives indépendantes. Les animations, la progression japonaise complète, la concurrence multi-onglets et la certification linguistique restent ouvertes.
+
+## V0.79.7 — pilote réduit
+Quatre modules 2 sur la famille : 4 leçons, 20 mots, 17 activités et 26 questions chacun. Navigation A1 1–2. Pas de transition A2 ni de parcours japonais au-delà de 2. Examens réutilisant des phrases du cours, pas de validation linguistique indépendante. Les modules 2 nécessitent une certification enrichie du module 1, même si une ancienne validation existe.
