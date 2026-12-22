@@ -59,3 +59,6 @@ Le routeur `src/services/correction-router.js` est utilisé par les entraînemen
 
 ## V0.79.3
 Examens pilotes guidés sur 100, seuil global 80 %, grammaire 75 %, autres compétences 60 %. Transcription évaluée, prononciation non évaluée. Les 28 questions modifiées ont de nouveaux identifiants suffixés -guided : anciens brouillons conservés mais non réutilisés pour ces nouvelles consignes. Productions libres en entraînement conservées. Aucun déblocage officiel, aucune IA. Variantes explicites, pas de correction sémantique.
+
+## V0.79.4
+Validation persistante du module 1 via le registre pilote existant. PT/ES/EN : progression et récompenses dérivées par le moteur historique. JA : validation seule, module 2 non disponible. Pas de nouvelle animation de récompense. Aucun changement de schéma.
