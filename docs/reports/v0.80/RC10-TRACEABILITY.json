@@ -1,0 +1,2010 @@
+[
+  {
+    "id": "pt-BR-block1-r2-01",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : Peu"
+  },
+  {
+    "id": "pt-BR-block1-r2-02",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : Ici"
+  },
+  {
+    "id": "pt-BR-block1-r2-03",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : Lá"
+  },
+  {
+    "id": "pt-BR-block1-r2-04",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : trois"
+  },
+  {
+    "id": "pt-BR-block1-r2-05",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : quatro"
+  },
+  {
+    "id": "pt-BR-block1-r2-06",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : cinco"
+  },
+  {
+    "id": "pt-BR-block1-r2-07",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : regarder la télévision"
+  },
+  {
+    "id": "pt-BR-block1-r2-08",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : prendre une douche"
+  },
+  {
+    "id": "pt-BR-block1-r2-09",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : tomar café da manhã"
+  },
+  {
+    "id": "pt-BR-block1-r2-10",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : la banane"
+  },
+  {
+    "id": "pt-BR-block1-r2-11",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : a maçã"
+  },
+  {
+    "id": "pt-BR-block1-r2-12",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : o açúcar"
+  },
+  {
+    "id": "pt-BR-block1-r2-13",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : l’école"
+  },
+  {
+    "id": "pt-BR-block1-r2-14",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en portugais : l’hôtel"
+  },
+  {
+    "id": "pt-BR-block1-r2-15",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : o ponto de ônibus"
+  },
+  {
+    "id": "pt-BR-block1-r2-16",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je suis de Recife."
+  },
+  {
+    "id": "pt-BR-block1-r2-17",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Elle habite à Salvador."
+  },
+  {
+    "id": "pt-BR-block1-r2-18",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous sommes étudiants."
+  },
+  {
+    "id": "pt-BR-block1-r2-19",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Mon frère a deux enfants."
+  },
+  {
+    "id": "pt-BR-block1-r2-20",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ma mère travaille à la maison."
+  },
+  {
+    "id": "pt-BR-block1-r2-21",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ils ont un chat."
+  },
+  {
+    "id": "pt-BR-block1-r2-22",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je me réveille à six heures."
+  },
+  {
+    "id": "pt-BR-block1-r2-23",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Elle étudie le matin."
+  },
+  {
+    "id": "pt-BR-block1-r2-24",
+    "modules": [
+      "pt-BR-A1-2",
+      "pt-BR-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous dînons à huit heures à la maison."
+  },
+  {
+    "id": "pt-BR-block1-r2-25",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je préfère le poisson."
+  },
+  {
+    "id": "pt-BR-block1-r2-26",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il ne mange pas de viande."
+  },
+  {
+    "id": "pt-BR-block1-r2-27",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous voulons deux cafés."
+  },
+  {
+    "id": "pt-BR-block1-r2-28",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : La banque est près de l'hôtel."
+  },
+  {
+    "id": "pt-BR-block1-r2-29",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je vais à la gare en bus."
+  },
+  {
+    "id": "pt-BR-block1-r2-30",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il y a une pharmacie ici."
+  },
+  {
+    "id": "pt-BR-block1-r2-31",
+    "modules": [
+      "pt-BR-A1-1",
+      "pt-BR-A1-2",
+      "pt-BR-A1-3",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Quel est son prénom ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-32",
+    "modules": [
+      "pt-BR-A1-1",
+      "pt-BR-A1-2",
+      "pt-BR-A1-3",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Dans quelle ville habite-t-elle ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-33",
+    "modules": [
+      "pt-BR-A1-1",
+      "pt-BR-A1-2",
+      "pt-BR-A1-3",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Avec qui habite-t-elle ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-34",
+    "modules": [
+      "pt-BR-A1-1",
+      "pt-BR-A1-2",
+      "pt-BR-A1-3",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Où travaille-t-elle ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-35",
+    "modules": [
+      "pt-BR-A1-1",
+      "pt-BR-A1-2",
+      "pt-BR-A1-3",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Comment va-t-elle au travail ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-36",
+    "modules": [
+      "pt-BR-A1-4",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Rafael está no centro. Ele quer almoçar. O restaurante fica ao lado do banco. Ele pede arroz e peixe. O almoço custa vinte reais. Ele paga com cartão.\nRéponds en français : Dans quel quartier est Rafael ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-37",
+    "modules": [
+      "pt-BR-A1-4",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Rafael está no centro. Ele quer almoçar. O restaurante fica ao lado do banco. Ele pede arroz e peixe. O almoço custa vinte reais. Ele paga com cartão.\nRéponds en français : Où est le restaurant ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-38",
+    "modules": [
+      "pt-BR-A1-4",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Rafael está no centro. Ele quer almoçar. O restaurante fica ao lado do banco. Ele pede arroz e peixe. O almoço custa vinte reais. Ele paga com cartão.\nRéponds en français : Que commande-t-il ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-39",
+    "modules": [
+      "pt-BR-A1-4",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Rafael está no centro. Ele quer almoçar. O restaurante fica ao lado do banco. Ele pede arroz e peixe. O almoço custa vinte reais. Ele paga com cartão.\nRéponds en français : Combien coûte le déjeuner ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-40",
+    "modules": [
+      "pt-BR-A1-4",
+      "pt-BR-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Rafael está no centro. Ele quer almoçar. O restaurante fica ao lado do banco. Ele pede arroz e peixe. O almoço custa vinte reais. Ele paga com cartão.\nRéponds en français : Comment paie-t-il ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-41",
+    "modules": [
+      "pt-BR-A1-1",
+      "pt-BR-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je m'appelle Bruno. J’habite à Natal. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "pt-BR-block1-r2-42",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Ma sœur habite à São Paulo. Elle a un chien. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "pt-BR-block1-r2-43",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je travaille à neuf heures. Je prends le petit-déjeuner à la maison. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "pt-BR-block1-r2-44",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je voudrais une soupe. Je paie en espèces. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "pt-BR-block1-r2-45",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Où est la gare routière ? Je vais à pied. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "pt-BR-block1-r2-46",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quelle ville vient la personne ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-47",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Combien d’enfants ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-48",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le métier de sa mère ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-49",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure sort-elle ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-50",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Que veut la personne ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-51",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le prix ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-52",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quel côté est l’hôtel ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-53",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure part le bus ?"
+  },
+  {
+    "id": "pt-BR-block1-r2-54",
+    "modules": [
+      "pt-BR-A1-1"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Bonsoir, je suis Clara."
+  },
+  {
+    "id": "pt-BR-block1-r2-55",
+    "modules": [
+      "pt-BR-A1-2"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : J'ai trois frères."
+  },
+  {
+    "id": "pt-BR-block1-r2-56",
+    "modules": [
+      "pt-BR-A1-3"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Je déjeune à midi."
+  },
+  {
+    "id": "pt-BR-block1-r2-57",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Deux jus, s'il vous plaît."
+  },
+  {
+    "id": "pt-BR-block1-r2-58",
+    "modules": [
+      "pt-BR-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : L'addition, s'il vous plaît."
+  },
+  {
+    "id": "pt-BR-block1-r2-59",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Tournez à droite."
+  },
+  {
+    "id": "pt-BR-block1-r2-60",
+    "modules": [
+      "pt-BR-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Combien coûte le billet ?"
+  },
+  {
+    "id": "es-block1-r2-01",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : Ici"
+  },
+  {
+    "id": "es-block1-r2-02",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : Là-bas"
+  },
+  {
+    "id": "es-block1-r2-03",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : Hoy"
+  },
+  {
+    "id": "es-block1-r2-04",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : trois"
+  },
+  {
+    "id": "es-block1-r2-05",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : cuatro"
+  },
+  {
+    "id": "es-block1-r2-06",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : cinco"
+  },
+  {
+    "id": "es-block1-r2-07",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : revenir"
+  },
+  {
+    "id": "es-block1-r2-08",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : se reposer"
+  },
+  {
+    "id": "es-block1-r2-09",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : beber"
+  },
+  {
+    "id": "es-block1-r2-10",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : la salade"
+  },
+  {
+    "id": "es-block1-r2-11",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : el huevo"
+  },
+  {
+    "id": "es-block1-r2-12",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : la sal"
+  },
+  {
+    "id": "es-block1-r2-13",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : le pont"
+  },
+  {
+    "id": "es-block1-r2-14",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en espagnol : le feu de circulation"
+  },
+  {
+    "id": "es-block1-r2-15",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : la señal"
+  },
+  {
+    "id": "es-block1-r2-16",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je suis de Lima."
+  },
+  {
+    "id": "es-block1-r2-17",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Elle habite à Madrid."
+  },
+  {
+    "id": "es-block1-r2-18",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous sommes professeurs."
+  },
+  {
+    "id": "es-block1-r2-19",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Mon frère a deux filles."
+  },
+  {
+    "id": "es-block1-r2-20",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ma mère est médecin."
+  },
+  {
+    "id": "es-block1-r2-21",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ils ont un chien."
+  },
+  {
+    "id": "es-block1-r2-22",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je me lève à sept heures."
+  },
+  {
+    "id": "es-block1-r2-23",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Elle travaille le matin."
+  },
+  {
+    "id": "es-block1-r2-24",
+    "modules": [
+      "es-A1-2",
+      "es-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous dînons à neuf heures avec notre mère."
+  },
+  {
+    "id": "es-block1-r2-25",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : J'aime le riz."
+  },
+  {
+    "id": "es-block1-r2-26",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je n'aime pas les œufs."
+  },
+  {
+    "id": "es-block1-r2-27",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous voulons deux thés."
+  },
+  {
+    "id": "es-block1-r2-28",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : La banque est près du parc."
+  },
+  {
+    "id": "es-block1-r2-29",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je vais au centre en bus."
+  },
+  {
+    "id": "es-block1-r2-30",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il y a une pharmacie ici."
+  },
+  {
+    "id": "es-block1-r2-31",
+    "modules": [
+      "es-A1-1",
+      "es-A1-2",
+      "es-A1-3",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Quel est son prénom ?"
+  },
+  {
+    "id": "es-block1-r2-32",
+    "modules": [
+      "es-A1-1",
+      "es-A1-2",
+      "es-A1-3",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Dans quelle ville habite-t-elle ?"
+  },
+  {
+    "id": "es-block1-r2-33",
+    "modules": [
+      "es-A1-1",
+      "es-A1-2",
+      "es-A1-3",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Avec qui habite-t-elle ?"
+  },
+  {
+    "id": "es-block1-r2-34",
+    "modules": [
+      "es-A1-1",
+      "es-A1-2",
+      "es-A1-3",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Quelle est son occupation ?"
+  },
+  {
+    "id": "es-block1-r2-35",
+    "modules": [
+      "es-A1-1",
+      "es-A1-2",
+      "es-A1-3",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Comment va-t-elle à l’université ?"
+  },
+  {
+    "id": "es-block1-r2-36",
+    "modules": [
+      "es-A1-4",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Diego está en el centro. Tiene hambre. El restaurante está enfrente del hotel. Pide pollo y una ensalada. La comida cuesta doce euros. Paga en efectivo.\nRéponds en français : Où est Diego ?"
+  },
+  {
+    "id": "es-block1-r2-37",
+    "modules": [
+      "es-A1-4",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Diego está en el centro. Tiene hambre. El restaurante está enfrente del hotel. Pide pollo y una ensalada. La comida cuesta doce euros. Paga en efectivo.\nRéponds en français : Pourquoi veut-il manger ?"
+  },
+  {
+    "id": "es-block1-r2-38",
+    "modules": [
+      "es-A1-4",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Diego está en el centro. Tiene hambre. El restaurante está enfrente del hotel. Pide pollo y una ensalada. La comida cuesta doce euros. Paga en efectivo.\nRéponds en français : Où est le restaurant ?"
+  },
+  {
+    "id": "es-block1-r2-39",
+    "modules": [
+      "es-A1-4",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Diego está en el centro. Tiene hambre. El restaurante está enfrente del hotel. Pide pollo y una ensalada. La comida cuesta doce euros. Paga en efectivo.\nRéponds en français : Que commande-t-il ?"
+  },
+  {
+    "id": "es-block1-r2-40",
+    "modules": [
+      "es-A1-4",
+      "es-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Diego está en el centro. Tiene hambre. El restaurante está enfrente del hotel. Pide pollo y una ensalada. La comida cuesta doce euros. Paga en efectivo.\nRéponds en français : Comment paie-t-il ?"
+  },
+  {
+    "id": "es-block1-r2-41",
+    "modules": [
+      "es-A1-1",
+      "es-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je m'appelle Elena. J’habite à Sevilla. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "es-block1-r2-42",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Mon père habite à Quito. Il a un chat. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "es-block1-r2-43",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je commence à huit heures. Je prends le petit-déjeuner à la maison. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "es-block1-r2-44",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je voudrais une salade. Je paie en espèces. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "es-block1-r2-45",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Où est le pont ? Je vais à pied. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "es-block1-r2-46",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quelle ville vient la personne ?"
+  },
+  {
+    "id": "es-block1-r2-47",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Combien d’enfants ?"
+  },
+  {
+    "id": "es-block1-r2-48",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le métier de sa mère ?"
+  },
+  {
+    "id": "es-block1-r2-49",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure sort-elle ?"
+  },
+  {
+    "id": "es-block1-r2-50",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Que veut la personne ?"
+  },
+  {
+    "id": "es-block1-r2-51",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le prix ?"
+  },
+  {
+    "id": "es-block1-r2-52",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quel côté est l’hôtel ?"
+  },
+  {
+    "id": "es-block1-r2-53",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure part le train ?"
+  },
+  {
+    "id": "es-block1-r2-54",
+    "modules": [
+      "es-A1-1"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Bonjour, je suis Pablo."
+  },
+  {
+    "id": "es-block1-r2-55",
+    "modules": [
+      "es-A1-2"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : J'ai deux sœurs."
+  },
+  {
+    "id": "es-block1-r2-56",
+    "modules": [
+      "es-A1-3"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Je déjeune à une heure."
+  },
+  {
+    "id": "es-block1-r2-57",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Deux cafés, s'il vous plaît."
+  },
+  {
+    "id": "es-block1-r2-58",
+    "modules": [
+      "es-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Je paie par carte."
+  },
+  {
+    "id": "es-block1-r2-59",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Tournez à gauche (vouvoiement)."
+  },
+  {
+    "id": "es-block1-r2-60",
+    "modules": [
+      "es-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Combien coûte le billet ?"
+  },
+  {
+    "id": "en-block1-r2-01",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : Ici"
+  },
+  {
+    "id": "en-block1-r2-02",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : Là"
+  },
+  {
+    "id": "en-block1-r2-03",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : Today"
+  },
+  {
+    "id": "en-block1-r2-04",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : trois"
+  },
+  {
+    "id": "en-block1-r2-05",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : four"
+  },
+  {
+    "id": "en-block1-r2-06",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : five"
+  },
+  {
+    "id": "en-block1-r2-07",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : cuisiner"
+  },
+  {
+    "id": "en-block1-r2-08",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : conduire"
+  },
+  {
+    "id": "en-block1-r2-09",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : visit"
+  },
+  {
+    "id": "en-block1-r2-10",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : café"
+  },
+  {
+    "id": "en-block1-r2-11",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : juice"
+  },
+  {
+    "id": "en-block1-r2-12",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : fruit"
+  },
+  {
+    "id": "en-block1-r2-13",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : métro"
+  },
+  {
+    "id": "en-block1-r2-14",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en anglais : centre-ville"
+  },
+  {
+    "id": "en-block1-r2-15",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : car park"
+  },
+  {
+    "id": "en-block1-r2-16",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je suis de Bristol."
+  },
+  {
+    "id": "en-block1-r2-17",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Elle habite à Leeds."
+  },
+  {
+    "id": "en-block1-r2-18",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous sommes enseignants."
+  },
+  {
+    "id": "en-block1-r2-19",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Mon frère a deux filles."
+  },
+  {
+    "id": "en-block1-r2-20",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ma mère travaille à la maison."
+  },
+  {
+    "id": "en-block1-r2-21",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ils ont un chien."
+  },
+  {
+    "id": "en-block1-r2-22",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je me réveille à six heures."
+  },
+  {
+    "id": "en-block1-r2-23",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Elle étudie le matin."
+  },
+  {
+    "id": "en-block1-r2-24",
+    "modules": [
+      "en-A1-2",
+      "en-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous regardons la télévision avec notre frère le soir."
+  },
+  {
+    "id": "en-block1-r2-25",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je préfère le riz."
+  },
+  {
+    "id": "en-block1-r2-26",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il ne mange pas de poisson."
+  },
+  {
+    "id": "en-block1-r2-27",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Nous voudrions deux cafés."
+  },
+  {
+    "id": "en-block1-r2-28",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : La banque est près du parc."
+  },
+  {
+    "id": "en-block1-r2-29",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je vais à la gare en bus."
+  },
+  {
+    "id": "en-block1-r2-30",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il y a deux hôtels ici."
+  },
+  {
+    "id": "en-block1-r2-31",
+    "modules": [
+      "en-A1-1",
+      "en-A1-2",
+      "en-A1-3",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Quel est son prénom ?"
+  },
+  {
+    "id": "en-block1-r2-32",
+    "modules": [
+      "en-A1-1",
+      "en-A1-2",
+      "en-A1-3",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Dans quelle ville habite-t-elle ?"
+  },
+  {
+    "id": "en-block1-r2-33",
+    "modules": [
+      "en-A1-1",
+      "en-A1-2",
+      "en-A1-3",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Avec qui habite-t-elle ?"
+  },
+  {
+    "id": "en-block1-r2-34",
+    "modules": [
+      "en-A1-1",
+      "en-A1-2",
+      "en-A1-3",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Où travaille-t-elle ?"
+  },
+  {
+    "id": "en-block1-r2-35",
+    "modules": [
+      "en-A1-1",
+      "en-A1-2",
+      "en-A1-3",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Comment va-t-elle au travail ?"
+  },
+  {
+    "id": "en-block1-r2-36",
+    "modules": [
+      "en-A1-4",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Où est Ben ?"
+  },
+  {
+    "id": "en-block1-r2-37",
+    "modules": [
+      "en-A1-4",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Où est le café ?"
+  },
+  {
+    "id": "en-block1-r2-38",
+    "modules": [
+      "en-A1-4",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Que commande-t-il ?"
+  },
+  {
+    "id": "en-block1-r2-39",
+    "modules": [
+      "en-A1-4",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Combien coûte le déjeuner ?"
+  },
+  {
+    "id": "en-block1-r2-40",
+    "modules": [
+      "en-A1-4",
+      "en-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Comment paie-t-il ?"
+  },
+  {
+    "id": "en-block1-r2-41",
+    "modules": [
+      "en-A1-1",
+      "en-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je m'appelle Lucy. Ici, je travaille dans un hôtel. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "en-block1-r2-42",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Ma sœur habite à York. Elle a un chat. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "en-block1-r2-43",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je commence à neuf heures. Je prends le petit-déjeuner à la maison. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "en-block1-r2-44",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je voudrais une salade. Je paie en espèces. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "en-block1-r2-45",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Où est l'arrêt de bus ? Je vais à pied. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "en-block1-r2-46",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quelle ville vient la personne ?"
+  },
+  {
+    "id": "en-block1-r2-47",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Combien d’enfants ?"
+  },
+  {
+    "id": "en-block1-r2-48",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le métier de sa mère ?"
+  },
+  {
+    "id": "en-block1-r2-49",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure sort-elle ?"
+  },
+  {
+    "id": "en-block1-r2-50",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Que veut la personne ?"
+  },
+  {
+    "id": "en-block1-r2-51",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le prix ?"
+  },
+  {
+    "id": "en-block1-r2-52",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quel côté est l’hôtel ?"
+  },
+  {
+    "id": "en-block1-r2-53",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure part le train (format 24 h) ?"
+  },
+  {
+    "id": "en-block1-r2-54",
+    "modules": [
+      "en-A1-1"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Bonsoir, je suis Tom."
+  },
+  {
+    "id": "en-block1-r2-55",
+    "modules": [
+      "en-A1-2"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : J'ai deux frères."
+  },
+  {
+    "id": "en-block1-r2-56",
+    "modules": [
+      "en-A1-3"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Je déjeune à midi."
+  },
+  {
+    "id": "en-block1-r2-57",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Deux thés, s'il vous plaît."
+  },
+  {
+    "id": "en-block1-r2-58",
+    "modules": [
+      "en-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : L'addition, s'il vous plaît."
+  },
+  {
+    "id": "en-block1-r2-59",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Tournez à gauche."
+  },
+  {
+    "id": "en-block1-r2-60",
+    "modules": [
+      "en-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Combien coûte le billet ?"
+  },
+  {
+    "id": "ja-block1-r2-01",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : Employé d’entreprise"
+  },
+  {
+    "id": "ja-block1-r2-02",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : France"
+  },
+  {
+    "id": "ja-block1-r2-03",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : 学校"
+  },
+  {
+    "id": "ja-block1-r2-04",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : trois"
+  },
+  {
+    "id": "ja-block1-r2-05",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : 四"
+  },
+  {
+    "id": "ja-block1-r2-06",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : 五"
+  },
+  {
+    "id": "ja-block1-r2-07",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : le petit-déjeuner"
+  },
+  {
+    "id": "ja-block1-r2-08",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : chaque matin"
+  },
+  {
+    "id": "ja-block1-r2-09",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : 晩ご飯"
+  },
+  {
+    "id": "ja-block1-r2-10",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : le curry"
+  },
+  {
+    "id": "ja-block1-r2-11",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : サラダ"
+  },
+  {
+    "id": "ja-block1-r2-12",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : ラーメン"
+  },
+  {
+    "id": "ja-block1-r2-13",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : parc"
+  },
+  {
+    "id": "ja-block1-r2-14",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en japonais : hôtel"
+  },
+  {
+    "id": "ja-block1-r2-15",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "vocabulary",
+    "prompt": "Traduis en français : コンビニ"
+  },
+  {
+    "id": "ja-block1-r2-16",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je suis étudiant."
+  },
+  {
+    "id": "ja-block1-r2-17",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je suis français."
+  },
+  {
+    "id": "ja-block1-r2-18",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Ce n'est pas un professeur."
+  },
+  {
+    "id": "ja-block1-r2-19",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : J'ai deux sœurs aînées."
+  },
+  {
+    "id": "ja-block1-r2-20",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il y a un chat à la maison."
+  },
+  {
+    "id": "ja-block1-r2-21",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Mon père est employé d'entreprise."
+  },
+  {
+    "id": "ja-block1-r2-22",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je me lève à six heures."
+  },
+  {
+    "id": "ja-block1-r2-23",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je ne bois pas de café."
+  },
+  {
+    "id": "ja-block1-r2-24",
+    "modules": [
+      "ja-A1-2",
+      "ja-A1-3"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je travaille à la maison le matin."
+  },
+  {
+    "id": "ja-block1-r2-25",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : J'aime les légumes."
+  },
+  {
+    "id": "ja-block1-r2-26",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Deux tasses de thé, s'il vous plaît."
+  },
+  {
+    "id": "ja-block1-r2-27",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je paie en espèces."
+  },
+  {
+    "id": "ja-block1-r2-28",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Il y a un hôtel devant la gare."
+  },
+  {
+    "id": "ja-block1-r2-29",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Je vais à Kyoto en train."
+  },
+  {
+    "id": "ja-block1-r2-30",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "grammar",
+    "prompt": "Traduis : Tournez à droite, s'il vous plaît."
+  },
+  {
+    "id": "ja-block1-r2-31",
+    "modules": [
+      "ja-A1-1",
+      "ja-A1-2",
+      "ja-A1-3",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "私はまいです。大阪に住んでいます。姉と住んでいます。会社員です。朝六時に起きます。電車で会社に行きます。\nRéponds en français : Quel est son prénom ?"
+  },
+  {
+    "id": "ja-block1-r2-32",
+    "modules": [
+      "ja-A1-1",
+      "ja-A1-2",
+      "ja-A1-3",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "私はまいです。大阪に住んでいます。姉と住んでいます。会社員です。朝六時に起きます。電車で会社に行きます。\nRéponds en français : Dans quelle ville habite-t-elle ?"
+  },
+  {
+    "id": "ja-block1-r2-33",
+    "modules": [
+      "ja-A1-1",
+      "ja-A1-2",
+      "ja-A1-3",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "私はまいです。大阪に住んでいます。姉と住んでいます。会社員です。朝六時に起きます。電車で会社に行きます。\nRéponds en français : Avec qui habite-t-elle ?"
+  },
+  {
+    "id": "ja-block1-r2-34",
+    "modules": [
+      "ja-A1-1",
+      "ja-A1-2",
+      "ja-A1-3",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "私はまいです。大阪に住んでいます。姉と住んでいます。会社員です。朝六時に起きます。電車で会社に行きます。\nRéponds en français : Quelle est son occupation ?"
+  },
+  {
+    "id": "ja-block1-r2-35",
+    "modules": [
+      "ja-A1-1",
+      "ja-A1-2",
+      "ja-A1-3",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "私はまいです。大阪に住んでいます。姉と住んでいます。会社員です。朝六時に起きます。電車で会社に行きます。\nRéponds en français : Comment va-t-elle au travail ?"
+  },
+  {
+    "id": "ja-block1-r2-36",
+    "modules": [
+      "ja-A1-4",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nRéponds en français : Où est Ken ?"
+  },
+  {
+    "id": "ja-block1-r2-37",
+    "modules": [
+      "ja-A1-4",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nRéponds en français : Où est le restaurant ?"
+  },
+  {
+    "id": "ja-block1-r2-38",
+    "modules": [
+      "ja-A1-4",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nRéponds en français : Que commande-t-il ?"
+  },
+  {
+    "id": "ja-block1-r2-39",
+    "modules": [
+      "ja-A1-4",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nIndique le montant en yens (chiffres ou écriture japonaise) : Combien coûte le curry ?"
+  },
+  {
+    "id": "ja-block1-r2-40",
+    "modules": [
+      "ja-A1-4",
+      "ja-A1-5"
+    ],
+    "skill": "reading",
+    "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nRéponds en français : Comment paie-t-il ?"
+  },
+  {
+    "id": "ja-block1-r2-41",
+    "modules": [
+      "ja-A1-1",
+      "ja-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je m'appelle Yui. Je suis professeur. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "ja-block1-r2-42",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : J'ai un petit frère. Il y a un chien à la maison. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "ja-block1-r2-43",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je mange à midi. Je bois du thé. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "ja-block1-r2-44",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Je prends du curry. Je voudrais de l’eau, s’il vous plaît. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "ja-block1-r2-45",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "writing",
+    "prompt": "Écris en langue étudiée : Où est le parc ? Je vais en bus. (Deux phrases séparées par un signe de ponctuation final.)"
+  },
+  {
+    "id": "ja-block1-r2-46",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quelle est la nationalité de la personne ?"
+  },
+  {
+    "id": "ja-block1-r2-47",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Combien de petites sœurs ?"
+  },
+  {
+    "id": "ja-block1-r2-48",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le métier de sa mère ?"
+  },
+  {
+    "id": "ja-block1-r2-49",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure se lève-t-elle ?"
+  },
+  {
+    "id": "ja-block1-r2-50",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Que commande la personne ?"
+  },
+  {
+    "id": "ja-block1-r2-51",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : Quel est le prix ?"
+  },
+  {
+    "id": "ja-block1-r2-52",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : De quel côté est la banque ?"
+  },
+  {
+    "id": "ja-block1-r2-53",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "listening",
+    "prompt": "Écoute et réponds en français : À quelle heure part le train (format 24 h) ?"
+  },
+  {
+    "id": "ja-block1-r2-54",
+    "modules": [
+      "ja-A1-1"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Bonjour (le matin)."
+  },
+  {
+    "id": "ja-block1-r2-55",
+    "modules": [
+      "ja-A1-2"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Ma mère est professeur."
+  },
+  {
+    "id": "ja-block1-r2-56",
+    "modules": [
+      "ja-A1-3"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Je me couche à dix heures."
+  },
+  {
+    "id": "ja-block1-r2-57",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : De l'eau, s'il vous plaît."
+  },
+  {
+    "id": "ja-block1-r2-58",
+    "modules": [
+      "ja-A1-4"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Je paie par carte."
+  },
+  {
+    "id": "ja-block1-r2-59",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Descendez à la gare, s'il vous plaît."
+  },
+  {
+    "id": "ja-block1-r2-60",
+    "modules": [
+      "ja-A1-5"
+    ],
+    "skill": "speaking",
+    "prompt": "Dis en langue étudiée : Un billet, s'il vous plaît."
+  }
+]

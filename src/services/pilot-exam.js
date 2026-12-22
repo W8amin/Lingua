@@ -21,3 +21,5 @@ export function gradeExam(exam,responses,module={}){
  const complete=evaluatedMax===100; const passed=complete?evaluatedTotal>=80&&Object.entries(weights).every(([s,w])=>scores[s]>=w*(s==='grammar'?0.75:0.6)):null;
  return {status:complete?'graded':'pending-review',scores,evaluatedTotal,evaluatedMax,total:complete?evaluatedTotal:null,passed,details};
 }
+
+export function revisionSkills(scores){const rows=Object.entries(weights).filter(([s])=>Number.isFinite(scores[s]));const low=rows.filter(([s,w])=>scores[s]<w*(s==='grammar'?.75:.6));return (low.length?low:rows.sort(([a,wa],[b,wb])=>(wb-scores[b])-(wa-scores[a])).slice(0,2)).map(([s])=>s);}

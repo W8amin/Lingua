@@ -39,3 +39,6 @@ Module ville et transports, 16 katakana, 52 suites Node, audit transversal resta
 
 ## RC9
 JA4/JA5 et corrections JA1–5, 96 transformations, variantes explicites et tests indépendants.
+
+## RC10
+Quatre bilans de 60 questions, tentatives distinctes, variantes et traçabilité thématique.
