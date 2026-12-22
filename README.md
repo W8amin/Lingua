@@ -35,3 +35,6 @@ Révisions locales par activité fermée vérifiée : erreurs et accents à revo
 
 ### V0.76
 Pilot: individual exercises, shuffled vocabulary (stable within page session), word audio, voice preference, browser speech transcription, accent keys, Japanese vocabulary readings, automatic review refresh on success. Exam scoring and historical progression unchanged. Browser speech depends on platform and may use remote recognition. No automatic pronunciation scoring. Reading aids cover vocabulary, not all Japanese sentences. Linguistic variants expanded selectively, not certified exhaustively. Browser tests updated but not run locally.
+
+## V0.77
+Examen en six étapes, brouillons conservés, résultat partiel inchangé. Parcours professionnel facultatif (4 domaines, 3 activités chacun par langue), choix local indépendant. Productions libres non notées : validation officielle reportée.
