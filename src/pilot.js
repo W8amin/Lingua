@@ -1,3 +1,4 @@
+import {createStorage,namespace,valid} from './services/storage.js';
 import {profiles,professionalActivities} from "./services/professional.js";
 import {shuffled,locales,accents} from './services/pilot-ux.js';
 import {reviewStorage} from './services/review.js';
@@ -7,15 +8,20 @@ import {gradeExam,weights} from './services/pilot-exam.js';
 import {loadPilot,assess,vocabularyActivities} from './services/pedagogy.js';
 const root=document.querySelector('#pilot'),select=document.querySelector('#language');let generation=0;
 const notice=document.querySelector("#save-status");
-const store=pilotStorage({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)},location.pathname,()=>{notice.textContent="Sauvegarde indisponible : les nouvelles réponses peuvent être perdues."});
-const reviews=reviewStorage({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)},location.pathname,()=>{notice.textContent="Sauvegarde des révisions indisponible."});
+const shared=createStorage(window.localStorage,window.indexedDB,location.pathname);
+const prefix=namespace(location.pathname);
+const adapter={getItem:k=>shared.getItem(k.slice(prefix.length)),setItem:(k,v)=>shared.setItem(k.slice(prefix.length),v)};
+shared.initialize().catch(()=>{notice.textContent='Sauvegarde IndexedDB indisponible.'});
+const requested=new URLSearchParams(location.search).get('lang');if(['pt-BR','es','en','ja'].includes(requested))select.value=requested;
+const store=pilotStorage(adapter,location.pathname,()=>{notice.textContent="Sauvegarde indisponible : les nouvelles réponses peuvent être perdues."});
+const reviews=reviewStorage(adapter,location.pathname,()=>{notice.textContent="Sauvegarde des révisions indisponible."});
 function bindAnswer(input,m,kind,id){input.value=store.get(m,kind,id);input.addEventListener("input",()=>store.set(m,kind,id,input.value));}
 function el(parent,tag,text=''){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e;}
 function button(parent,text,fn){const b=el(parent,'button',text);b.onclick=fn;return b;}
 let voiceChoice={},readingAid=true;const orders=new Map();let recognition=null;
-const prefKey='lingua-pilot-ux-v1:'+location.pathname;
-try{voiceChoice=JSON.parse(localStorage.getItem(prefKey)||'{}')||{}}catch{}
-function savePrefs(){try{localStorage.setItem(prefKey,JSON.stringify(voiceChoice))}catch{notice.textContent='Préférences non sauvegardées.'}}
+const prefKey='lingua-pilot-ux-v1';
+try{const old=localStorage.getItem(prefKey+':'+location.pathname);const current=shared.getItem(prefKey);const value=current??old;if(value&&valid(prefKey,value)){voiceChoice=JSON.parse(value);if(current===null)shared.setItem(prefKey,value)}}catch{}
+function savePrefs(){try{shared.setItem(prefKey,JSON.stringify(voiceChoice))}catch{notice.textContent='Préférences non sauvegardées.'}}
 function speak(text,lang,slow=false){if(!('speechSynthesis' in window)){notice.textContent='Audio indisponible.';return}const u=new SpeechSynthesisUtterance(text);u.lang=locales[lang]||lang;u.rate=slow?.65:1;const v=speechSynthesis.getVoices().find(v=>v.voiceURI===voiceChoice[lang]);if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u);}
 function voiceUI(parent,lang){const label=el(parent,'label','Voix de lecture');const sel=el(label,'select');function refresh(){sel.replaceChildren();el(sel,'option','Voix par défaut').value='';for(const v of window.speechSynthesis?.getVoices()||[]){if(v.lang.toLowerCase().split('-')[0]!==lang.toLowerCase().split('-')[0])continue;el(sel,'option',v.name+' ('+v.lang+')').value=v.voiceURI}sel.value=voiceChoice[lang]||''}refresh();sel.onchange=()=>{voiceChoice[lang]=sel.value;savePrefs()};button(parent,'Actualiser les voix',refresh);}
 function mic(box,input,lang){const status=el(box,'p');button(box,'Dicter ma réponse',()=>{const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){status.textContent='Reconnaissance indisponible : saisis ta réponse.';return}recognition?.abort();const r=new R();recognition=r;r.lang=locales[lang];r.onresult=e=>{if(!input.isConnected)return;input.value=e.results[0][0].transcript;input.dispatchEvent(new Event('input',{bubbles:true}));status.textContent='Transcription à vérifier.'};r.onerror=e=>status.textContent='Micro indisponible ('+e.error+'). Saisis ta réponse.';r.onend=()=>{if(recognition===r)recognition=null};try{r.start();status.textContent='Parle maintenant…'}catch{status.textContent='Impossible de démarrer le micro.'}});}
