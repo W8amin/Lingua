@@ -11,7 +11,7 @@ for(const e of entries){
  assert.equal(m.id,e.id); assert.equal(m.language,lang); assert.equal(m.level,level);
  const warnings=[];
  if(level==='A1')for(const [key,min] of [['lessons',7],['vocabulary',48],['exam',42]])if(m[key].length<min)warnings.push({id:'COM-06',detail:`${key}: ${m[key].length}/${min}`});
- for(const g of m.grammar){if(tokens[lang]&&g.forms.length>=6){const missing=tokens[lang].filter(t=>!g.forms.some(f=>has(f.target,t)));if(missing.length)warnings.push({id:'COM-07',detail:g.title+' : formes à vérifier : '+missing.join(', ')});}}
+ for(const g of m.grammar){if(tokens[lang]&&g.forms.length>=6){const missing=tokens[lang].filter(t=>!g.forms.some(f=>has(f.target,t)||(lang==='es'&&g.title.startsWith('Gustar —')&&((t==='yo'&&has(f.target,'mí'))||(t==='tú'&&has(f.target,'ti'))))));if(missing.length)warnings.push({id:'COM-07',detail:g.title+' : formes à vérifier : '+missing.join(', ')});}}
  for(const l of m.lessons)if(!l.audioExamples?.length)warnings.push({id:'COM-08',detail:'Exemples audio absents : '+l.title});
  const manual=['COM-02/06 correspondance notions et questions','COM-07 sens, contexte, traductions et registre','COM-08 qualité phonétique','COM-09 diversité professionnelle','COM-01/04 variantes indépendantes','COM-05/12/15 consignes et diversité'];
  report.push({id:e.id,prerequisite:e.prerequisite,warnings,manualReview:manual,status:'pending-manual-review'});

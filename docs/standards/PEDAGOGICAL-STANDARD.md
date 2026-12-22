@@ -24,3 +24,9 @@ COM-07 : contrôler les élisions françaises et couvrir les six groupes de pron
 
 ### RC6 — couverture et révision
 Pour PT-BR, chaque verbe enseigné possède un exercice pour chacun des six groupes de sujets (eu, tu, você/ele/ela, nós, vocês/eles/elas, a gente). Le volume de 18 est un minimum, non un plafond. Les reprises lexicales exactes portent `reviewOf` (premier module), affiché dans la liste des mots. Les variantes numériques et les réponses complètes restent contextualisées ; aucune équivalence globale de devise. Les questions modifiées substantiellement reçoivent un nouvel ID.
+
+### RC7 — espagnol
+Sept groupes de personnes (dont vos et vosotros) pour chaque verbe personnel enseigné. Gustar : sept groupes de bénéficiaires, singulier et pluriel, sans confondre sujet grammatical et personne qui éprouve le goût. Les prix décimaux doivent être exercés avec devise explicite ; ne pas assimiler euros et pesos. Les variantes régionales sont contextualisées.
+
+### RC7 — Espagnol
+Sept groupes de personnes par tableau, gustar au singulier et au pluriel. Préciser le pays pour les devises ambiguës et le moment de la journée lorsque évalué.

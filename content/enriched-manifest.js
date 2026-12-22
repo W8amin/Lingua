@@ -31,6 +31,8 @@ export const entries = [
     "title": "La vie quotidienne et les habitudes",
     "prerequisite": "es-A1-2"
   },
+  {"id":"es-A1-4","title":"Alimentation et restaurants","prerequisite":"es-A1-3"},
+  {"id":"es-A1-5","title":"La ville et les transports","prerequisite":"es-A1-4"},
   {
     "id": "en-A1-1",
     "title": "Premiers pas",

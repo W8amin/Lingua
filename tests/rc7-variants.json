@@ -1,0 +1,92 @@
+[
+  [
+    1,
+    "exam-r3",
+    "Elle vit à Madrid",
+    "Elle vit à Málaga"
+  ],
+  [
+    1,
+    "exam-r9",
+    "Il est étudiant",
+    "Il est professeur"
+  ],
+  [
+    1,
+    "exam-r4",
+    "Elle travaille dans un bureau",
+    "Elle travaille dans une école"
+  ],
+  [
+    2,
+    "v80-er1",
+    "Elle vit à Córdoba",
+    "Elle vit à Málaga"
+  ],
+  [
+    2,
+    "v80-el2",
+    "Dans une école",
+    "Dans un hôpital"
+  ],
+  [
+    2,
+    "v80-er9",
+    "6 ans",
+    "7 ans"
+  ],
+  [
+    3,
+    "ex-reading-21",
+    "Elle se réveille à 6 h 30",
+    "Elle se réveille à 7 h 30"
+  ],
+  [
+    3,
+    "ex-reading-23",
+    "Dans l’après-midi",
+    "Le matin"
+  ],
+  [
+    3,
+    "ex-reading-25",
+    "Elle va voir son frère",
+    "Elle va voir sa sœur"
+  ],
+  [
+    4,
+    "ex-reading-29",
+    "5.70€",
+    "5.80€"
+  ],
+  [
+    4,
+    "ex-listening-35",
+    "Une bouteille d’eau sans gaz",
+    "Une bouteille d’eau gazeuse"
+  ],
+  [
+    4,
+    "ex-reading-25",
+    "Ils règlent par carte",
+    "Ils règlent en espèces"
+  ],
+  [
+    5,
+    "ex-reading-28",
+    "30,50 MXN",
+    "30,50 EUR"
+  ],
+  [
+    5,
+    "ex-reading-29",
+    "Du quai numéro deux",
+    "Du quai numéro trois"
+  ],
+  [
+    5,
+    "ex-listening-34",
+    "À six heures et quart du soir",
+    "À six heures et quart du matin"
+  ]
+]

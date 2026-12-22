@@ -13,7 +13,7 @@
   "lessons": [
     {
       "title": "1. Saluer et prendre congé",
-      "text": "Hola est neutre. Buenos días le matin, buenas tardes l’après-midi, buenas noches le soir. ¿Qué tal? est une question courante. Gracias, de nada, por favor et hasta luego permettent un échange poli. Tú est familier ; usted est une forme de respect. En Espagne, vosotros est courant au pluriel familier ; en Amérique latine, ustedes est habituel.\n\nRepère culturel : En Espagne, vosotros est courant entre proches ; dans la plupart de l’Amérique latine, ustedes sert aussi au pluriel familier. En Argentine, vos est fréquent : ¿Cómo te llamás? Les usages de tú, vos et usted varient selon le pays et la situation.\n\nÀ retenir : Buenas noches sert aussi à prendre congé le soir. ¿Qué tal? est une formule courante pour demander comment ça va.",
+      "text": "Hola est neutre. Buenos días le matin, buenas tardes l’après-midi, buenas noches le soir. ¿Qué tal? est une question courante. Gracias, de nada, por favor et hasta luego permettent un échange poli. Tú est familier ; usted est une forme de respect. En Espagne, vosotros est courant au pluriel familier ; en Amérique latine, ustedes est habituel.\n\nRepère culturel : En Espagne, vosotros est courant entre proches ; dans la plupart de l’Amérique latine, ustedes sert aussi au pluriel familier. En Argentine, vos est fréquent : ¿Cómo te llamás? Les usages de tú, vos et usted varient selon le pays et la situation.\n\nÀ retenir : Buenas noches sert aussi à prendre congé le soir. ¿Qué tal? est une formule courante pour demander comment ça va.\nPrononciation : le h écrit est muet dans hablar et hoy. En grande partie de l’Espagne, z et c devant e ou i se distinguent de s ; en Amérique latine et dans certaines régions espagnoles, ils se prononcent comme s. Ces variantes sont correctes.",
       "audioExamples": [
         "Hola",
         "Buenos días",
@@ -964,186 +964,6 @@
       "explanation": "De indique l’origine."
     },
     {
-      "id": "c0-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Ser: Yo ___",
-      "answers": [
-        "soy"
-      ],
-      "explanation": "Je suis"
-    },
-    {
-      "id": "c0-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Ser: Él ___",
-      "answers": [
-        "es"
-      ],
-      "explanation": "Il/elle est, vous êtes (politesse)"
-    },
-    {
-      "id": "c0-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Ser: Ellos ___",
-      "answers": [
-        "son"
-      ],
-      "explanation": "Ils/elles sont, vous êtes"
-    },
-    {
-      "id": "c1-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Estar: Yo ___",
-      "answers": [
-        "estoy"
-      ],
-      "explanation": "Je suis"
-    },
-    {
-      "id": "c1-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Estar: Él ___",
-      "answers": [
-        "está"
-      ],
-      "explanation": "Il/elle est, vous êtes"
-    },
-    {
-      "id": "c1-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Estar: Ellos ___",
-      "answers": [
-        "están"
-      ],
-      "explanation": "Ils/elles sont, vous êtes"
-    },
-    {
-      "id": "c2-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Tener: Yo ___",
-      "answers": [
-        "tengo"
-      ],
-      "explanation": "J’ai"
-    },
-    {
-      "id": "c2-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Tener: Él ___",
-      "answers": [
-        "tiene"
-      ],
-      "explanation": "Il/elle a, vous avez"
-    },
-    {
-      "id": "c2-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Tener: Ellos ___",
-      "answers": [
-        "tienen"
-      ],
-      "explanation": "Ils/elles ont, vous avez"
-    },
-    {
-      "id": "c3-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Hablar: Yo ___",
-      "answers": [
-        "hablo"
-      ],
-      "explanation": "Je parle"
-    },
-    {
-      "id": "c3-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Hablar: Él ___",
-      "answers": [
-        "habla"
-      ],
-      "explanation": "Il/elle parle, vous parlez"
-    },
-    {
-      "id": "c3-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Hablar: Ellos ___",
-      "answers": [
-        "hablan"
-      ],
-      "explanation": "Ils/elles parlent, vous parlez"
-    },
-    {
-      "id": "c4-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Vivir: Yo ___",
-      "answers": [
-        "vivo"
-      ],
-      "explanation": "Je vis"
-    },
-    {
-      "id": "c4-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Vivir: Él ___",
-      "answers": [
-        "vive"
-      ],
-      "explanation": "Il/elle vit, vous vivez"
-    },
-    {
-      "id": "c4-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Vivir: Ellos ___",
-      "answers": [
-        "viven"
-      ],
-      "explanation": "Ils/elles vivent, vous vivez"
-    },
-    {
-      "id": "c5-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Trabajar: Yo ___",
-      "answers": [
-        "trabajo"
-      ],
-      "explanation": "Je travaille"
-    },
-    {
-      "id": "c5-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Trabajar: Él ___",
-      "answers": [
-        "trabaja"
-      ],
-      "explanation": "Il/elle travaille, vous travaillez"
-    },
-    {
-      "id": "c5-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Trabajar: Ellos ___",
-      "answers": [
-        "trabajan"
-      ],
-      "explanation": "Ils/elles travaillent, vous travaillez"
-    },
-    {
       "id": "l1",
       "kind": "listen",
       "section": "listening",
@@ -1258,60 +1078,84 @@
       "audio": "Un café, por favor."
     },
     {
-      "id": "s1",
-      "kind": "open",
+      "id": "rc7-s1",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Salue le matin.",
-      "reference": "Buenos días."
+      "prompt": "Dis puis transcris en espagnol : Bonjour le matin : salue quelqu’un.",
+      "answers": [
+        "Buenos días."
+      ],
+      "explanation": "Buenos días."
     },
     {
-      "id": "s2",
-      "kind": "open",
+      "id": "rc7-s2",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Remercie poliment.",
-      "reference": "Muchas gracias."
+      "prompt": "Dis puis transcris en espagnol : Remercie quelqu’un chaleureusement.",
+      "answers": [
+        "Muchas gracias."
+      ],
+      "explanation": "Muchas gracias."
     },
     {
-      "id": "s3",
-      "kind": "open",
+      "id": "rc7-s3",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Donne ton prénom.",
-      "reference": "Me llamo Pablo."
+      "prompt": "Dis puis transcris en espagnol : Dis que tu t’appelles Pablo.",
+      "answers": [
+        "Me llamo Pablo."
+      ],
+      "explanation": "Me llamo Pablo."
     },
     {
-      "id": "s4",
-      "kind": "open",
+      "id": "rc7-s4",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Demande le prénom à un ami.",
-      "reference": "¿Cómo te llamas?"
+      "prompt": "Dis puis transcris en espagnol : Demande son prénom à un ami.",
+      "answers": [
+        "¿Cómo te llamas?"
+      ],
+      "explanation": "¿Cómo te llamas?"
     },
     {
-      "id": "s5",
-      "kind": "open",
+      "id": "rc7-s5",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique ton origine.",
-      "reference": "Soy de Francia."
+      "prompt": "Dis puis transcris en espagnol : Dis que tu viens de France.",
+      "answers": [
+        "Soy de Francia."
+      ],
+      "explanation": "Soy de Francia."
     },
     {
-      "id": "s6",
-      "kind": "open",
+      "id": "rc7-s6",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique ton domicile.",
-      "reference": "Vivo en París."
+      "prompt": "Dis puis transcris en espagnol : Dis que tu habites à Paris.",
+      "answers": [
+        "Vivo en París."
+      ],
+      "explanation": "Vivo en París."
     },
     {
-      "id": "s7",
-      "kind": "open",
+      "id": "rc7-s7",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu parles un peu espagnol.",
-      "reference": "Hablo un poco de español."
+      "prompt": "Dis puis transcris en espagnol : Dis que tu parles un peu espagnol.",
+      "answers": [
+        "Hablo un poco de español."
+      ],
+      "explanation": "Hablo un poco de español."
     },
     {
-      "id": "s8",
-      "kind": "open",
+      "id": "rc7-s8",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Commande un café.",
-      "reference": "Un café, por favor."
+      "prompt": "Dis puis transcris en espagnol : Demande un café poliment.",
+      "answers": [
+        "Un café, por favor."
+      ],
+      "explanation": "Un café, por favor."
     },
     {
       "id": "w1",
@@ -1326,6 +1170,504 @@
       "section": "writing",
       "prompt": "Écris une question sur le travail et une réponse.",
       "reference": "¿Dónde trabajas? Trabajo en una oficina."
+    },
+    {
+      "id": "rc7-c0-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec yo (écris le verbe).",
+      "answers": [
+        "soy",
+        "Yo soy"
+      ],
+      "explanation": "Yo soy — Je suis."
+    },
+    {
+      "id": "rc7-c0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec tú (écris le verbe).",
+      "answers": [
+        "eres",
+        "Tú eres"
+      ],
+      "explanation": "Tú eres — Tu es."
+    },
+    {
+      "id": "rc7-c0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec vos (écris le verbe).",
+      "answers": [
+        "sos",
+        "Vos sos"
+      ],
+      "explanation": "Vos sos — Tu es (voseo)."
+    },
+    {
+      "id": "rc7-c0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "es",
+        "Él es",
+        "Ella es",
+        "Usted es"
+      ],
+      "explanation": "Él / Ella / Usted es — Il/elle est, vous êtes (politesse)."
+    },
+    {
+      "id": "rc7-c0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "somos",
+        "Nosotros somos",
+        "Nosotras somos"
+      ],
+      "explanation": "Nosotros / Nosotras somos — Nous sommes."
+    },
+    {
+      "id": "rc7-c0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "sois",
+        "Vosotros sois",
+        "Vosotras sois"
+      ],
+      "explanation": "Vosotros / Vosotras sois — Vous êtes."
+    },
+    {
+      "id": "rc7-c0-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "son",
+        "Ellos son",
+        "Ellas son",
+        "Ustedes son"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes son — Ils/elles sont, vous êtes."
+    },
+    {
+      "id": "rc7-c1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec yo (écris le verbe).",
+      "answers": [
+        "estoy",
+        "Yo estoy"
+      ],
+      "explanation": "Yo estoy — Je suis."
+    },
+    {
+      "id": "rc7-c1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec tú (écris le verbe).",
+      "answers": [
+        "estás",
+        "Tú estás"
+      ],
+      "explanation": "Tú estás — Tu es."
+    },
+    {
+      "id": "rc7-c1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec vos (écris le verbe).",
+      "answers": [
+        "estás",
+        "Vos estás"
+      ],
+      "explanation": "Vos estás — Tu es (voseo)."
+    },
+    {
+      "id": "rc7-c1-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "está",
+        "Él está",
+        "Ella está",
+        "Usted está"
+      ],
+      "explanation": "Él / Ella / Usted está — Il/elle est, vous êtes."
+    },
+    {
+      "id": "rc7-c1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "estamos",
+        "Nosotros estamos",
+        "Nosotras estamos"
+      ],
+      "explanation": "Nosotros / Nosotras estamos — Nous sommes."
+    },
+    {
+      "id": "rc7-c1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "estáis",
+        "Vosotros estáis",
+        "Vosotras estáis"
+      ],
+      "explanation": "Vosotros / Vosotras estáis — Vous êtes."
+    },
+    {
+      "id": "rc7-c1-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "están",
+        "Ellos están",
+        "Ellas están",
+        "Ustedes están"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes están — Ils/elles sont, vous êtes."
+    },
+    {
+      "id": "rc7-c2-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec yo (écris le verbe).",
+      "answers": [
+        "tengo",
+        "Yo tengo"
+      ],
+      "explanation": "Yo tengo — J’ai."
+    },
+    {
+      "id": "rc7-c2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec tú (écris le verbe).",
+      "answers": [
+        "tienes",
+        "Tú tienes"
+      ],
+      "explanation": "Tú tienes — Tu as."
+    },
+    {
+      "id": "rc7-c2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec vos (écris le verbe).",
+      "answers": [
+        "tenés",
+        "Vos tenés"
+      ],
+      "explanation": "Vos tenés — Tu as (voseo)."
+    },
+    {
+      "id": "rc7-c2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "tiene",
+        "Él tiene",
+        "Ella tiene",
+        "Usted tiene"
+      ],
+      "explanation": "Él / Ella / Usted tiene — Il/elle a, vous avez."
+    },
+    {
+      "id": "rc7-c2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "tenemos",
+        "Nosotros tenemos",
+        "Nosotras tenemos"
+      ],
+      "explanation": "Nosotros / Nosotras tenemos — Nous avons."
+    },
+    {
+      "id": "rc7-c2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "tenéis",
+        "Vosotros tenéis",
+        "Vosotras tenéis"
+      ],
+      "explanation": "Vosotros / Vosotras tenéis — Vous avez."
+    },
+    {
+      "id": "rc7-c2-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "tienen",
+        "Ellos tienen",
+        "Ellas tienen",
+        "Ustedes tienen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes tienen — Ils/elles ont, vous avez."
+    },
+    {
+      "id": "rc7-c3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec yo (écris le verbe).",
+      "answers": [
+        "hablo",
+        "Yo hablo"
+      ],
+      "explanation": "Yo hablo — Je parle."
+    },
+    {
+      "id": "rc7-c3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec tú (écris le verbe).",
+      "answers": [
+        "hablas",
+        "Tú hablas"
+      ],
+      "explanation": "Tú hablas — Tu parles."
+    },
+    {
+      "id": "rc7-c3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec vos (écris le verbe).",
+      "answers": [
+        "hablás",
+        "Vos hablás"
+      ],
+      "explanation": "Vos hablás — Tu parles (voseo)."
+    },
+    {
+      "id": "rc7-c3-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "habla",
+        "Él habla",
+        "Ella habla",
+        "Usted habla"
+      ],
+      "explanation": "Él / Ella / Usted habla — Il/elle parle, vous parlez."
+    },
+    {
+      "id": "rc7-c3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "hablamos",
+        "Nosotros hablamos",
+        "Nosotras hablamos"
+      ],
+      "explanation": "Nosotros / Nosotras hablamos — Nous parlons."
+    },
+    {
+      "id": "rc7-c3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "habláis",
+        "Vosotros habláis",
+        "Vosotras habláis"
+      ],
+      "explanation": "Vosotros / Vosotras habláis — Vous parlez."
+    },
+    {
+      "id": "rc7-c3-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "hablan",
+        "Ellos hablan",
+        "Ellas hablan",
+        "Ustedes hablan"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes hablan — Ils/elles parlent, vous parlez."
+    },
+    {
+      "id": "rc7-c4-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec yo (écris le verbe).",
+      "answers": [
+        "vivo",
+        "Yo vivo"
+      ],
+      "explanation": "Yo vivo — Je vis."
+    },
+    {
+      "id": "rc7-c4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec tú (écris le verbe).",
+      "answers": [
+        "vives",
+        "Tú vives"
+      ],
+      "explanation": "Tú vives — Tu vis."
+    },
+    {
+      "id": "rc7-c4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vos (écris le verbe).",
+      "answers": [
+        "vivís",
+        "Vos vivís"
+      ],
+      "explanation": "Vos vivís — Tu vis (voseo)."
+    },
+    {
+      "id": "rc7-c4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "vive",
+        "Él vive",
+        "Ella vive",
+        "Usted vive"
+      ],
+      "explanation": "Él / Ella / Usted vive — Il/elle vit, vous vivez."
+    },
+    {
+      "id": "rc7-c4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "vivimos",
+        "Nosotros vivimos",
+        "Nosotras vivimos"
+      ],
+      "explanation": "Nosotros / Nosotras vivimos — Nous vivons."
+    },
+    {
+      "id": "rc7-c4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "vivís",
+        "Vosotros vivís",
+        "Vosotras vivís"
+      ],
+      "explanation": "Vosotros / Vosotras vivís — Vous vivez."
+    },
+    {
+      "id": "rc7-c4-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "viven",
+        "Ellos viven",
+        "Ellas viven",
+        "Ustedes viven"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes viven — Ils/elles vivent, vous vivez."
+    },
+    {
+      "id": "rc7-c5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec yo (écris le verbe).",
+      "answers": [
+        "trabajo",
+        "Yo trabajo"
+      ],
+      "explanation": "Yo trabajo — Je travaille."
+    },
+    {
+      "id": "rc7-c5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec tú (écris le verbe).",
+      "answers": [
+        "trabajas",
+        "Tú trabajas"
+      ],
+      "explanation": "Tú trabajas — Tu travailles."
+    },
+    {
+      "id": "rc7-c5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec vos (écris le verbe).",
+      "answers": [
+        "trabajás",
+        "Vos trabajás"
+      ],
+      "explanation": "Vos trabajás — Tu travailles (voseo)."
+    },
+    {
+      "id": "rc7-c5-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "trabaja",
+        "Él trabaja",
+        "Ella trabaja",
+        "Usted trabaja"
+      ],
+      "explanation": "Él / Ella / Usted trabaja — Il/elle travaille, vous travaillez."
+    },
+    {
+      "id": "rc7-c5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "trabajamos",
+        "Nosotros trabajamos",
+        "Nosotras trabajamos"
+      ],
+      "explanation": "Nosotros / Nosotras trabajamos — Nous travaillons."
+    },
+    {
+      "id": "rc7-c5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "trabajáis",
+        "Vosotros trabajáis",
+        "Vosotras trabajáis"
+      ],
+      "explanation": "Vosotros / Vosotras trabajáis — Vous travaillez."
+    },
+    {
+      "id": "rc7-c5-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue trabajar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "trabajan",
+        "Ellos trabajan",
+        "Ellas trabajan",
+        "Ustedes trabajan"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes trabajan — Ils/elles travaillent, vous travaillez."
     }
   ],
   "scripts": [],
@@ -1541,7 +1883,7 @@
       "answers": [
         "Elena"
       ],
-      "explanation": "Réponse : Elena"
+      "explanation": "« me llamo Elena » : Elena. Me llamo introduit le prénom."
     },
     {
       "id": "exam-r2",
@@ -1551,7 +1893,7 @@
       "answers": [
         "Chili"
       ],
-      "explanation": "Réponse : Chili"
+      "explanation": "« Soy de Chile » : Chili. De indique l’origine."
     },
     {
       "id": "exam-r3",
@@ -1559,9 +1901,10 @@
       "section": "reading",
       "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDans quelle ville vit-elle ? (Réponds en français.)",
       "answers": [
-        "Madrid"
+        "Madrid",
+        "Elle vit à Madrid"
       ],
-      "explanation": "Réponse : Madrid"
+      "explanation": "« vivo en Madrid » : Madrid. Vivo indique le domicile."
     },
     {
       "id": "exam-r4",
@@ -1569,9 +1912,10 @@
       "section": "reading",
       "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù travaille-t-elle ? (Réponds en français.)",
       "answers": [
-        "Dans un bureau"
+        "Dans un bureau",
+        "Elle travaille dans un bureau"
       ],
-      "explanation": "Réponse : Dans un bureau"
+      "explanation": "« Trabajo en una oficina » : Dans un bureau. Trabajo en indique le lieu de travail."
     },
     {
       "id": "exam-r5",
@@ -1581,7 +1925,7 @@
       "answers": [
         "À la maison"
       ],
-      "explanation": "Réponse : À la maison"
+      "explanation": "« Hoy estoy en casa » : À la maison. Hoy indique aujourd’hui."
     },
     {
       "id": "exam-r6",
@@ -1591,7 +1935,7 @@
       "answers": [
         "Andrés"
       ],
-      "explanation": "Réponse : Andrés"
+      "explanation": "« Soy Andrés » : Andrés. Soy introduit ici le prénom."
     },
     {
       "id": "exam-r7",
@@ -1601,7 +1945,7 @@
       "answers": [
         "Colombie"
       ],
-      "explanation": "Réponse : Colombie"
+      "explanation": "« de Colombia » : Colombie. De indique l’origine."
     },
     {
       "id": "exam-r8",
@@ -1611,7 +1955,7 @@
       "answers": [
         "Málaga"
       ],
-      "explanation": "Réponse : Málaga"
+      "explanation": "« Vivo en Málaga » : Málaga. Vivo en indique le domicile."
     },
     {
       "id": "exam-r9",
@@ -1619,9 +1963,10 @@
       "section": "reading",
       "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son statut ? (Réponds en français.)",
       "answers": [
-        "Étudiant"
+        "Étudiant",
+        "Il est étudiant"
       ],
-      "explanation": "Réponse : Étudiant"
+      "explanation": "« Soy estudiante » : Étudiant. Estudiante indique le statut."
     },
     {
       "id": "exam-r10",
@@ -1631,7 +1976,7 @@
       "answers": [
         "Français"
       ],
-      "explanation": "Réponse : Français"
+      "explanation": "« un libro de francés » : Français. De francés indique la langue."
     },
     {
       "id": "exam-l1",

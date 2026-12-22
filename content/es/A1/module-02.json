@@ -12,7 +12,7 @@
   "lessons": [
     {
       "title": "Tener — avoir",
-      "text": "Tener exprime la possession, les relations familiales et l’âge. Au présent, tengo est irrégulier à la première personne ; tienes, tiene et tienen changent e en ie. Tenemos et tenéis gardent e. Pour dire son âge, on emploie tener et non ser : Tengo veinte años. Le sujet peut être omis quand la terminaison suffit. Avec usted, on utilise tiene ; avec ustedes, tienen. Dans les régions de voseo, vos tenés est courant.\n\nNombres utiles : diez (10), veinte (20), treinta (30), cuarenta (40), cincuenta (50), sesenta (60), setenta (70), ochenta (80), noventa (90). Entre 31 et 99, on relie dizaines et unités par y : treinta y dos (32).",
+      "text": "Tener exprime la possession, les relations familiales et l’âge. Au présent, tengo est irrégulier à la première personne ; tienes, tiene et tienen changent e en ie. Tenemos et tenéis gardent e. Pour dire son âge, on emploie tener et non ser : Tengo veinte años. Le sujet peut être omis quand la terminaison suffit. Avec usted, on utilise tiene ; avec ustedes, tienen. Dans les régions de voseo, vos tenés est courant.\n\nNombres utiles : diez (10), veinte (20), treinta (30), cuarenta (40), cincuenta (50), sesenta (60), setenta (70), ochenta (80), noventa (90). Entre 31 et 99, on relie dizaines et unités par y : treinta y dos (32).\nPrononciation : le h écrit est muet dans hablar et hoy. En grande partie de l’Espagne, z et c devant e ou i se distinguent de s ; en Amérique latine et dans certaines régions espagnoles, ils se prononcent comme s. Ces variantes sont correctes.",
       "audioExamples": [
         "Tengo veinte años.",
         "¿Tiene usted hijos?",
@@ -216,7 +216,8 @@
       "fr": "la maison",
       "targetVariants": [
         "casa"
-      ]
+      ],
+      "reviewOf": "es-A1-1"
     },
     {
       "id": "v13",
@@ -752,24 +753,24 @@
       "explanation": "No tengo hijos. — Je n’ai pas d’enfants."
     },
     {
-      "id": "s6",
+      "id": "rc7-s6",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "prompt": "Dis puis transcris en espagnol : Ma sœur habite à Séville.",
       "answers": [
-        "¿Tienes hermanos?"
+        "Mi hermana vive en Sevilla."
       ],
-      "explanation": "¿Tienes hermanos? — As-tu des frères ou sœurs ?"
+      "explanation": "Mi hermana vive en Sevilla."
     },
     {
-      "id": "s7",
+      "id": "rc7-s7",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "Dis puis transcris en espagnol : Mon père a deux sœurs.",
       "answers": [
-        "Mi familia es pequeña."
+        "Mi padre tiene dos hermanas."
       ],
-      "explanation": "Mi familia es pequeña. — Ma famille est petite."
+      "explanation": "Mi padre tiene dos hermanas."
     },
     {
       "id": "w1",
@@ -939,186 +940,6 @@
       "explanation": "Tenéis correspond à vosotros."
     },
     {
-      "id": "c0",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Yo — tener au présent (verbe seul)",
-      "answers": [
-        "tengo"
-      ],
-      "explanation": "Yo tengo."
-    },
-    {
-      "id": "c1",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Tú — tener au présent (verbe seul)",
-      "answers": [
-        "tienes"
-      ],
-      "explanation": "Tú tienes."
-    },
-    {
-      "id": "c2",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Él / Ella / Usted — tener au présent (verbe seul)",
-      "answers": [
-        "tiene"
-      ],
-      "explanation": "Él / Ella / Usted tiene."
-    },
-    {
-      "id": "c3",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Nosotros / Nosotras — tener au présent (verbe seul)",
-      "answers": [
-        "tenemos"
-      ],
-      "explanation": "Nosotros / Nosotras tenemos."
-    },
-    {
-      "id": "c4",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Vosotros / Vosotras — tener au présent (verbe seul)",
-      "answers": [
-        "tenéis"
-      ],
-      "explanation": "Vosotros / Vosotras tenéis."
-    },
-    {
-      "id": "c5",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Ellos / Ellas / Ustedes — tener au présent (verbe seul)",
-      "answers": [
-        "tienen"
-      ],
-      "explanation": "Ellos / Ellas / Ustedes tienen."
-    },
-    {
-      "id": "c6",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Yo — vivir au présent (verbe seul)",
-      "answers": [
-        "vivo"
-      ],
-      "explanation": "Yo vivo."
-    },
-    {
-      "id": "c7",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Tú — vivir au présent (verbe seul)",
-      "answers": [
-        "vives"
-      ],
-      "explanation": "Tú vives."
-    },
-    {
-      "id": "c8",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Él / Ella / Usted — vivir au présent (verbe seul)",
-      "answers": [
-        "vive"
-      ],
-      "explanation": "Él / Ella / Usted vive."
-    },
-    {
-      "id": "c9",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Nosotros / Nosotras — vivir au présent (verbe seul)",
-      "answers": [
-        "vivimos"
-      ],
-      "explanation": "Nosotros / Nosotras vivimos."
-    },
-    {
-      "id": "c10",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Vosotros / Vosotras — vivir au présent (verbe seul)",
-      "answers": [
-        "vivís"
-      ],
-      "explanation": "Vosotros / Vosotras vivís."
-    },
-    {
-      "id": "c11",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Ellos / Ellas / Ustedes — vivir au présent (verbe seul)",
-      "answers": [
-        "viven"
-      ],
-      "explanation": "Ellos / Ellas / Ustedes viven."
-    },
-    {
-      "id": "c12",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Yo — ser au présent (verbe seul)",
-      "answers": [
-        "soy"
-      ],
-      "explanation": "Yo soy."
-    },
-    {
-      "id": "c13",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Tú — ser au présent (verbe seul)",
-      "answers": [
-        "eres"
-      ],
-      "explanation": "Tú eres."
-    },
-    {
-      "id": "c14",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Él / Ella / Usted — ser au présent (verbe seul)",
-      "answers": [
-        "es"
-      ],
-      "explanation": "Él / Ella / Usted es."
-    },
-    {
-      "id": "c15",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Nosotros / Nosotras — ser au présent (verbe seul)",
-      "answers": [
-        "somos"
-      ],
-      "explanation": "Nosotros / Nosotras somos."
-    },
-    {
-      "id": "c16",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Vosotros / Vosotras — ser au présent (verbe seul)",
-      "answers": [
-        "sois"
-      ],
-      "explanation": "Vosotros / Vosotras sois."
-    },
-    {
-      "id": "c17",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Ellos / Ellas / Ustedes — ser au présent (verbe seul)",
-      "answers": [
-        "son"
-      ],
-      "explanation": "Ellos / Ellas / Ustedes son."
-    },
-    {
       "id": "l4",
       "section": "listening",
       "kind": "listen",
@@ -1231,6 +1052,255 @@
       "kind": "open",
       "prompt": "Présente deux personnes sur une photo fictive : lien familial, prénom et lieu de résidence.",
       "reference": "Esta es mi prima. Se llama Marta. Vive en Valencia. Este es mi tío. Se llama Luis. Vive en Madrid."
+    },
+    {
+      "id": "rc7-c0-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec yo (écris le verbe).",
+      "answers": [
+        "tengo",
+        "Yo tengo"
+      ],
+      "explanation": "Yo tengo — J’ai."
+    },
+    {
+      "id": "rc7-c0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec tú (écris le verbe).",
+      "answers": [
+        "tienes",
+        "Tú tienes"
+      ],
+      "explanation": "Tú tienes — Tu as."
+    },
+    {
+      "id": "rc7-c0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec vos (écris le verbe).",
+      "answers": [
+        "tenés",
+        "Vos tenés"
+      ],
+      "explanation": "Vos tenés — Tu as (voseo)."
+    },
+    {
+      "id": "rc7-c0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "tiene",
+        "Él tiene",
+        "Ella tiene",
+        "Usted tiene"
+      ],
+      "explanation": "Él / Ella / Usted tiene — Il / Elle a, vous avez."
+    },
+    {
+      "id": "rc7-c0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "tenemos",
+        "Nosotros tenemos",
+        "Nosotras tenemos"
+      ],
+      "explanation": "Nosotros / Nosotras tenemos — Nous avons."
+    },
+    {
+      "id": "rc7-c0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "tenéis",
+        "Vosotros tenéis",
+        "Vosotras tenéis"
+      ],
+      "explanation": "Vosotros / Vosotras tenéis — Vous avez."
+    },
+    {
+      "id": "rc7-c0-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tener au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "tienen",
+        "Ellos tienen",
+        "Ellas tienen",
+        "Ustedes tienen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes tienen — Ils / Elles ont, vous avez."
+    },
+    {
+      "id": "rc7-c1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec yo (écris le verbe).",
+      "answers": [
+        "vivo",
+        "Yo vivo"
+      ],
+      "explanation": "Yo vivo — Je vis."
+    },
+    {
+      "id": "rc7-c1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec tú (écris le verbe).",
+      "answers": [
+        "vives",
+        "Tú vives"
+      ],
+      "explanation": "Tú vives — Tu vis."
+    },
+    {
+      "id": "rc7-c1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vos (écris le verbe).",
+      "answers": [
+        "vivís",
+        "Vos vivís"
+      ],
+      "explanation": "Vos vivís — Tu vis (voseo)."
+    },
+    {
+      "id": "rc7-c1-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "vive",
+        "Él vive",
+        "Ella vive",
+        "Usted vive"
+      ],
+      "explanation": "Él / Ella / Usted vive — Il / Elle vit, vous vivez."
+    },
+    {
+      "id": "rc7-c1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "vivimos",
+        "Nosotros vivimos",
+        "Nosotras vivimos"
+      ],
+      "explanation": "Nosotros / Nosotras vivimos — Nous vivons."
+    },
+    {
+      "id": "rc7-c1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "vivís",
+        "Vosotros vivís",
+        "Vosotras vivís"
+      ],
+      "explanation": "Vosotros / Vosotras vivís — Vous vivez."
+    },
+    {
+      "id": "rc7-c1-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "viven",
+        "Ellos viven",
+        "Ellas viven",
+        "Ustedes viven"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes viven — Ils / Elles vivent, vous vivez."
+    },
+    {
+      "id": "rc7-c2-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec yo (écris le verbe).",
+      "answers": [
+        "soy",
+        "Yo soy"
+      ],
+      "explanation": "Yo soy — Je suis."
+    },
+    {
+      "id": "rc7-c2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec tú (écris le verbe).",
+      "answers": [
+        "eres",
+        "Tú eres"
+      ],
+      "explanation": "Tú eres — Tu es."
+    },
+    {
+      "id": "rc7-c2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec vos (écris le verbe).",
+      "answers": [
+        "sos",
+        "Vos sos"
+      ],
+      "explanation": "Vos sos — Tu es (voseo)."
+    },
+    {
+      "id": "rc7-c2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "es",
+        "Él es",
+        "Ella es",
+        "Usted es"
+      ],
+      "explanation": "Él / Ella / Usted es — Il / Elle est, vous êtes."
+    },
+    {
+      "id": "rc7-c2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "somos",
+        "Nosotros somos",
+        "Nosotras somos"
+      ],
+      "explanation": "Nosotros / Nosotras somos — Nous sommes."
+    },
+    {
+      "id": "rc7-c2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "sois",
+        "Vosotros sois",
+        "Vosotras sois"
+      ],
+      "explanation": "Vosotros / Vosotras sois — Vous êtes."
+    },
+    {
+      "id": "rc7-c2-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ser au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "son",
+        "Ellos son",
+        "Ellas son",
+        "Ustedes son"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes son — Ils / Elles sont, vous êtes."
     }
   ],
   "exam": [
@@ -1452,7 +1522,7 @@
       "answers": [
         "Irene"
       ],
-      "explanation": "Irene se présente."
+      "explanation": "« Me llamo Irene » : Irene. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er1",
@@ -1460,9 +1530,10 @@
       "kind": "text",
       "prompt": "Mi padre vive en Málaga y mi madre en Córdoba.\nOù vit la mère ? (Réponds en français.)",
       "answers": [
-        "Córdoba"
+        "Córdoba",
+        "Elle vit à Córdoba"
       ],
-      "explanation": "La mère vit à Córdoba."
+      "explanation": "« mi madre en Córdoba » : Córdoba. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er2",
@@ -1472,7 +1543,7 @@
       "answers": [
         "3"
       ],
-      "explanation": "Tres hermanos inclut Pablo."
+      "explanation": "« Somos tres hermanos » : 3. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er3",
@@ -1482,7 +1553,7 @@
       "answers": [
         "Inés"
       ],
-      "explanation": "La fille de la tante est la cousine."
+      "explanation": "« Se llama Inés » : Inés. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er4",
@@ -1492,7 +1563,7 @@
       "answers": [
         "non"
       ],
-      "explanation": "No tiene hijos."
+      "explanation": "« no tiene hijos » : non. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er5",
@@ -1502,7 +1573,7 @@
       "answers": [
         "Pérou"
       ],
-      "explanation": "Perú signifie Pérou."
+      "explanation": "« Mis abuelos viven en Perú » : Pérou. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er6",
@@ -1515,7 +1586,7 @@
         "À l’hôpital",
         "Elle travaille dans un hôpital"
       ],
-      "explanation": "Hospital signifie hôpital."
+      "explanation": "« trabaja en un hospital » : un hôpital. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er7",
@@ -1525,7 +1596,7 @@
       "answers": [
         "2"
       ],
-      "explanation": "Dos hermanos après una hermana désigne ici les frères."
+      "explanation": "« dos hermanos » : 2. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er8",
@@ -1535,7 +1606,7 @@
       "answers": [
         "Laura"
       ],
-      "explanation": "Su esposa es Laura."
+      "explanation": "« Su esposa es Laura » : Laura. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-er9",
@@ -1543,9 +1614,10 @@
       "kind": "text",
       "prompt": "El hijo de Marta tiene seis años.\nQuel âge a son fils ? (chiffre) Réponds en français.",
       "answers": [
-        "6"
+        "6",
+        "6 ans"
       ],
-      "explanation": "Seis signifie six."
+      "explanation": "« tiene seis años » : 6. Repère ce groupe de mots dans le texte."
     },
     {
       "id": "v80-ew0",
@@ -1596,7 +1668,7 @@
       "id": "v80-el0",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Quel est son prénom ? (Réponds en français.)",
+      "prompt": "Comment s’appelle le frère de la personne ? (Réponds en français.)",
       "answers": [
         "Javier"
       ],
@@ -1607,7 +1679,7 @@
       "id": "v80-el1",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Combien de petits-enfants ? (chiffre) Réponds en français.",
+      "prompt": "Combien de petits-enfants ont les personnes qui parlent ? (Réponds en français.)",
       "answers": [
         "7"
       ],
@@ -1618,9 +1690,10 @@
       "id": "v80-el2",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Où travaille-t-elle ? (Réponds en français.)",
+      "prompt": "Où travaille la cousine de la personne ? (Réponds en français.)",
       "answers": [
-        "une école"
+        "une école",
+        "Dans une école"
       ],
       "explanation": "Escuela signifie école.",
       "audio": "Mi prima trabaja en una escuela."

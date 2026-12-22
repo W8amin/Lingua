@@ -1,0 +1,5 @@
+
+> lingua-preview@0.80.0-rc.7 test:browser
+> playwright test --list
+
+error: unknown command 'test'

@@ -12,3 +12,12 @@ Module JA A1-3, 16 hiragana restants, manifeste, cache, tests et audit. Aucun fi
 
 ## RC6
 PT4/5 et harmonisation PT1–5 ; variantes, conjugaison, prix, révisions lexicales. Recette GitHub requise.
+
+### RC7 intermédiaire — ES4
+Module alimentation et restaurants, couverture conjugaison 49, révisions lexicales et prix décimaux. Pas de suppression.
+
+## RC7 intermédiaire ES5
+Module ville et transports, 42 conjugaisons, audit individuel et tests.
+
+## RC7 finale
+ES4–5 et harmonisation ES1–5 ; 217 conjugaisons, 15 variantes ciblées, 47 suites Node.

@@ -12,7 +12,7 @@
   "lessons": [
     {
       "title": "Le présent régulier",
-      "text": "Le présent décrit une habitude ou un fait actuel. Retire -ar, -er ou -ir et ajoute les terminaisons du tableau. Pour yo : -o ; tú : -as/-es/-es ; él, ella, usted : -a/-e/-e ; nosotros : -amos/-emos/-imos ; vosotros : -áis/-éis/-ís ; ellos, ellas, ustedes : -an/-en/-en. Le sujet peut être omis. No précède le verbe. En Argentine, vos prend -ás/-és/-ís : vos hablás, comés, vivís. En Espagne, vosotros est courant entre proches ; en Amérique latine, ustedes est habituel au pluriel.",
+      "text": "Le présent décrit une habitude ou un fait actuel. Retire -ar, -er ou -ir et ajoute les terminaisons du tableau. Pour yo : -o ; tú : -as/-es/-es ; él, ella, usted : -a/-e/-e ; nosotros : -amos/-emos/-imos ; vosotros : -áis/-éis/-ís ; ellos, ellas, ustedes : -an/-en/-en. Le sujet peut être omis. No précède le verbe. En Argentine, vos prend -ás/-és/-ís : vos hablás, comés, vivís. En Espagne, vosotros est courant entre proches ; en Amérique latine, ustedes est habituel au pluriel.\nPrononciation : le h écrit est muet dans hablar et hoy. En grande partie de l’Espagne, z et c devant e ou i se distinguent de s ; en Amérique latine et dans certaines régions espagnoles, ils se prononcent comme s. Ces variantes sont correctes.",
       "audioExamples": [
         "Estudio español.",
         "Vos comés pan.",
@@ -166,7 +166,8 @@
     {
       "id": "v8",
       "target": "trabajar",
-      "fr": "travailler"
+      "fr": "travailler",
+      "reviewOf": "es-A1-1"
     },
     {
       "id": "v9",
@@ -230,12 +231,14 @@
     {
       "id": "v20",
       "target": "vivir",
-      "fr": "vivre"
+      "fr": "vivre",
+      "reviewOf": "es-A1-1"
     },
     {
       "id": "v21",
       "target": "hablar",
-      "fr": "parler"
+      "fr": "parler",
+      "reviewOf": "es-A1-1"
     },
     {
       "id": "v22",
@@ -324,7 +327,8 @@
     {
       "id": "v35",
       "target": "hoy",
-      "fr": "aujourd’hui"
+      "fr": "aujourd’hui",
+      "reviewOf": "es-A1-1"
     },
     {
       "id": "v36",
@@ -1011,204 +1015,6 @@
       "explanation": "Haces avec tú ; hacés avec vos."
     },
     {
-      "id": "tr-conjugation-25",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue hablar au présent avec yo (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "hablo",
-        "yo hablo"
-      ],
-      "explanation": "yo hablo : forme du présent de hablar."
-    },
-    {
-      "id": "tr-conjugation-26",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue hacer au présent avec yo (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "hago",
-        "yo hago"
-      ],
-      "explanation": "yo hago : forme du présent de hacer."
-    },
-    {
-      "id": "tr-conjugation-27",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue salir au présent avec ellos (écris le verbe).",
-      "answers": [
-        "salen",
-        "ellos salen"
-      ],
-      "explanation": "Ellos salen : troisième personne du pluriel de salir."
-    },
-    {
-      "id": "tr-conjugation-28",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue comer au présent avec ustedes (écris le verbe).",
-      "answers": [
-        "comen",
-        "ustedes comen"
-      ],
-      "explanation": "Ustedes comen : troisième personne du pluriel."
-    },
-    {
-      "id": "tr-conjugation-29",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue dormir au présent avec tú (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "duermes",
-        "tú duermes"
-      ],
-      "explanation": "tú duermes : forme du présent de dormir."
-    },
-    {
-      "id": "tr-conjugation-30",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue levantarse au présent avec tú (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "te levantas",
-        "tú te levantas"
-      ],
-      "explanation": "tú te levantas : forme du présent de levantarse."
-    },
-    {
-      "id": "tr-conjugation-31",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue vivir au présent avec vos (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "vivís",
-        "vos vivís"
-      ],
-      "explanation": "vos vivís : forme du présent de vivir."
-    },
-    {
-      "id": "tr-conjugation-32",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue hacer au présent avec vos (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "hacés",
-        "vos hacés"
-      ],
-      "explanation": "vos hacés : forme du présent de hacer."
-    },
-    {
-      "id": "tr-conjugation-33",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue acostarse au présent avec vos (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "te acostás",
-        "vos te acostás"
-      ],
-      "explanation": "vos te acostás : forme du présent de acostarse."
-    },
-    {
-      "id": "tr-conjugation-34",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue ir au présent avec ella (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "va",
-        "ella va"
-      ],
-      "explanation": "ella va : forme du présent de ir."
-    },
-    {
-      "id": "tr-conjugation-35",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue dormir au présent avec usted (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "duerme",
-        "usted duerme"
-      ],
-      "explanation": "usted duerme : forme du présent de dormir."
-    },
-    {
-      "id": "tr-conjugation-36",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue acostarse au présent avec él (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "se acuesta",
-        "él se acuesta"
-      ],
-      "explanation": "él se acuesta : forme du présent de acostarse."
-    },
-    {
-      "id": "tr-conjugation-37",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue vivir au présent avec nosotros (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "vivimos",
-        "nosotros vivimos"
-      ],
-      "explanation": "nosotros vivimos : forme du présent de vivir."
-    },
-    {
-      "id": "tr-conjugation-38",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue dormir au présent avec nosotras (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "dormimos",
-        "nosotras dormimos"
-      ],
-      "explanation": "nosotras dormimos : forme du présent de dormir."
-    },
-    {
-      "id": "tr-conjugation-39",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue levantarse au présent avec nosotros (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "nos levantamos",
-        "nosotros nos levantamos"
-      ],
-      "explanation": "nosotros nos levantamos : forme du présent de levantarse."
-    },
-    {
-      "id": "tr-conjugation-40",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue hablar au présent avec vosotros (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "habláis",
-        "vosotros habláis"
-      ],
-      "explanation": "vosotros habláis : forme du présent de hablar."
-    },
-    {
-      "id": "tr-conjugation-41",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue levantarse au présent avec vosotras (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "os levantáis",
-        "vosotras os levantáis"
-      ],
-      "explanation": "vosotras os levantáis : forme du présent de levantarse."
-    },
-    {
-      "id": "tr-conjugation-42",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue salir au présent avec ustedes (écris le verbe, avec le pronom réfléchi si nécessaire).",
-      "answers": [
-        "salen",
-        "ustedes salen"
-      ],
-      "explanation": "ustedes salen : forme du présent de salir."
-    },
-    {
       "id": "tr-listening-43",
       "section": "listening",
       "kind": "listen",
@@ -1480,6 +1286,753 @@
           "Nosotros descansamos por la noche"
         ]
       ]
+    },
+    {
+      "id": "rc7-c0-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec yo (écris le verbe).",
+      "answers": [
+        "hablo",
+        "Yo hablo"
+      ],
+      "explanation": "Yo hablo — Je parle."
+    },
+    {
+      "id": "rc7-c0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec tú (écris le verbe).",
+      "answers": [
+        "hablas",
+        "Tú hablas"
+      ],
+      "explanation": "Tú hablas — Tu parles."
+    },
+    {
+      "id": "rc7-c0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec vos (écris le verbe).",
+      "answers": [
+        "hablás",
+        "Vos hablás"
+      ],
+      "explanation": "Vos hablás — Tu parles."
+    },
+    {
+      "id": "rc7-c0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "habla",
+        "Él habla",
+        "Ella habla",
+        "Usted habla"
+      ],
+      "explanation": "Él / Ella / Usted habla — Il / Elle parle / Vous (usted) parlez."
+    },
+    {
+      "id": "rc7-c0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "hablamos",
+        "Nosotros hablamos",
+        "Nosotras hablamos"
+      ],
+      "explanation": "Nosotros / Nosotras hablamos — Nous parlons."
+    },
+    {
+      "id": "rc7-c0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "habláis",
+        "Vosotros habláis",
+        "Vosotras habláis"
+      ],
+      "explanation": "Vosotros / Vosotras habláis — Vous parlez."
+    },
+    {
+      "id": "rc7-c0-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hablar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "hablan",
+        "Ellos hablan",
+        "Ellas hablan",
+        "Ustedes hablan"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes hablan — Ils / Elles parlent / Vous parlez."
+    },
+    {
+      "id": "rc7-c1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec yo (écris le verbe).",
+      "answers": [
+        "como",
+        "Yo como"
+      ],
+      "explanation": "Yo como — Je mange."
+    },
+    {
+      "id": "rc7-c1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec tú (écris le verbe).",
+      "answers": [
+        "comes",
+        "Tú comes"
+      ],
+      "explanation": "Tú comes — Tu manges."
+    },
+    {
+      "id": "rc7-c1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec vos (écris le verbe).",
+      "answers": [
+        "comés",
+        "Vos comés"
+      ],
+      "explanation": "Vos comés — Tu manges."
+    },
+    {
+      "id": "rc7-c1-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "come",
+        "Él come",
+        "Ella come",
+        "Usted come"
+      ],
+      "explanation": "Él / Ella / Usted come — Il / Elle mange / Vous (usted) mangez."
+    },
+    {
+      "id": "rc7-c1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "comemos",
+        "Nosotros comemos",
+        "Nosotras comemos"
+      ],
+      "explanation": "Nosotros / Nosotras comemos — Nous mangeons."
+    },
+    {
+      "id": "rc7-c1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "coméis",
+        "Vosotros coméis",
+        "Vosotras coméis"
+      ],
+      "explanation": "Vosotros / Vosotras coméis — Vous mangez."
+    },
+    {
+      "id": "rc7-c1-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue comer au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "comen",
+        "Ellos comen",
+        "Ellas comen",
+        "Ustedes comen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes comen — Ils / Elles mangent / Vous mangez."
+    },
+    {
+      "id": "rc7-c2-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec yo (écris le verbe).",
+      "answers": [
+        "vivo",
+        "Yo vivo"
+      ],
+      "explanation": "Yo vivo — Je vis."
+    },
+    {
+      "id": "rc7-c2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec tú (écris le verbe).",
+      "answers": [
+        "vives",
+        "Tú vives"
+      ],
+      "explanation": "Tú vives — Tu vis."
+    },
+    {
+      "id": "rc7-c2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vos (écris le verbe).",
+      "answers": [
+        "vivís",
+        "Vos vivís"
+      ],
+      "explanation": "Vos vivís — Tu vis."
+    },
+    {
+      "id": "rc7-c2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "vive",
+        "Él vive",
+        "Ella vive",
+        "Usted vive"
+      ],
+      "explanation": "Él / Ella / Usted vive — Il / Elle vit / Vous (usted) vivez."
+    },
+    {
+      "id": "rc7-c2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "vivimos",
+        "Nosotros vivimos",
+        "Nosotras vivimos"
+      ],
+      "explanation": "Nosotros / Nosotras vivimos — Nous vivons."
+    },
+    {
+      "id": "rc7-c2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "vivís",
+        "Vosotros vivís",
+        "Vosotras vivís"
+      ],
+      "explanation": "Vosotros / Vosotras vivís — Vous vivez."
+    },
+    {
+      "id": "rc7-c2-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue vivir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "viven",
+        "Ellos viven",
+        "Ellas viven",
+        "Ustedes viven"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes viven — Ils / Elles vivent / Vous vivez."
+    },
+    {
+      "id": "rc7-c3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec yo (écris le verbe).",
+      "answers": [
+        "voy",
+        "Yo voy"
+      ],
+      "explanation": "Yo voy — Je vais."
+    },
+    {
+      "id": "rc7-c3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec tú (écris le verbe).",
+      "answers": [
+        "vas",
+        "Tú vas"
+      ],
+      "explanation": "Tú vas — Tu vas."
+    },
+    {
+      "id": "rc7-c3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec vos (écris le verbe).",
+      "answers": [
+        "vas",
+        "Vos vas"
+      ],
+      "explanation": "Vos vas — Tu vas."
+    },
+    {
+      "id": "rc7-c3-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "va",
+        "Él va",
+        "Ella va",
+        "Usted va"
+      ],
+      "explanation": "Él / Ella / Usted va — Il / Elle va / Vous (usted) allez."
+    },
+    {
+      "id": "rc7-c3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "vamos",
+        "Nosotros vamos",
+        "Nosotras vamos"
+      ],
+      "explanation": "Nosotros / Nosotras vamos — Nous allons."
+    },
+    {
+      "id": "rc7-c3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "vais",
+        "Vosotros vais",
+        "Vosotras vais"
+      ],
+      "explanation": "Vosotros / Vosotras vais — Vous allez."
+    },
+    {
+      "id": "rc7-c3-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "van",
+        "Ellos van",
+        "Ellas van",
+        "Ustedes van"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes van — Ils / Elles vont / Vous allez."
+    },
+    {
+      "id": "rc7-c4-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec yo (écris le verbe).",
+      "answers": [
+        "hago",
+        "Yo hago"
+      ],
+      "explanation": "Yo hago — Je fais."
+    },
+    {
+      "id": "rc7-c4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec tú (écris le verbe).",
+      "answers": [
+        "haces",
+        "Tú haces"
+      ],
+      "explanation": "Tú haces — Tu fais."
+    },
+    {
+      "id": "rc7-c4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec vos (écris le verbe).",
+      "answers": [
+        "hacés",
+        "Vos hacés"
+      ],
+      "explanation": "Vos hacés — Tu fais."
+    },
+    {
+      "id": "rc7-c4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "hace",
+        "Él hace",
+        "Ella hace",
+        "Usted hace"
+      ],
+      "explanation": "Él / Ella / Usted hace — Il / Elle fait / Vous (usted) faites."
+    },
+    {
+      "id": "rc7-c4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "hacemos",
+        "Nosotros hacemos",
+        "Nosotras hacemos"
+      ],
+      "explanation": "Nosotros / Nosotras hacemos — Nous faisons."
+    },
+    {
+      "id": "rc7-c4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "hacéis",
+        "Vosotros hacéis",
+        "Vosotras hacéis"
+      ],
+      "explanation": "Vosotros / Vosotras hacéis — Vous faites."
+    },
+    {
+      "id": "rc7-c4-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue hacer au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "hacen",
+        "Ellos hacen",
+        "Ellas hacen",
+        "Ustedes hacen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes hacen — Ils / Elles font / Vous faites."
+    },
+    {
+      "id": "rc7-c5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec yo (écris le verbe).",
+      "answers": [
+        "salgo",
+        "Yo salgo"
+      ],
+      "explanation": "Yo salgo — Je sors."
+    },
+    {
+      "id": "rc7-c5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec tú (écris le verbe).",
+      "answers": [
+        "sales",
+        "Tú sales"
+      ],
+      "explanation": "Tú sales — Tu sors."
+    },
+    {
+      "id": "rc7-c5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec vos (écris le verbe).",
+      "answers": [
+        "salís",
+        "Vos salís"
+      ],
+      "explanation": "Vos salís — Tu sors."
+    },
+    {
+      "id": "rc7-c5-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "sale",
+        "Él sale",
+        "Ella sale",
+        "Usted sale"
+      ],
+      "explanation": "Él / Ella / Usted sale — Il / Elle sort / Vous (usted) sortez."
+    },
+    {
+      "id": "rc7-c5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "salimos",
+        "Nosotros salimos",
+        "Nosotras salimos"
+      ],
+      "explanation": "Nosotros / Nosotras salimos — Nous sortons."
+    },
+    {
+      "id": "rc7-c5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "salís",
+        "Vosotros salís",
+        "Vosotras salís"
+      ],
+      "explanation": "Vosotros / Vosotras salís — Vous sortez."
+    },
+    {
+      "id": "rc7-c5-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "salen",
+        "Ellos salen",
+        "Ellas salen",
+        "Ustedes salen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes salen — Ils / Elles sortent / Vous sortez."
+    },
+    {
+      "id": "rc7-c6-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec yo (écris le verbe).",
+      "answers": [
+        "duermo",
+        "Yo duermo"
+      ],
+      "explanation": "Yo duermo — Je dors."
+    },
+    {
+      "id": "rc7-c6-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec tú (écris le verbe).",
+      "answers": [
+        "duermes",
+        "Tú duermes"
+      ],
+      "explanation": "Tú duermes — Tu dors."
+    },
+    {
+      "id": "rc7-c6-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec vos (écris le verbe).",
+      "answers": [
+        "dormís",
+        "Vos dormís"
+      ],
+      "explanation": "Vos dormís — Tu dors."
+    },
+    {
+      "id": "rc7-c6-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "duerme",
+        "Él duerme",
+        "Ella duerme",
+        "Usted duerme"
+      ],
+      "explanation": "Él / Ella / Usted duerme — Il / Elle dort / Vous (usted) dormez."
+    },
+    {
+      "id": "rc7-c6-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "dormimos",
+        "Nosotros dormimos",
+        "Nosotras dormimos"
+      ],
+      "explanation": "Nosotros / Nosotras dormimos — Nous dormons."
+    },
+    {
+      "id": "rc7-c6-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "dormís",
+        "Vosotros dormís",
+        "Vosotras dormís"
+      ],
+      "explanation": "Vosotros / Vosotras dormís — Vous dormez."
+    },
+    {
+      "id": "rc7-c6-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue dormir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "duermen",
+        "Ellos duermen",
+        "Ellas duermen",
+        "Ustedes duermen"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes duermen — Ils / Elles dorment / Vous dormez."
+    },
+    {
+      "id": "rc7-c7-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec yo (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "me levanto",
+        "Yo me levanto"
+      ],
+      "explanation": "Yo me levanto — Je me lève."
+    },
+    {
+      "id": "rc7-c7-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec tú (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "te levantas",
+        "Tú te levantas"
+      ],
+      "explanation": "Tú te levantas — Tu te lèves."
+    },
+    {
+      "id": "rc7-c7-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec vos (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "te levantás",
+        "Vos te levantás"
+      ],
+      "explanation": "Vos te levantás — Tu te lèves."
+    },
+    {
+      "id": "rc7-c7-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec él / ella / usted (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "se levanta",
+        "Él se levanta",
+        "Ella se levanta",
+        "Usted se levanta"
+      ],
+      "explanation": "Él / Ella / Usted se levanta — Il / Elle se lève / Vous vous levez."
+    },
+    {
+      "id": "rc7-c7-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec nosotros / nosotras (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "nos levantamos",
+        "Nosotros nos levantamos",
+        "Nosotras nos levantamos"
+      ],
+      "explanation": "Nosotros / Nosotras nos levantamos — Nous nous levons."
+    },
+    {
+      "id": "rc7-c7-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec vosotros / vosotras (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "os levantáis",
+        "Vosotros os levantáis",
+        "Vosotras os levantáis"
+      ],
+      "explanation": "Vosotros / Vosotras os levantáis — Vous vous levez."
+    },
+    {
+      "id": "rc7-c7-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue levantarse au présent avec ellos / ellas / ustedes (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "se levantan",
+        "Ellos se levantan",
+        "Ellas se levantan",
+        "Ustedes se levantan"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes se levantan — Ils / Elles se lèvent / Vous vous levez."
+    },
+    {
+      "id": "rc7-c8-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec yo (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "me acuesto",
+        "Yo me acuesto"
+      ],
+      "explanation": "Yo me acuesto — Je me couche."
+    },
+    {
+      "id": "rc7-c8-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec tú (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "te acuestas",
+        "Tú te acuestas"
+      ],
+      "explanation": "Tú te acuestas — Tu te couches."
+    },
+    {
+      "id": "rc7-c8-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec vos (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "te acostás",
+        "Vos te acostás"
+      ],
+      "explanation": "Vos te acostás — Tu te couches."
+    },
+    {
+      "id": "rc7-c8-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec él / ella / usted (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "se acuesta",
+        "Él se acuesta",
+        "Ella se acuesta",
+        "Usted se acuesta"
+      ],
+      "explanation": "Él / Ella / Usted se acuesta — Il / Elle se couche / Vous vous couchez."
+    },
+    {
+      "id": "rc7-c8-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec nosotros / nosotras (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "nos acostamos",
+        "Nosotros nos acostamos",
+        "Nosotras nos acostamos"
+      ],
+      "explanation": "Nosotros / Nosotras nos acostamos — Nous nous couchons."
+    },
+    {
+      "id": "rc7-c8-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec vosotros / vosotras (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "os acostáis",
+        "Vosotros os acostáis",
+        "Vosotras os acostáis"
+      ],
+      "explanation": "Vosotros / Vosotras os acostáis — Vous vous couchez."
+    },
+    {
+      "id": "rc7-c8-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue acostarse au présent avec ellos / ellas / ustedes (écris le verbe, avec le pronom réfléchi).",
+      "answers": [
+        "se acuestan",
+        "Ellos se acuestan",
+        "Ellas se acuestan",
+        "Ustedes se acuestan"
+      ],
+      "explanation": "Ellos / Ellas / Ustedes se acuestan — Ils / Elles se couchent / Vous vous couchez."
     }
   ],
   "exam": [
@@ -1714,7 +2267,8 @@
         "Six heures et demie",
         "6 h 30",
         "À 6 h 30",
-        "Elle se réveille à six heures et demie"
+        "Elle se réveille à six heures et demie",
+        "Elle se réveille à 6 h 30"
       ],
       "explanation": "« Se despierta a las seis y media » : À six heures et demie. Cet indice répond directement à la question."
     },
@@ -1737,7 +2291,8 @@
       "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : Quand travaille-t-elle ?",
       "answers": [
         "L’après-midi",
-        "Elle travaille l’après-midi"
+        "Elle travaille l’après-midi",
+        "Dans l’après-midi"
       ],
       "explanation": "« Trabaja por la tarde » : L’après-midi. Cet indice répond directement à la question."
     },
@@ -1745,13 +2300,12 @@
       "id": "ex-reading-24",
       "section": "reading",
       "kind": "text",
-      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : À quelle heure rentre-t-elle ?",
+      "prompt": "Elena se despierta a las seis y media. Desayuna en casa. Trabaja por la tarde y vuelve a casa a las siete de la noche. Los viernes visita a su hermano.\nRéponds en français : En précisant le moment de la journée, à quelle heure rentre-t-elle ?",
       "answers": [
         "À sept heures du soir",
         "À 19 heures",
         "19 h",
-        "À 19 h",
-        "À sept heures"
+        "À 19 h"
       ],
       "explanation": "« Vuelve a casa a las siete de la noche » : À sept heures du soir. Cet indice répond directement à la question."
     },
@@ -1763,7 +2317,8 @@
       "answers": [
         "À son frère",
         "Son frère",
-        "Elle rend visite à son frère"
+        "Elle rend visite à son frère",
+        "Elle va voir son frère"
       ],
       "explanation": "« Visita a su hermano » : À son frère. Cet indice répond directement à la question."
     },
@@ -1824,13 +2379,12 @@
       "id": "ex-reading-30",
       "section": "reading",
       "kind": "text",
-      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : À quelle heure se couche-t-il ?",
+      "prompt": "Los sábados, Andrés camina con su madre. Almuerzan a la una. Después, Andrés lee en el parque. Nunca trabaja los domingos. Se acuesta a las diez de la noche.\nRéponds en français : En précisant le moment de la journée, à quelle heure se couche-t-il ?",
       "answers": [
         "À dix heures du soir",
         "À 22 heures",
         "22 h",
-        "À 22 h",
-        "À dix heures"
+        "À 22 h"
       ],
       "explanation": "« Se acuesta a las diez de la noche » : À dix heures du soir. Cet indice répond directement à la question."
     },
@@ -1938,13 +2492,12 @@
       "id": "ex-listening-37",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Écoute et réponds en français : À quelle heure dînons-nous ?",
+      "prompt": "Écoute et réponds en français : En précisant le moment de la journée, à quelle heure dînons-nous ?",
       "answers": [
         "À sept heures du soir",
         "À 19 heures",
         "19 h",
-        "À 19 h",
-        "À sept heures"
+        "À 19 h"
       ],
       "explanation": "De la noche précise 19 h.",
       "audio": "Cenamos a las siete de la noche."
