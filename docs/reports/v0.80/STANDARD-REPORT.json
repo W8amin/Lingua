@@ -182,6 +182,34 @@
     "status": "pending-manual-review"
   },
   {
+    "id": "en-A1-4",
+    "prerequisite": "en-A1-3",
+    "warnings": [],
+    "manualReview": [
+      "COM-02/06 correspondance notions et questions",
+      "COM-07 sens, contexte, traductions et registre",
+      "COM-08 qualité phonétique",
+      "COM-09 diversité professionnelle",
+      "COM-01/04 variantes indépendantes",
+      "COM-05/12/15 consignes et diversité"
+    ],
+    "status": "pending-manual-review"
+  },
+  {
+    "id": "en-A1-5",
+    "prerequisite": "en-A1-4",
+    "warnings": [],
+    "manualReview": [
+      "COM-02/06 correspondance notions et questions",
+      "COM-07 sens, contexte, traductions et registre",
+      "COM-08 qualité phonétique",
+      "COM-09 diversité professionnelle",
+      "COM-01/04 variantes indépendantes",
+      "COM-05/12/15 consignes et diversité"
+    ],
+    "status": "pending-manual-review"
+  },
+  {
     "id": "ja-A1-1",
     "prerequisite": null,
     "warnings": [],

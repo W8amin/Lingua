@@ -12,7 +12,7 @@
   "lessons": [
     {
       "title": "Have — avoir",
-      "text": "Have exprime la possession et les liens familiaux. Au présent, I, you, we et they prennent have ; he, she et it prennent has. Le sujet est normalement obligatoire. Pour l’âge, on emploie be : I am twenty, et non I have twenty years. Have got est courant en anglais britannique pour la possession : I have got a sister (I’ve got a sister). En anglais américain, I have a sister est très courant. Ne mélange pas les deux constructions dans une question.",
+      "text": "Have exprime la possession et les liens familiaux. Au présent, I, you, we et they prennent have ; he, she et it prennent has. Le sujet est normalement obligatoire. Pour l’âge, on emploie be : I am twenty, et non I have twenty years. Have got est courant en anglais britannique pour la possession : I have got a sister (I’ve got a sister). En anglais américain, I have a sister est très courant. Ne mélange pas les deux constructions dans une question.\nHave got exprime la possession actuelle, dans les deux variétés, mais est particulièrement courant au Royaume-Uni. Do you have a sister? / Have you got a sister? ; I don’t have a sister / I haven’t got a sister. Ne dis pas Do you have got. Pour une activité comme have breakfast, utilise have, pas have got.\nPrononciation : Le th de mother est sonore /ð/, contrairement à celui de three /θ/.",
       "audioExamples": [
         "I have a sister.",
         "He has two children.",
@@ -706,14 +706,15 @@
       "explanation": "Do you have siblings? — As-tu des frères ou sœurs ?"
     },
     {
-      "id": "s7",
+      "id": "rc8-s7",
       "section": "speaking",
       "kind": "text",
-      "prompt": "Traduis : Ma famille est petite.",
+      "prompt": "Dis puis transcris en anglais : Ma tante a deux filles.",
       "answers": [
-        "My family is small."
+        "My aunt has two daughters.",
+        "My aunt has got two daughters."
       ],
-      "explanation": "My family is small. — Ma famille est petite."
+      "explanation": "Has ou has got expriment la possession."
     },
     {
       "id": "w1",
@@ -897,7 +898,7 @@
       "id": "c0-1",
       "section": "conjugation",
       "kind": "text",
-      "prompt": "You ___ (have)",
+      "prompt": "You (singulier) ___ (have)",
       "answers": [
         "have"
       ],
@@ -927,7 +928,7 @@
       "id": "c0-4",
       "section": "conjugation",
       "kind": "text",
-      "prompt": "You ___ (have)",
+      "prompt": "You (pluriel) ___ (have)",
       "answers": [
         "have"
       ],
@@ -957,7 +958,7 @@
       "id": "c1-1",
       "section": "conjugation",
       "kind": "text",
-      "prompt": "You ___ (live)",
+      "prompt": "You (singulier) ___ (live)",
       "answers": [
         "live"
       ],
@@ -987,7 +988,7 @@
       "id": "c1-4",
       "section": "conjugation",
       "kind": "text",
-      "prompt": "You ___ (live)",
+      "prompt": "You (pluriel) ___ (live)",
       "answers": [
         "live"
       ],
@@ -1017,7 +1018,7 @@
       "id": "c2-1",
       "section": "conjugation",
       "kind": "text",
-      "prompt": "You ___ (be)",
+      "prompt": "You (singulier) ___ (be)",
       "answers": [
         "are"
       ],
@@ -1047,7 +1048,7 @@
       "id": "c2-4",
       "section": "conjugation",
       "kind": "text",
-      "prompt": "You ___ (be)",
+      "prompt": "You (pluriel) ___ (be)",
       "answers": [
         "are"
       ],
@@ -1403,7 +1404,7 @@
         "2",
         "deux"
       ],
-      "explanation": "Two sisters."
+      "explanation": "Two sisters. Réponse attendue : 2. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er1",
@@ -1415,7 +1416,7 @@
         "un infirmier",
         "Il est infirmier"
       ],
-      "explanation": "Nurse = infirmier."
+      "explanation": "Nurse = infirmier. Réponse attendue : infirmier. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er2",
@@ -1425,7 +1426,7 @@
       "answers": [
         "Dublin"
       ],
-      "explanation": "Parents live in Dublin."
+      "explanation": "Parents live in Dublin. Réponse attendue : Dublin. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er3",
@@ -1438,18 +1439,19 @@
         "Elle n’a pas d’enfants",
         "Non, elle n’en a pas"
       ],
-      "explanation": "No children."
+      "explanation": "No children. Réponse attendue : non. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er4",
       "section": "reading",
       "kind": "text",
-      "prompt": "My brother is twenty-one. — Quel âge ? (chiffre) — Réponds en français.",
+      "prompt": "My brother is twenty-one. — Quel âge a le frère du narrateur ? (chiffre ou âge complet) — Réponds en français.",
       "answers": [
         "21",
-        "vingt et un"
+        "vingt et un",
+        "21 ans"
       ],
-      "explanation": "Twenty-one."
+      "explanation": "Twenty-one. Réponse attendue : 21. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er5",
@@ -1459,7 +1461,7 @@
       "answers": [
         "Rose"
       ],
-      "explanation": "Rose est le prénom."
+      "explanation": "Rose est le prénom. Réponse attendue : Rose. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er6",
@@ -1471,7 +1473,7 @@
         "époux",
         "un couple"
       ],
-      "explanation": "Wife = épouse."
+      "explanation": "Wife = épouse. Réponse attendue : mari et femme. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er7",
@@ -1483,7 +1485,7 @@
         "dans une école",
         "école"
       ],
-      "explanation": "School = école."
+      "explanation": "School = école. Réponse attendue : une école. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er8",
@@ -1494,7 +1496,7 @@
         "3",
         "trois"
       ],
-      "explanation": "Deux proches plus le narrateur."
+      "explanation": "Deux proches plus le narrateur. Réponse attendue : 3. Repère cet indice dans le texte."
     },
     {
       "id": "v80-er9",
@@ -1506,7 +1508,7 @@
         "jardin",
         "leur jardin"
       ],
-      "explanation": "Garden is big."
+      "explanation": "Garden is big. Réponse attendue : le jardin. Repère cet indice dans le texte."
     },
     {
       "id": "v80-ew0",
@@ -1564,46 +1566,47 @@
       "id": "v80-el0",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Quel âge ? (chiffre) — Réponds en français.",
+      "prompt": "Quel âge a la nièce de la personne ? — Réponds en français.",
       "answers": [
         "7",
         "sept"
       ],
-      "explanation": "Seven.",
+      "explanation": "Seven. Réponse attendue : 7. Repère cet indice dans la phrase entendue.",
       "audio": "My niece is seven."
     },
     {
       "id": "v80-el1",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Quelle ville ? — Réponds en français.",
+      "prompt": "Dans quelle ville vivent les personnes ? — Réponds en français.",
       "answers": [
         "Cardiff"
       ],
-      "explanation": "Cardiff.",
+      "explanation": "Cardiff. Réponse attendue : Cardiff. Repère cet indice dans la phrase entendue.",
       "audio": "We live in Cardiff."
     },
     {
       "id": "v80-el2",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Combien de petits-enfants ? (chiffre) — Réponds en français.",
+      "prompt": "Combien de petits-enfants a la personne ? — Réponds en français.",
       "answers": [
         "4",
         "quatre"
       ],
-      "explanation": "Four.",
+      "explanation": "Four. Réponse attendue : 4. Repère cet indice dans la phrase entendue.",
       "audio": "I have four grandchildren."
     },
     {
       "id": "v80-el3",
       "section": "listening",
       "kind": "listen",
-      "prompt": "Est-elle mariée ? — Réponds en français.",
+      "prompt": "La sœur de la personne est-elle mariée ? — Réponds en français.",
       "answers": [
-        "non"
+        "non",
+        "Non, elle n’est pas mariée"
       ],
-      "explanation": "Not married.",
+      "explanation": "Not married. Réponse attendue : non. Repère cet indice dans la phrase entendue.",
       "audio": "My sister is not married."
     },
     {
@@ -1614,9 +1617,10 @@
       "answers": [
         "un hôpital",
         "hôpital",
-        "dans un hôpital"
+        "dans un hôpital",
+        "Son père travaille dans un hôpital"
       ],
-      "explanation": "Hospital.",
+      "explanation": "Hospital. Réponse attendue : un hôpital. Repère cet indice dans la phrase entendue.",
       "audio": "His father works in a hospital."
     },
     {

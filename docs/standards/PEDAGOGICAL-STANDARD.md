@@ -30,3 +30,6 @@ Sept groupes de personnes (dont vos et vosotros) pour chaque verbe personnel ens
 
 ### RC7 — Espagnol
 Sept groupes de personnes par tableau, gustar au singulier et au pluriel. Préciser le pays pour les devises ambiguës et le moment de la journée lorsque évalué.
+
+## RC8 — Anglais
+Six groupes de personnes par tableau, y compris you singulier et pluriel. Les modaux sont travaillés dans les constructions grammaticales, sans paradigme artificiel. Accepter les formats numériques équivalents lorsque la devise et le moment sont établis ; ne pas accepter une précision non attestée par le texte. Distinguer have et have got, questions directes et indirectes, et contextualiser les variantes régionales.

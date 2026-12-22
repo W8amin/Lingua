@@ -12,7 +12,7 @@
   "lessons": [
     {
       "title": "Le présent simple",
-      "text": "Le présent simple exprime une habitude ou un fait. Avec I, you, we, they, utilise la base verbale. Avec he, she, it, ajoute -s : works. Après -sh, -ch, -s, -x et souvent -o, ajoute -es : watches, goes. Une consonne suivie de y devient -ies : studies. Après une voyelle, garde y : plays. Have devient has. Le sujet est normalement obligatoire.",
+      "text": "Le présent simple exprime une habitude ou un fait. Avec I, you, we, they, utilise la base verbale. Avec he, she, it, ajoute -s : works. Après -sh, -ch, -s, -x et souvent -o, ajoute -es : watches, goes. Une consonne suivie de y devient -ies : studies. Après une voyelle, garde y : plays. Have devient has. Le sujet est normalement obligatoire.\nPrononciation : Dans study, la première syllabe porte l’accent.",
       "audioExamples": [
         "I work every day.",
         "She studies English.",
@@ -54,7 +54,7 @@
     },
     {
       "title": "Heures, fréquence et prononciation",
-      "text": "At introduit une heure, on un jour, in une partie de la journée : at seven, on Monday, in the morning. Exception : at night. Seven thirty ou half past seven = 7 h 30. A quarter past eight = 8 h 15 ; a quarter to nine = 8 h 45. AM désigne le matin avant midi, PM après midi. Always, usually, often, sometimes, never précèdent généralement le verbe lexical, mais suivent be. Le -s final se prononce /s/ dans works, /z/ dans reads, /ɪz/ dans watches. Écoute les trois contrastes. Often peut aussi se placer après le complément ou en fin de phrase. À midi, on dit noon ; à minuit, midnight. 12 AM correspond à minuit et 12 PM à midi.",
+      "text": "At introduit une heure, on un jour, in une partie de la journée : at seven, on Monday, in the morning. Exception : at night. Seven thirty ou half past seven = 7 h 30. A quarter past eight = 8 h 15 ; a quarter to nine = 8 h 45. AM désigne le matin avant midi, PM après midi. Always, usually, often, sometimes, never précèdent généralement le verbe lexical, mais suivent be. Le -s final se prononce /s/ dans works, /z/ dans reads, /ɪz/ dans watches. Écoute les trois contrastes. Often peut aussi se placer après le complément ou en fin de phrase. À midi, on dit noon ; à minuit, midnight. 12 AM correspond à minuit et 12 PM à midi.\nLe -s final se prononce /s/ après un son sourd (works), /z/ après un son sonore (reads), /ɪz/ après un son sifflant ou chuintant (watches). Écoute la terminaison, pas seulement la lettre.",
       "audioExamples": [
         "She works at eight.",
         "He reads at night.",
@@ -178,12 +178,14 @@
     {
       "id": "v12",
       "target": "work",
-      "fr": "travailler"
+      "fr": "travailler",
+      "reviewOf": "en-A1-1"
     },
     {
       "id": "v13",
       "target": "study",
-      "fr": "étudier"
+      "fr": "étudier",
+      "reviewOf": "en-A1-1"
     },
     {
       "id": "v14",
@@ -268,7 +270,8 @@
     {
       "id": "v30",
       "target": "today",
-      "fr": "aujourd’hui"
+      "fr": "aujourd’hui",
+      "reviewOf": "en-A1-1"
     },
     {
       "id": "v31",
@@ -792,186 +795,6 @@
       "explanation": "Visit + complément direct."
     },
     {
-      "id": "tr-conjugation-25",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue work au présent avec I (verbe seul).",
-      "answers": [
-        "work"
-      ],
-      "explanation": "I + work : base verbale."
-    },
-    {
-      "id": "tr-conjugation-26",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue work au présent avec you (singulier) (verbe seul).",
-      "answers": [
-        "work"
-      ],
-      "explanation": "you (singulier) + work : base verbale."
-    },
-    {
-      "id": "tr-conjugation-27",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue work au présent avec he (verbe seul).",
-      "answers": [
-        "works"
-      ],
-      "explanation": "he + works : troisième personne du singulier."
-    },
-    {
-      "id": "tr-conjugation-28",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue study au présent avec you (singulier) (verbe seul).",
-      "answers": [
-        "study"
-      ],
-      "explanation": "you (singulier) + study : base verbale."
-    },
-    {
-      "id": "tr-conjugation-29",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue study au présent avec he (verbe seul).",
-      "answers": [
-        "studies"
-      ],
-      "explanation": "he + studies : troisième personne du singulier."
-    },
-    {
-      "id": "tr-conjugation-30",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue study au présent avec we (verbe seul).",
-      "answers": [
-        "study"
-      ],
-      "explanation": "we + study : base verbale."
-    },
-    {
-      "id": "tr-conjugation-31",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue go au présent avec he (verbe seul).",
-      "answers": [
-        "goes"
-      ],
-      "explanation": "he + goes : troisième personne du singulier."
-    },
-    {
-      "id": "tr-conjugation-32",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue go au présent avec we (verbe seul).",
-      "answers": [
-        "go"
-      ],
-      "explanation": "we + go : base verbale."
-    },
-    {
-      "id": "tr-conjugation-33",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue go au présent avec you (pluriel) (verbe seul).",
-      "answers": [
-        "go"
-      ],
-      "explanation": "you (pluriel) + go : base verbale."
-    },
-    {
-      "id": "tr-conjugation-34",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue have au présent avec we (verbe seul).",
-      "answers": [
-        "have"
-      ],
-      "explanation": "we + have : base verbale."
-    },
-    {
-      "id": "tr-conjugation-35",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue have au présent avec you (pluriel) (verbe seul).",
-      "answers": [
-        "have"
-      ],
-      "explanation": "you (pluriel) + have : base verbale."
-    },
-    {
-      "id": "tr-conjugation-36",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue have au présent avec they (verbe seul).",
-      "answers": [
-        "have"
-      ],
-      "explanation": "they + have : base verbale."
-    },
-    {
-      "id": "tr-conjugation-37",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue watch au présent avec you (pluriel) (verbe seul).",
-      "answers": [
-        "watch"
-      ],
-      "explanation": "you (pluriel) + watch : base verbale."
-    },
-    {
-      "id": "tr-conjugation-38",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue watch au présent avec they (verbe seul).",
-      "answers": [
-        "watch"
-      ],
-      "explanation": "they + watch : base verbale."
-    },
-    {
-      "id": "tr-conjugation-39",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue watch au présent avec I (verbe seul).",
-      "answers": [
-        "watch"
-      ],
-      "explanation": "I + watch : base verbale."
-    },
-    {
-      "id": "tr-conjugation-40",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue read au présent avec they (verbe seul).",
-      "answers": [
-        "read"
-      ],
-      "explanation": "they + read : base verbale."
-    },
-    {
-      "id": "tr-conjugation-41",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue read au présent avec I (verbe seul).",
-      "answers": [
-        "read"
-      ],
-      "explanation": "I + read : base verbale."
-    },
-    {
-      "id": "tr-conjugation-42",
-      "section": "conjugation",
-      "kind": "text",
-      "prompt": "Conjugue read au présent avec you (singulier) (verbe seul).",
-      "answers": [
-        "read"
-      ],
-      "explanation": "you (singulier) + read : base verbale."
-    },
-    {
       "id": "tr-listening-43",
       "section": "listening",
       "kind": "listen",
@@ -1217,6 +1040,366 @@
           "She doesn’t drive"
         ]
       ]
+    },
+    {
+      "id": "rc8-c0-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec I (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "I work — Je travaille."
+    },
+    {
+      "id": "rc8-c0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "You work — Tu travailles."
+    },
+    {
+      "id": "rc8-c0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec he (verbe seul).",
+      "answers": [
+        "works"
+      ],
+      "explanation": "He / She / It works — Il / Elle travaille."
+    },
+    {
+      "id": "rc8-c0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec we (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "We work — Nous travaillons."
+    },
+    {
+      "id": "rc8-c0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "You (plural) work — Vous travaillez."
+    },
+    {
+      "id": "rc8-c0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec they (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "They work — Ils / Elles travaillent."
+    },
+    {
+      "id": "rc8-c1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec I (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "I study — J’étudie."
+    },
+    {
+      "id": "rc8-c1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "You study — Tu étudies."
+    },
+    {
+      "id": "rc8-c1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec he (verbe seul).",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "He / She / It studies — Il / Elle étudie."
+    },
+    {
+      "id": "rc8-c1-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec we (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "We study — Nous étudions."
+    },
+    {
+      "id": "rc8-c1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "You (plural) study — Vous étudiez."
+    },
+    {
+      "id": "rc8-c1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec they (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "They study — Ils / Elles étudient."
+    },
+    {
+      "id": "rc8-c2-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec I (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "I go — Je vais."
+    },
+    {
+      "id": "rc8-c2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "You go — Tu vas."
+    },
+    {
+      "id": "rc8-c2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec he (verbe seul).",
+      "answers": [
+        "goes"
+      ],
+      "explanation": "He / She / It goes — Il / Elle va."
+    },
+    {
+      "id": "rc8-c2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec we (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "We go — Nous allons."
+    },
+    {
+      "id": "rc8-c2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "You (plural) go — Vous allez."
+    },
+    {
+      "id": "rc8-c2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec they (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "They go — Ils / Elles vont."
+    },
+    {
+      "id": "rc8-c3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec I (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "I have — J’ai."
+    },
+    {
+      "id": "rc8-c3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "You have — Tu as."
+    },
+    {
+      "id": "rc8-c3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec he (verbe seul).",
+      "answers": [
+        "has"
+      ],
+      "explanation": "He / She / It has — Il / Elle a."
+    },
+    {
+      "id": "rc8-c3-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec we (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "We have — Nous avons."
+    },
+    {
+      "id": "rc8-c3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "You (plural) have — Vous avez."
+    },
+    {
+      "id": "rc8-c3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec they (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "They have — Ils / Elles ont."
+    },
+    {
+      "id": "rc8-c4-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec I (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "I watch — Je regarde."
+    },
+    {
+      "id": "rc8-c4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "You watch — Tu regardes."
+    },
+    {
+      "id": "rc8-c4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec he (verbe seul).",
+      "answers": [
+        "watches"
+      ],
+      "explanation": "He / She / It watches — Il / Elle regarde."
+    },
+    {
+      "id": "rc8-c4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec we (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "We watch — Nous regardons."
+    },
+    {
+      "id": "rc8-c4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "You (plural) watch — Vous regardez."
+    },
+    {
+      "id": "rc8-c4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec they (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "They watch — Ils / Elles regardent."
+    },
+    {
+      "id": "rc8-c5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec I (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "I read — Je lis."
+    },
+    {
+      "id": "rc8-c5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "You read — Tu lis."
+    },
+    {
+      "id": "rc8-c5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec he (verbe seul).",
+      "answers": [
+        "reads"
+      ],
+      "explanation": "He / She / It reads — Il / Elle lit."
+    },
+    {
+      "id": "rc8-c5-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec we (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "We read — Nous lisons."
+    },
+    {
+      "id": "rc8-c5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "You (plural) read — Vous lisez."
+    },
+    {
+      "id": "rc8-c5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec they (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "They read — Ils / Elles lisent."
     }
   ],
   "exam": [
@@ -1440,9 +1623,10 @@
         "À 6 h 30",
         "Elle se lève à six heures et demie",
         "À 6 heures 30",
-        "Emma se lève à six heures et demie"
+        "Emma se lève à six heures et demie",
+        "6:30"
       ],
-      "explanation": "« gets up at six thirty » : À six heures et demie. Cet indice donne la réponse."
+      "explanation": "« gets up at six thirty » : À six heures et demie. Cet indice donne la réponse. Réponse attendue : À six heures et demie. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-22",
@@ -1454,7 +1638,7 @@
         "Chez elle",
         "Elle prend son petit-déjeuner à la maison"
       ],
-      "explanation": "« has breakfast at home » : À la maison. Cet indice donne la réponse."
+      "explanation": "« has breakfast at home » : À la maison. Cet indice donne la réponse. Réponse attendue : À la maison. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-23",
@@ -1466,7 +1650,7 @@
         "Elle travaille le matin",
         "Emma travaille le matin"
       ],
-      "explanation": "« works in the morning » : Le matin. Cet indice donne la réponse."
+      "explanation": "« works in the morning » : Le matin. Cet indice donne la réponse. Réponse attendue : Le matin. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-24",
@@ -1479,9 +1663,10 @@
         "À sept heures du soir",
         "Elle rentre à 19 h",
         "À 19 heures",
-        "Elle rentre à sept heures du soir"
+        "Elle rentre à sept heures du soir",
+        "19:00"
       ],
-      "explanation": "« goes home at seven PM » : À 19 h. Cet indice donne la réponse."
+      "explanation": "« goes home at seven PM » : À 19 h. Cet indice donne la réponse. Réponse attendue : À 19 h. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-25",
@@ -1490,9 +1675,10 @@
       "prompt": "Emma gets up at six thirty. She has breakfast at home. She works in the morning and goes home at seven PM. On Fridays she visits her sister.\nRéponds en français : Qui visite-t-elle le vendredi ?",
       "answers": [
         "Sa sœur",
-        "Elle rend visite à sa sœur"
+        "Elle rend visite à sa sœur",
+        "Elle va voir sa sœur"
       ],
-      "explanation": "« visits her sister » : Sa sœur. Cet indice donne la réponse."
+      "explanation": "« visits her sister » : Sa sœur. Cet indice donne la réponse. Réponse attendue : Sa sœur. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-26",
@@ -1503,7 +1689,7 @@
         "Non",
         "Non, il ne travaille jamais le dimanche"
       ],
-      "explanation": "« never works on Sundays » : Non. Cet indice donne la réponse."
+      "explanation": "« never works on Sundays » : Non. Cet indice donne la réponse. Réponse attendue : Non. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-27",
@@ -1516,7 +1702,7 @@
         "Avec sa maman",
         "Il marche avec sa maman"
       ],
-      "explanation": "« walks with his mother » : Avec sa mère. Cet indice donne la réponse."
+      "explanation": "« walks with his mother » : Avec sa mère. Cet indice donne la réponse. Réponse attendue : Avec sa mère. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-28",
@@ -1529,7 +1715,7 @@
         "12 h",
         "À 12 h"
       ],
-      "explanation": "« has lunch at noon » : À midi. Cet indice donne la réponse."
+      "explanation": "« has lunch at noon » : À midi. Cet indice donne la réponse. Réponse attendue : À midi. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-29",
@@ -1540,7 +1726,7 @@
         "Il lit",
         "Lire"
       ],
-      "explanation": "« reads in the afternoon » : Il lit. Cet indice donne la réponse."
+      "explanation": "« reads in the afternoon » : Il lit. Cet indice donne la réponse. Réponse attendue : Il lit. Repère cet indice dans le texte."
     },
     {
       "id": "ex-reading-30",
@@ -1554,7 +1740,7 @@
         "À 22 heures",
         "Il se couche à dix heures du soir"
       ],
-      "explanation": "« goes to bed at ten PM » : À 22 h. Cet indice donne la réponse."
+      "explanation": "« goes to bed at ten PM » : À 22 h. Cet indice donne la réponse. Réponse attendue : À 22 h. Repère cet indice dans le texte."
     },
     {
       "id": "ex-writing-31",
@@ -1604,7 +1790,7 @@
         "7 h",
         "À 7 h"
       ],
-      "explanation": "At seven = à sept heures.",
+      "explanation": "At seven = à sept heures. Réponse attendue : À sept heures. Repère cet indice dans la phrase entendue.",
       "audio": "I get dressed at seven."
     },
     {
@@ -1616,7 +1802,7 @@
         "Le lundi",
         "Lundi"
       ],
-      "explanation": "On Mondays = le lundi.",
+      "explanation": "On Mondays = le lundi. Réponse attendue : Le lundi. Repère cet indice dans la phrase entendue.",
       "audio": "He usually cooks on Mondays."
     },
     {
@@ -1631,7 +1817,7 @@
         "À 17 heures",
         "Elle termine à 17 h"
       ],
-      "explanation": "Five PM = 17 h.",
+      "explanation": "Five PM = 17 h. Réponse attendue : À 17 h. Repère cet indice dans la phrase entendue.",
       "audio": "She finishes at five PM."
     },
     {
@@ -1643,7 +1829,7 @@
         "Nous écoutons de la musique",
         "Écouter de la musique"
       ],
-      "explanation": "Listen to music = écouter de la musique.",
+      "explanation": "Listen to music = écouter de la musique. Réponse attendue : Nous écoutons de la musique. Repère cet indice dans la phrase entendue.",
       "audio": "We listen to music at night."
     },
     {
@@ -1656,7 +1842,7 @@
         "Non, jamais",
         "Non, ils ne vont jamais au travail en voiture"
       ],
-      "explanation": "Never = jamais.",
+      "explanation": "Never = jamais. Réponse attendue : Non. Repère cet indice dans la phrase entendue.",
       "audio": "They never drive to work."
     },
     {

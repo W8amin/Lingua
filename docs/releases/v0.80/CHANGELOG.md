@@ -21,3 +21,12 @@ Module ville et transports, 42 conjugaisons, audit individuel et tests.
 
 ## RC7 finale
 ES4–5 et harmonisation ES1–5 ; 217 conjugaisons, 15 variantes ciblées, 47 suites Node.
+
+## RC8.1 — EN4
+- Module alimentation et restaurants, 36 conjugaisons, tests ciblés et précache.
+
+## RC8.2 — EN5
+- Module ville et transports, 36 conjugaisons, précache, tests et audit individuel.
+
+## RC8 finale
+EN4–5 et harmonisation EN1–5 : 162 exercices de conjugaison, 14 faux négatifs corrigés, une question clarifiée, huit reprises lexicales identifiées, 50 suites Node. Recette navigateur non exécutée.

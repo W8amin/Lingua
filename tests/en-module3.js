@@ -5,7 +5,7 @@ import {gradeExam} from '../src/services/pilot-exam.js';
 import {accessible,certify,completionKey} from '../src/services/pilot-progression.js';
 const m=validateModule(JSON.parse(fs.readFileSync('content/en/A1/module-03.json')));
 assert.equal(m.lessons.length,7);assert.equal(m.vocabulary.length,48);
-for(const [s,n] of Object.entries({grammar:24,conjugation:18,listening:10,speaking:8,writing:2}))assert.equal(m.activities.filter(a=>a.section===s).length,n);
+for(const [s,n] of Object.entries({grammar:24,conjugation:36,listening:10,speaking:8,writing:2}))assert.equal(m.activities.filter(a=>a.section===s).length,n);
 for(const [s,n] of Object.entries({vocabulary:10,grammar:10,reading:10,writing:2,listening:5,speaking:5}))assert.equal(m.exam.filter(a=>a.section===s).length,n);
 for(const l of m.lessons)assert.equal(l.audioExamples.length,l.audioTranslations.length);
 let count=0;for(const a of [...m.activities,...m.exam,...vocabularyActivities(m,'mixed')]){for(const r of a.answers??[]){assert.equal(assess(a,r).status,'correct');count++;}if(a.kind!=='open')assert.equal(assess(a,'xyz impossible').status,'incorrect');}
@@ -18,7 +18,7 @@ assert.equal(assess(m.exam.find(a=>a.section==='writing'),'I wake up at nine. I 
 console.log('EN A1-03: '+count+' réponses déclarées, 5 variantes et 5 contresens, examen 100/100, volumes et déblocage OK');
 import {readingGroups} from '../src/services/exam-display.js';
 assert.equal(readingGroups(m.exam.filter(a=>a.section==='reading')).length,2);
-for(const s of ['I','you (singulier)','he','we','you (pluriel)','they'])assert.equal(m.activities.filter(a=>a.section==='conjugation'&&a.prompt.includes('avec '+s+' (verbe')).length,3);
+for(const s of ['I','you (singulier)','he','we','you (pluriel)','they'])assert.equal(m.activities.filter(a=>a.section==='conjugation'&&a.prompt.includes('avec '+s+' (verbe')).length,6);
 const grammar=new Set(m.activities.filter(a=>a.section==='grammar').map(a=>a.prompt.split(' : ')[1]));assert.equal(m.activities.filter(a=>a.section==='speaking'&&grammar.has(a.prompt.split(' : ')[1])).length,2);
 for(const [q,yes,no] of [['Il étudie tous les jours.','He studies daily.','He study daily.'],['Elle regarde la télévision le soir.','She watches television in the evening.','She watches television in the morning.'],['Ils lisent souvent.','They read often.','They never read.'],['À quelle heure Emma se lève-t-elle ?','Emma se lève à six heures et demie','À sept heures et demie']]){const a=m.exam.find(a=>a.prompt.endsWith(q));assert.equal(assess(a,yes).status,'correct');assert.equal(assess(a,no).status,'incorrect');r[a.id]=yes;}
-assert.equal(gradeExam(m.exam,r,m).total,100);console.log('EN M3 : 4 variantes supplémentaires, 4 contresens, 6 groupes × 3, 2 reprises orales et 2 textes groupés OK');
+assert.equal(gradeExam(m.exam,r,m).total,100);console.log('EN M3 : 4 variantes supplémentaires, 4 contresens, 6 groupes × 6, 2 reprises orales et 2 textes groupés OK');

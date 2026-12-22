@@ -13,7 +13,7 @@
   "lessons": [
     {
       "title": "1. Greetings and introductions",
-      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis.\n\nRepère culturel : Au Royaume-Uni, cheers peut signifier merci dans un échange informel. Aux États-Unis, Hi est courant dans les premières rencontres. Good evening sert à saluer, Good night à prendre congé ; ces usages ne sont pas réservés à un seul pays.\n\nÀ retenir : Good night sert surtout à prendre congé ou avant de dormir ; Good evening sert à saluer le soir.",
+      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis.\n\nRepère culturel : Au Royaume-Uni, cheers peut signifier merci dans un échange informel. Aux États-Unis, Hi est courant dans les premières rencontres. Good evening sert à saluer, Good night à prendre congé ; ces usages ne sont pas réservés à un seul pays.\n\nÀ retenir : Good night sert surtout à prendre congé ou avant de dormir ; Good evening sert à saluer le soir.\nPrononciation : Le h de hello est audible ; le th de thank se prononce /θ/, langue légèrement entre les dents.",
       "audioExamples": [
         "Hello",
         "Hi",
@@ -948,186 +948,6 @@
       "explanation": "From indique l’origine."
     },
     {
-      "id": "c0-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Be: I ___",
-      "answers": [
-        "am"
-      ],
-      "explanation": "Je suis"
-    },
-    {
-      "id": "c0-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Be: He ___",
-      "answers": [
-        "is"
-      ],
-      "explanation": "Il/elle est"
-    },
-    {
-      "id": "c0-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Be: They ___",
-      "answers": [
-        "are"
-      ],
-      "explanation": "Ils/elles sont"
-    },
-    {
-      "id": "c1-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Have: I ___",
-      "answers": [
-        "have"
-      ],
-      "explanation": "J’ai"
-    },
-    {
-      "id": "c1-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Have: He ___",
-      "answers": [
-        "has"
-      ],
-      "explanation": "Il/elle a"
-    },
-    {
-      "id": "c1-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Have: They ___",
-      "answers": [
-        "have"
-      ],
-      "explanation": "Ils/elles ont"
-    },
-    {
-      "id": "c2-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Speak: I ___",
-      "answers": [
-        "speak"
-      ],
-      "explanation": "Je parle"
-    },
-    {
-      "id": "c2-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Speak: He ___",
-      "answers": [
-        "speaks"
-      ],
-      "explanation": "Il/elle parle"
-    },
-    {
-      "id": "c2-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Speak: They ___",
-      "answers": [
-        "speak"
-      ],
-      "explanation": "Ils/elles parlent"
-    },
-    {
-      "id": "c3-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Live: I ___",
-      "answers": [
-        "live"
-      ],
-      "explanation": "Je vis"
-    },
-    {
-      "id": "c3-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Live: He ___",
-      "answers": [
-        "lives"
-      ],
-      "explanation": "Il/elle vit"
-    },
-    {
-      "id": "c3-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Live: They ___",
-      "answers": [
-        "live"
-      ],
-      "explanation": "Ils/elles vivent"
-    },
-    {
-      "id": "c4-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Work: I ___",
-      "answers": [
-        "work"
-      ],
-      "explanation": "Je travaille"
-    },
-    {
-      "id": "c4-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Work: He ___",
-      "answers": [
-        "works"
-      ],
-      "explanation": "Il/elle travaille"
-    },
-    {
-      "id": "c4-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Work: They ___",
-      "answers": [
-        "work"
-      ],
-      "explanation": "Ils/elles travaillent"
-    },
-    {
-      "id": "c5-0",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Study: I ___",
-      "answers": [
-        "study"
-      ],
-      "explanation": "J’étudie"
-    },
-    {
-      "id": "c5-2",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Study: He ___",
-      "answers": [
-        "studies"
-      ],
-      "explanation": "Il/elle étudie"
-    },
-    {
-      "id": "c5-5",
-      "kind": "text",
-      "section": "conjugation",
-      "prompt": "Study: They ___",
-      "answers": [
-        "study"
-      ],
-      "explanation": "Ils/elles étudient"
-    },
-    {
       "id": "l1",
       "kind": "listen",
       "section": "listening",
@@ -1242,60 +1062,91 @@
       "audio": "A coffee, please."
     },
     {
-      "id": "s1",
-      "kind": "open",
+      "id": "rc8-s1",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Salue le matin.",
-      "reference": "Good morning."
+      "prompt": "Dis puis transcris en anglais : Salue quelqu’un le matin.",
+      "answers": [
+        "Good morning."
+      ],
+      "explanation": "Good morning."
     },
     {
-      "id": "s2",
-      "kind": "open",
+      "id": "rc8-s2",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Remercie.",
-      "reference": "Thank you."
+      "prompt": "Dis puis transcris en anglais : Remercie quelqu’un.",
+      "answers": [
+        "Thank you.",
+        "Thanks."
+      ],
+      "explanation": "Thank you."
     },
     {
-      "id": "s3",
-      "kind": "open",
+      "id": "rc8-s3",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Donne ton prénom.",
-      "reference": "My name is Sam."
+      "prompt": "Dis puis transcris en anglais : Dis que tu t’appelles Alex.",
+      "answers": [
+        "My name is Alex.",
+        "I am Alex.",
+        "I'm Alex."
+      ],
+      "explanation": "My name is Alex."
     },
     {
-      "id": "s4",
-      "kind": "open",
+      "id": "rc8-s4",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Demande le prénom.",
-      "reference": "What's your name?"
+      "prompt": "Dis puis transcris en anglais : Demande le prénom de quelqu’un.",
+      "answers": [
+        "What is your name?",
+        "What's your name?"
+      ],
+      "explanation": "What is your name?"
     },
     {
-      "id": "s5",
-      "kind": "open",
+      "id": "rc8-s5",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique ton origine.",
-      "reference": "I'm from France."
+      "prompt": "Dis puis transcris en anglais : Dis que tu viens de France.",
+      "answers": [
+        "I am from France.",
+        "I'm from France."
+      ],
+      "explanation": "I am from France."
     },
     {
-      "id": "s6",
-      "kind": "open",
+      "id": "rc8-s6",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique ton domicile.",
-      "reference": "I live in Paris."
+      "prompt": "Dis puis transcris en anglais : Dis que tu habites à Paris.",
+      "answers": [
+        "I live in Paris."
+      ],
+      "explanation": "I live in Paris."
     },
     {
-      "id": "s7",
-      "kind": "open",
+      "id": "rc8-s7",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu ne parles pas allemand.",
-      "reference": "I don't speak German."
+      "prompt": "Dis puis transcris en anglais : Dis que tu ne parles pas allemand.",
+      "answers": [
+        "I do not speak German.",
+        "I don't speak German."
+      ],
+      "explanation": "I do not speak German."
     },
     {
-      "id": "s8",
-      "kind": "open",
+      "id": "rc8-s8",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Commande un café.",
-      "reference": "A coffee, please."
+      "prompt": "Dis puis transcris en anglais : Demande un café poliment.",
+      "answers": [
+        "A coffee, please.",
+        "Can I have a coffee, please?"
+      ],
+      "explanation": "A coffee, please."
     },
     {
       "id": "w1",
@@ -1310,6 +1161,366 @@
       "section": "writing",
       "prompt": "Écris une question sur la langue et une réponse.",
       "reference": "Do you speak English? Yes, a little."
+    },
+    {
+      "id": "rc8-c0-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue be au présent avec I (verbe seul).",
+      "answers": [
+        "am"
+      ],
+      "explanation": "I am — Je suis."
+    },
+    {
+      "id": "rc8-c0-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue be au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "are"
+      ],
+      "explanation": "You are — Tu es / Vous êtes (politesse)."
+    },
+    {
+      "id": "rc8-c0-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue be au présent avec he (verbe seul).",
+      "answers": [
+        "is"
+      ],
+      "explanation": "He / She / It is — Il/elle est."
+    },
+    {
+      "id": "rc8-c0-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue be au présent avec we (verbe seul).",
+      "answers": [
+        "are"
+      ],
+      "explanation": "We are — Nous sommes."
+    },
+    {
+      "id": "rc8-c0-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue be au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "are"
+      ],
+      "explanation": "You (pluriel) are — Vous êtes."
+    },
+    {
+      "id": "rc8-c0-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue be au présent avec they (verbe seul).",
+      "answers": [
+        "are"
+      ],
+      "explanation": "They are — Ils/elles sont."
+    },
+    {
+      "id": "rc8-c1-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec I (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "I have — J’ai."
+    },
+    {
+      "id": "rc8-c1-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "You have — Tu as / Vous avez (politesse)."
+    },
+    {
+      "id": "rc8-c1-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec he (verbe seul).",
+      "answers": [
+        "has"
+      ],
+      "explanation": "He / She / It has — Il/elle a."
+    },
+    {
+      "id": "rc8-c1-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec we (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "We have — Nous avons."
+    },
+    {
+      "id": "rc8-c1-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "You (pluriel) have — Vous avez."
+    },
+    {
+      "id": "rc8-c1-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec they (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "They have — Ils/elles ont."
+    },
+    {
+      "id": "rc8-c2-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue speak au présent avec I (verbe seul).",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "I speak — Je parle."
+    },
+    {
+      "id": "rc8-c2-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue speak au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "You speak — Tu parles / Vous parlez (politesse)."
+    },
+    {
+      "id": "rc8-c2-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue speak au présent avec he (verbe seul).",
+      "answers": [
+        "speaks"
+      ],
+      "explanation": "He / She / It speaks — Il/elle parle."
+    },
+    {
+      "id": "rc8-c2-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue speak au présent avec we (verbe seul).",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "We speak — Nous parlons."
+    },
+    {
+      "id": "rc8-c2-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue speak au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "You (pluriel) speak — Vous parlez."
+    },
+    {
+      "id": "rc8-c2-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue speak au présent avec they (verbe seul).",
+      "answers": [
+        "speak"
+      ],
+      "explanation": "They speak — Ils/elles parlent."
+    },
+    {
+      "id": "rc8-c3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue live au présent avec I (verbe seul).",
+      "answers": [
+        "live"
+      ],
+      "explanation": "I live — Je vis."
+    },
+    {
+      "id": "rc8-c3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue live au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "live"
+      ],
+      "explanation": "You live — Tu vis / Vous vivez (politesse)."
+    },
+    {
+      "id": "rc8-c3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue live au présent avec he (verbe seul).",
+      "answers": [
+        "lives"
+      ],
+      "explanation": "He / She / It lives — Il/elle vit."
+    },
+    {
+      "id": "rc8-c3-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue live au présent avec we (verbe seul).",
+      "answers": [
+        "live"
+      ],
+      "explanation": "We live — Nous vivons."
+    },
+    {
+      "id": "rc8-c3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue live au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "live"
+      ],
+      "explanation": "You (pluriel) live — Vous vivez."
+    },
+    {
+      "id": "rc8-c3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue live au présent avec they (verbe seul).",
+      "answers": [
+        "live"
+      ],
+      "explanation": "They live — Ils/elles vivent."
+    },
+    {
+      "id": "rc8-c4-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec I (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "I work — Je travaille."
+    },
+    {
+      "id": "rc8-c4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "You work — Tu travailles / Vous travaillez (politesse)."
+    },
+    {
+      "id": "rc8-c4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec he (verbe seul).",
+      "answers": [
+        "works"
+      ],
+      "explanation": "He / She / It works — Il/elle travaille."
+    },
+    {
+      "id": "rc8-c4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec we (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "We work — Nous travaillons."
+    },
+    {
+      "id": "rc8-c4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "You (pluriel) work — Vous travaillez."
+    },
+    {
+      "id": "rc8-c4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec they (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "They work — Ils/elles travaillent."
+    },
+    {
+      "id": "rc8-c5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec I (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "I study — J’étudie."
+    },
+    {
+      "id": "rc8-c5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "You study — Tu étudies / Vous étudiez (politesse)."
+    },
+    {
+      "id": "rc8-c5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec he (verbe seul).",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "He / She / It studies — Il/elle étudie."
+    },
+    {
+      "id": "rc8-c5-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec we (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "We study — Nous étudions."
+    },
+    {
+      "id": "rc8-c5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "You (pluriel) study — Vous étudiez."
+    },
+    {
+      "id": "rc8-c5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec they (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "They study — Ils/elles étudient."
     }
   ],
   "scripts": [],
@@ -1528,7 +1739,7 @@
       "answers": [
         "Olivia"
       ],
-      "explanation": "Réponse : Olivia"
+      "explanation": "« I’m Olivia » : Olivia. Le prénom suit I’m."
     },
     {
       "id": "exam-r2",
@@ -1536,9 +1747,10 @@
       "section": "reading",
       "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nDe quel pays vient-elle ? — Réponds en français.",
       "answers": [
-        "Irlande"
+        "Irlande",
+        "Elle vient d’Irlande"
       ],
-      "explanation": "Réponse : Irlande"
+      "explanation": "« I’m from Ireland » : Irlande. Be from indique l’origine."
     },
     {
       "id": "exam-r3",
@@ -1546,9 +1758,10 @@
       "section": "reading",
       "prompt": "Hi, I’m Olivia. I’m from Ireland. I live in Manchester. I work in a café. I speak English and French. Today I’m at home.\nDans quelle ville vit-elle ? — Réponds en français.",
       "answers": [
-        "Manchester"
+        "Manchester",
+        "Elle vit à Manchester"
       ],
-      "explanation": "Réponse : Manchester"
+      "explanation": "« I live in Manchester » : Manchester. Live in indique le domicile."
     },
     {
       "id": "exam-r4",
@@ -1560,7 +1773,7 @@
         "Un café",
         "Elle travaille dans un café"
       ],
-      "explanation": "Réponse : Dans un café"
+      "explanation": "« I work in a café » : Dans un café. Work in indique le lieu de travail."
     },
     {
       "id": "exam-r5",
@@ -1570,7 +1783,7 @@
       "answers": [
         "À la maison"
       ],
-      "explanation": "Réponse : À la maison"
+      "explanation": "« Today I’m at home » : À la maison. Today indique aujourd’hui ; at home signifie à la maison."
     },
     {
       "id": "exam-r6",
@@ -1580,7 +1793,7 @@
       "answers": [
         "Noah"
       ],
-      "explanation": "Réponse : Noah"
+      "explanation": "« My name is Noah » : Noah. My name is introduit le prénom."
     },
     {
       "id": "exam-r7",
@@ -1593,7 +1806,7 @@
         "Il vient d’Australie",
         "Il est australien"
       ],
-      "explanation": "Réponse : Australie"
+      "explanation": "« I’m from Australia » : Australie. Be from indique l’origine."
     },
     {
       "id": "exam-r8",
@@ -1604,7 +1817,7 @@
         "Edinburgh",
         "Édimbourg"
       ],
-      "explanation": "Réponse : Edinburgh"
+      "explanation": "« I live in Edinburgh » : Edinburgh. Live in indique le domicile."
     },
     {
       "id": "exam-r9",
@@ -1612,9 +1825,10 @@
       "section": "reading",
       "prompt": "My name is Noah. I’m from Australia. I live in Edinburgh. I’m a student. I have a Spanish book. I speak English and a little Spanish.\nQuel est son statut ? — Réponds en français.",
       "answers": [
-        "Étudiant"
+        "Étudiant",
+        "Il est étudiant"
       ],
-      "explanation": "Réponse : Étudiant"
+      "explanation": "« I’m a student » : Étudiant. Student signifie étudiant."
     },
     {
       "id": "exam-r10",
@@ -1624,7 +1838,7 @@
       "answers": [
         "Espagnol"
       ],
-      "explanation": "Réponse : Espagnol"
+      "explanation": "« a Spanish book » : Espagnol. Spanish qualifie le livre."
     },
     {
       "id": "exam-l1",
