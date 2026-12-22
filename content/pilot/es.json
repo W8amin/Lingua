@@ -1614,7 +1614,22 @@
         "Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
         "Me llamo Eva. Vengo de Francia. Vivo en Lyon. Hablo francés."
       ],
-      "explanation": "Réponse attendue : Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés."
+      "explanation": "Réponse attendue : Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
+      "units": [
+        [
+          "Me llamo Eva"
+        ],
+        [
+          "Soy de Francia",
+          "Vengo de Francia"
+        ],
+        [
+          "Vivo en Lyon"
+        ],
+        [
+          "Hablo francés"
+        ]
+      ]
     },
     {
       "id": "exam-w2-guided",
@@ -1625,7 +1640,16 @@
         "¿Dónde trabajas? Trabajo en una oficina.",
         "¿Dónde trabajas tú? Trabajo en una oficina."
       ],
-      "explanation": "Réponse attendue : ¿Dónde trabajas? Trabajo en una oficina."
+      "explanation": "Réponse attendue : ¿Dónde trabajas? Trabajo en una oficina.",
+      "units": [
+        [
+          "Dónde trabajas",
+          "Dónde trabajas tú"
+        ],
+        [
+          "Trabajo en una oficina"
+        ]
+      ]
     },
     {
       "id": "exam-s1-guided",
@@ -1644,7 +1668,9 @@
       "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : D’où viens-tu ?",
       "answers": [
         "¿De dónde eres?",
-        "¿De dónde vienes?"
+        "¿De dónde vienes?",
+        "De dónde eres?",
+        "De dónde vienes?"
       ],
       "explanation": "Réponse attendue : ¿De dónde eres?"
     },

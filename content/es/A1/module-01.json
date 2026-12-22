@@ -1,0 +1,1711 @@
+{
+  "schemaVersion": 2,
+  "id": "es-A1-1",
+  "language": "es",
+  "level": "A1",
+  "title": "Premiers pas",
+  "objectives": [
+    "Saluer et prendre congé selon le contexte",
+    "Se présenter et poser des questions simples",
+    "Utiliser les verbes essentiels au présent",
+    "Comprendre une courte présentation"
+  ],
+  "lessons": [
+    {
+      "title": "1. Saluer et prendre congé",
+      "text": "Hola est neutre. Buenos días le matin, buenas tardes l’après-midi, buenas noches le soir. ¿Qué tal? est une question courante. Gracias, de nada, por favor et hasta luego permettent un échange poli. Tú est familier ; usted est une forme de respect. En Espagne, vosotros est courant au pluriel familier ; en Amérique latine, ustedes est habituel.\n\nRepère culturel : En Espagne, vosotros est courant entre proches ; dans la plupart de l’Amérique latine, ustedes sert aussi au pluriel familier. En Argentine, vos est fréquent : ¿Cómo te llamás? Les usages de tú, vos et usted varient selon le pays et la situation.",
+      "audioExamples": [
+        "Hola",
+        "Buenos días",
+        "Buenas tardes",
+        "Buenas noches",
+        "¿Qué tal?",
+        "Gracias"
+      ]
+    },
+    {
+      "title": "2. Sons et orthographe",
+      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?.\nDans la majeure partie de l’Amérique latine, s, z et c devant e/i se prononcent /s/ ; dans une grande partie de l’Espagne, z et c devant e/i se prononcent /θ/.",
+      "audioExamples": [
+        "casa",
+        "gente",
+        "niño",
+        "pero",
+        "perro",
+        "hola"
+      ]
+    },
+    {
+      "title": "3. Ser et estar",
+      "text": "Ser décrit notamment identité, origine et profession : Soy médica. — Je suis médecin. Estar décrit notamment état et localisation : Estoy cansada. — Je suis fatiguée. Estoy en Madrid. — Je suis à Madrid. La distinction ne se réduit pas à permanent/temporaire : un événement a lieu avec ser (La reunión es en Madrid).",
+      "audioExamples": [
+        "Soy médica",
+        "Estoy cansada",
+        "Estoy en Madrid"
+      ]
+    },
+    {
+      "title": "4. Pronoms et présent",
+      "text": "Le sujet est souvent omis car la terminaison indique la personne. Hablar : hablo, hablas, habla, hablamos, habláis, hablan. Vivir : vivo, vives, vive, vivimos, vivís, viven. No précède le verbe : No hablo alemán. Les questions peuvent conserver l’ordre déclaratif : ¿Hablas español?",
+      "audioExamples": [
+        "Hablo",
+        "Hablas",
+        "Vivimos",
+        "¿Hablas español?"
+      ]
+    },
+    {
+      "title": "5. Tener, articles et accords",
+      "text": "Tener exprime possession et âge : Tengo un libro. Tengo veinte años. Les articles el/la et un/una s’accordent avec le nom. Soy francesa / francés : la nationalité s’accorde avec la personne. Me llamo Ana signifie Je m’appelle Ana ; ¿Cómo te llamas? demande le prénom. El agua est féminin : el remplace la devant le a tonique au singulier. On dit el agua fría, las aguas.",
+      "audioExamples": [
+        "Tengo un libro",
+        "Tengo veinte años",
+        "Me llamo Ana",
+        "El agua"
+      ]
+    },
+    {
+      "title": "6. Dialogue : rencontre",
+      "text": "Lucía: ¡Hola! ¿Cómo te llamas? — Bonjour ! Comment t’appelles-tu ?\nDiego: Me llamo Diego. ¿Y tú? — Je m’appelle Diego. Et toi ?\nLucía: Soy Lucía, de Sevilla. — Je suis Lucía, de Séville.\nDiego: Mucho gusto. — Enchanté.",
+      "audioExamples": [
+        "¡Hola! ¿Cómo te llamas?",
+        "Me llamo Diego",
+        "Soy Lucía, de Sevilla",
+        "Mucho gusto"
+      ]
+    },
+    {
+      "title": "7. Dialogues : travail et café",
+      "text": "A: ¿Dónde trabajas? — Où travailles-tu ?\nB: Trabajo en una oficina. — Je travaille dans un bureau.\nA: ¿Hablas inglés? — Parles-tu anglais ?\nB: Sí, un poco. — Oui, un peu.\nAu café : Un café, por favor. — Un café, s’il vous plaît.\nAquí tiene. — Voici.\nMuchas gracias. — Merci beaucoup.",
+      "audioExamples": [
+        "¿Dónde trabajas?",
+        "Trabajo en una oficina",
+        "¿Hablas inglés?",
+        "Sí, un poco",
+        "Un café, por favor",
+        "Aquí tiene",
+        "Muchas gracias"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "Hola",
+      "fr": "Bonjour",
+      "targetVariants": [],
+      "frVariants": [
+        "Salut"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "Buenos días",
+      "fr": "Bonjour le matin",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v3",
+      "target": "Buenas tardes",
+      "fr": "Bonjour l’après-midi",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v4",
+      "target": "Buenas noches",
+      "fr": "Bonsoir",
+      "targetVariants": [],
+      "frVariants": [
+        "Bonne nuit"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "Hasta luego",
+      "fr": "À plus tard",
+      "targetVariants": [],
+      "frVariants": [
+        "À bientôt"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "Adiós",
+      "fr": "Au revoir",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v7",
+      "target": "Gracias",
+      "fr": "Merci",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v8",
+      "target": "Muchas gracias",
+      "fr": "Merci beaucoup",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v9",
+      "target": "De nada",
+      "fr": "De rien",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v10",
+      "target": "Por favor",
+      "fr": "S’il vous plaît",
+      "targetVariants": [],
+      "frVariants": [
+        "S’il te plaît"
+      ]
+    },
+    {
+      "id": "v11",
+      "target": "Perdón",
+      "fr": "Pardon",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v12",
+      "target": "Mucho gusto",
+      "fr": "Enchanté",
+      "targetVariants": [],
+      "frVariants": [
+        "Enchantée"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "Sí",
+      "fr": "Oui",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v14",
+      "target": "No",
+      "fr": "Non",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v15",
+      "target": "Un poco",
+      "fr": "Un peu",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v16",
+      "target": "Aquí",
+      "fr": "Ici",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v17",
+      "target": "Allí",
+      "fr": "Là-bas",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v18",
+      "target": "Hoy",
+      "fr": "Aujourd’hui",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v19",
+      "target": "Mañana",
+      "fr": "Demain",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v20",
+      "target": "Ahora",
+      "fr": "Maintenant",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v21",
+      "target": "El nombre",
+      "fr": "Le prénom",
+      "targetVariants": [],
+      "frVariants": [
+        "Le nom"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "El país",
+      "fr": "Le pays",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v23",
+      "target": "La ciudad",
+      "fr": "La ville",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v24",
+      "target": "La casa",
+      "fr": "La maison",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v25",
+      "target": "La oficina",
+      "fr": "Le bureau",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v26",
+      "target": "El trabajo",
+      "fr": "Le travail",
+      "targetVariants": [],
+      "frVariants": [
+        "Le boulot"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "El estudiante",
+      "fr": "L’étudiant",
+      "targetVariants": [
+        "La estudiante"
+      ],
+      "frVariants": [
+        "L’étudiante"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "El médico",
+      "fr": "Le médecin",
+      "targetVariants": [
+        "La médica"
+      ],
+      "frVariants": [
+        "La médecin"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "El amigo",
+      "fr": "L’ami",
+      "targetVariants": [
+        "La amiga"
+      ],
+      "frVariants": [
+        "L’amie",
+        "Le copain"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "El libro",
+      "fr": "Le livre",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v31",
+      "target": "El café",
+      "fr": "Le café",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v32",
+      "target": "El agua",
+      "fr": "L’eau",
+      "targetVariants": [],
+      "frVariants": [
+        "Eau"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "El español",
+      "fr": "L’espagnol",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v34",
+      "target": "El francés",
+      "fr": "Le français",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v35",
+      "target": "El inglés",
+      "fr": "L’anglais",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v36",
+      "target": "España",
+      "fr": "L’Espagne",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v37",
+      "target": "Francia",
+      "fr": "La France",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v38",
+      "target": "Ser",
+      "fr": "Être (identité)",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v39",
+      "target": "Estar",
+      "fr": "Être (état ou lieu)",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v40",
+      "target": "Tener",
+      "fr": "Avoir",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v41",
+      "target": "Hablar",
+      "fr": "Parler",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v42",
+      "target": "Vivir",
+      "fr": "Vivre",
+      "targetVariants": [],
+      "frVariants": [
+        "Habiter"
+      ]
+    },
+    {
+      "id": "v43",
+      "target": "Trabajar",
+      "fr": "Travailler",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v44",
+      "target": "¿Cómo?",
+      "fr": "Comment ?",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v45",
+      "target": "¿Dónde?",
+      "fr": "Où ?",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v46",
+      "target": "¿De dónde?",
+      "fr": "D’où ?",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v47",
+      "target": "¿Qué tal?",
+      "fr": "Comment ça va ?",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v48",
+      "target": "Me llamo",
+      "fr": "Je m’appelle",
+      "targetVariants": [],
+      "frVariants": []
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Ser — être (identité)",
+      "forms": [
+        {
+          "target": "Yo soy",
+          "fr": "Je suis"
+        },
+        {
+          "target": "Tú eres",
+          "fr": "Tu es"
+        },
+        {
+          "target": "Él / Ella / Usted es",
+          "fr": "Il/elle est, vous êtes (politesse)"
+        },
+        {
+          "target": "Nosotros / Nosotras somos",
+          "fr": "Nous sommes"
+        },
+        {
+          "target": "Vosotros / Vosotras sois",
+          "fr": "Vous êtes"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes son",
+          "fr": "Ils/elles sont, vous êtes"
+        }
+      ]
+    },
+    {
+      "title": "Estar — être (état, lieu)",
+      "forms": [
+        {
+          "target": "Yo estoy",
+          "fr": "Je suis"
+        },
+        {
+          "target": "Tú estás",
+          "fr": "Tu es"
+        },
+        {
+          "target": "Él / Ella / Usted está",
+          "fr": "Il/elle est, vous êtes"
+        },
+        {
+          "target": "Nosotros / Nosotras estamos",
+          "fr": "Nous sommes"
+        },
+        {
+          "target": "Vosotros / Vosotras estáis",
+          "fr": "Vous êtes"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes están",
+          "fr": "Ils/elles sont, vous êtes"
+        }
+      ]
+    },
+    {
+      "title": "Tener — avoir",
+      "forms": [
+        {
+          "target": "Yo tengo",
+          "fr": "J’ai"
+        },
+        {
+          "target": "Tú tienes",
+          "fr": "Tu as"
+        },
+        {
+          "target": "Él / Ella / Usted tiene",
+          "fr": "Il/elle a, vous avez"
+        },
+        {
+          "target": "Nosotros / Nosotras tenemos",
+          "fr": "Nous avons"
+        },
+        {
+          "target": "Vosotros / Vosotras tenéis",
+          "fr": "Vous avez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes tienen",
+          "fr": "Ils/elles ont, vous avez"
+        }
+      ]
+    },
+    {
+      "title": "Hablar — parler",
+      "forms": [
+        {
+          "target": "Yo hablo",
+          "fr": "Je parle"
+        },
+        {
+          "target": "Tú hablas",
+          "fr": "Tu parles"
+        },
+        {
+          "target": "Él / Ella / Usted habla",
+          "fr": "Il/elle parle, vous parlez"
+        },
+        {
+          "target": "Nosotros / Nosotras hablamos",
+          "fr": "Nous parlons"
+        },
+        {
+          "target": "Vosotros / Vosotras habláis",
+          "fr": "Vous parlez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes hablan",
+          "fr": "Ils/elles parlent, vous parlez"
+        }
+      ]
+    },
+    {
+      "title": "Vivir — vivre",
+      "forms": [
+        {
+          "target": "Yo vivo",
+          "fr": "Je vis"
+        },
+        {
+          "target": "Tú vives",
+          "fr": "Tu vis"
+        },
+        {
+          "target": "Él / Ella / Usted vive",
+          "fr": "Il/elle vit, vous vivez"
+        },
+        {
+          "target": "Nosotros / Nosotras vivimos",
+          "fr": "Nous vivons"
+        },
+        {
+          "target": "Vosotros / Vosotras vivís",
+          "fr": "Vous vivez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes viven",
+          "fr": "Ils/elles vivent, vous vivez"
+        }
+      ]
+    },
+    {
+      "title": "Trabajar — travailler",
+      "forms": [
+        {
+          "target": "Yo trabajo",
+          "fr": "Je travaille"
+        },
+        {
+          "target": "Tú trabajas",
+          "fr": "Tu travailles"
+        },
+        {
+          "target": "Él / Ella / Usted trabaja",
+          "fr": "Il/elle travaille, vous travaillez"
+        },
+        {
+          "target": "Nosotros / Nosotras trabajamos",
+          "fr": "Nous travaillons"
+        },
+        {
+          "target": "Vosotros / Vosotras trabajáis",
+          "fr": "Vous travaillez"
+        },
+        {
+          "target": "Ellos / Ellas / Ustedes trabajan",
+          "fr": "Ils/elles travaillent, vous travaillez"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "g1",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Yo ___ estudiante. (ser)",
+      "answers": [
+        "soy"
+      ],
+      "explanation": "Ser indique la profession ou le statut.",
+      "errors": [
+        {
+          "response": "estoy",
+          "explanation": "Ser exprime ici le statut."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Ella ___ en casa. (estar)",
+      "answers": [
+        "está"
+      ],
+      "explanation": "Estar indique le lieu."
+    },
+    {
+      "id": "g3",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Tú ___ de México. (ser)",
+      "answers": [
+        "eres"
+      ],
+      "explanation": "Ser indique l’origine."
+    },
+    {
+      "id": "g4",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Nosotros ___ bien. (estar)",
+      "answers": [
+        "estamos"
+      ],
+      "explanation": "Estar indique l’état."
+    },
+    {
+      "id": "g5",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Yo ___ un libro. (tener)",
+      "answers": [
+        "tengo"
+      ],
+      "explanation": "Tener est irrégulier à la première personne."
+    },
+    {
+      "id": "g6",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "¿Tú ___ español? (hablar)",
+      "answers": [
+        "hablas"
+      ],
+      "explanation": "Avec tú, hablar se termine en -as."
+    },
+    {
+      "id": "g7",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Ellos ___ en Lima. (vivir)",
+      "answers": [
+        "viven"
+      ],
+      "explanation": "Avec ellos, vivir se termine en -en."
+    },
+    {
+      "id": "g8",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Ella ___ en una oficina. (trabajar)",
+      "answers": [
+        "trabaja"
+      ],
+      "explanation": "Avec ella, terminaison -a."
+    },
+    {
+      "id": "g9",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ hablo alemán. (négation)",
+      "answers": [
+        "No"
+      ],
+      "explanation": "No précède le verbe."
+    },
+    {
+      "id": "g10",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Soy ___ (française).",
+      "answers": [
+        "francesa"
+      ],
+      "explanation": "Accord féminin."
+    },
+    {
+      "id": "g11",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Soy ___ (français, masculin).",
+      "answers": [
+        "francés"
+      ],
+      "explanation": "Accord masculin et accent."
+    },
+    {
+      "id": "g12",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ casa (article défini)",
+      "answers": [
+        "la"
+      ],
+      "explanation": "Casa est féminin."
+    },
+    {
+      "id": "g13",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ libro (article indéfini)",
+      "answers": [
+        "un"
+      ],
+      "explanation": "Libro est masculin."
+    },
+    {
+      "id": "g14",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ ciudad (article indéfini)",
+      "answers": [
+        "una"
+      ],
+      "explanation": "Ciudad est féminin."
+    },
+    {
+      "id": "g15",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Me ___ Ana.",
+      "answers": [
+        "llamo"
+      ],
+      "explanation": "Me llamo sert à se présenter."
+    },
+    {
+      "id": "g16",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "¿Cómo te ___?",
+      "answers": [
+        "llamas"
+      ],
+      "explanation": "Te llamas avec tú."
+    },
+    {
+      "id": "g17",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "¿___ trabajas? (où)",
+      "answers": [
+        "Dónde"
+      ],
+      "explanation": "Dónde demande le lieu."
+    },
+    {
+      "id": "g18",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "¿___ eres? (d’où)",
+      "answers": [
+        "De dónde"
+      ],
+      "explanation": "De dónde demande l’origine."
+    },
+    {
+      "id": "g19",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Tengo veinte ___. (ans)",
+      "answers": [
+        "años"
+      ],
+      "explanation": "Tener + âge."
+    },
+    {
+      "id": "g20",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Usted ___ médico. (ser)",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Usted prend la troisième personne."
+    },
+    {
+      "id": "g21",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Vosotros ___ francés. (hablar)",
+      "answers": [
+        "habláis"
+      ],
+      "explanation": "Forme plurielle familière en Espagne."
+    },
+    {
+      "id": "g22",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Ustedes ___ en Bogotá. (vivir)",
+      "answers": [
+        "viven"
+      ],
+      "explanation": "Ustedes prend la troisième personne du pluriel."
+    },
+    {
+      "id": "g23",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Trabajo ___ una oficina. (dans)",
+      "answers": [
+        "en"
+      ],
+      "explanation": "En indique le lieu."
+    },
+    {
+      "id": "g24",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Soy ___ Francia. (de)",
+      "answers": [
+        "de"
+      ],
+      "explanation": "De indique l’origine."
+    },
+    {
+      "id": "c0-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Ser: Yo ___",
+      "answers": [
+        "soy"
+      ],
+      "explanation": "Je suis"
+    },
+    {
+      "id": "c0-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Ser: Él ___",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Il/elle est, vous êtes (politesse)"
+    },
+    {
+      "id": "c0-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Ser: Ellos ___",
+      "answers": [
+        "son"
+      ],
+      "explanation": "Ils/elles sont, vous êtes"
+    },
+    {
+      "id": "c1-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Estar: Yo ___",
+      "answers": [
+        "estoy"
+      ],
+      "explanation": "Je suis"
+    },
+    {
+      "id": "c1-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Estar: Él ___",
+      "answers": [
+        "está"
+      ],
+      "explanation": "Il/elle est, vous êtes"
+    },
+    {
+      "id": "c1-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Estar: Ellos ___",
+      "answers": [
+        "están"
+      ],
+      "explanation": "Ils/elles sont, vous êtes"
+    },
+    {
+      "id": "c2-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Tener: Yo ___",
+      "answers": [
+        "tengo"
+      ],
+      "explanation": "J’ai"
+    },
+    {
+      "id": "c2-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Tener: Él ___",
+      "answers": [
+        "tiene"
+      ],
+      "explanation": "Il/elle a, vous avez"
+    },
+    {
+      "id": "c2-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Tener: Ellos ___",
+      "answers": [
+        "tienen"
+      ],
+      "explanation": "Ils/elles ont, vous avez"
+    },
+    {
+      "id": "c3-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Hablar: Yo ___",
+      "answers": [
+        "hablo"
+      ],
+      "explanation": "Je parle"
+    },
+    {
+      "id": "c3-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Hablar: Él ___",
+      "answers": [
+        "habla"
+      ],
+      "explanation": "Il/elle parle, vous parlez"
+    },
+    {
+      "id": "c3-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Hablar: Ellos ___",
+      "answers": [
+        "hablan"
+      ],
+      "explanation": "Ils/elles parlent, vous parlez"
+    },
+    {
+      "id": "c4-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Vivir: Yo ___",
+      "answers": [
+        "vivo"
+      ],
+      "explanation": "Je vis"
+    },
+    {
+      "id": "c4-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Vivir: Él ___",
+      "answers": [
+        "vive"
+      ],
+      "explanation": "Il/elle vit, vous vivez"
+    },
+    {
+      "id": "c4-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Vivir: Ellos ___",
+      "answers": [
+        "viven"
+      ],
+      "explanation": "Ils/elles vivent, vous vivez"
+    },
+    {
+      "id": "c5-0",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Trabajar: Yo ___",
+      "answers": [
+        "trabajo"
+      ],
+      "explanation": "Je travaille"
+    },
+    {
+      "id": "c5-2",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Trabajar: Él ___",
+      "answers": [
+        "trabaja"
+      ],
+      "explanation": "Il/elle travaille, vous travaillez"
+    },
+    {
+      "id": "c5-5",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Trabajar: Ellos ___",
+      "answers": [
+        "trabajan"
+      ],
+      "explanation": "Ils/elles travaillent, vous travaillez"
+    },
+    {
+      "id": "l1",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je suis de Valence",
+        "Je viens de Valence"
+      ],
+      "explanation": "Soy de Valencia. — Je suis de Valence",
+      "audio": "Soy de Valencia."
+    },
+    {
+      "id": "l2",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je suis à la maison"
+      ],
+      "explanation": "Estoy en casa. — Je suis à la maison",
+      "audio": "Estoy en casa."
+    },
+    {
+      "id": "l3",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "J’ai un ami"
+      ],
+      "explanation": "Tengo un amigo. — J’ai un ami",
+      "audio": "Tengo un amigo."
+    },
+    {
+      "id": "l4",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je parle un peu anglais"
+      ],
+      "explanation": "Hablo un poco de inglés. — Je parle un peu anglais",
+      "audio": "Hablo un poco de inglés."
+    },
+    {
+      "id": "l5",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "J’habite à Séville",
+        "Je vis à Séville"
+      ],
+      "explanation": "Vivo en Sevilla. — J’habite à Séville",
+      "audio": "Vivo en Sevilla."
+    },
+    {
+      "id": "l6",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je travaille dans un bureau"
+      ],
+      "explanation": "Trabajo en una oficina. — Je travaille dans un bureau",
+      "audio": "Trabajo en una oficina."
+    },
+    {
+      "id": "l7",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je ne parle pas français"
+      ],
+      "explanation": "No hablo francés. — Je ne parle pas français",
+      "audio": "No hablo francés."
+    },
+    {
+      "id": "l8",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Je m’appelle Carmen"
+      ],
+      "explanation": "Me llamo Carmen. — Je m’appelle Carmen",
+      "audio": "Me llamo Carmen."
+    },
+    {
+      "id": "l9",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Où habites-tu ?",
+        "Où vis-tu ?",
+        "Où habitez-vous ?"
+      ],
+      "explanation": "¿Dónde vives? — Où habites-tu ?",
+      "audio": "¿Dónde vives?"
+    },
+    {
+      "id": "l10",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Un café, s’il vous plaît"
+      ],
+      "explanation": "Un café, por favor. — Un café, s’il vous plaît",
+      "audio": "Un café, por favor."
+    },
+    {
+      "id": "s1",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Salue le matin.",
+      "reference": "Buenos días."
+    },
+    {
+      "id": "s2",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Remercie poliment.",
+      "reference": "Muchas gracias."
+    },
+    {
+      "id": "s3",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Donne ton prénom.",
+      "reference": "Me llamo Pablo."
+    },
+    {
+      "id": "s4",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Demande le prénom à un ami.",
+      "reference": "¿Cómo te llamas?"
+    },
+    {
+      "id": "s5",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Indique ton origine.",
+      "reference": "Soy de Francia."
+    },
+    {
+      "id": "s6",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Indique ton domicile.",
+      "reference": "Vivo en París."
+    },
+    {
+      "id": "s7",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Dis que tu parles un peu espagnol.",
+      "reference": "Hablo un poco de español."
+    },
+    {
+      "id": "s8",
+      "kind": "open",
+      "section": "speaking",
+      "prompt": "Commande un café.",
+      "reference": "Un café, por favor."
+    },
+    {
+      "id": "w1",
+      "kind": "open",
+      "section": "writing",
+      "prompt": "Écris deux phrases sur ton origine et ton domicile.",
+      "reference": "Soy de Francia. Vivo en París."
+    },
+    {
+      "id": "w2",
+      "kind": "open",
+      "section": "writing",
+      "prompt": "Écris une question sur le travail et une réponse.",
+      "reference": "¿Dónde trabajas? Trabajo en una oficina."
+    }
+  ],
+  "scripts": [],
+  "exam": [
+    {
+      "id": "exam-v1",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : au revoir",
+      "answers": [
+        "Adiós"
+      ],
+      "explanation": "Adiós sert à prendre congé."
+    },
+    {
+      "id": "exam-v2",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : demain",
+      "answers": [
+        "Mañana"
+      ],
+      "explanation": "Mañana indique le lendemain."
+    },
+    {
+      "id": "exam-v3",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : le pays",
+      "answers": [
+        "El país"
+      ],
+      "explanation": "País porte un accent."
+    },
+    {
+      "id": "exam-v4",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : le livre",
+      "answers": [
+        "El libro"
+      ],
+      "explanation": "Libro est masculin."
+    },
+    {
+      "id": "exam-v5",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : de rien",
+      "answers": [
+        "De nada"
+      ],
+      "explanation": "Réponse à gracias."
+    },
+    {
+      "id": "exam-v6",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : maintenant",
+      "answers": [
+        "Ahora"
+      ],
+      "explanation": "Ahora indique le moment présent."
+    },
+    {
+      "id": "exam-v7",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : le travail",
+      "answers": [
+        "El trabajo"
+      ],
+      "explanation": "Trabajo est masculin."
+    },
+    {
+      "id": "exam-v8",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : l’eau",
+      "answers": [
+        "El agua"
+      ],
+      "explanation": "Agua prend el au singulier malgré son genre féminin."
+    },
+    {
+      "id": "exam-v9",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : la ville",
+      "answers": [
+        "La ciudad"
+      ],
+      "explanation": "Ciudad est féminin."
+    },
+    {
+      "id": "exam-v10",
+      "kind": "text",
+      "section": "vocabulary",
+      "prompt": "Traduis : pardon",
+      "answers": [
+        "Perdón"
+      ],
+      "explanation": "Perdón porte un accent."
+    },
+    {
+      "id": "exam-g1",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Marta ___ profesora. (ser)",
+      "answers": [
+        "es"
+      ],
+      "explanation": "Identité : ser."
+    },
+    {
+      "id": "exam-g2",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Pablo y yo ___ en Madrid. (estar)",
+      "answers": [
+        "estamos"
+      ],
+      "explanation": "Localisation : estar."
+    },
+    {
+      "id": "exam-g3",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Mis amigos ___ dos libros. (tener)",
+      "answers": [
+        "tienen"
+      ],
+      "explanation": "Troisième personne du pluriel."
+    },
+    {
+      "id": "exam-g4",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "¿Vosotros ___ en Barcelona? (vivir)",
+      "answers": [
+        "vivís"
+      ],
+      "explanation": "Vivir au pluriel familier."
+    },
+    {
+      "id": "exam-g5",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Yo ___ en un café. (trabajar)",
+      "answers": [
+        "trabajo"
+      ],
+      "explanation": "Première personne."
+    },
+    {
+      "id": "exam-g6",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Luis ___ inglés. (hablar)",
+      "answers": [
+        "habla"
+      ],
+      "explanation": "Troisième personne."
+    },
+    {
+      "id": "exam-g7",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "___ oficina (article défini)",
+      "answers": [
+        "la"
+      ],
+      "explanation": "Oficina est féminin."
+    },
+    {
+      "id": "exam-g8",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "Ella es ___. (espagnole)",
+      "answers": [
+        "española"
+      ],
+      "explanation": "Accord féminin."
+    },
+    {
+      "id": "exam-g9",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "¿___ te llamas? (comment)",
+      "answers": [
+        "Cómo"
+      ],
+      "explanation": "Interrogatif cómo."
+    },
+    {
+      "id": "exam-g10",
+      "kind": "text",
+      "section": "grammar",
+      "prompt": "No ___ italiano. (yo, hablar)",
+      "answers": [
+        "hablo"
+      ],
+      "explanation": "No précède le verbe."
+    },
+    {
+      "id": "exam-r1",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nQuel est son prénom ?",
+      "answers": [
+        "Elena"
+      ],
+      "explanation": "Réponse : Elena"
+    },
+    {
+      "id": "exam-r2",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDe quel pays vient-elle ?",
+      "answers": [
+        "Chili"
+      ],
+      "explanation": "Réponse : Chili"
+    },
+    {
+      "id": "exam-r3",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nDans quelle ville vit-elle ?",
+      "answers": [
+        "Madrid"
+      ],
+      "explanation": "Réponse : Madrid"
+    },
+    {
+      "id": "exam-r4",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù travaille-t-elle ?",
+      "answers": [
+        "Dans un bureau"
+      ],
+      "explanation": "Réponse : Dans un bureau"
+    },
+    {
+      "id": "exam-r5",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Hola, me llamo Elena. Soy de Chile y vivo en Madrid. Trabajo en una oficina. Hablo español e inglés. Hoy estoy en casa.\nOù est-elle aujourd’hui ?",
+      "answers": [
+        "À la maison"
+      ],
+      "explanation": "Réponse : À la maison"
+    },
+    {
+      "id": "exam-r6",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son prénom ?",
+      "answers": [
+        "Andrés"
+      ],
+      "explanation": "Réponse : Andrés"
+    },
+    {
+      "id": "exam-r7",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nDe quel pays vient-il ?",
+      "answers": [
+        "Colombie"
+      ],
+      "explanation": "Réponse : Colombie"
+    },
+    {
+      "id": "exam-r8",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nOù habite-t-il ?",
+      "answers": [
+        "Málaga"
+      ],
+      "explanation": "Réponse : Málaga"
+    },
+    {
+      "id": "exam-r9",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nQuel est son statut ?",
+      "answers": [
+        "Étudiant"
+      ],
+      "explanation": "Réponse : Étudiant"
+    },
+    {
+      "id": "exam-r10",
+      "kind": "text",
+      "section": "reading",
+      "prompt": "Soy Andrés, de Colombia. Vivo en Málaga. Soy estudiante. Tengo un libro de francés. Hablo español y un poco de francés.\nDe quelle langue est son livre ?",
+      "answers": [
+        "Français"
+      ],
+      "explanation": "Réponse : Français"
+    },
+    {
+      "id": "exam-l1",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Elle habite à Grenade",
+        "Elle vit à Grenade"
+      ],
+      "explanation": "Ella vive en Granada. — Elle habite à Grenade",
+      "audio": "Ella vive en Granada."
+    },
+    {
+      "id": "exam-l2",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Nous sommes d’Argentine"
+      ],
+      "explanation": "Somos de Argentina. — Nous sommes d’Argentine",
+      "audio": "Somos de Argentina."
+    },
+    {
+      "id": "exam-l3",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "J’ai une amie"
+      ],
+      "explanation": "Tengo una amiga. — J’ai une amie",
+      "audio": "Tengo una amiga."
+    },
+    {
+      "id": "exam-l4",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Aujourd’hui je travaille à la maison"
+      ],
+      "explanation": "Hoy trabajo en casa. — Aujourd’hui je travaille à la maison",
+      "audio": "Hoy trabajo en casa."
+    },
+    {
+      "id": "exam-l5",
+      "kind": "listen",
+      "section": "listening",
+      "prompt": "Traduis la phrase entendue.",
+      "answers": [
+        "Parles-tu français ?",
+        "Parlez-vous français ?",
+        "Tu parles français ?"
+      ],
+      "explanation": "¿Hablas francés? — Parles-tu français ?",
+      "audio": "¿Hablas francés?"
+    },
+    {
+      "id": "exam-w1-guided",
+      "kind": "text",
+      "section": "writing",
+      "prompt": "Traduis à l’écrit : Je m’appelle Eva. Je viens de France. J’habite à Lyon. Je parle français.",
+      "answers": [
+        "Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
+        "Me llamo Eva. Vengo de Francia. Vivo en Lyon. Hablo francés."
+      ],
+      "explanation": "Réponse attendue : Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
+      "units": [
+        [
+          "Me llamo Eva"
+        ],
+        [
+          "Soy de Francia",
+          "Vengo de Francia"
+        ],
+        [
+          "Vivo en Lyon"
+        ],
+        [
+          "Hablo francés"
+        ]
+      ]
+    },
+    {
+      "id": "exam-w2-guided",
+      "kind": "text",
+      "section": "writing",
+      "prompt": "Traduis à l’écrit : Où travailles-tu ? Je travaille dans un bureau.",
+      "answers": [
+        "¿Dónde trabajas? Trabajo en una oficina.",
+        "¿Dónde trabajas tú? Trabajo en una oficina."
+      ],
+      "explanation": "Réponse attendue : ¿Dónde trabajas? Trabajo en una oficina.",
+      "units": [
+        [
+          "Dónde trabajas",
+          "Dónde trabajas tú"
+        ],
+        [
+          "Trabajo en una oficina"
+        ]
+      ]
+    },
+    {
+      "id": "exam-s1-guided",
+      "kind": "text",
+      "section": "speaking",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Bonsoir !",
+      "answers": [
+        "Buenas noches."
+      ],
+      "explanation": "Réponse attendue : Buenas noches."
+    },
+    {
+      "id": "exam-s2-guided",
+      "kind": "text",
+      "section": "speaking",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : D’où viens-tu ?",
+      "answers": [
+        "¿De dónde eres?",
+        "¿De dónde vienes?",
+        "De dónde eres?",
+        "De dónde vienes?"
+      ],
+      "explanation": "Réponse attendue : ¿De dónde eres?"
+    },
+    {
+      "id": "exam-s3-guided",
+      "kind": "text",
+      "section": "speaking",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis à la maison.",
+      "answers": [
+        "Estoy en casa.",
+        "Yo estoy en casa."
+      ],
+      "explanation": "Réponse attendue : Estoy en casa."
+    },
+    {
+      "id": "exam-s4-guided",
+      "kind": "text",
+      "section": "speaking",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : J’ai un livre.",
+      "answers": [
+        "Tengo un libro.",
+        "Yo tengo un libro."
+      ],
+      "explanation": "Réponse attendue : Tengo un libro."
+    },
+    {
+      "id": "exam-s5-guided",
+      "kind": "text",
+      "section": "speaking",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : À bientôt !",
+      "answers": [
+        "Hasta luego.",
+        "Hasta pronto."
+      ],
+      "explanation": "Réponse attendue : Hasta luego."
+    }
+  ]
+}

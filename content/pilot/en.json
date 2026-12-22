@@ -1624,9 +1624,26 @@
       "prompt": "Traduis à l’écrit : Je m’appelle Mia. Je viens de France. J’habite à Lyon. Je parle français.",
       "answers": [
         "My name is Mia. I'm from France. I live in Lyon. I speak French.",
-        "My name is Mia. I am from France. I live in Lyon. I speak French."
+        "My name is Mia. I am from France. I live in Lyon. I speak French.",
+        "I am called Mia. I am from France. I live in Lyon. I speak French."
       ],
-      "explanation": "Réponse attendue : My name is Mia. I'm from France. I live in Lyon. I speak French."
+      "explanation": "Réponse attendue : My name is Mia. I'm from France. I live in Lyon. I speak French.",
+      "units": [
+        [
+          "My name is Mia",
+          "I am called Mia"
+        ],
+        [
+          "I'm from France",
+          "I am from France"
+        ],
+        [
+          "I live in Lyon"
+        ],
+        [
+          "I speak French"
+        ]
+      ]
     },
     {
       "id": "exam-w2-guided",
@@ -1637,7 +1654,16 @@
         "What do you do? I work in an office.",
         "What is your job? I work in an office."
       ],
-      "explanation": "Réponse attendue : What do you do? I work in an office."
+      "explanation": "Réponse attendue : What do you do? I work in an office.",
+      "units": [
+        [
+          "What do you do",
+          "What is your job"
+        ],
+        [
+          "I work in an office"
+        ]
+      ]
     },
     {
       "id": "exam-s1-guided",

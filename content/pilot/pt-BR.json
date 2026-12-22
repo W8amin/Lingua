@@ -1607,7 +1607,29 @@
         "Sou Ana. Sou brasileira. Moro em Recife. Trabalho com música. Falo português.",
         "Eu sou Ana. Eu sou brasileira. Eu moro em Recife. Eu trabalho com música. Eu falo português."
       ],
-      "explanation": "Réponse attendue : Sou Ana. Sou brasileira. Moro em Recife. Trabalho com música. Falo português."
+      "explanation": "Réponse attendue : Sou Ana. Sou brasileira. Moro em Recife. Trabalho com música. Falo português.",
+      "units": [
+        [
+          "Sou Ana",
+          "Eu sou Ana"
+        ],
+        [
+          "Sou brasileira",
+          "Eu sou brasileira"
+        ],
+        [
+          "Moro em Recife",
+          "Eu moro em Recife"
+        ],
+        [
+          "Trabalho com música",
+          "Eu trabalho com música"
+        ],
+        [
+          "Falo português",
+          "Eu falo português"
+        ]
+      ]
     },
     {
       "id": "exam-w2-guided",
@@ -1618,7 +1640,26 @@
         "Oi! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até logo!",
         "Olá! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até mais!"
       ],
-      "explanation": "Réponse attendue : Oi! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até logo!"
+      "explanation": "Réponse attendue : Oi! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até logo!",
+      "units": [
+        [
+          "Oi",
+          "Olá"
+        ],
+        [
+          "Tudo bem"
+        ],
+        [
+          "Tudo bem, e você"
+        ],
+        [
+          "Bem, obrigada"
+        ],
+        [
+          "Até logo",
+          "Até mais"
+        ]
+      ]
     },
     {
       "id": "exam-l1",
@@ -1720,7 +1761,17 @@
         "Moro em Paris. Gosto de café.",
         "Eu moro em Paris. Eu gosto de café."
       ],
-      "explanation": "Réponse attendue : Moro em Paris. Gosto de café."
+      "explanation": "Réponse attendue : Moro em Paris. Gosto de café.",
+      "units": [
+        [
+          "Moro em Paris",
+          "Eu moro em Paris"
+        ],
+        [
+          "Gosto de café",
+          "Eu gosto de café"
+        ]
+      ]
     },
     {
       "id": "exam-s5-guided",
@@ -1731,7 +1782,17 @@
         "Sou estudante. Falo francês.",
         "Eu sou estudante. Eu falo francês."
       ],
-      "explanation": "Réponse attendue : Sou estudante. Falo francês."
+      "explanation": "Réponse attendue : Sou estudante. Falo francês.",
+      "units": [
+        [
+          "Sou estudante",
+          "Eu sou estudante"
+        ],
+        [
+          "Falo francês",
+          "Eu falo francês"
+        ]
+      ]
     }
   ]
 }

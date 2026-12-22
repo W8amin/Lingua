@@ -14,7 +14,7 @@ export function gradeExam(exam,responses,module={}){
    continue;
   }
   let sum=0;
-  for(const a of items){const r=routeCorrection(a,responses[a.id],module,'exam');sum+=Number(r.status==='correct');details.push({id:a.id,...r,answers:a.answers});}
+  for(const a of items){const r=routeCorrection(a,responses[a.id],module,'exam');sum+=r.status==='partial'?r.fraction:Number(r.status==='correct');details.push({id:a.id,...r,answers:a.answers});}
   scores[section]=weight*sum/items.length;evaluatedMax+=weight;
  }
  const evaluatedTotal=Object.values(scores).reduce((a,b)=>a+(b??0),0);

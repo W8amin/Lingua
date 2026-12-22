@@ -62,3 +62,9 @@ Examens pilotes guidés sur 100, seuil global 80 %, grammaire 75 %, autres comp�
 
 ## V0.79.4
 Validation persistante du module 1 via le registre pilote existant. PT/ES/EN : progression et récompenses dérivées par le moteur historique. JA : validation seule, module 2 non disponible. Pas de nouvelle animation de récompense. Aucun changement de schéma.
+
+## V0.79.5
+- Chargement par langue/niveau/numéro : `content/<lang>/A1/module-01.json`. Les fichiers `content/pilot` restent des copies de compatibilité, contrôlées par test.
+- Progression générique au sein de A1, clé historique du module 1 conservée. Les transitions inter-niveaux et l'intégration des modules suivants dans Formation restent à implémenter.
+- Productions guidées multi-phrases : crédit proportionnel aux unités correctes, dans l'ordre et avec séparateurs de phrases. Pas de correction sémantique ni de notation de prononciation. Les réponses exactes historiques restent acceptées.
+- Tests navigateur du parcours espagnol actualisés, non exécutés localement. Aucun modèle IA ni dépendance ajoutés.
