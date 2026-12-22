@@ -1606,53 +1606,80 @@
       "audio": "¿Hablas francés?"
     },
     {
-      "id": "exam-w1",
-      "kind": "open",
+      "id": "exam-w1-guided",
+      "kind": "text",
       "section": "writing",
-      "prompt": "Présente-toi en quatre phrases : prénom, origine, domicile, langue.",
-      "reference": "Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés."
+      "prompt": "Traduis à l’écrit : Je m’appelle Eva. Je viens de France. J’habite à Lyon. Je parle français.",
+      "answers": [
+        "Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés.",
+        "Me llamo Eva. Vengo de Francia. Vivo en Lyon. Hablo francés."
+      ],
+      "explanation": "Réponse attendue : Me llamo Eva. Soy de Francia. Vivo en Lyon. Hablo francés."
     },
     {
-      "id": "exam-w2",
-      "kind": "open",
+      "id": "exam-w2-guided",
+      "kind": "text",
       "section": "writing",
-      "prompt": "Écris un échange de deux répliques pour demander et indiquer le lieu de travail.",
-      "reference": "¿Dónde trabajas? Trabajo en una oficina."
+      "prompt": "Traduis à l’écrit : Où travailles-tu ? Je travaille dans un bureau.",
+      "answers": [
+        "¿Dónde trabajas? Trabajo en una oficina.",
+        "¿Dónde trabajas tú? Trabajo en una oficina."
+      ],
+      "explanation": "Réponse attendue : ¿Dónde trabajas? Trabajo en una oficina."
     },
     {
-      "id": "exam-s1",
-      "kind": "open",
+      "id": "exam-s1-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Salue quelqu’un le soir.",
-      "reference": "Buenas noches."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Bonsoir !",
+      "answers": [
+        "Buenas noches."
+      ],
+      "explanation": "Réponse attendue : Buenas noches."
     },
     {
-      "id": "exam-s2",
-      "kind": "open",
+      "id": "exam-s2-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Demande l’origine à un ami.",
-      "reference": "¿De dónde eres?"
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : D’où viens-tu ?",
+      "answers": [
+        "¿De dónde eres?",
+        "¿De dónde vienes?"
+      ],
+      "explanation": "Réponse attendue : ¿De dónde eres?"
     },
     {
-      "id": "exam-s3",
-      "kind": "open",
+      "id": "exam-s3-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu es à la maison.",
-      "reference": "Estoy en casa."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis à la maison.",
+      "answers": [
+        "Estoy en casa.",
+        "Yo estoy en casa."
+      ],
+      "explanation": "Réponse attendue : Estoy en casa."
     },
     {
-      "id": "exam-s4",
-      "kind": "open",
+      "id": "exam-s4-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu as un livre.",
-      "reference": "Tengo un libro."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : J’ai un livre.",
+      "answers": [
+        "Tengo un libro.",
+        "Yo tengo un libro."
+      ],
+      "explanation": "Réponse attendue : Tengo un libro."
     },
     {
-      "id": "exam-s5",
-      "kind": "open",
+      "id": "exam-s5-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Prends congé poliment.",
-      "reference": "Hasta luego."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : À bientôt !",
+      "answers": [
+        "Hasta luego.",
+        "Hasta pronto."
+      ],
+      "explanation": "Réponse attendue : Hasta luego."
     }
   ]
 }

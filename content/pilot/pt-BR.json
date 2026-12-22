@@ -1599,18 +1599,26 @@
       "explanation": "Réponse : Anglais"
     },
     {
-      "id": "exam-w1",
-      "kind": "open",
+      "id": "exam-w1-guided",
+      "kind": "text",
       "section": "writing",
-      "prompt": "Présente-toi en cinq phrases : identité, origine, domicile, travail, langue.",
-      "reference": "Sou Ana. Sou brasileira. Moro em Recife. Trabalho com música. Falo português."
+      "prompt": "Traduis à l’écrit : Je suis Ana. Je suis brésilienne. J’habite à Recife. Je travaille dans la musique. Je parle portugais.",
+      "answers": [
+        "Sou Ana. Sou brasileira. Moro em Recife. Trabalho com música. Falo português.",
+        "Eu sou Ana. Eu sou brasileira. Eu moro em Recife. Eu trabalho com música. Eu falo português."
+      ],
+      "explanation": "Réponse attendue : Sou Ana. Sou brasileira. Moro em Recife. Trabalho com música. Falo português."
     },
     {
-      "id": "exam-w2",
-      "kind": "open",
+      "id": "exam-w2-guided",
+      "kind": "text",
       "section": "writing",
-      "prompt": "Écris un échange de quatre répliques : salutation, état, remerciement et départ.",
-      "reference": "Oi! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até logo!"
+      "prompt": "Traduis à l’écrit : Bonjour ! Ça va ? — Ça va, et toi ? — Bien, merci (locutrice). — À bientôt !",
+      "answers": [
+        "Oi! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até logo!",
+        "Olá! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até mais!"
+      ],
+      "explanation": "Réponse attendue : Oi! Tudo bem? — Tudo bem, e você? — Bem, obrigada. — Até logo!"
     },
     {
       "id": "exam-l1",
@@ -1672,39 +1680,58 @@
       "audio": "Você quer aprender português?"
     },
     {
-      "id": "exam-s1",
-      "kind": "open",
+      "id": "exam-s1-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Salue un collègue le soir. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "Boa noite!"
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Bonsoir !",
+      "answers": [
+        "Boa noite!"
+      ],
+      "explanation": "Réponse attendue : Boa noite!"
     },
     {
-      "id": "exam-s2",
-      "kind": "open",
+      "id": "exam-s2-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Demande à quelqu’un d’où il vient. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "De onde você é?"
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : D’où viens-tu ? (avec você)",
+      "answers": [
+        "De onde você é?",
+        "Você é de onde?"
+      ],
+      "explanation": "Réponse attendue : De onde você é?"
     },
     {
-      "id": "exam-s3",
-      "kind": "open",
+      "id": "exam-s3-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu ne parles pas portugais. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "Não falo português."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je ne parle pas portugais.",
+      "answers": [
+        "Não falo português.",
+        "Eu não falo português."
+      ],
+      "explanation": "Réponse attendue : Não falo português."
     },
     {
-      "id": "exam-s4",
-      "kind": "open",
+      "id": "exam-s4-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis où tu habites et ce que tu aimes. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "Moro em Paris. Gosto de café."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : J’habite à Paris. J’aime le café.",
+      "answers": [
+        "Moro em Paris. Gosto de café.",
+        "Eu moro em Paris. Eu gosto de café."
+      ],
+      "explanation": "Réponse attendue : Moro em Paris. Gosto de café."
     },
     {
-      "id": "exam-s5",
-      "kind": "open",
+      "id": "exam-s5-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Présente ton métier ou ton statut et une langue parlée. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "Sou estudante. Falo francês."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis étudiant(e). Je parle français.",
+      "answers": [
+        "Sou estudante. Falo francês.",
+        "Eu sou estudante. Eu falo francês."
+      ],
+      "explanation": "Réponse attendue : Sou estudante. Falo francês."
     }
   ]
 }

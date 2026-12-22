@@ -15,7 +15,7 @@ for(const lang of ['pt-BR','es','en','ja']){
   const req=correctionRequest(a,'test',m);assert.equal(req.language,lang);assert.equal(req.activityId,a.id);
  }
  const responses=Object.fromEntries(m.exam.map(a=>[a.id,a.answers?.[0]??a.reference]));
- const result=gradeExam(m.exam,responses,m);assert.equal(result.evaluatedTotal,70);assert.equal(result.total,null);assert.equal(result.passed,null);
+ const result=gradeExam(m.exam,responses,m);assert.equal(result.evaluatedTotal,100);assert.equal(result.total,100);assert.equal(result.passed,true);
 }
 assert.equal(correctionConfig.aiEnabled,false);
 console.log(`Correction router: ${count} parity cases, four languages, no AI enabled`);

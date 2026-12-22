@@ -33,7 +33,7 @@ async function render(){stopMic();const token=++generation;root.replaceChildren(
 
 function examUI(panel,m){
  const responses=Object.fromEntries(m.exam.map(a=>[a.id,store.get(m.id,'exam',a.id)]));
- el(panel,'p','Examen pilote : aucun déblocage officiel. Les productions libres restent non notées, en attente de correction.');
+ el(panel,'p','Examen pilote : aucun déblocage officiel. Productions guidées : le contenu de la transcription est évalué, pas la prononciation.');
  const controls=el(panel,'nav'),form=el(panel,'div'),result=el(panel,'div');
  const labels={vocabulary:'Vocabulaire',grammar:'Grammaire',reading:'Compréhension écrite',writing:'Expression écrite',listening:'Compréhension orale',speaking:'Expression orale'};
  const sections=Object.keys(weights);let step=0;
@@ -51,8 +51,8 @@ function examUI(panel,m){
   for(const a of m.exam)responses[a.id]=store.get(m.id,'exam',a.id);
   const r=gradeExam(m.exam,responses,m);result.replaceChildren();
   if(r.status==='incomplete'){el(result,'p','Examen incomplet : '+r.missing.length+' réponse(s) manquante(s).');return;}
-  el(result,'h2','Résultat partiel : '+r.evaluatedTotal.toFixed(1)+'/'+r.evaluatedMax);
-  el(result,'p','Note finale sur 100 et réussite : non déterminées. Productions libres en attente de correction.');
+  el(result,'h2',(r.total===null?'Résultat partiel : ':'Résultat : ')+r.evaluatedTotal.toFixed(1)+'/'+r.evaluatedMax);
+  el(result,'p',r.passed===null?'Productions libres en attente de correction.':r.passed?'Examen pilote réussi — aucun déblocage officiel.':'Examen pilote non réussi — seuil global 80 %, grammaire 75 %, autres compétences 60 %.');
   for(const [s,n] of Object.entries(r.scores))el(result,'p',labels[s]+' : '+(n===null?'Non notée':n.toFixed(1)+'/'+weights[s]));
   for(const d of r.details){const a=m.exam.find(x=>x.id===d.id),box=el(result,'section');el(box,'h2',a.prompt);el(box,'p','Ta réponse : '+responses[d.id]);if(d.answers){el(box,'p',(d.status==='correct'?'Correct':d.status==='accent'?'Accent à corriger':'À revoir')+' — '+d.answers.join(' / ')+' — '+d.explanation);}else{el(box,'p','En attente de correction');el(box,'p','Exemple : '+d.reference);}}
  });

@@ -1618,53 +1618,78 @@
       "audio": "Do you speak Spanish?"
     },
     {
-      "id": "exam-w1",
-      "kind": "open",
+      "id": "exam-w1-guided",
+      "kind": "text",
       "section": "writing",
-      "prompt": "Présente-toi en quatre phrases : prénom, origine, domicile, langue.",
-      "reference": "My name is Mia. I'm from France. I live in Lyon. I speak French."
+      "prompt": "Traduis à l’écrit : Je m’appelle Mia. Je viens de France. J’habite à Lyon. Je parle français.",
+      "answers": [
+        "My name is Mia. I'm from France. I live in Lyon. I speak French.",
+        "My name is Mia. I am from France. I live in Lyon. I speak French."
+      ],
+      "explanation": "Réponse attendue : My name is Mia. I'm from France. I live in Lyon. I speak French."
     },
     {
-      "id": "exam-w2",
-      "kind": "open",
+      "id": "exam-w2-guided",
+      "kind": "text",
       "section": "writing",
-      "prompt": "Écris un échange de deux répliques sur le travail.",
-      "reference": "What do you do? I work in an office."
+      "prompt": "Traduis à l’écrit : Quel est ton métier ? Je travaille dans un bureau.",
+      "answers": [
+        "What do you do? I work in an office.",
+        "What is your job? I work in an office."
+      ],
+      "explanation": "Réponse attendue : What do you do? I work in an office."
     },
     {
-      "id": "exam-s1",
-      "kind": "open",
+      "id": "exam-s1-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Salue quelqu’un le soir en arrivant.",
-      "reference": "Good evening."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Bonsoir (en arrivant).",
+      "answers": [
+        "Good evening."
+      ],
+      "explanation": "Réponse attendue : Good evening."
     },
     {
-      "id": "exam-s2",
-      "kind": "open",
+      "id": "exam-s2-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Demande à quelqu’un d’où il vient.",
-      "reference": "Where are you from?"
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : D’où viens-tu ?",
+      "answers": [
+        "Where are you from?",
+        "Where do you come from?"
+      ],
+      "explanation": "Réponse attendue : Where are you from?"
     },
     {
-      "id": "exam-s3",
-      "kind": "open",
+      "id": "exam-s3-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu es à la maison.",
-      "reference": "I'm at home."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis à la maison.",
+      "answers": [
+        "I'm at home.",
+        "I am at home."
+      ],
+      "explanation": "Réponse attendue : I'm at home."
     },
     {
-      "id": "exam-s4",
-      "kind": "open",
+      "id": "exam-s4-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis que tu as un ami.",
-      "reference": "I have a friend."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : J’ai un ami.",
+      "answers": [
+        "I have a friend."
+      ],
+      "explanation": "Réponse attendue : I have a friend."
     },
     {
-      "id": "exam-s5",
-      "kind": "open",
+      "id": "exam-s5-guided",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Prends congé.",
-      "reference": "See you later."
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : À plus tard.",
+      "answers": [
+        "See you later."
+      ],
+      "explanation": "Réponse attendue : See you later."
     }
   ]
 }

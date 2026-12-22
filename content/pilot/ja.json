@@ -1639,18 +1639,26 @@
       "explanation": "Réponse : Non"
     },
     {
-      "id": "exam-w1",
+      "id": "exam-w1-guided",
       "section": "writing",
-      "kind": "open",
-      "prompt": "Présente une personne fictive : nom, nationalité, statut.",
-      "reference": "ケンです。日本人です。会社員です。"
+      "kind": "text",
+      "prompt": "Traduis à l’écrit : Je suis Ken. Je suis japonais. Je suis employé d’entreprise.",
+      "answers": [
+        "ケンです。日本人です。会社員です。",
+        "私はケンです。日本人です。会社員です。"
+      ],
+      "explanation": "Réponse attendue : ケンです。日本人です。会社員です。"
     },
     {
-      "id": "exam-w2",
+      "id": "exam-w2-guided",
       "section": "writing",
-      "kind": "open",
-      "prompt": "Écris une question sur la nationalité et une réponse négative.",
-      "reference": "日本人ですか。いいえ、日本人ではありません。"
+      "kind": "text",
+      "prompt": "Traduis à l’écrit : Êtes-vous japonais ? Non, je ne suis pas japonais.",
+      "answers": [
+        "日本人ですか。いいえ、日本人ではありません。",
+        "日本人ですか。いいえ、日本人じゃありません。"
+      ],
+      "explanation": "Réponse attendue : 日本人ですか。いいえ、日本人ではありません。"
     },
     {
       "id": "exam-l1",
@@ -1718,39 +1726,58 @@
       "audio": "はじめまして。"
     },
     {
-      "id": "exam-s1",
+      "id": "exam-s1-guided",
       "section": "speaking",
-      "kind": "open",
-      "prompt": "Présente une personne nommée Ken. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "ケンです。"
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis Ken.",
+      "answers": [
+        "ケンです。",
+        "私はケンです。"
+      ],
+      "explanation": "Réponse attendue : ケンです。"
     },
     {
-      "id": "exam-s2",
+      "id": "exam-s2-guided",
       "section": "speaking",
-      "kind": "open",
-      "prompt": "Demande si ton interlocuteur est français. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "フランス人ですか。"
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Êtes-vous français ?",
+      "answers": [
+        "フランス人ですか。"
+      ],
+      "explanation": "Réponse attendue : フランス人ですか。"
     },
     {
-      "id": "exam-s3",
+      "id": "exam-s3-guided",
       "section": "speaking",
-      "kind": "open",
-      "prompt": "Dis que tu es aussi enseignant. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "私も先生です。"
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je suis aussi enseignant.",
+      "answers": [
+        "私も先生です。",
+        "私も教師です。"
+      ],
+      "explanation": "Réponse attendue : 私も先生です。"
     },
     {
-      "id": "exam-s4",
+      "id": "exam-s4-guided",
       "section": "speaking",
-      "kind": "open",
-      "prompt": "Dis que tu n’es pas employé. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "会社員ではありません。"
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Je ne suis pas employé d’entreprise.",
+      "answers": [
+        "会社員ではありません。",
+        "会社員じゃありません。",
+        "私は会社員ではありません。"
+      ],
+      "explanation": "Réponse attendue : 会社員ではありません。"
     },
     {
-      "id": "exam-s5",
+      "id": "exam-s5-guided",
       "section": "speaking",
-      "kind": "open",
-      "prompt": "Salue le soir et remercie. Dis-le à voix haute puis transcris ta réponse.",
-      "reference": "こんばんは。ありがとうございます。"
+      "kind": "text",
+      "prompt": "Dis à voix haute puis transcris (contenu uniquement évalué) : Bonsoir. Merci beaucoup.",
+      "answers": [
+        "こんばんは。ありがとうございます。"
+      ],
+      "explanation": "Réponse attendue : こんばんは。ありがとうございます。"
     }
   ]
 }

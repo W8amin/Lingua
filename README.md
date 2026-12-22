@@ -56,3 +56,6 @@ Export schema 3: réponses, XP pilote, révisions et voix inclus dans les snapsh
 
 ## V0.79.2 — AI-ready (sans IA)
 Le routeur `src/services/correction-router.js` est utilisé par les entraînements pilotes et les examens pilotes. `correctionRequest` expose le contexte existant sans modifier les catalogues. `routeCorrection` conserve les statuts historiques, ajoute la provenance et laisse le score individuel à null; le barème reste dans pilot-exam. Les productions libres restent non notées (manual en entraînement, pending-review en examen). Aucun fournisseur IA, appel réseau supplémentaire, modèle ou dépendance n'est ajouté. Le moteur historique des 216 modules reste inchangé. La future interface asynchrone, la persistance de la provenance et les objectifs spécifiques par activité restent à développer. Le test de parité constitue un corpus technique initial, non un benchmark sémantique annoté par des linguistes.
+
+## V0.79.3
+Examens pilotes guidés sur 100, seuil global 80 %, grammaire 75 %, autres compétences 60 %. Transcription évaluée, prononciation non évaluée. Les 28 questions modifiées ont de nouveaux identifiants suffixés -guided : anciens brouillons conservés mais non réutilisés pour ces nouvelles consignes. Productions libres en entraînement conservées. Aucun déblocage officiel, aucune IA. Variantes explicites, pas de correction sémantique.
