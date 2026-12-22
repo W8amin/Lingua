@@ -1,0 +1,1715 @@
+{
+  "schemaVersion": 2,
+  "id": "en-A1-3",
+  "language": "en",
+  "level": "A1",
+  "title": "La vie quotidienne et les habitudes",
+  "objectives": [
+    "Décrire sa routine au présent simple",
+    "Dire l’heure et la fréquence",
+    "Poser des questions et nier au présent"
+  ],
+  "lessons": [
+    {
+      "title": "Le présent simple",
+      "text": "Le présent simple exprime une habitude ou un fait. Avec I, you, we, they, utilise la base verbale. Avec he, she, it, ajoute -s : works. Après -sh, -ch, -s, -x et souvent -o, ajoute -es : watches, goes. Une consonne suivie de y devient -ies : studies. Après une voyelle, garde y : plays. Have devient has. Le sujet est normalement obligatoire.",
+      "audioExamples": [
+        "I work every day.",
+        "She studies English.",
+        "He goes home."
+      ],
+      "audioTranslations": [
+        "Je travaille tous les jours.",
+        "Elle étudie l’anglais.",
+        "Il rentre chez lui."
+      ]
+    },
+    {
+      "title": "Questions et négation",
+      "text": "Do + sujet + base verbale forme une question : Do you work? Avec he, she, it, utilise does. Le -s est porté par does, donc Does she work?, jamais Does she works? Pour nier, do not (don’t) ou does not (doesn’t) + base verbale. Be suit ses propres règles : Are you tired? I am not tired.",
+      "audioExamples": [
+        "Do you read?",
+        "Does he cook?",
+        "She doesn’t drive."
+      ],
+      "audioTranslations": [
+        "Est-ce que tu lis ?",
+        "Est-ce qu’il cuisine ?",
+        "Elle ne conduit pas."
+      ]
+    },
+    {
+      "title": "La routine quotidienne",
+      "text": "Wake up signifie se réveiller ; get up signifie se lever. Have breakfast signifie prendre le petit-déjeuner, sans article. Go home ne prend pas to, contrairement à go to work. En anglais, les verbes de routine ne sont pas forcément réfléchis : I wash, I get dressed. Take a shower est courant aux États-Unis, have a shower au Royaume-Uni ; les deux sont compris.",
+      "audioExamples": [
+        "I wake up at six.",
+        "I get up at seven.",
+        "I have a shower."
+      ],
+      "audioTranslations": [
+        "Je me réveille à six heures.",
+        "Je me lève à sept heures.",
+        "Je prends une douche."
+      ]
+    },
+    {
+      "title": "Heures, fréquence et prononciation",
+      "text": "At introduit une heure, on un jour, in une partie de la journée : at seven, on Monday, in the morning. Exception : at night. Seven thirty ou half past seven = 7 h 30. A quarter past eight = 8 h 15 ; a quarter to nine = 8 h 45. AM désigne le matin avant midi, PM après midi. Always, usually, often, sometimes, never précèdent généralement le verbe lexical, mais suivent be. Le -s final se prononce /s/ dans works, /z/ dans reads, /ɪz/ dans watches. Écoute les trois contrastes. Often peut aussi se placer après le complément ou en fin de phrase. À midi, on dit noon ; à minuit, midnight. 12 AM correspond à minuit et 12 PM à midi.",
+      "audioExamples": [
+        "She works at eight.",
+        "He reads at night.",
+        "She watches TV."
+      ],
+      "audioTranslations": [
+        "Elle travaille à huit heures.",
+        "Il lit le soir.",
+        "Elle regarde la télévision."
+      ]
+    },
+    {
+      "title": "Dialogue — Le matin",
+      "text": "A demande l’heure du réveil ; B distingue le réveil et le lever. What time introduit une question sur l’heure. Then marque la succession.",
+      "audioExamples": [
+        "What time do you wake up?",
+        "At six. I get up at six thirty.",
+        "Then I have breakfast."
+      ],
+      "audioTranslations": [
+        "À quelle heure te réveilles-tu ?",
+        "À six heures. Je me lève à six heures et demie.",
+        "Ensuite je prends mon petit-déjeuner."
+      ]
+    },
+    {
+      "title": "Dialogue — Après le travail",
+      "text": "A interroge B sur ses loisirs. Les réponses courtes reprennent do ou does : Yes, I do. No, I don’t. Le verbe principal n’est pas répété.",
+      "audioExamples": [
+        "Do you cook in the evening?",
+        "Yes, I do. I sometimes read, too.",
+        "Do you watch TV?",
+        "No, I don’t."
+      ],
+      "audioTranslations": [
+        "Est-ce que tu cuisines le soir ?",
+        "Oui. Je lis parfois aussi.",
+        "Est-ce que tu regardes la télévision ?",
+        "Non."
+      ]
+    },
+    {
+      "title": "Dialogue — Le week-end",
+      "text": "On weekends est courant aux États-Unis, at weekends au Royaume-Uni. On Saturday désigne un samedi ; on Saturdays exprime une habitude. Visit my parents réutilise le vocabulaire familial. Never porte déjà la négation : I never work on Sundays.",
+      "audioExamples": [
+        "What do you do on Saturdays?",
+        "I visit my parents and go for a walk.",
+        "Do you work on Sundays?",
+        "No, I never work on Sundays."
+      ],
+      "audioTranslations": [
+        "Que fais-tu le samedi ?",
+        "Je rends visite à mes parents et je me promène.",
+        "Travailles-tu le dimanche ?",
+        "Non, je ne travaille jamais le dimanche."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "wake up",
+      "fr": "se réveiller"
+    },
+    {
+      "id": "v2",
+      "target": "get up",
+      "fr": "se lever"
+    },
+    {
+      "id": "v3",
+      "target": "get dressed",
+      "fr": "s’habiller"
+    },
+    {
+      "id": "v4",
+      "target": "have breakfast",
+      "fr": "prendre le petit-déjeuner"
+    },
+    {
+      "id": "v5",
+      "target": "have lunch",
+      "fr": "déjeuner"
+    },
+    {
+      "id": "v6",
+      "target": "have dinner",
+      "fr": "dîner"
+    },
+    {
+      "id": "v7",
+      "target": "take a shower",
+      "fr": "prendre une douche",
+      "targetVariants": [
+        "have a shower"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "go to work",
+      "fr": "aller au travail"
+    },
+    {
+      "id": "v9",
+      "target": "go home",
+      "fr": "rentrer chez soi",
+      "frVariants": [
+        "rentrer à la maison"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "go to bed",
+      "fr": "aller se coucher"
+    },
+    {
+      "id": "v11",
+      "target": "sleep",
+      "fr": "dormir"
+    },
+    {
+      "id": "v12",
+      "target": "work",
+      "fr": "travailler"
+    },
+    {
+      "id": "v13",
+      "target": "study",
+      "fr": "étudier"
+    },
+    {
+      "id": "v14",
+      "target": "read",
+      "fr": "lire"
+    },
+    {
+      "id": "v15",
+      "target": "write",
+      "fr": "écrire"
+    },
+    {
+      "id": "v16",
+      "target": "cook",
+      "fr": "cuisiner"
+    },
+    {
+      "id": "v17",
+      "target": "drive",
+      "fr": "conduire"
+    },
+    {
+      "id": "v18",
+      "target": "walk",
+      "fr": "marcher"
+    },
+    {
+      "id": "v19",
+      "target": "watch TV",
+      "fr": "regarder la télévision"
+    },
+    {
+      "id": "v20",
+      "target": "listen to music",
+      "fr": "écouter de la musique"
+    },
+    {
+      "id": "v21",
+      "target": "visit",
+      "fr": "rendre visite à"
+    },
+    {
+      "id": "v22",
+      "target": "rest",
+      "fr": "se reposer"
+    },
+    {
+      "id": "v23",
+      "target": "play",
+      "fr": "jouer"
+    },
+    {
+      "id": "v24",
+      "target": "start",
+      "fr": "commencer"
+    },
+    {
+      "id": "v25",
+      "target": "finish",
+      "fr": "terminer"
+    },
+    {
+      "id": "v26",
+      "target": "morning",
+      "fr": "matin"
+    },
+    {
+      "id": "v27",
+      "target": "afternoon",
+      "fr": "après-midi"
+    },
+    {
+      "id": "v28",
+      "target": "evening",
+      "fr": "soir"
+    },
+    {
+      "id": "v29",
+      "target": "night",
+      "fr": "nuit"
+    },
+    {
+      "id": "v30",
+      "target": "today",
+      "fr": "aujourd’hui"
+    },
+    {
+      "id": "v31",
+      "target": "every day",
+      "fr": "tous les jours"
+    },
+    {
+      "id": "v32",
+      "target": "always",
+      "fr": "toujours"
+    },
+    {
+      "id": "v33",
+      "target": "usually",
+      "fr": "habituellement",
+      "frVariants": [
+        "d’habitude",
+        "généralement"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "often",
+      "fr": "souvent"
+    },
+    {
+      "id": "v35",
+      "target": "sometimes",
+      "fr": "parfois"
+    },
+    {
+      "id": "v36",
+      "target": "never",
+      "fr": "jamais"
+    },
+    {
+      "id": "v37",
+      "target": "early",
+      "fr": "tôt"
+    },
+    {
+      "id": "v38",
+      "target": "late",
+      "fr": "tard"
+    },
+    {
+      "id": "v39",
+      "target": "Monday",
+      "fr": "lundi"
+    },
+    {
+      "id": "v40",
+      "target": "Tuesday",
+      "fr": "mardi"
+    },
+    {
+      "id": "v41",
+      "target": "Wednesday",
+      "fr": "mercredi"
+    },
+    {
+      "id": "v42",
+      "target": "Thursday",
+      "fr": "jeudi"
+    },
+    {
+      "id": "v43",
+      "target": "Friday",
+      "fr": "vendredi"
+    },
+    {
+      "id": "v44",
+      "target": "Saturday",
+      "fr": "samedi"
+    },
+    {
+      "id": "v45",
+      "target": "Sunday",
+      "fr": "dimanche"
+    },
+    {
+      "id": "v46",
+      "target": "weekend",
+      "fr": "week-end"
+    },
+    {
+      "id": "v47",
+      "target": "then",
+      "fr": "ensuite"
+    },
+    {
+      "id": "v48",
+      "target": "hour",
+      "fr": "heure"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Work — travailler",
+      "forms": [
+        {
+          "target": "I work",
+          "fr": "Je travaille"
+        },
+        {
+          "target": "You work",
+          "fr": "Tu travailles"
+        },
+        {
+          "target": "He / She / It works",
+          "fr": "Il / Elle travaille"
+        },
+        {
+          "target": "We work",
+          "fr": "Nous travaillons"
+        },
+        {
+          "target": "You (plural) work",
+          "fr": "Vous travaillez"
+        },
+        {
+          "target": "They work",
+          "fr": "Ils / Elles travaillent"
+        }
+      ]
+    },
+    {
+      "title": "Study — étudier",
+      "forms": [
+        {
+          "target": "I study",
+          "fr": "J’étudie"
+        },
+        {
+          "target": "You study",
+          "fr": "Tu étudies"
+        },
+        {
+          "target": "He / She / It studies",
+          "fr": "Il / Elle étudie"
+        },
+        {
+          "target": "We study",
+          "fr": "Nous étudions"
+        },
+        {
+          "target": "You (plural) study",
+          "fr": "Vous étudiez"
+        },
+        {
+          "target": "They study",
+          "fr": "Ils / Elles étudient"
+        }
+      ]
+    },
+    {
+      "title": "Go — aller",
+      "forms": [
+        {
+          "target": "I go",
+          "fr": "Je vais"
+        },
+        {
+          "target": "You go",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "He / She / It goes",
+          "fr": "Il / Elle va"
+        },
+        {
+          "target": "We go",
+          "fr": "Nous allons"
+        },
+        {
+          "target": "You (plural) go",
+          "fr": "Vous allez"
+        },
+        {
+          "target": "They go",
+          "fr": "Ils / Elles vont"
+        }
+      ]
+    },
+    {
+      "title": "Have — avoir",
+      "forms": [
+        {
+          "target": "I have",
+          "fr": "J’ai"
+        },
+        {
+          "target": "You have",
+          "fr": "Tu as"
+        },
+        {
+          "target": "He / She / It has",
+          "fr": "Il / Elle a"
+        },
+        {
+          "target": "We have",
+          "fr": "Nous avons"
+        },
+        {
+          "target": "You (plural) have",
+          "fr": "Vous avez"
+        },
+        {
+          "target": "They have",
+          "fr": "Ils / Elles ont"
+        }
+      ]
+    },
+    {
+      "title": "Watch — regarder",
+      "forms": [
+        {
+          "target": "I watch",
+          "fr": "Je regarde"
+        },
+        {
+          "target": "You watch",
+          "fr": "Tu regardes"
+        },
+        {
+          "target": "He / She / It watches",
+          "fr": "Il / Elle regarde"
+        },
+        {
+          "target": "We watch",
+          "fr": "Nous regardons"
+        },
+        {
+          "target": "You (plural) watch",
+          "fr": "Vous regardez"
+        },
+        {
+          "target": "They watch",
+          "fr": "Ils / Elles regardent"
+        }
+      ]
+    },
+    {
+      "title": "Read — lire",
+      "forms": [
+        {
+          "target": "I read",
+          "fr": "Je lis"
+        },
+        {
+          "target": "You read",
+          "fr": "Tu lis"
+        },
+        {
+          "target": "He / She / It reads",
+          "fr": "Il / Elle lit"
+        },
+        {
+          "target": "We read",
+          "fr": "Nous lisons"
+        },
+        {
+          "target": "You (plural) read",
+          "fr": "Vous lisez"
+        },
+        {
+          "target": "They read",
+          "fr": "Ils / Elles lisent"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "tr-grammar-1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je travaille tous les jours.",
+      "answers": [
+        "I work every day."
+      ],
+      "explanation": "I + base verbale work."
+    },
+    {
+      "id": "tr-grammar-2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle étudie le matin.",
+      "answers": [
+        "She studies in the morning."
+      ],
+      "explanation": "Study devient studies avec she."
+    },
+    {
+      "id": "tr-grammar-3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il rentre chez lui.",
+      "answers": [
+        "He goes home."
+      ],
+      "explanation": "Go devient goes ; home sans to."
+    },
+    {
+      "id": "tr-grammar-4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous lisons le soir.",
+      "answers": [
+        "We read in the evening."
+      ],
+      "explanation": "We + base read."
+    },
+    {
+      "id": "tr-grammar-5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ils regardent la télévision.",
+      "answers": [
+        "They watch TV."
+      ],
+      "explanation": "They + watch."
+    },
+    {
+      "id": "tr-grammar-6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Tu prends une douche.",
+      "answers": [
+        "You take a shower.",
+        "You have a shower."
+      ],
+      "explanation": "Take/have a shower : deux usages courants."
+    },
+    {
+      "id": "tr-grammar-7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle ne travaille pas.",
+      "answers": [
+        "She does not work.",
+        "She doesn’t work."
+      ],
+      "explanation": "Does not + base work."
+    },
+    {
+      "id": "tr-grammar-8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je ne conduis pas.",
+      "answers": [
+        "I do not drive.",
+        "I don’t drive."
+      ],
+      "explanation": "Do not + drive."
+    },
+    {
+      "id": "tr-grammar-9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Est-ce que tu cuisines ?",
+      "answers": [
+        "Do you cook?"
+      ],
+      "explanation": "Do + you + cook."
+    },
+    {
+      "id": "tr-grammar-10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Est-ce qu’il lit ?",
+      "answers": [
+        "Does he read?"
+      ],
+      "explanation": "Does + he + read."
+    },
+    {
+      "id": "tr-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je me lève à sept heures.",
+      "answers": [
+        "I get up at seven.",
+        "I get up at seven o’clock."
+      ],
+      "explanation": "At + heure."
+    },
+    {
+      "id": "tr-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il se réveille tôt.",
+      "answers": [
+        "He wakes up early."
+      ],
+      "explanation": "Wake prend -s."
+    },
+    {
+      "id": "tr-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle prend son petit-déjeuner.",
+      "answers": [
+        "She has breakfast."
+      ],
+      "explanation": "Have devient has."
+    },
+    {
+      "id": "tr-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous allons au travail.",
+      "answers": [
+        "We go to work."
+      ],
+      "explanation": "Go to work."
+    },
+    {
+      "id": "tr-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je lis souvent.",
+      "answers": [
+        "I often read."
+      ],
+      "explanation": "Often avant le verbe."
+    },
+    {
+      "id": "tr-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il est toujours fatigué.",
+      "answers": [
+        "He is always tired.",
+        "He’s always tired."
+      ],
+      "explanation": "Always après be."
+    },
+    {
+      "id": "tr-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle ne travaille jamais le dimanche.",
+      "answers": [
+        "She never works on Sundays."
+      ],
+      "explanation": "Never suffit pour nier."
+    },
+    {
+      "id": "tr-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je cuisine parfois.",
+      "answers": [
+        "I sometimes cook.",
+        "Sometimes I cook."
+      ],
+      "explanation": "Sometimes peut ouvrir la phrase."
+    },
+    {
+      "id": "tr-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ils jouent le samedi.",
+      "answers": [
+        "They play on Saturdays."
+      ],
+      "explanation": "On + jour au pluriel pour une habitude."
+    },
+    {
+      "id": "tr-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous dînons à huit heures.",
+      "answers": [
+        "We have dinner at eight.",
+        "We have dinner at eight o’clock."
+      ],
+      "explanation": "Have dinner sans article."
+    },
+    {
+      "id": "tr-grammar-21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : À quelle heure te couches-tu ?",
+      "answers": [
+        "What time do you go to bed?"
+      ],
+      "explanation": "What time + do."
+    },
+    {
+      "id": "tr-grammar-22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Que fait-elle le matin ?",
+      "answers": [
+        "What does she do in the morning?"
+      ],
+      "explanation": "Does auxiliaire, do verbe."
+    },
+    {
+      "id": "tr-grammar-23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il finit à cinq heures.",
+      "answers": [
+        "He finishes at five.",
+        "He finishes at five o’clock."
+      ],
+      "explanation": "Finish prend -es."
+    },
+    {
+      "id": "tr-grammar-24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je rends visite à mes parents.",
+      "answers": [
+        "I visit my parents."
+      ],
+      "explanation": "Visit + complément direct."
+    },
+    {
+      "id": "tr-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec I (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "I + work : base verbale."
+    },
+    {
+      "id": "tr-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "work"
+      ],
+      "explanation": "you (singulier) + work : base verbale."
+    },
+    {
+      "id": "tr-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue work au présent avec he (verbe seul).",
+      "answers": [
+        "works"
+      ],
+      "explanation": "he + works : troisième personne du singulier."
+    },
+    {
+      "id": "tr-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "you (singulier) + study : base verbale."
+    },
+    {
+      "id": "tr-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec he (verbe seul).",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "he + studies : troisième personne du singulier."
+    },
+    {
+      "id": "tr-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue study au présent avec we (verbe seul).",
+      "answers": [
+        "study"
+      ],
+      "explanation": "we + study : base verbale."
+    },
+    {
+      "id": "tr-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec he (verbe seul).",
+      "answers": [
+        "goes"
+      ],
+      "explanation": "he + goes : troisième personne du singulier."
+    },
+    {
+      "id": "tr-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec we (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "we + go : base verbale."
+    },
+    {
+      "id": "tr-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "go"
+      ],
+      "explanation": "you (pluriel) + go : base verbale."
+    },
+    {
+      "id": "tr-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec we (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "we + have : base verbale."
+    },
+    {
+      "id": "tr-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "you (pluriel) + have : base verbale."
+    },
+    {
+      "id": "tr-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue have au présent avec they (verbe seul).",
+      "answers": [
+        "have"
+      ],
+      "explanation": "they + have : base verbale."
+    },
+    {
+      "id": "tr-conjugation-37",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec you (pluriel) (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "you (pluriel) + watch : base verbale."
+    },
+    {
+      "id": "tr-conjugation-38",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec they (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "they + watch : base verbale."
+    },
+    {
+      "id": "tr-conjugation-39",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue watch au présent avec I (verbe seul).",
+      "answers": [
+        "watch"
+      ],
+      "explanation": "I + watch : base verbale."
+    },
+    {
+      "id": "tr-conjugation-40",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec they (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "they + read : base verbale."
+    },
+    {
+      "id": "tr-conjugation-41",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec I (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "I + read : base verbale."
+    },
+    {
+      "id": "tr-conjugation-42",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue read au présent avec you (singulier) (verbe seul).",
+      "answers": [
+        "read"
+      ],
+      "explanation": "you (singulier) + read : base verbale."
+    },
+    {
+      "id": "tr-listening-43",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure est-ce que je me réveille ?",
+      "answers": [
+        "À six heures",
+        "Six heures",
+        "6 h",
+        "À 6 h"
+      ],
+      "explanation": "At six = à six heures.",
+      "audio": "I wake up at six."
+    },
+    {
+      "id": "tr-listening-44",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quand cuisine-t-elle ?",
+      "answers": [
+        "Le soir",
+        "Elle cuisine le soir"
+      ],
+      "explanation": "In the evening = le soir.",
+      "audio": "She cooks in the evening."
+    },
+    {
+      "id": "tr-listening-45",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Qui visitons-nous ?",
+      "answers": [
+        "Nos parents",
+        "Nous visitons nos parents"
+      ],
+      "explanation": "Our parents = nos parents.",
+      "audio": "We visit our parents on Sundays."
+    },
+    {
+      "id": "tr-listening-46",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Conduit-il ?",
+      "answers": [
+        "Non",
+        "Non, il ne conduit jamais"
+      ],
+      "explanation": "Never = jamais.",
+      "audio": "He never drives."
+    },
+    {
+      "id": "tr-listening-47",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure est-ce que je déjeune ?",
+      "answers": [
+        "À midi",
+        "Midi",
+        "12 h"
+      ],
+      "explanation": "Noon = midi.",
+      "audio": "I have lunch at noon."
+    },
+    {
+      "id": "tr-listening-48",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quel jour lisent-ils ?",
+      "answers": [
+        "Le vendredi",
+        "Vendredi",
+        "Les vendredis"
+      ],
+      "explanation": "On Fridays = le vendredi.",
+      "audio": "They read on Fridays."
+    },
+    {
+      "id": "tr-listening-49",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure se couche-t-elle ?",
+      "answers": [
+        "À dix heures du soir",
+        "À 22 h",
+        "22 h"
+      ],
+      "explanation": "Ten PM = 22 h.",
+      "audio": "She goes to bed at ten PM."
+    },
+    {
+      "id": "tr-listening-50",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle fréquence est-ce que je marche ?",
+      "answers": [
+        "Parfois",
+        "Je marche parfois"
+      ],
+      "explanation": "Sometimes = parfois.",
+      "audio": "I sometimes walk."
+    },
+    {
+      "id": "tr-listening-51",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Que fait-il après le dîner ?",
+      "answers": [
+        "Il regarde la télévision",
+        "Il regarde la télé",
+        "Regarder la télévision"
+      ],
+      "explanation": "Watches TV = regarde la télévision.",
+      "audio": "He watches TV after dinner."
+    },
+    {
+      "id": "tr-listening-52",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure commençons-nous ?",
+      "answers": [
+        "À huit heures et demie",
+        "8 h 30",
+        "À 8 h 30"
+      ],
+      "explanation": "Half past eight = huit heures et demie.",
+      "audio": "We start at half past eight."
+    },
+    {
+      "id": "tr-speaking-53",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Je travaille tous les jours.",
+      "answers": [
+        "I work every day."
+      ],
+      "explanation": "I + base verbale work."
+    },
+    {
+      "id": "tr-speaking-54",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Elle étudie le matin.",
+      "answers": [
+        "She studies in the morning."
+      ],
+      "explanation": "Study devient studies avec she."
+    },
+    {
+      "id": "tr-speaking-55",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Je me couche tôt.",
+      "answers": [
+        "I go to bed early."
+      ],
+      "explanation": "Go to bed = se coucher."
+    },
+    {
+      "id": "tr-speaking-56",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Elle écoute de la musique.",
+      "answers": [
+        "She listens to music."
+      ],
+      "explanation": "Listen to + music."
+    },
+    {
+      "id": "tr-speaking-57",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Nous marchons le matin.",
+      "answers": [
+        "We walk in the morning."
+      ],
+      "explanation": "In the morning."
+    },
+    {
+      "id": "tr-speaking-58",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Il ne cuisine pas le samedi.",
+      "answers": [
+        "He does not cook on Saturdays.",
+        "He doesn’t cook on Saturdays."
+      ],
+      "explanation": "Does not + cook."
+    },
+    {
+      "id": "tr-speaking-59",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Est-ce que vous étudiez le soir ?",
+      "answers": [
+        "Do you study in the evening?"
+      ],
+      "explanation": "Do + you."
+    },
+    {
+      "id": "tr-speaking-60",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Je termine à six heures.",
+      "answers": [
+        "I finish at six.",
+        "I finish at six o’clock."
+      ],
+      "explanation": "At six."
+    },
+    {
+      "id": "tr-writing-61",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Je me lève tôt. Ensuite je prends une douche.",
+      "answers": [
+        "I get up early. Then I take a shower."
+      ],
+      "explanation": "Get up = se lever ; then = ensuite.",
+      "units": [
+        [
+          "I get up early"
+        ],
+        [
+          "Then I take a shower",
+          "Then I have a shower"
+        ]
+      ]
+    },
+    {
+      "id": "tr-writing-62",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Elle lit le soir. Elle ne conduit pas.",
+      "answers": [
+        "She reads in the evening. She does not drive."
+      ],
+      "explanation": "Reads avec she ; does not + drive.",
+      "units": [
+        [
+          "She reads in the evening"
+        ],
+        [
+          "She does not drive",
+          "She doesn’t drive"
+        ]
+      ]
+    }
+  ],
+  "exam": [
+    {
+      "id": "ex-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : se réveiller",
+      "answers": [
+        "wake up"
+      ],
+      "explanation": "wake up = se réveiller"
+    },
+    {
+      "id": "ex-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : dîner",
+      "answers": [
+        "have dinner"
+      ],
+      "explanation": "have dinner = dîner"
+    },
+    {
+      "id": "ex-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : étudier",
+      "answers": [
+        "study"
+      ],
+      "explanation": "study = étudier"
+    },
+    {
+      "id": "ex-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : terminer",
+      "answers": [
+        "finish"
+      ],
+      "explanation": "finish = terminer"
+    },
+    {
+      "id": "ex-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : jamais",
+      "answers": [
+        "never"
+      ],
+      "explanation": "never = jamais"
+    },
+    {
+      "id": "ex-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : get dressed",
+      "answers": [
+        "s’habiller"
+      ],
+      "explanation": "get dressed = s’habiller"
+    },
+    {
+      "id": "ex-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : go home",
+      "answers": [
+        "rentrer chez soi",
+        "rentrer à la maison"
+      ],
+      "explanation": "go home = rentrer chez soi"
+    },
+    {
+      "id": "ex-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : walk",
+      "answers": [
+        "marcher"
+      ],
+      "explanation": "walk = marcher"
+    },
+    {
+      "id": "ex-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : afternoon",
+      "answers": [
+        "après-midi"
+      ],
+      "explanation": "afternoon = après-midi"
+    },
+    {
+      "id": "ex-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : sometimes",
+      "answers": [
+        "parfois"
+      ],
+      "explanation": "sometimes = parfois"
+    },
+    {
+      "id": "ex-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle regarde la télévision le soir.",
+      "answers": [
+        "She watches TV in the evening.",
+        "She watches television in the evening."
+      ],
+      "explanation": "Watch + es."
+    },
+    {
+      "id": "ex-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il étudie tous les jours.",
+      "answers": [
+        "He studies every day.",
+        "He studies daily."
+      ],
+      "explanation": "Study devient studies."
+    },
+    {
+      "id": "ex-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous ne travaillons pas le dimanche.",
+      "answers": [
+        "We do not work on Sundays.",
+        "We don’t work on Sundays."
+      ],
+      "explanation": "Do not + work."
+    },
+    {
+      "id": "ex-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Est-ce qu’elle conduit ?",
+      "answers": [
+        "Does she drive?"
+      ],
+      "explanation": "Does + base drive."
+    },
+    {
+      "id": "ex-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il prend son petit-déjeuner à sept heures.",
+      "answers": [
+        "He has breakfast at seven.",
+        "He has breakfast at seven o’clock."
+      ],
+      "explanation": "Has avec he."
+    },
+    {
+      "id": "ex-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je ne me couche pas tard.",
+      "answers": [
+        "I do not go to bed late.",
+        "I don’t go to bed late."
+      ],
+      "explanation": "Do not + go."
+    },
+    {
+      "id": "ex-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ils lisent souvent.",
+      "answers": [
+        "They often read.",
+        "They read often."
+      ],
+      "explanation": "Often avant read."
+    },
+    {
+      "id": "ex-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle est toujours à la maison.",
+      "answers": [
+        "She is always at home.",
+        "She’s always at home."
+      ],
+      "explanation": "Always après be."
+    },
+    {
+      "id": "ex-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : À quelle heure commence-t-il ?",
+      "answers": [
+        "What time does he start?"
+      ],
+      "explanation": "Does + start."
+    },
+    {
+      "id": "ex-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Tu rentres chez toi à six heures.",
+      "answers": [
+        "You go home at six.",
+        "You go home at six o’clock."
+      ],
+      "explanation": "Go home sans to."
+    },
+    {
+      "id": "ex-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma gets up at six thirty. She has breakfast at home. She works in the morning and goes home at seven PM. On Fridays she visits her sister.\nRéponds en français : À quelle heure Emma se lève-t-elle ?",
+      "answers": [
+        "À six heures et demie",
+        "6 h 30",
+        "À 6 h 30",
+        "Elle se lève à six heures et demie",
+        "À 6 heures 30",
+        "Emma se lève à six heures et demie"
+      ],
+      "explanation": "« gets up at six thirty » : À six heures et demie. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma gets up at six thirty. She has breakfast at home. She works in the morning and goes home at seven PM. On Fridays she visits her sister.\nRéponds en français : Où prend-elle son petit-déjeuner ?",
+      "answers": [
+        "À la maison",
+        "Chez elle",
+        "Elle prend son petit-déjeuner à la maison"
+      ],
+      "explanation": "« has breakfast at home » : À la maison. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma gets up at six thirty. She has breakfast at home. She works in the morning and goes home at seven PM. On Fridays she visits her sister.\nRéponds en français : Quand travaille-t-elle ?",
+      "answers": [
+        "Le matin",
+        "Elle travaille le matin",
+        "Emma travaille le matin"
+      ],
+      "explanation": "« works in the morning » : Le matin. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma gets up at six thirty. She has breakfast at home. She works in the morning and goes home at seven PM. On Fridays she visits her sister.\nRéponds en français : À quelle heure rentre-t-elle ?",
+      "answers": [
+        "À 19 h",
+        "19 h",
+        "À sept heures du soir",
+        "Elle rentre à 19 h",
+        "À 19 heures",
+        "Elle rentre à sept heures du soir"
+      ],
+      "explanation": "« goes home at seven PM » : À 19 h. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma gets up at six thirty. She has breakfast at home. She works in the morning and goes home at seven PM. On Fridays she visits her sister.\nRéponds en français : Qui visite-t-elle le vendredi ?",
+      "answers": [
+        "Sa sœur",
+        "Elle rend visite à sa sœur"
+      ],
+      "explanation": "« visits her sister » : Sa sœur. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Tom never works on Sundays. He walks with his mother in the morning. He has lunch at noon, reads in the afternoon and goes to bed at ten PM.\nRéponds en français : Travaille-t-il le dimanche ?",
+      "answers": [
+        "Non",
+        "Non, il ne travaille jamais le dimanche"
+      ],
+      "explanation": "« never works on Sundays » : Non. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Tom never works on Sundays. He walks with his mother in the morning. He has lunch at noon, reads in the afternoon and goes to bed at ten PM.\nRéponds en français : Avec qui marche-t-il ?",
+      "answers": [
+        "Avec sa mère",
+        "Il marche avec sa mère",
+        "Avec sa maman",
+        "Il marche avec sa maman"
+      ],
+      "explanation": "« walks with his mother » : Avec sa mère. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Tom never works on Sundays. He walks with his mother in the morning. He has lunch at noon, reads in the afternoon and goes to bed at ten PM.\nRéponds en français : À quelle heure déjeune-t-il ?",
+      "answers": [
+        "À midi",
+        "Midi",
+        "12 h",
+        "À 12 h"
+      ],
+      "explanation": "« has lunch at noon » : À midi. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Tom never works on Sundays. He walks with his mother in the morning. He has lunch at noon, reads in the afternoon and goes to bed at ten PM.\nRéponds en français : Que fait-il l’après-midi ?",
+      "answers": [
+        "Il lit",
+        "Lire"
+      ],
+      "explanation": "« reads in the afternoon » : Il lit. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Tom never works on Sundays. He walks with his mother in the morning. He has lunch at noon, reads in the afternoon and goes to bed at ten PM.\nRéponds en français : À quelle heure se couche-t-il ?",
+      "answers": [
+        "À 22 h",
+        "22 h",
+        "À dix heures du soir",
+        "À 22 heures",
+        "Il se couche à dix heures du soir"
+      ],
+      "explanation": "« goes to bed at ten PM » : À 22 h. Cet indice donne la réponse."
+    },
+    {
+      "id": "ex-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Je me réveille à huit heures. Je lis le soir.",
+      "answers": [
+        "I wake up at eight. I read in the evening."
+      ],
+      "explanation": "Wake up = se réveiller ; in the evening = le soir.",
+      "units": [
+        [
+          "I wake up at eight",
+          "I wake up at eight o’clock"
+        ],
+        [
+          "I read in the evening"
+        ]
+      ]
+    },
+    {
+      "id": "ex-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Elle cuisine le matin. Elle ne travaille pas le samedi.",
+      "answers": [
+        "She cooks in the morning. She does not work on Saturdays."
+      ],
+      "explanation": "Cooks avec she ; does not + work.",
+      "units": [
+        [
+          "She cooks in the morning"
+        ],
+        [
+          "She does not work on Saturdays",
+          "She doesn’t work on Saturdays"
+        ]
+      ]
+    },
+    {
+      "id": "ex-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure est-ce que je m’habille ?",
+      "answers": [
+        "À sept heures",
+        "7 h",
+        "À 7 h"
+      ],
+      "explanation": "At seven = à sept heures.",
+      "audio": "I get dressed at seven."
+    },
+    {
+      "id": "ex-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Quel jour cuisine-t-il habituellement ?",
+      "answers": [
+        "Le lundi",
+        "Lundi"
+      ],
+      "explanation": "On Mondays = le lundi.",
+      "audio": "He usually cooks on Mondays."
+    },
+    {
+      "id": "ex-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : À quelle heure termine-t-elle ?",
+      "answers": [
+        "À 17 h",
+        "17 h",
+        "À cinq heures de l’après-midi",
+        "À 17 heures",
+        "Elle termine à 17 h"
+      ],
+      "explanation": "Five PM = 17 h.",
+      "audio": "She finishes at five PM."
+    },
+    {
+      "id": "ex-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Que faisons-nous le soir ?",
+      "answers": [
+        "Nous écoutons de la musique",
+        "Écouter de la musique"
+      ],
+      "explanation": "Listen to music = écouter de la musique.",
+      "audio": "We listen to music at night."
+    },
+    {
+      "id": "ex-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Écoute et réponds en français : Vont-ils au travail en voiture ?",
+      "answers": [
+        "Non",
+        "Non, jamais",
+        "Non, ils ne vont jamais au travail en voiture"
+      ],
+      "explanation": "Never = jamais.",
+      "audio": "They never drive to work."
+    },
+    {
+      "id": "ex-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Je prends mon petit-déjeuner à six heures.",
+      "answers": [
+        "I have breakfast at six.",
+        "I have breakfast at six o’clock."
+      ],
+      "explanation": "Have breakfast sans article."
+    },
+    {
+      "id": "ex-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Elle se lève tôt le lundi.",
+      "answers": [
+        "She gets up early on Mondays."
+      ],
+      "explanation": "Gets avec she."
+    },
+    {
+      "id": "ex-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Nous ne regardons pas la télévision.",
+      "answers": [
+        "We do not watch TV.",
+        "We don’t watch TV."
+      ],
+      "explanation": "Do not + watch."
+    },
+    {
+      "id": "ex-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Est-ce qu’il cuisine le soir ?",
+      "answers": [
+        "Does he cook in the evening?"
+      ],
+      "explanation": "Does + cook."
+    },
+    {
+      "id": "ex-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Je marche souvent avec mon frère.",
+      "answers": [
+        "I often walk with my brother."
+      ],
+      "explanation": "Often avant walk ; my brother."
+    }
+  ]
+}

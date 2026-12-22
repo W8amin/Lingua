@@ -3,3 +3,6 @@ Nouveau module, manifeste et cache actualisés, correctifs RC1 navigateur et gra
 
 # RC3 — ES A1-03
 Module espagnol quotidien, 7 leçons, 48 mots, 42 questions, 9 tableaux. Manifeste, cache et tests actualisés. Aucun fichier supprimé depuis RC2.1.
+
+# RC4 — EN A1-03
+Présent simple, routine, heures et fréquence. 7 leçons, 48 mots, 42 questions, 6 tableaux. Manifeste, cache et tests actualisés. Aucun fichier supprimé depuis RC3.
