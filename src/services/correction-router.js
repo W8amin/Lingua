@@ -8,3 +8,6 @@ export function routeCorrection(activity,response,module={},mode='practice'){
  const result=assess(activity,request.response);
  return {...result,contractVersion:1,provider:'rules',providerVersion:'1',activityId:request.activityId,score:null,requiresSemanticEvaluation:activity.kind==='open'};
 }
+
+// Async extension point; no external provider enabled.
+export async function routeCorrectionAsync(activity,response,module={},mode='practice'){return routeCorrection(activity,response,module,mode)}

@@ -68,3 +68,7 @@ Validation persistante du module 1 via le registre pilote existant. PT/ES/EN : p
 - Progression générique au sein de A1, clé historique du module 1 conservée. Les transitions inter-niveaux et l'intégration des modules suivants dans Formation restent à implémenter.
 - Productions guidées multi-phrases : crédit proportionnel aux unités correctes, dans l'ordre et avec séparateurs de phrases. Pas de correction sémantique ni de notation de prononciation. Les réponses exactes historiques restent acceptées.
 - Tests navigateur du parcours espagnol actualisés, non exécutés localement. Aucun modèle IA ni dépendance ajoutés.
+
+
+## V0.79.6
+28 compléments pédagogiques, historique des 100 dernières soumissions notées par module, conseils après échec par compétence, interface de correction asynchrone sans IA. Les anciennes validations sont conservées sans inventer de notes. Les soumissions ne sont pas des tentatives indépendantes. Les animations, la progression japonaise complète, la concurrence multi-onglets et la certification linguistique restent ouvertes.
