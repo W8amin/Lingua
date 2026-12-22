@@ -23,3 +23,6 @@ Modules pilotes espagnol et anglais enrichis indépendamment : chacun 7 leçons,
 
 ## V0.71
 Module japonais enrichi dans le laboratoire : 7 leçons, 48 mots, 15 hiragana, 42 activités d’examen. Parcours officiel et sauvegardes inchangés. Écriture manuscrite reportée.
+
+### V0.72
+Laboratoires japonais facultatifs : 46 hiragana, 46 katakana, 5 kanji introductifs, reconnaissance visuelle et audio, dessin Canvas avec modèle et annulation. Ordre des traits schématique pour les cinq kanji uniquement. XP de session non persistants, sans effet sur la progression officielle. Aucun score de tracé ni reconnaissance manuscrite automatique. Audio dépendant des voix du navigateur.
