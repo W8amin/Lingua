@@ -152,5 +152,19 @@
       "COM-05/12/15 consignes et diversité"
     ],
     "status": "pending-manual-review"
+  },
+  {
+    "id": "ja-A1-3",
+    "prerequisite": "ja-A1-2",
+    "warnings": [],
+    "manualReview": [
+      "COM-02/06 correspondance notions et questions",
+      "COM-07 sens, contexte, traductions et registre",
+      "COM-08 qualité phonétique",
+      "COM-09 diversité professionnelle",
+      "COM-01/04 variantes indépendantes",
+      "COM-05/12/15 consignes et diversité"
+    ],
+    "status": "pending-manual-review"
   }
 ]

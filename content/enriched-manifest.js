@@ -53,5 +53,6 @@ export const entries = [
     "id": "ja-A1-2",
     "title": "La famille",
     "prerequisite": "ja-A1-1"
-  }
+  },
+  {"id":"ja-A1-3","title":"La vie quotidienne et les habitudes","prerequisite":"ja-A1-2"}
 ];
