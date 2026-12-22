@@ -18,5 +18,5 @@ for(const e of entries){
 }
 assert.equal(report.length,entries.length);
 assert.equal(has('Você tem','tu'),false);assert.equal(has('Él / Ella / Usted es','usted'),true);assert.equal(has('A gente tem','a gente'),true);
-fs.writeFileSync('STANDARD-REPORT.json',JSON.stringify(report,null,2)+'\n');
+fs.writeFileSync('docs/reports/v0.80/STANDARD-REPORT.json',JSON.stringify(report,null,2)+'\n');
 console.log(`Core 3: ${report.length} modules, ${report.reduce((s,m)=>s+m.warnings.length,0)} avertissements de standard, revue manuelle requise`);
