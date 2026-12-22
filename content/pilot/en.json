@@ -13,31 +13,79 @@
   "lessons": [
     {
       "title": "1. Greetings and introductions",
-      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis."
+      "text": "Hello est neutre ; Hi est plus familier. Good morning le matin, Good afternoon l’après-midi, Good evening le soir en arrivant. Good night sert à prendre congé le soir. Nice to meet you signifie Enchanté. Please et Thank you sont utiles dans les échanges polis.",
+      "audioExamples": [
+        "Hello",
+        "Hi",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Good night",
+        "Nice to meet you"
+      ]
     },
     {
       "title": "2. Sons et orthographe",
-      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t."
+      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t.",
+      "audioExamples": [
+        "ship",
+        "sheep",
+        "thank",
+        "name"
+      ]
     },
     {
       "title": "3. To be — être",
-      "text": "I am, you are, he/she/it is. We are, you are, they are. Le verbe be exprime identité, état, âge et lieu : I am a student. I am tired. I am twenty. I am in London. Négation : I am not. Question : Are you a student? Le verbe précède le sujet."
+      "text": "I am, you are, he/she/it is. We are, you are, they are. Le verbe be exprime identité, état, âge et lieu : I am a student. I am tired. I am twenty. I am in London. Négation : I am not. Question : Are you a student? Le verbe précède le sujet.",
+      "audioExamples": [
+        "I am a student",
+        "I am tired",
+        "I am twenty",
+        "Are you a student?"
+      ]
     },
     {
       "title": "4. Présent simple",
-      "text": "Pour les habitudes et faits : I work, you work, we work, they work. He works, she works. À la troisième personne, on ajoute généralement -s ; study devient studies, go devient goes. Les questions utilisent do/does : Do you work? Does she work? Après does, le verbe reste à la base."
+      "text": "Pour les habitudes et faits : I work, you work, we work, they work. He works, she works. À la troisième personne, on ajoute généralement -s ; study devient studies, go devient goes. Les questions utilisent do/does : Do you work? Does she work? Après does, le verbe reste à la base.",
+      "audioExamples": [
+        "I work",
+        "He works",
+        "She studies",
+        "Does she work?"
+      ]
     },
     {
       "title": "5. Have, articles et négation",
-      "text": "Have exprime la possession : I have a book. She has a book. L’âge utilise be, pas have. A devant un son consonne, an devant un son voyelle : a student, an engineer. Le présent simple négatif utilise don’t/doesn’t : I don’t speak German. She doesn’t work here."
+      "text": "Have exprime la possession : I have a book. She has a book. L’âge utilise be, pas have. A devant un son consonne, an devant un son voyelle : a student, an engineer. Le présent simple négatif utilise don’t/doesn’t : I don’t speak German. She doesn’t work here.",
+      "audioExamples": [
+        "I have a book",
+        "She has a book",
+        "An engineer",
+        "I don’t speak German"
+      ]
     },
     {
       "title": "6. Dialogue : first meeting",
-      "text": "Maya: Hi! What’s your name? — Salut ! Comment t’appelles-tu ?\nBen: I’m Ben. And you? — Je suis Ben. Et toi ?\nMaya: I’m Maya. I’m from Canada. — Je suis Maya. Je viens du Canada.\nBen: Nice to meet you. — Enchanté."
+      "text": "Maya: Hi! What’s your name? — Salut ! Comment t’appelles-tu ?\nBen: I’m Ben. And you? — Je suis Ben. Et toi ?\nMaya: I’m Maya. I’m from Canada. — Je suis Maya. Je viens du Canada.\nBen: Nice to meet you. — Enchanté.",
+      "audioExamples": [
+        "Hi! What’s your name?",
+        "I’m Ben. And you?",
+        "I’m Maya. I’m from Canada",
+        "Nice to meet you"
+      ]
     },
     {
       "title": "7. Dialogues : work and café",
-      "text": "A: What do you do? — Que fais-tu dans la vie ?\nB: I work in an office. — Je travaille dans un bureau.\nA: Do you speak French? — Parles-tu français ?\nB: Yes, a little. — Oui, un peu.\nAu café : A coffee, please. — Un café, s’il vous plaît.\nHere you are. — Voilà.\nThank you. — Merci."
+      "text": "A: What do you do? — Que fais-tu dans la vie ?\nB: I work in an office. — Je travaille dans un bureau.\nA: Do you speak French? — Parles-tu français ?\nB: Yes, a little. — Oui, un peu.\nAu café : A coffee, please. — Un café, s’il vous plaît.\nHere you are. — Voilà.\nThank you. — Merci.",
+      "audioExamples": [
+        "What do you do?",
+        "I work in an office",
+        "Do you speak French?",
+        "Yes, a little",
+        "A coffee, please",
+        "Here you are",
+        "Thank you"
+      ]
     }
   ],
   "vocabulary": [
@@ -127,7 +175,8 @@
       "fr": "Désolé",
       "targetVariants": [],
       "frVariants": [
-        "Désolée"
+        "Désolée",
+        "Pardon"
       ]
     },
     {
@@ -136,7 +185,8 @@
       "fr": "Enchanté",
       "targetVariants": [],
       "frVariants": [
-        "Enchantée"
+        "Enchantée",
+        "Ravi de vous rencontrer"
       ]
     },
     {
@@ -224,7 +274,9 @@
       "fr": "Chez soi",
       "targetVariants": [],
       "frVariants": [
-        "Domicile"
+        "Domicile",
+        "Chez moi",
+        "À la maison"
       ]
     },
     {
@@ -240,7 +292,8 @@
       "fr": "Emploi",
       "targetVariants": [],
       "frVariants": [
-        "Travail"
+        "Travail",
+        "Poste"
       ]
     },
     {
@@ -267,7 +320,9 @@
       "fr": "Ami",
       "targetVariants": [],
       "frVariants": [
-        "Amie"
+        "Amie",
+        "Copain",
+        "Copine"
       ]
     },
     {
@@ -368,7 +423,9 @@
       "target": "Study",
       "fr": "Étudier",
       "targetVariants": [],
-      "frVariants": []
+      "frVariants": [
+        "Faire des études"
+      ]
     },
     {
       "id": "v44",
@@ -1062,7 +1119,8 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Nous habitons à Londres"
+        "Nous habitons à Londres",
+        "Nous vivons à Londres"
       ],
       "explanation": "We live in London. — Nous habitons à Londres",
       "audio": "We live in London."
@@ -1106,7 +1164,9 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Où habites-tu ?"
+        "Où habites-tu ?",
+        "Où vis-tu ?",
+        "Où habitez-vous ?"
       ],
       "explanation": "Where do you live? — Où habites-tu ?",
       "audio": "Where do you live?"
@@ -1547,7 +1607,9 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Parles-tu espagnol ?"
+        "Parles-tu espagnol ?",
+        "Parlez-vous espagnol ?",
+        "Tu parles espagnol ?"
       ],
       "explanation": "Do you speak Spanish? — Parles-tu espagnol ?",
       "audio": "Do you speak Spanish?"

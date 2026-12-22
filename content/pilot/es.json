@@ -13,31 +13,79 @@
   "lessons": [
     {
       "title": "1. Saluer et prendre congé",
-      "text": "Hola est neutre. Buenos días le matin, buenas tardes l’après-midi, buenas noches le soir. ¿Qué tal? est une question courante. Gracias, de nada, por favor et hasta luego permettent un échange poli. Tú est familier ; usted est une forme de respect. En Espagne, vosotros est courant au pluriel familier ; en Amérique latine, ustedes est habituel."
+      "text": "Hola est neutre. Buenos días le matin, buenas tardes l’après-midi, buenas noches le soir. ¿Qué tal? est une question courante. Gracias, de nada, por favor et hasta luego permettent un échange poli. Tú est familier ; usted est une forme de respect. En Espagne, vosotros est courant au pluriel familier ; en Amérique latine, ustedes est habituel.",
+      "audioExamples": [
+        "Hola",
+        "Buenos días",
+        "Buenas tardes",
+        "Buenas noches",
+        "¿Qué tal?",
+        "Gracias"
+      ]
     },
     {
       "title": "2. Sons et orthographe",
-      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?."
+      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?.",
+      "audioExamples": [
+        "casa",
+        "gente",
+        "niño",
+        "pero",
+        "perro",
+        "hola"
+      ]
     },
     {
       "title": "3. Ser et estar",
-      "text": "Ser décrit notamment identité, origine et profession : Soy médica. — Je suis médecin. Estar décrit notamment état et localisation : Estoy cansada. — Je suis fatiguée. Estoy en Madrid. — Je suis à Madrid. La distinction ne se réduit pas à permanent/temporaire : un événement a lieu avec ser (La reunión es en Madrid)."
+      "text": "Ser décrit notamment identité, origine et profession : Soy médica. — Je suis médecin. Estar décrit notamment état et localisation : Estoy cansada. — Je suis fatiguée. Estoy en Madrid. — Je suis à Madrid. La distinction ne se réduit pas à permanent/temporaire : un événement a lieu avec ser (La reunión es en Madrid).",
+      "audioExamples": [
+        "Soy médica",
+        "Estoy cansada",
+        "Estoy en Madrid"
+      ]
     },
     {
       "title": "4. Pronoms et présent",
-      "text": "Le sujet est souvent omis car la terminaison indique la personne. Hablar : hablo, hablas, habla, hablamos, habláis, hablan. Vivir : vivo, vives, vive, vivimos, vivís, viven. No précède le verbe : No hablo alemán. Les questions peuvent conserver l’ordre déclaratif : ¿Hablas español?"
+      "text": "Le sujet est souvent omis car la terminaison indique la personne. Hablar : hablo, hablas, habla, hablamos, habláis, hablan. Vivir : vivo, vives, vive, vivimos, vivís, viven. No précède le verbe : No hablo alemán. Les questions peuvent conserver l’ordre déclaratif : ¿Hablas español?",
+      "audioExamples": [
+        "Hablo",
+        "Hablas",
+        "Vivimos",
+        "¿Hablas español?"
+      ]
     },
     {
       "title": "5. Tener, articles et accords",
-      "text": "Tener exprime possession et âge : Tengo un libro. Tengo veinte años. Les articles el/la et un/una s’accordent avec le nom. Soy francesa / francés : la nationalité s’accorde avec la personne. Me llamo Ana signifie Je m’appelle Ana ; ¿Cómo te llamas? demande le prénom."
+      "text": "Tener exprime possession et âge : Tengo un libro. Tengo veinte años. Les articles el/la et un/una s’accordent avec le nom. Soy francesa / francés : la nationalité s’accorde avec la personne. Me llamo Ana signifie Je m’appelle Ana ; ¿Cómo te llamas? demande le prénom. El agua est féminin : el remplace la devant le a tonique au singulier. On dit el agua fría, las aguas.",
+      "audioExamples": [
+        "Tengo un libro",
+        "Tengo veinte años",
+        "Me llamo Ana",
+        "El agua"
+      ]
     },
     {
       "title": "6. Dialogue : rencontre",
-      "text": "Lucía: ¡Hola! ¿Cómo te llamas? — Bonjour ! Comment t’appelles-tu ?\nDiego: Me llamo Diego. ¿Y tú? — Je m’appelle Diego. Et toi ?\nLucía: Soy Lucía, de Sevilla. — Je suis Lucía, de Séville.\nDiego: Mucho gusto. — Enchanté."
+      "text": "Lucía: ¡Hola! ¿Cómo te llamas? — Bonjour ! Comment t’appelles-tu ?\nDiego: Me llamo Diego. ¿Y tú? — Je m’appelle Diego. Et toi ?\nLucía: Soy Lucía, de Sevilla. — Je suis Lucía, de Séville.\nDiego: Mucho gusto. — Enchanté.",
+      "audioExamples": [
+        "¡Hola! ¿Cómo te llamas?",
+        "Me llamo Diego",
+        "Soy Lucía, de Sevilla",
+        "Mucho gusto"
+      ]
     },
     {
       "title": "7. Dialogues : travail et café",
-      "text": "A: ¿Dónde trabajas? — Où travailles-tu ?\nB: Trabajo en una oficina. — Je travaille dans un bureau.\nA: ¿Hablas inglés? — Parles-tu anglais ?\nB: Sí, un poco. — Oui, un peu.\nAu café : Un café, por favor. — Un café, s’il vous plaît.\nAquí tiene. — Voici.\nMuchas gracias. — Merci beaucoup."
+      "text": "A: ¿Dónde trabajas? — Où travailles-tu ?\nB: Trabajo en una oficina. — Je travaille dans un bureau.\nA: ¿Hablas inglés? — Parles-tu anglais ?\nB: Sí, un poco. — Oui, un peu.\nAu café : Un café, por favor. — Un café, s’il vous plaît.\nAquí tiene. — Voici.\nMuchas gracias. — Merci beaucoup.",
+      "audioExamples": [
+        "¿Dónde trabajas?",
+        "Trabajo en una oficina",
+        "¿Hablas inglés?",
+        "Sí, un poco",
+        "Un café, por favor",
+        "Aquí tiene",
+        "Muchas gracias"
+      ]
     }
   ],
   "vocabulary": [
@@ -233,7 +281,9 @@
       "target": "El trabajo",
       "fr": "Le travail",
       "targetVariants": [],
-      "frVariants": []
+      "frVariants": [
+        "Le boulot"
+      ]
     },
     {
       "id": "v27",
@@ -265,7 +315,8 @@
         "La amiga"
       ],
       "frVariants": [
-        "L’amie"
+        "L’amie",
+        "Le copain"
       ]
     },
     {
@@ -287,7 +338,9 @@
       "target": "El agua",
       "fr": "L’eau",
       "targetVariants": [],
-      "frVariants": []
+      "frVariants": [
+        "Eau"
+      ]
     },
     {
       "id": "v33",
@@ -1013,7 +1066,8 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Je suis de Valence"
+        "Je suis de Valence",
+        "Je viens de Valence"
       ],
       "explanation": "Soy de Valencia. — Je suis de Valence",
       "audio": "Soy de Valencia."
@@ -1057,7 +1111,8 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "J’habite à Séville"
+        "J’habite à Séville",
+        "Je vis à Séville"
       ],
       "explanation": "Vivo en Sevilla. — J’habite à Séville",
       "audio": "Vivo en Sevilla."
@@ -1101,7 +1156,9 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Où habites-tu ?"
+        "Où habites-tu ?",
+        "Où vis-tu ?",
+        "Où habitez-vous ?"
       ],
       "explanation": "¿Dónde vives? — Où habites-tu ?",
       "audio": "¿Dónde vives?"
@@ -1541,7 +1598,9 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Parles-tu français ?"
+        "Parles-tu français ?",
+        "Parlez-vous français ?",
+        "Tu parles français ?"
       ],
       "explanation": "¿Hablas francés? — Parles-tu français ?",
       "audio": "¿Hablas francés?"

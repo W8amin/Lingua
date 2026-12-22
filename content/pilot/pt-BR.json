@@ -13,11 +13,21 @@
   "lessons": [
     {
       "title": "1. Saluer et prendre congé",
-      "text": "Olá est neutre ; Oi est courant et informel. Bom dia le matin, boa tarde l’après-midi, boa noite le soir ou au coucher. Tudo bem? — Tudo bem, e você? Tchau est courant pour partir. Até logo signifie à bientôt. Obrigado si le locuteur est masculin, obrigada si féminin."
+      "text": "Olá est neutre ; Oi est courant et informel. Bom dia le matin, boa tarde l’après-midi, boa noite le soir ou au coucher. Tudo bem? — Tudo bem, e você? Tchau est courant pour partir. Até logo signifie à bientôt. Obrigado si le locuteur est masculin, obrigada si féminin.",
+      "audioExamples": [
+        "Olá",
+        "Oi",
+        "Bom dia",
+        "Boa tarde",
+        "Boa noite",
+        "Tudo bem?",
+        "Obrigado",
+        "Obrigada"
+      ]
     },
     {
       "title": "2. Sons et alphabet",
-      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.",
+      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).",
       "audioExamples": [
         "banho",
         "filho",
@@ -32,15 +42,32 @@
     },
     {
       "title": "3. Identité et état",
-      "text": "Ser indique notamment l’identité, la profession et l’origine : Sou francês. Sou estudante. Sou de Paris. Estar indique notamment un état ou une localisation actuelle : Estou bem. Estou em casa. Ne réduis pas la distinction à permanent/temporaire : la localisation d’un événement peut employer ser."
+      "text": "Ser indique notamment l’identité, la profession et l’origine : Sou francês. Sou estudante. Sou de Paris. Estar indique notamment un état ou une localisation actuelle : Estou bem. Estou em casa. Ne réduis pas la distinction à permanent/temporaire : la localisation d’un événement peut employer ser.",
+      "audioExamples": [
+        "Sou francês",
+        "Sou estudante",
+        "Estou bem",
+        "Estou em casa"
+      ]
     },
     {
       "title": "4. Pronoms et présent",
-      "text": "Eu = je ; você = tu/vous singulier avec la troisième personne ; nós = nous ; vocês = vous pluriel. Ele/ela = il/elle ; eles/elas = ils/elles. A gente signifie nous dans la conversation et prend le singulier : A gente fala. Le sujet peut être omis si le contexte est clair. Les verbes réguliers en -ar suivent falar : falo, fala, falamos, falam."
+      "text": "Eu = je ; você = tu/vous singulier avec la troisième personne ; nós = nous ; vocês = vous pluriel. Ele/ela = il/elle ; eles/elas = ils/elles. A gente signifie nous dans la conversation et prend le singulier : A gente fala. Le sujet peut être omis si le contexte est clair. Les verbes réguliers en -ar suivent falar : falo, fala, falamos, falam.",
+      "audioExamples": [
+        "Eu falo",
+        "Você fala",
+        "Nós falamos",
+        "A gente fala"
+      ]
     },
     {
       "title": "5. Possession, négation et prépositions",
-      "text": "Ter exprime possession et âge : Tenho um amigo. Tenho 25 anos. Não précède le verbe : Não falo espanhol. Morar em indique le domicile ; ser de l’origine ; gostar de le goût ; trabalhar com le domaine de travail. Quero aprender : querer conjugué suivi de l’infinitif."
+      "text": "Ter exprime possession et âge : Tenho um amigo. Tenho 25 anos. Não précède le verbe : Não falo espanhol. Morar em indique le domicile ; ser de l’origine ; gostar de le goût ; trabalhar com le domaine de travail. Quero aprender : querer conjugué suivi de l’infinitif.",
+      "audioExamples": [
+        "Tenho 25 anos",
+        "Não falo espanhol",
+        "Quero aprender"
+      ]
     },
     {
       "title": "6. Dialogues : première rencontre",
@@ -69,37 +96,54 @@
     {
       "id": "v1",
       "target": "Olá",
-      "fr": "Bonjour"
+      "fr": "Bonjour",
+      "frVariants": [
+        "Salut"
+      ]
     },
     {
       "id": "v2",
       "target": "Oi",
-      "fr": "Salut"
+      "fr": "Salut",
+      "frVariants": [
+        "Bonjour"
+      ]
     },
     {
       "id": "v3",
       "target": "Bom dia",
-      "fr": "Bonjour le matin"
+      "fr": "Bonjour le matin",
+      "frVariants": []
     },
     {
       "id": "v4",
       "target": "Boa tarde",
-      "fr": "Bonjour l’après-midi"
+      "fr": "Bonjour l’après-midi",
+      "frVariants": []
     },
     {
       "id": "v5",
       "target": "Boa noite",
-      "fr": "Bonsoir"
+      "fr": "Bonsoir",
+      "frVariants": [
+        "Bonne nuit"
+      ]
     },
     {
       "id": "v6",
       "target": "Tchau",
-      "fr": "Au revoir"
+      "fr": "Au revoir",
+      "frVariants": [
+        "Salut"
+      ]
     },
     {
       "id": "v7",
       "target": "Até logo",
-      "fr": "À bientôt"
+      "fr": "À bientôt",
+      "frVariants": [
+        "À plus tard"
+      ]
     },
     {
       "id": "v8",
@@ -107,87 +151,114 @@
       "fr": "Merci",
       "targetVariants": [
         "Obrigada"
-      ]
+      ],
+      "frVariants": []
     },
     {
       "id": "v9",
       "target": "Por favor",
-      "fr": "S’il vous plaît"
+      "fr": "S’il vous plaît",
+      "frVariants": []
     },
     {
       "id": "v10",
       "target": "Desculpa",
-      "fr": "Pardon"
+      "fr": "Pardon",
+      "frVariants": [
+        "Excuse-moi",
+        "Désolé",
+        "Désolée"
+      ]
     },
     {
       "id": "v11",
       "target": "Tudo bem?",
-      "fr": "Ça va ?"
+      "fr": "Ça va ?",
+      "frVariants": [
+        "Tout va bien ?"
+      ]
     },
     {
       "id": "v12",
       "target": "Sim",
-      "fr": "Oui"
+      "fr": "Oui",
+      "frVariants": []
     },
     {
       "id": "v13",
       "target": "Não",
-      "fr": "Non"
+      "fr": "Non",
+      "frVariants": []
     },
     {
       "id": "v14",
       "target": "Talvez",
-      "fr": "Peut-être"
+      "fr": "Peut-être",
+      "frVariants": []
     },
     {
       "id": "v15",
       "target": "Muito",
-      "fr": "Beaucoup"
+      "fr": "Beaucoup",
+      "frVariants": []
     },
     {
       "id": "v16",
       "target": "Pouco",
-      "fr": "Peu"
+      "fr": "Peu",
+      "frVariants": []
     },
     {
       "id": "v17",
       "target": "Aqui",
-      "fr": "Ici"
+      "fr": "Ici",
+      "frVariants": []
     },
     {
       "id": "v18",
       "target": "Lá",
-      "fr": "Là-bas"
+      "fr": "Là-bas",
+      "frVariants": [
+        "Là"
+      ]
     },
     {
       "id": "v19",
       "target": "Hoje",
-      "fr": "Aujourd’hui"
+      "fr": "Aujourd’hui",
+      "frVariants": []
     },
     {
       "id": "v20",
       "target": "Amanhã",
-      "fr": "Demain"
+      "fr": "Demain",
+      "frVariants": []
     },
     {
       "id": "v21",
       "target": "Agora",
-      "fr": "Maintenant"
+      "fr": "Maintenant",
+      "frVariants": []
     },
     {
       "id": "v22",
       "target": "Casa",
-      "fr": "Maison"
+      "fr": "Maison",
+      "frVariants": []
     },
     {
       "id": "v23",
       "target": "Água",
-      "fr": "Eau"
+      "fr": "Eau",
+      "frVariants": []
     },
     {
       "id": "v24",
       "target": "Comida",
-      "fr": "Nourriture"
+      "fr": "Nourriture",
+      "frVariants": [
+        "Alimentation"
+      ]
     },
     {
       "id": "v25",
@@ -197,93 +268,113 @@
         "Amiga"
       ],
       "frVariants": [
-        "Amie"
+        "Amie",
+        "Copain"
       ]
     },
     {
       "id": "v26",
       "target": "Trabalho",
-      "fr": "Travail"
+      "fr": "Travail",
+      "frVariants": []
     },
     {
       "id": "v27",
       "target": "Cidade",
-      "fr": "Ville"
+      "fr": "Ville",
+      "frVariants": []
     },
     {
       "id": "v28",
       "target": "País",
-      "fr": "Pays"
+      "fr": "Pays",
+      "frVariants": []
     },
     {
       "id": "v29",
       "target": "Dinheiro",
-      "fr": "Argent"
+      "fr": "Argent",
+      "frVariants": []
     },
     {
       "id": "v30",
       "target": "Tempo",
-      "fr": "Temps"
+      "fr": "Temps",
+      "frVariants": []
     },
     {
       "id": "v31",
       "target": "Pessoa",
-      "fr": "Personne"
+      "fr": "Personne",
+      "frVariants": []
     },
     {
       "id": "v32",
       "target": "Ser",
-      "fr": "Être (identité)"
+      "fr": "Être (identité)",
+      "frVariants": []
     },
     {
       "id": "v33",
       "target": "Estar",
-      "fr": "Être (état)"
+      "fr": "Être (état)",
+      "frVariants": []
     },
     {
       "id": "v34",
       "target": "Ter",
-      "fr": "Avoir"
+      "fr": "Avoir",
+      "frVariants": []
     },
     {
       "id": "v35",
       "target": "Falar",
-      "fr": "Parler"
+      "fr": "Parler",
+      "frVariants": []
     },
     {
       "id": "v36",
       "target": "Comer",
-      "fr": "Manger"
+      "fr": "Manger",
+      "frVariants": []
     },
     {
       "id": "v37",
       "target": "Beber",
-      "fr": "Boire"
+      "fr": "Boire",
+      "frVariants": []
     },
     {
       "id": "v38",
       "target": "Morar",
-      "fr": "Habiter"
+      "fr": "Habiter",
+      "frVariants": [
+        "Vivre"
+      ]
     },
     {
       "id": "v39",
       "target": "Trabalhar",
-      "fr": "Travailler"
+      "fr": "Travailler",
+      "frVariants": []
     },
     {
       "id": "v40",
       "target": "Gostar de",
-      "fr": "Aimer (apprécier)"
+      "fr": "Aimer (apprécier)",
+      "frVariants": []
     },
     {
       "id": "v41",
       "target": "Aprender",
-      "fr": "Apprendre"
+      "fr": "Apprendre",
+      "frVariants": []
     },
     {
       "id": "v42",
       "target": "Querer",
-      "fr": "Vouloir"
+      "fr": "Vouloir",
+      "frVariants": []
     },
     {
       "id": "v43",
@@ -296,27 +387,32 @@
     {
       "id": "v44",
       "target": "Francês",
-      "fr": "Français (masculin)"
+      "fr": "Français (masculin)",
+      "frVariants": []
     },
     {
       "id": "v45",
       "target": "Brasileiro",
-      "fr": "Brésilien"
+      "fr": "Brésilien",
+      "frVariants": []
     },
     {
       "id": "v46",
       "target": "Português",
-      "fr": "Portugais (langue)"
+      "fr": "Portugais (langue)",
+      "frVariants": []
     },
     {
       "id": "v47",
       "target": "Café",
-      "fr": "Café"
+      "fr": "Café",
+      "frVariants": []
     },
     {
       "id": "v48",
       "target": "Música",
-      "fr": "Musique"
+      "fr": "Musique",
+      "frVariants": []
     }
   ],
   "grammar": [
@@ -1027,7 +1123,8 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "J’habite ici"
+        "J’habite ici",
+        "Je vis ici"
       ],
       "explanation": "Eu moro aqui. — J’habite ici",
       "audio": "Eu moro aqui."
@@ -1520,7 +1617,8 @@
       "section": "listening",
       "prompt": "Traduis la phrase entendue.",
       "answers": [
-        "Elle habite à Salvador"
+        "Elle habite à Salvador",
+        "Elle vit à Salvador"
       ],
       "explanation": "Ela mora em Salvador. — Elle habite à Salvador",
       "audio": "Ela mora em Salvador."

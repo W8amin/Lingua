@@ -86,67 +86,95 @@
       "id": "v1",
       "target": "こんにちは",
       "fr": "Bonjour en journée",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "こんにちは"
     },
     {
       "id": "v2",
       "target": "おはようございます",
       "fr": "Bonjour le matin (poli)",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "おはようございます"
     },
     {
       "id": "v3",
       "target": "こんばんは",
       "fr": "Bonsoir",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "こんばんは"
     },
     {
       "id": "v4",
       "target": "ありがとうございます",
       "fr": "Merci (poli)",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "ありがとうございます"
     },
     {
       "id": "v5",
       "target": "すみません",
       "fr": "Excusez-moi",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [
+        "Pardon",
+        "Excuse-moi"
+      ],
+      "reading": "すみません"
     },
     {
       "id": "v6",
       "target": "はじめまして",
       "fr": "Enchanté lors d’une première rencontre",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [
+        "Enchanté",
+        "Enchantée"
+      ],
+      "reading": "はじめまして"
     },
     {
       "id": "v7",
       "target": "よろしくお願いします",
       "fr": "Formule de politesse lors d’une présentation",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "よろしくおねがいします"
     },
     {
       "id": "v8",
       "target": "さようなら",
       "fr": "Au revoir",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "さようなら"
     },
     {
       "id": "v9",
       "target": "またね",
       "fr": "À plus (familier)",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "またね"
     },
     {
       "id": "v10",
       "target": "はい",
       "fr": "Oui",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "はい"
     },
     {
       "id": "v11",
       "target": "いいえ",
       "fr": "Non",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "いいえ"
     },
     {
       "id": "v12",
@@ -154,7 +182,9 @@
       "fr": "Je",
       "targetVariants": [
         "わたし"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "わたし"
     },
     {
       "id": "v13",
@@ -162,7 +192,11 @@
       "fr": "Nom",
       "targetVariants": [
         "なまえ"
-      ]
+      ],
+      "frVariants": [
+        "Prénom"
+      ],
+      "reading": "なまえ"
     },
     {
       "id": "v14",
@@ -170,7 +204,11 @@
       "fr": "Étudiant",
       "targetVariants": [
         "がくせい"
-      ]
+      ],
+      "frVariants": [
+        "Étudiante"
+      ],
+      "reading": "がくせい"
     },
     {
       "id": "v15",
@@ -178,7 +216,12 @@
       "fr": "Enseignant",
       "targetVariants": [
         "せんせい"
-      ]
+      ],
+      "frVariants": [
+        "Professeur",
+        "Enseignante"
+      ],
+      "reading": "せんせい"
     },
     {
       "id": "v16",
@@ -186,7 +229,13 @@
       "fr": "Employé d’entreprise",
       "targetVariants": [
         "かいしゃいん"
-      ]
+      ],
+      "frVariants": [
+        "Salarié",
+        "Salariée",
+        "Employée d’entreprise"
+      ],
+      "reading": "かいしゃいん"
     },
     {
       "id": "v17",
@@ -194,7 +243,9 @@
       "fr": "Université",
       "targetVariants": [
         "だいがく"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "だいがく"
     },
     {
       "id": "v18",
@@ -202,7 +253,9 @@
       "fr": "École",
       "targetVariants": [
         "がっこう"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "がっこう"
     },
     {
       "id": "v19",
@@ -210,7 +263,9 @@
       "fr": "Entreprise",
       "targetVariants": [
         "かいしゃ"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "かいしゃ"
     },
     {
       "id": "v20",
@@ -218,13 +273,17 @@
       "fr": "Japon",
       "targetVariants": [
         "にほん"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "にほん"
     },
     {
       "id": "v21",
       "target": "フランス",
       "fr": "France",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "フランス"
     },
     {
       "id": "v22",
@@ -232,7 +291,9 @@
       "fr": "Japonais (nationalité)",
       "targetVariants": [
         "にほんじん"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "にほんじん"
     },
     {
       "id": "v23",
@@ -240,7 +301,9 @@
       "fr": "Français (nationalité)",
       "targetVariants": [
         "フランスじん"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "フランスじん"
     },
     {
       "id": "v24",
@@ -248,7 +311,9 @@
       "fr": "Langue japonaise",
       "targetVariants": [
         "にほんご"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "にほんご"
     },
     {
       "id": "v25",
@@ -256,7 +321,9 @@
       "fr": "Langue française",
       "targetVariants": [
         "フランスご"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "フランスご"
     },
     {
       "id": "v26",
@@ -264,7 +331,9 @@
       "fr": "Anglais (langue)",
       "targetVariants": [
         "えいご"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "えいご"
     },
     {
       "id": "v27",
@@ -272,7 +341,13 @@
       "fr": "Ami",
       "targetVariants": [
         "ともだち"
-      ]
+      ],
+      "frVariants": [
+        "Amie",
+        "Copain",
+        "Copine"
+      ],
+      "reading": "ともだち"
     },
     {
       "id": "v28",
@@ -280,7 +355,9 @@
       "fr": "Livre",
       "targetVariants": [
         "ほん"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "ほん"
     },
     {
       "id": "v29",
@@ -288,7 +365,9 @@
       "fr": "Eau",
       "targetVariants": [
         "みず"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "みず"
     },
     {
       "id": "v30",
@@ -296,13 +375,17 @@
       "fr": "Thé",
       "targetVariants": [
         "おちゃ"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "おちゃ"
     },
     {
       "id": "v31",
       "target": "コーヒー",
       "fr": "Café (boisson)",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "コーヒー"
     },
     {
       "id": "v32",
@@ -310,7 +393,9 @@
       "fr": "Aujourd’hui",
       "targetVariants": [
         "きょう"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "きょう"
     },
     {
       "id": "v33",
@@ -318,7 +403,9 @@
       "fr": "Demain",
       "targetVariants": [
         "あした"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "あした"
     },
     {
       "id": "v34",
@@ -326,7 +413,9 @@
       "fr": "Matin",
       "targetVariants": [
         "あさ"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "あさ"
     },
     {
       "id": "v35",
@@ -334,19 +423,28 @@
       "fr": "Soir ou nuit",
       "targetVariants": [
         "よる"
-      ]
+      ],
+      "frVariants": [
+        "Nuit",
+        "Soir"
+      ],
+      "reading": "よる"
     },
     {
       "id": "v36",
       "target": "ここ",
       "fr": "Ici",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "ここ"
     },
     {
       "id": "v37",
       "target": "そこ",
       "fr": "Là (près de l’interlocuteur)",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "そこ"
     },
     {
       "id": "v38",
@@ -354,7 +452,11 @@
       "fr": "Quoi",
       "targetVariants": [
         "なに"
-      ]
+      ],
+      "frVariants": [
+        "Que"
+      ],
+      "reading": "なに"
     },
     {
       "id": "v39",
@@ -362,13 +464,17 @@
       "fr": "Qui",
       "targetVariants": [
         "だれ"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "だれ"
     },
     {
       "id": "v40",
       "target": "どこ",
       "fr": "Où",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "どこ"
     },
     {
       "id": "v41",
@@ -376,7 +482,9 @@
       "fr": "Personne",
       "targetVariants": [
         "ひと"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "ひと"
     },
     {
       "id": "v42",
@@ -384,7 +492,9 @@
       "fr": "Pays",
       "targetVariants": [
         "くに"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "くに"
     },
     {
       "id": "v43",
@@ -392,13 +502,17 @@
       "fr": "Tokyo",
       "targetVariants": [
         "とうきょう"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "とうきょう"
     },
     {
       "id": "v44",
       "target": "パリ",
       "fr": "Paris",
-      "targetVariants": []
+      "targetVariants": [],
+      "frVariants": [],
+      "reading": "パリ"
     },
     {
       "id": "v45",
@@ -406,7 +520,9 @@
       "fr": "Travail",
       "targetVariants": [
         "しごと"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "しごと"
     },
     {
       "id": "v46",
@@ -414,7 +530,9 @@
       "fr": "Chat (animal)",
       "targetVariants": [
         "ねこ"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "ねこ"
     },
     {
       "id": "v47",
@@ -422,7 +540,9 @@
       "fr": "Chien",
       "targetVariants": [
         "いぬ"
-      ]
+      ],
+      "frVariants": [],
+      "reading": "いぬ"
     },
     {
       "id": "v48",
@@ -430,7 +550,11 @@
       "fr": "Maison",
       "targetVariants": [
         "いえ"
-      ]
+      ],
+      "frVariants": [
+        "Domicile"
+      ],
+      "reading": "いえ"
     }
   ],
   "grammar": [
@@ -938,7 +1062,9 @@
       "answers": [
         "Je suis employé",
         "Je suis employée",
-        "Je suis employé d’entreprise"
+        "Je suis employé d’entreprise",
+        "Je suis salarié",
+        "Je suis salariée"
       ],
       "explanation": "会社員です。 — Je suis employé",
       "audio": "会社員です。"
@@ -1493,7 +1619,9 @@
       "answers": [
         "Je suis employé",
         "Je suis employée",
-        "Je suis employé d’entreprise"
+        "Je suis employé d’entreprise",
+        "Je suis salarié",
+        "Je suis salariée"
       ],
       "explanation": "私は会社員です。 — Je suis employé",
       "audio": "私は会社員です。"
