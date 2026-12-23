@@ -1,4 +1,4 @@
-import {namespace, valid, parseBackup, schema, answerKey, allowed, examIds, questionKnown} from './storage.js';
+import {storageEnvironment,protectedIndexedPath,namespace, valid, parseBackup, schema, answerKey, allowed, examIds, questionKnown} from './storage.js';
 import {reviewStorage} from './review.js';
 
 // Les préférences et le personnage restent hors de ce périmètre pédagogique.
@@ -101,11 +101,11 @@ function readLegacy(raw,prefix,allKeys=false) {
 // D.1 conserve la source LocalStorage intacte pour la recette et le retour arrière.
 export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   // La base intégrée est distincte du prototype D.1, qui n’est jamais une source utilisateur.
-  const prefix=namespace(path), name=(allKeys?'lingua-active-':'lingua-pedagogy-')+(prefix?'dev':'prod');
+  const prefix=namespace(path), name=(allKeys?'lingua-active-':'lingua-pedagogy-')+storageEnvironment(path);
   const allowedKey=k=>allKeys?allowed(k):criticalKeys.includes(k),encode=data=>encodePedagogy(data,{allKeys});
   let baseline,baselineEpoch;
   // Témoin séparé des données historiques : empêche une migration silencieuse après éviction de la base.
-  const protectedRuntime=allKeys&&prefix==='lingua-dev:', witness=prefix+'indexed-runtime-established';
+  const protectedRuntime=allKeys&&protectedIndexedPath(path), witness=prefix+'indexed-runtime-established';
   let invalidated=false;
   let opening, dbConnection;
   function open(allowMissing=false){
@@ -274,8 +274,8 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       return meta.revision;
     });
   }
-  // Examine un conflit sans modifier les sources. La réconciliation est limitée au runtime develop.
-  function requireReconciliation(){if(!allKeys||prefix!=='lingua-dev:')throw Error('Réconciliation réservée à develop');}
+  // Examine un conflit sans modifier les sources. La réconciliation est limitée aux runtimes protégés.
+  function requireReconciliation(){if(!protectedRuntime)throw Error('Réconciliation réservée à develop ou préproduction');}
   async function previewReconciliation(){
     requireReconciliation();
     return run(['records','meta','backups'],'readonly',async tx=>{
@@ -329,7 +329,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   // Un fichier de progression externe est une source explicite, jamais un diagnostic brut.
   function previewExternalRecovery(backup){
-    if(!protectedRuntime||raw.getItem(witness)!=='1')throw Error('Récupération externe réservée à une base develop précédemment activée');
+    if(!protectedRuntime||raw.getItem(witness)!=='1')throw Error('Récupération externe réservée à une base develop ou préproduction précédemment activée');
     if(backup?.app!=='Lingua'||backup.schema!==schema||!backup.data||Array.isArray(backup.data)||typeof backup.data!=='object'||!Object.keys(backup.data).length||Object.entries(backup.data).some(([k,v])=>!valid(k,v)))throw Error('Sauvegarde externe invalide : un export Lingua schema 3 est requis');
     const data=parseBackup(backup),historical=legacySnapshot();
     // L'historique reste intact, mais un examen éventuellement actif exige une recette supervisée.

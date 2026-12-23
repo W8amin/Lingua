@@ -1,11 +1,11 @@
-import {allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
+import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
 import {createIndexedPedagogy} from './indexed-pedagogy.js';
 import {examLock} from './exam-lock.js';
 import {reviewStorage} from './review.js';
 import {pilotStorage} from './pilot-storage.js';
 
 const PILOT='lingua-pilot-v1', REVIEW='lingua-review-v1';
-export const usesIndexedRuntime=path=>namespace(path)==='lingua-dev:';
+export const usesIndexedRuntime=protectedIndexedPath;
 const emptyPilot=()=>({schema:1,answers:{},earned:[]});
 const keyOf=(module,kind,id)=>JSON.stringify([module,kind,id]);
 
