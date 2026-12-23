@@ -26,7 +26,7 @@
     },
     {
       "title": "Exprimer ses goûts",
-      "text": "Gustar fonctionne autrement que aimer : la chose aimée est le sujet. Me gusta el queso (singulier), me gustan las frutas (pluriel), me gusta cocinar (infinitif). Me, te, le, nos, os, les indiquent la personne qui éprouve le goût. A mí me gusta renforce le contraste ; a mí seul ne suffit pas. Preferir signifie préférer et prend un complément direct : prefiero el pescado. Le e devient ie sauf avec nosotros, vosotros et vos au présent. Con et sin indiquent avec et sans. Attention : yo et tú deviennent a mí et a ti dans la construction emphatique ; vos donne a vos. Les pronoms indirects restent obligatoires.",
+      "text": "Gustar fonctionne autrement que aimer : la chose aimée est le sujet. Me gusta el queso (singulier), me gustan las frutas (pluriel), me gusta cocinar (infinitif). Me, te, le, nos, os, les indiquent la personne qui éprouve le goût. A mí me gusta renforce le contraste ; a mí seul ne suffit pas. Preferir signifie préférer et prend un complément direct : prefiero el pescado. Le e devient ie sauf avec nosotros, vosotros et vos au présent. Con et sin indiquent avec et sans. Attention : yo et tú deviennent a mí et a ti dans la construction emphatique ; vos donne a vos. Les pronoms indirects restent obligatoires.\n\nPoint de consolidation : Dans quiero, ie forme une diphtongue. Quiero un café exprime une demande ; me gusta el café exprime un goût.",
       "audioExamples": [
         "Me gustan las verduras.",
         "A ella le gusta cocinar.",
@@ -96,7 +96,7 @@
     },
     {
       "title": "Dialogue au moment de payer",
-      "text": "Client : La cuenta, por favor. Serveur : Son dieciocho euros con noventa céntimos. Client : ¿Puedo pagar con tarjeta? Serveur : Sí, claro. Client : Gracias. Pagar signifie payer ; pagar con tarjeta ou en efectivo. La propina est le pourboire ; les usages varient selon le pays et le service. Carta désigne la liste des plats, menú peut désigner une formule. Camarero est courant en Espagne, mesero au Mexique.",
+      "text": "Client : La cuenta, por favor. Serveur : Son dieciocho euros con noventa céntimos. Client : ¿Puedo pagar con tarjeta? Serveur : Sí, claro. Client : Gracias. Pagar signifie payer ; pagar con tarjeta ou en efectivo. La propina est le pourboire ; les usages varient selon le pays et le service. Carta désigne la liste des plats, menú peut désigner une formule. Camarero est courant en Espagne, mesero au Mexique.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "La cuenta, por favor.",
         "Son dieciocho euros con noventa céntimos.",
@@ -811,7 +811,7 @@
         "prefiero",
         "yo prefiero"
       ],
-      "explanation": "yo : prefiero, présent de preferir."
+      "explanation": "yo : prefiero, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefiero."
     },
     {
       "id": "tr-conjugation-2",
@@ -822,7 +822,7 @@
         "prefieres",
         "tú prefieres"
       ],
-      "explanation": "tú : prefieres, présent de preferir."
+      "explanation": "tú : prefieres, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefieres."
     },
     {
       "id": "tr-conjugation-3",
@@ -833,7 +833,7 @@
         "preferís",
         "vos preferís"
       ],
-      "explanation": "vos : preferís, présent de preferir."
+      "explanation": "vos : preferís, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : preferís."
     },
     {
       "id": "tr-conjugation-4",
@@ -846,7 +846,7 @@
         "ella prefiere",
         "usted prefiere"
       ],
-      "explanation": "él / ella / usted : prefiere, présent de preferir."
+      "explanation": "él / ella / usted : prefiere, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefiere."
     },
     {
       "id": "tr-conjugation-5",
@@ -858,7 +858,7 @@
         "nosotros preferimos",
         "nosotras preferimos"
       ],
-      "explanation": "nosotros / nosotras : preferimos, présent de preferir."
+      "explanation": "nosotros / nosotras : preferimos, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : preferimos."
     },
     {
       "id": "tr-conjugation-6",
@@ -870,7 +870,7 @@
         "vosotros preferís",
         "vosotras preferís"
       ],
-      "explanation": "vosotros / vosotras : preferís, présent de preferir."
+      "explanation": "vosotros / vosotras : preferís, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : preferís."
     },
     {
       "id": "tr-conjugation-7",
@@ -883,7 +883,7 @@
         "ellas prefieren",
         "ustedes prefieren"
       ],
-      "explanation": "ellos / ellas / ustedes : prefieren, présent de preferir."
+      "explanation": "ellos / ellas / ustedes : prefieren, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefieren."
     },
     {
       "id": "tr-conjugation-8",
@@ -894,7 +894,7 @@
         "quiero",
         "yo quiero"
       ],
-      "explanation": "yo : quiero, présent de querer."
+      "explanation": "yo : quiero, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quiero."
     },
     {
       "id": "tr-conjugation-9",
@@ -905,7 +905,7 @@
         "quieres",
         "tú quieres"
       ],
-      "explanation": "tú : quieres, présent de querer."
+      "explanation": "tú : quieres, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quieres."
     },
     {
       "id": "tr-conjugation-10",
@@ -916,7 +916,7 @@
         "querés",
         "vos querés"
       ],
-      "explanation": "vos : querés, présent de querer."
+      "explanation": "vos : querés, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : querés."
     },
     {
       "id": "tr-conjugation-11",
@@ -929,7 +929,7 @@
         "ella quiere",
         "usted quiere"
       ],
-      "explanation": "él / ella / usted : quiere, présent de querer."
+      "explanation": "él / ella / usted : quiere, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quiere."
     },
     {
       "id": "tr-conjugation-12",
@@ -941,7 +941,7 @@
         "nosotros queremos",
         "nosotras queremos"
       ],
-      "explanation": "nosotros / nosotras : queremos, présent de querer."
+      "explanation": "nosotros / nosotras : queremos, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : queremos."
     },
     {
       "id": "tr-conjugation-13",
@@ -953,7 +953,7 @@
         "vosotros queréis",
         "vosotras queréis"
       ],
-      "explanation": "vosotros / vosotras : queréis, présent de querer."
+      "explanation": "vosotros / vosotras : queréis, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : queréis."
     },
     {
       "id": "tr-conjugation-14",
@@ -966,7 +966,7 @@
         "ellas quieren",
         "ustedes quieren"
       ],
-      "explanation": "ellos / ellas / ustedes : quieren, présent de querer."
+      "explanation": "ellos / ellas / ustedes : quieren, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quieren."
     },
     {
       "id": "tr-conjugation-15",
@@ -977,7 +977,7 @@
         "pido",
         "yo pido"
       ],
-      "explanation": "yo : pido, présent de pedir."
+      "explanation": "yo : pido, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pido."
     },
     {
       "id": "tr-conjugation-16",
@@ -988,7 +988,7 @@
         "pides",
         "tú pides"
       ],
-      "explanation": "tú : pides, présent de pedir."
+      "explanation": "tú : pides, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pides."
     },
     {
       "id": "tr-conjugation-17",
@@ -999,7 +999,7 @@
         "pedís",
         "vos pedís"
       ],
-      "explanation": "vos : pedís, présent de pedir."
+      "explanation": "vos : pedís, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pedís."
     },
     {
       "id": "tr-conjugation-18",
@@ -1012,7 +1012,7 @@
         "ella pide",
         "usted pide"
       ],
-      "explanation": "él / ella / usted : pide, présent de pedir."
+      "explanation": "él / ella / usted : pide, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pide."
     },
     {
       "id": "tr-conjugation-19",
@@ -1024,7 +1024,7 @@
         "nosotros pedimos",
         "nosotras pedimos"
       ],
-      "explanation": "nosotros / nosotras : pedimos, présent de pedir."
+      "explanation": "nosotros / nosotras : pedimos, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pedimos."
     },
     {
       "id": "tr-conjugation-20",
@@ -1036,7 +1036,7 @@
         "vosotros pedís",
         "vosotras pedís"
       ],
-      "explanation": "vosotros / vosotras : pedís, présent de pedir."
+      "explanation": "vosotros / vosotras : pedís, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pedís."
     },
     {
       "id": "tr-conjugation-21",
@@ -1049,7 +1049,7 @@
         "ellas piden",
         "ustedes piden"
       ],
-      "explanation": "ellos / ellas / ustedes : piden, présent de pedir."
+      "explanation": "ellos / ellas / ustedes : piden, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : piden."
     },
     {
       "id": "tr-conjugation-22",
@@ -1060,7 +1060,7 @@
         "puedo",
         "yo puedo"
       ],
-      "explanation": "yo : puedo, présent de poder."
+      "explanation": "yo : puedo, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : puedo."
     },
     {
       "id": "tr-conjugation-23",
@@ -1071,7 +1071,7 @@
         "puedes",
         "tú puedes"
       ],
-      "explanation": "tú : puedes, présent de poder."
+      "explanation": "tú : puedes, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : puedes."
     },
     {
       "id": "tr-conjugation-24",
@@ -1082,7 +1082,7 @@
         "podés",
         "vos podés"
       ],
-      "explanation": "vos : podés, présent de poder."
+      "explanation": "vos : podés, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : podés."
     },
     {
       "id": "tr-conjugation-25",
@@ -1095,7 +1095,7 @@
         "ella puede",
         "usted puede"
       ],
-      "explanation": "él / ella / usted : puede, présent de poder."
+      "explanation": "él / ella / usted : puede, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : puede."
     },
     {
       "id": "tr-conjugation-26",
@@ -1107,7 +1107,7 @@
         "nosotros podemos",
         "nosotras podemos"
       ],
-      "explanation": "nosotros / nosotras : podemos, présent de poder."
+      "explanation": "nosotros / nosotras : podemos, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : podemos."
     },
     {
       "id": "tr-conjugation-27",
@@ -1119,7 +1119,7 @@
         "vosotros podéis",
         "vosotras podéis"
       ],
-      "explanation": "vosotros / vosotras : podéis, présent de poder."
+      "explanation": "vosotros / vosotras : podéis, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : podéis."
     },
     {
       "id": "tr-conjugation-28",
@@ -1132,7 +1132,7 @@
         "ellas pueden",
         "ustedes pueden"
       ],
-      "explanation": "ellos / ellas / ustedes : pueden, présent de poder."
+      "explanation": "ellos / ellas / ustedes : pueden, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : pueden."
     },
     {
       "id": "tr-conjugation-29",
@@ -1143,7 +1143,7 @@
         "pago",
         "yo pago"
       ],
-      "explanation": "yo : pago, présent de pagar."
+      "explanation": "yo : pago, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pago."
     },
     {
       "id": "tr-conjugation-30",
@@ -1154,7 +1154,7 @@
         "pagas",
         "tú pagas"
       ],
-      "explanation": "tú : pagas, présent de pagar."
+      "explanation": "tú : pagas, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagas."
     },
     {
       "id": "tr-conjugation-31",
@@ -1165,7 +1165,7 @@
         "pagás",
         "vos pagás"
       ],
-      "explanation": "vos : pagás, présent de pagar."
+      "explanation": "vos : pagás, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagás."
     },
     {
       "id": "tr-conjugation-32",
@@ -1178,7 +1178,7 @@
         "ella paga",
         "usted paga"
       ],
-      "explanation": "él / ella / usted : paga, présent de pagar."
+      "explanation": "él / ella / usted : paga, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : paga."
     },
     {
       "id": "tr-conjugation-33",
@@ -1190,7 +1190,7 @@
         "nosotros pagamos",
         "nosotras pagamos"
       ],
-      "explanation": "nosotros / nosotras : pagamos, présent de pagar."
+      "explanation": "nosotros / nosotras : pagamos, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagamos."
     },
     {
       "id": "tr-conjugation-34",
@@ -1202,7 +1202,7 @@
         "vosotros pagáis",
         "vosotras pagáis"
       ],
-      "explanation": "vosotros / vosotras : pagáis, présent de pagar."
+      "explanation": "vosotros / vosotras : pagáis, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagáis."
     },
     {
       "id": "tr-conjugation-35",
@@ -1215,7 +1215,7 @@
         "ellas pagan",
         "ustedes pagan"
       ],
-      "explanation": "ellos / ellas / ustedes : pagan, présent de pagar."
+      "explanation": "ellos / ellas / ustedes : pagan, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagan."
     },
     {
       "id": "tr-conjugation-36",
@@ -1225,7 +1225,7 @@
       "answers": [
         "me gusta"
       ],
-      "explanation": "me indique la personne ; el pan impose gusta."
+      "explanation": "me indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : me gusta."
     },
     {
       "id": "tr-conjugation-37",
@@ -1235,7 +1235,7 @@
       "answers": [
         "me gustan"
       ],
-      "explanation": "me indique la personne ; las frutas impose gustan."
+      "explanation": "me indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : me gustan."
     },
     {
       "id": "tr-conjugation-38",
@@ -1245,7 +1245,7 @@
       "answers": [
         "te gusta"
       ],
-      "explanation": "te indique la personne ; el pan impose gusta."
+      "explanation": "te indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gusta."
     },
     {
       "id": "tr-conjugation-39",
@@ -1255,7 +1255,7 @@
       "answers": [
         "te gustan"
       ],
-      "explanation": "te indique la personne ; las frutas impose gustan."
+      "explanation": "te indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gustan."
     },
     {
       "id": "tr-conjugation-40",
@@ -1265,7 +1265,7 @@
       "answers": [
         "te gusta"
       ],
-      "explanation": "te indique la personne ; el pan impose gusta."
+      "explanation": "te indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gusta."
     },
     {
       "id": "tr-conjugation-41",
@@ -1275,7 +1275,7 @@
       "answers": [
         "te gustan"
       ],
-      "explanation": "te indique la personne ; las frutas impose gustan."
+      "explanation": "te indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gustan."
     },
     {
       "id": "tr-conjugation-42",
@@ -1285,7 +1285,7 @@
       "answers": [
         "le gusta"
       ],
-      "explanation": "le indique la personne ; el pan impose gusta."
+      "explanation": "le indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : le gusta."
     },
     {
       "id": "tr-conjugation-43",
@@ -1295,7 +1295,7 @@
       "answers": [
         "le gustan"
       ],
-      "explanation": "le indique la personne ; las frutas impose gustan."
+      "explanation": "le indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : le gustan."
     },
     {
       "id": "tr-conjugation-44",
@@ -1305,7 +1305,7 @@
       "answers": [
         "nos gusta"
       ],
-      "explanation": "nos indique la personne ; el pan impose gusta."
+      "explanation": "nos indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : nos gusta."
     },
     {
       "id": "tr-conjugation-45",
@@ -1315,7 +1315,7 @@
       "answers": [
         "nos gustan"
       ],
-      "explanation": "nos indique la personne ; las frutas impose gustan."
+      "explanation": "nos indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : nos gustan."
     },
     {
       "id": "tr-conjugation-46",
@@ -1325,7 +1325,7 @@
       "answers": [
         "os gusta"
       ],
-      "explanation": "os indique la personne ; el pan impose gusta."
+      "explanation": "os indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : os gusta."
     },
     {
       "id": "tr-conjugation-47",
@@ -1335,7 +1335,7 @@
       "answers": [
         "os gustan"
       ],
-      "explanation": "os indique la personne ; las frutas impose gustan."
+      "explanation": "os indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : os gustan."
     },
     {
       "id": "tr-conjugation-48",
@@ -1345,7 +1345,7 @@
       "answers": [
         "les gusta"
       ],
-      "explanation": "les indique la personne ; el pan impose gusta."
+      "explanation": "les indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : les gusta."
     },
     {
       "id": "tr-conjugation-49",
@@ -1355,7 +1355,7 @@
       "answers": [
         "les gustan"
       ],
-      "explanation": "les indique la personne ; las frutas impose gustan."
+      "explanation": "les indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : les gustan."
     },
     {
       "id": "tr-grammar-50",
@@ -1891,7 +1891,7 @@
         "el pescado",
         "pescado"
       ],
-      "explanation": "el pescado = le poisson"
+      "explanation": "el pescado = le poisson — Pescado désigne notamment le poisson destiné à être mangé ; pez désigne le poisson vivant."
     },
     {
       "id": "ex-vocabulary-2",
@@ -1904,7 +1904,7 @@
         "el zumo",
         "zumo"
       ],
-      "explanation": "el jugo = le jus"
+      "explanation": "el jugo = le jus — Jugo est courant en Amérique latine ; zumo en Espagne."
     },
     {
       "id": "ex-vocabulary-3",
@@ -1926,7 +1926,7 @@
         "la cuenta",
         "cuenta"
       ],
-      "explanation": "la cuenta = l’addition"
+      "explanation": "Au restaurant, la cuenta désigne l’addition."
     },
     {
       "id": "ex-vocabulary-5",
@@ -2003,7 +2003,7 @@
         "A nosotros nos gustan los postres.",
         "A nosotras nos gustan los postres."
       ],
-      "explanation": "Gustan s’accorde avec postres."
+      "explanation": "Gustar s’accorde avec ce qui plaît : postres est pluriel, donc gustan. Réponse de référence : Nos gustan los postres.."
     },
     {
       "id": "ex-grammar-12",
@@ -2014,7 +2014,7 @@
         "Preferís el arroz.",
         "Vos preferís el arroz."
       ],
-      "explanation": "Vos preferís."
+      "explanation": "Avec vos, preferir donne preferís, sans diphtongue du radical. Réponse de référence : Preferís el arroz.."
     },
     {
       "id": "ex-grammar-13",
@@ -2025,7 +2025,7 @@
         "Pide una ensalada.",
         "Ella pide una ensalada."
       ],
-      "explanation": "Pedir : pide."
+      "explanation": "Pedir devient pide à la troisième personne du singulier : e devient i. Réponse de référence : Pide una ensalada.."
     },
     {
       "id": "ex-grammar-14",
@@ -2036,7 +2036,7 @@
         "Quieren café.",
         "Ellos quieren café."
       ],
-      "explanation": "Querer : quieren."
+      "explanation": "Querer devient quieren au pluriel de troisième personne : e devient ie. Réponse de référence : Quieren café.."
     },
     {
       "id": "ex-grammar-15",
@@ -2047,7 +2047,7 @@
         "Puede pagar.",
         "Usted puede pagar."
       ],
-      "explanation": "Usted : puede."
+      "explanation": "Usted prend la troisième personne du singulier puede. Réponse de référence : Puede pagar.."
     },
     {
       "id": "ex-grammar-16",
@@ -2059,7 +2059,7 @@
         "Nosotros pagamos en efectivo.",
         "Nosotras pagamos en efectivo."
       ],
-      "explanation": "En efectivo."
+      "explanation": "En efectivo signifie en espèces, sans article dans cette expression. Réponse de référence : Pagamos en efectivo.."
     },
     {
       "id": "ex-grammar-17",
@@ -2069,7 +2069,7 @@
       "answers": [
         "Dos vasos de agua."
       ],
-      "explanation": "De relie contenu et contenant."
+      "explanation": "De relie le contenant à son contenu. Réponse de référence : Dos vasos de agua.."
     },
     {
       "id": "ex-grammar-18",
@@ -2079,7 +2079,7 @@
       "answers": [
         "El té caliente."
       ],
-      "explanation": "Caliente ne change pas selon le genre."
+      "explanation": "Caliente se termine en e et ne varie pas en genre. Réponse de référence : El té caliente.."
     },
     {
       "id": "ex-grammar-19",
@@ -2089,7 +2089,7 @@
       "answers": [
         "¿Cuántos vasos?"
       ],
-      "explanation": "Cuántos masculin pluriel."
+      "explanation": "Cuántos s’accorde au masculin pluriel avec le nom compté. Réponse de référence : ¿Cuántos vasos?."
     },
     {
       "id": "ex-grammar-20",
@@ -2100,7 +2100,7 @@
         "La sopa no lleva leche.",
         "La sopa no contiene leche."
       ],
-      "explanation": "No précède le verbe."
+      "explanation": "No précède le verbe conjugué pour nier la proposition. Réponse de référence : La sopa no lleva leche.."
     },
     {
       "id": "ex-reading-21",
@@ -2177,7 +2177,7 @@
         "À Madrid",
         "Il est à Madrid"
       ],
-      "explanation": "« En Madrid » : Madrid."
+      "explanation": "« En Madrid » : Madrid. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-27",
@@ -2189,7 +2189,7 @@
         "Au café",
         "Il prend son petit-déjeuner dans un café"
       ],
-      "explanation": "« en un café » : Dans un café."
+      "explanation": "« en un café » : Dans un café. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-28",
@@ -2233,7 +2233,7 @@
         "Il rentre chez lui",
         "Il retourne chez lui"
       ],
-      "explanation": "« vuelve a casa » : Chez lui."
+      "explanation": "« vuelve a casa » : Chez lui. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-writing-31",
@@ -2243,7 +2243,7 @@
       "answers": [
         "Prefiero el pollo. Quisiera un vaso de agua."
       ],
-      "explanation": "Préférence puis commande.",
+      "explanation": "Réponse de référence : Prefiero el pollo. Quisiera un vaso de agua. Gustar s’accorde avec ce qui plaît ; quisiera permet une demande polie. Vérifie les deux phrases séparément.",
       "units": [
         [
           "Prefiero el pollo",
@@ -2264,7 +2264,7 @@
       "answers": [
         "Pedimos una ensalada. Pagamos en efectivo."
       ],
-      "explanation": "Deux actions au présent.",
+      "explanation": "Réponse de référence : Pedimos una ensalada. Pagamos en efectivo. Gustar s’accorde avec ce qui plaît ; quisiera permet une demande polie. Vérifie les deux phrases séparément.",
       "units": [
         [
           "Pedimos una ensalada",
@@ -2326,7 +2326,7 @@
         "Une bouteille d’eau plate",
         "Une bouteille d’eau sans gaz"
       ],
-      "explanation": "Agua sin gas.",
+      "explanation": "Dans l’extrait « Una botella de agua sin gas, por favor. », repère l’information demandée. Réponse : De l’eau plate.",
       "audio": "Una botella de agua sin gas, por favor."
     },
     {
@@ -2339,7 +2339,7 @@
         "Le lait",
         "Lait"
       ],
-      "explanation": "Lleva leche.",
+      "explanation": "Dans l’extrait « El postre lleva leche. », repère l’information demandée. Réponse : Du lait.",
       "audio": "El postre lleva leche."
     },
     {
@@ -2352,7 +2352,7 @@
         "La note",
         "Elle demande l’addition."
       ],
-      "explanation": "Cuenta = addition.",
+      "explanation": "Dans l’extrait « ¿Me trae la cuenta, por favor? », repère l’information demandée. Réponse : L’addition.",
       "audio": "¿Me trae la cuenta, por favor?"
     },
     {
@@ -2365,7 +2365,7 @@
         "Me gustaría un café sin leche.",
         "Querría un café sin leche."
       ],
-      "explanation": "Commande polie."
+      "explanation": "Quisiera adoucit la demande ; sin indique l’absence. Réponse de référence : Quisiera un café sin leche."
     },
     {
       "id": "ex-speaking-39",
@@ -2376,7 +2376,7 @@
         "Me gustan los tomates.",
         "A mí me gustan los tomates."
       ],
-      "explanation": "Gustan au pluriel."
+      "explanation": "Gustan s’accorde avec tomates au pluriel. Réponse de référence : Me gustan los tomates."
     },
     {
       "id": "ex-speaking-40",
@@ -2385,9 +2385,10 @@
       "prompt": "Dis puis transcris en espagnol : Puis-je payer par carte ?",
       "answers": [
         "¿Puedo pagar con tarjeta?",
-        "¿Se puede pagar con tarjeta?"
+        "¿Se puede pagar con tarjeta?",
+        "¿Yo puedo pagar con tarjeta?"
       ],
-      "explanation": "Poder + infinitif."
+      "explanation": "Puedo est suivi de l’infinitif pagar. Réponse de référence : ¿Puedo pagar con tarjeta?"
     },
     {
       "id": "ex-speaking-41",
@@ -2399,7 +2400,7 @@
         "Nosotros preferimos el queso.",
         "Nosotras preferimos el queso."
       ],
-      "explanation": "Preferimos sans diphtongue."
+      "explanation": "Preferimos ne diphtongue pas le radical. Réponse de référence : Preferimos el queso."
     },
     {
       "id": "ex-speaking-42",
@@ -2409,7 +2410,7 @@
       "answers": [
         "Una botella de leche, por favor."
       ],
-      "explanation": "De leche."
+      "explanation": "De relie botella à son contenu. Réponse de référence : Una botella de leche, por favor."
     }
   ]
 }

@@ -14,6 +14,8 @@ test('bilan cumulatif : accès, notation et historique',async({page})=>{
  await expect(page.getByRole('button',{name:'Terminer l’examen'})).toHaveCount(0);
  await page.getByRole('button',{name:'Historique du bilan',exact:true}).click();
  await expect(page.getByRole('heading',{name:'100.0/100 — Réussi'})).toHaveCount(1);
+ await page.getByText('Consulter mes réponses et corrections',{exact:true}).click();
+ await expect(page.getByText('Ta réponse : '+m.exam[0].answers[0],{exact:true}).first()).toBeVisible();
  await page.getByRole('button',{name:'Bilan des modules 1 à 5',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Tentative terminée'})).toBeVisible();
  await page.getByRole('button',{name:'Nouvelle tentative'}).click();

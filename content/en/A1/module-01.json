@@ -35,7 +35,7 @@
     },
     {
       "title": "2. Sons et orthographe",
-      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t.\nShip /ʃɪp/ et sheep /ʃiːp/ diffèrent par la qualité et souvent la durée de la voyelle. Thank commence par /θ/, sans vibration des cordes vocales ; this commence par /ð/, avec vibration.\n\nÀ retenir : Dans les exercices, écoute les contrastes avant de lire les mots. L’orthographe anglaise ne suffit pas toujours à prédire le son.\n\nPour /θ/ et /ð/, place légèrement la pointe de la langue entre les dents et laisse passer l’air. Ne remplace pas systématiquement ces sons par s ou z. Dans name /neɪm/, la voyelle glisse de /e/ vers /ɪ/. Dans work, le r dépend de l’accent : il est généralement prononcé en anglais américain, mais pas dans la plupart des accents du sud de l’Angleterre.",
+      "text": "Écoute ship et sheep : la voyelle change le sens. Dans thank, le th se prononce avec la langue près des dents. Dans name, le e final est muet. L’anglais écrit I avec une majuscule, ainsi que les nationalités et langues : French, English. L’apostrophe marque une contraction : I’m, don’t.\nShip /ʃɪp/ et sheep /ʃiːp/ diffèrent par la qualité et souvent la durée de la voyelle. Thank commence par /θ/, sans vibration des cordes vocales ; this commence par /ð/, avec vibration.\n\nÀ retenir : Dans les exercices, écoute les contrastes avant de lire les mots. L’orthographe anglaise ne suffit pas toujours à prédire le son.\n\nPour /θ/ et /ð/, place légèrement la pointe de la langue entre les dents et laisse passer l’air. Ne remplace pas systématiquement ces sons par s ou z. Dans name /neɪm/, la voyelle glisse de /e/ vers /ɪ/. Dans work, le r dépend de l’accent : il est généralement prononcé en anglais américain, mais pas dans la plupart des accents du sud de l’Angleterre.\n\nPoint de consolidation : Dans three, place légèrement la langue entre les dents pour /θ/, sans produire un s. Dans this, le son correspondant est voisé /ð/.",
       "audioExamples": [
         "ship",
         "sheep",
@@ -121,7 +121,7 @@
     },
     {
       "title": "7. Dialogues : work and café",
-      "text": "A: What do you do? — Que fais-tu dans la vie ?\nB: I work in an office. — Je travaille dans un bureau.\nA: Do you speak French? — Parles-tu français ?\nB: Yes, a little. — Oui, un peu.\nAu café : A coffee, please. — Un café, s’il vous plaît.\nHere you are. — Voilà.\nThank you. — Merci.\n\nÀ retenir : What do you do? demande généralement le métier. Pour commander : A coffee, please.",
+      "text": "A: What do you do? — Que fais-tu dans la vie ?\nB: I work in an office. — Je travaille dans un bureau.\nA: Do you speak French? — Parles-tu français ?\nB: Yes, a little. — Oui, un peu.\nAu café : A coffee, please. — Un café, s’il vous plaît.\nHere you are. — Voilà.\nThank you. — Merci.\n\nÀ retenir : What do you do? demande généralement le métier. Pour commander : A coffee, please.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "What do you do?",
         "I work in an office",
@@ -1170,7 +1170,7 @@
       "answers": [
         "am"
       ],
-      "explanation": "I am — Je suis."
+      "explanation": "I am — Je suis. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : am."
     },
     {
       "id": "rc8-c0-1",
@@ -1180,7 +1180,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "You are — Tu es / Vous êtes (politesse)."
+      "explanation": "You are — Tu es / Vous êtes (politesse). Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "rc8-c0-2",
@@ -1190,7 +1190,7 @@
       "answers": [
         "is"
       ],
-      "explanation": "He / She / It is — Il/elle est."
+      "explanation": "He / She / It is — Il/elle est. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : is."
     },
     {
       "id": "rc8-c0-3",
@@ -1200,7 +1200,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "We are — Nous sommes."
+      "explanation": "We are — Nous sommes. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "rc8-c0-4",
@@ -1210,7 +1210,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "You (pluriel) are — Vous êtes."
+      "explanation": "You (pluriel) are — Vous êtes. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "rc8-c0-5",
@@ -1220,7 +1220,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "They are — Ils/elles sont."
+      "explanation": "They are — Ils/elles sont. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "rc8-c1-0",
@@ -1230,7 +1230,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "I have — J’ai."
+      "explanation": "I have — J’ai. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "rc8-c1-1",
@@ -1240,7 +1240,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "You have — Tu as / Vous avez (politesse)."
+      "explanation": "You have — Tu as / Vous avez (politesse). Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "rc8-c1-2",
@@ -1250,7 +1250,7 @@
       "answers": [
         "has"
       ],
-      "explanation": "He / She / It has — Il/elle a."
+      "explanation": "He / She / It has — Il/elle a. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : has."
     },
     {
       "id": "rc8-c1-3",
@@ -1260,7 +1260,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "We have — Nous avons."
+      "explanation": "We have — Nous avons. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "rc8-c1-4",
@@ -1270,7 +1270,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "You (pluriel) have — Vous avez."
+      "explanation": "You (pluriel) have — Vous avez. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "rc8-c1-5",
@@ -1280,7 +1280,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "They have — Ils/elles ont."
+      "explanation": "They have — Ils/elles ont. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "rc8-c2-0",
@@ -1290,7 +1290,7 @@
       "answers": [
         "speak"
       ],
-      "explanation": "I speak — Je parle."
+      "explanation": "I speak — Je parle. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base speak. Réponse attendue : speak."
     },
     {
       "id": "rc8-c2-1",
@@ -1300,7 +1300,7 @@
       "answers": [
         "speak"
       ],
-      "explanation": "You speak — Tu parles / Vous parlez (politesse)."
+      "explanation": "You speak — Tu parles / Vous parlez (politesse). Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base speak. Réponse attendue : speak."
     },
     {
       "id": "rc8-c2-2",
@@ -1310,7 +1310,7 @@
       "answers": [
         "speaks"
       ],
-      "explanation": "He / She / It speaks — Il/elle parle."
+      "explanation": "He / She / It speaks — Il/elle parle. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base speak. Réponse attendue : speaks."
     },
     {
       "id": "rc8-c2-3",
@@ -1320,7 +1320,7 @@
       "answers": [
         "speak"
       ],
-      "explanation": "We speak — Nous parlons."
+      "explanation": "We speak — Nous parlons. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base speak. Réponse attendue : speak."
     },
     {
       "id": "rc8-c2-4",
@@ -1330,7 +1330,7 @@
       "answers": [
         "speak"
       ],
-      "explanation": "You (pluriel) speak — Vous parlez."
+      "explanation": "You (pluriel) speak — Vous parlez. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base speak. Réponse attendue : speak."
     },
     {
       "id": "rc8-c2-5",
@@ -1340,7 +1340,7 @@
       "answers": [
         "speak"
       ],
-      "explanation": "They speak — Ils/elles parlent."
+      "explanation": "They speak — Ils/elles parlent. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base speak. Réponse attendue : speak."
     },
     {
       "id": "rc8-c3-0",
@@ -1350,7 +1350,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "I live — Je vis."
+      "explanation": "I live — Je vis. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "rc8-c3-1",
@@ -1360,7 +1360,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "You live — Tu vis / Vous vivez (politesse)."
+      "explanation": "You live — Tu vis / Vous vivez (politesse). Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "rc8-c3-2",
@@ -1370,7 +1370,7 @@
       "answers": [
         "lives"
       ],
-      "explanation": "He / She / It lives — Il/elle vit."
+      "explanation": "He / She / It lives — Il/elle vit. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : lives."
     },
     {
       "id": "rc8-c3-3",
@@ -1380,7 +1380,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "We live — Nous vivons."
+      "explanation": "We live — Nous vivons. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "rc8-c3-4",
@@ -1390,7 +1390,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "You (pluriel) live — Vous vivez."
+      "explanation": "You (pluriel) live — Vous vivez. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "rc8-c3-5",
@@ -1400,7 +1400,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "They live — Ils/elles vivent."
+      "explanation": "They live — Ils/elles vivent. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "rc8-c4-0",
@@ -1410,7 +1410,7 @@
       "answers": [
         "work"
       ],
-      "explanation": "I work — Je travaille."
+      "explanation": "I work — Je travaille. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base work. Réponse attendue : work."
     },
     {
       "id": "rc8-c4-1",
@@ -1420,7 +1420,7 @@
       "answers": [
         "work"
       ],
-      "explanation": "You work — Tu travailles / Vous travaillez (politesse)."
+      "explanation": "You work — Tu travailles / Vous travaillez (politesse). Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base work. Réponse attendue : work."
     },
     {
       "id": "rc8-c4-2",
@@ -1430,7 +1430,7 @@
       "answers": [
         "works"
       ],
-      "explanation": "He / She / It works — Il/elle travaille."
+      "explanation": "He / She / It works — Il/elle travaille. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base work. Réponse attendue : works."
     },
     {
       "id": "rc8-c4-3",
@@ -1440,7 +1440,7 @@
       "answers": [
         "work"
       ],
-      "explanation": "We work — Nous travaillons."
+      "explanation": "We work — Nous travaillons. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base work. Réponse attendue : work."
     },
     {
       "id": "rc8-c4-4",
@@ -1450,7 +1450,7 @@
       "answers": [
         "work"
       ],
-      "explanation": "You (pluriel) work — Vous travaillez."
+      "explanation": "You (pluriel) work — Vous travaillez. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base work. Réponse attendue : work."
     },
     {
       "id": "rc8-c4-5",
@@ -1460,7 +1460,7 @@
       "answers": [
         "work"
       ],
-      "explanation": "They work — Ils/elles travaillent."
+      "explanation": "They work — Ils/elles travaillent. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base work. Réponse attendue : work."
     },
     {
       "id": "rc8-c5-0",
@@ -1470,7 +1470,7 @@
       "answers": [
         "study"
       ],
-      "explanation": "I study — J’étudie."
+      "explanation": "I study — J’étudie. Avec he/she/it, consonne + y devient ies ; ailleurs study reste inchangé. Réponse attendue : study."
     },
     {
       "id": "rc8-c5-1",
@@ -1480,7 +1480,7 @@
       "answers": [
         "study"
       ],
-      "explanation": "You study — Tu étudies / Vous étudiez (politesse)."
+      "explanation": "You study — Tu étudies / Vous étudiez (politesse). Avec he/she/it, consonne + y devient ies ; ailleurs study reste inchangé. Réponse attendue : study."
     },
     {
       "id": "rc8-c5-2",
@@ -1490,7 +1490,7 @@
       "answers": [
         "studies"
       ],
-      "explanation": "He / She / It studies — Il/elle étudie."
+      "explanation": "He / She / It studies — Il/elle étudie. Avec he/she/it, consonne + y devient ies ; ailleurs study reste inchangé. Réponse attendue : studies."
     },
     {
       "id": "rc8-c5-3",
@@ -1500,7 +1500,7 @@
       "answers": [
         "study"
       ],
-      "explanation": "We study — Nous étudions."
+      "explanation": "We study — Nous étudions. Avec he/she/it, consonne + y devient ies ; ailleurs study reste inchangé. Réponse attendue : study."
     },
     {
       "id": "rc8-c5-4",
@@ -1510,7 +1510,7 @@
       "answers": [
         "study"
       ],
-      "explanation": "You (pluriel) study — Vous étudiez."
+      "explanation": "You (pluriel) study — Vous étudiez. Avec he/she/it, consonne + y devient ies ; ailleurs study reste inchangé. Réponse attendue : study."
     },
     {
       "id": "rc8-c5-5",
@@ -1520,7 +1520,7 @@
       "answers": [
         "study"
       ],
-      "explanation": "They study — Ils/elles étudient."
+      "explanation": "They study — Ils/elles étudient. Avec he/she/it, consonne + y devient ies ; ailleurs study reste inchangé. Réponse attendue : study."
     }
   ],
   "scripts": [],
@@ -1533,7 +1533,7 @@
       "answers": [
         "demain"
       ],
-      "explanation": "Réponse : demain"
+      "explanation": "Tomorrow désigne le lendemain ; yesterday désigne la veille."
     },
     {
       "id": "en-audit-v2-fr",
@@ -1543,7 +1543,7 @@
       "answers": [
         "maintenant"
       ],
-      "explanation": "Réponse : maintenant"
+      "explanation": "Now signifie maintenant, contrairement à later (plus tard)."
     },
     {
       "id": "en-audit-v3-fr",
@@ -1598,7 +1598,7 @@
       "answers": [
         "Good night"
       ],
-      "explanation": "Formule de départ le soir."
+      "explanation": "Good night se dit en prenant congé le soir ou avant de dormir, pas pour saluer en arrivant."
     },
     {
       "id": "exam-v8",
@@ -1609,7 +1609,7 @@
         "Job",
         "Employment"
       ],
-      "explanation": "Job désigne un emploi."
+      "explanation": "Job désigne un emploi ; work peut désigner le travail en général."
     },
     {
       "id": "exam-v9",
@@ -1639,7 +1639,7 @@
       "answers": [
         "is"
       ],
-      "explanation": "Tom prend is."
+      "explanation": "Tom est un sujet singulier : be devient is. Réponse de référence : is."
     },
     {
       "id": "exam-g2",
@@ -1649,7 +1649,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "Anna and I équivaut à we."
+      "explanation": "Anna and I correspond à we : be devient are. Réponse de référence : are."
     },
     {
       "id": "exam-g3",
@@ -1659,7 +1659,7 @@
       "answers": [
         "has"
       ],
-      "explanation": "Have devient has."
+      "explanation": "Have devient has avec un sujet singulier à la troisième personne. Réponse de référence : has."
     },
     {
       "id": "exam-g4",
@@ -1669,7 +1669,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "They prend la base."
+      "explanation": "Avec they, le présent simple conserve la base verbale. Réponse de référence : live."
     },
     {
       "id": "exam-g5",
@@ -1679,7 +1679,7 @@
       "answers": [
         "works"
       ],
-      "explanation": "Troisième personne : -s."
+      "explanation": "Au présent simple affirmatif, he/she/it exige généralement -s. Réponse de référence : works."
     },
     {
       "id": "exam-g6",
@@ -1689,7 +1689,7 @@
       "answers": [
         "Does"
       ],
-      "explanation": "Does avec your brother."
+      "explanation": "Your brother correspond à he : la question utilise does. Réponse de référence : Does."
     },
     {
       "id": "exam-g7",
@@ -1699,7 +1699,7 @@
       "answers": [
         "study"
       ],
-      "explanation": "Après doesn't, base verbale."
+      "explanation": "Does porte déjà la marque de troisième personne : le verbe reste à la base. Réponse de référence : study."
     },
     {
       "id": "exam-g8",
@@ -1709,7 +1709,7 @@
       "answers": [
         "an"
       ],
-      "explanation": "Office commence par un son voyelle."
+      "explanation": "An précède un son vocalique, comme celui de office. Réponse de référence : an."
     },
     {
       "id": "exam-g9-stab",
@@ -1719,7 +1719,7 @@
       "answers": [
         "Where"
       ],
-      "explanation": "Where ... from."
+      "explanation": "Where demande le lieu ; from indique ici la provenance. Réponse de référence : Where."
     },
     {
       "id": "exam-g10",
@@ -1729,7 +1729,7 @@
       "answers": [
         "am"
       ],
-      "explanation": "L’âge utilise be."
+      "explanation": "En anglais, on exprime l’âge avec be, et non have. Réponse de référence : am."
     },
     {
       "id": "exam-r1",

@@ -1,0 +1,113 @@
+{
+  "readingListening": [
+    [
+      "en-A1-2",
+      "v80-er0",
+      "Nora a deux sœurs"
+    ],
+    [
+      "en-A1-2",
+      "v80-er2",
+      "Ils vivent à Dublin"
+    ],
+    [
+      "en-A1-2",
+      "v80-el0",
+      "Elle a sept ans"
+    ],
+    [
+      "en-A1-2",
+      "v80-el2",
+      "Quatre petits-enfants"
+    ],
+    [
+      "en-A1-5",
+      "ex-reading-23",
+      "Elle marche jusqu’à la station de métro"
+    ],
+    [
+      "en-A1-5",
+      "ex-listening-35",
+      "Elle est en face de la banque"
+    ],
+    [
+      "en-A1-4",
+      "ex-listening-37",
+      "Ils règlent par carte"
+    ],
+    [
+      "pt-BR-A1-2",
+      "v80-er6",
+      "Clara a deux cousines"
+    ],
+    [
+      "pt-BR-A1-2",
+      "v80-er9",
+      "Six personnes"
+    ],
+    [
+      "pt-BR-A1-2",
+      "v80-el1",
+      "Quatre cousins"
+    ],
+    [
+      "pt-BR-A1-5",
+      "exam-reading-24",
+      "En marchant"
+    ],
+    [
+      "pt-BR-A1-5",
+      "exam-listening-34",
+      "Du côté droit"
+    ],
+    [
+      "pt-BR-A1-5",
+      "exam-listening-37",
+      "L’école est à côté du parc"
+    ],
+    [
+      "es-A1-2",
+      "v80-er2",
+      "Trois personnes"
+    ],
+    [
+      "es-A1-2",
+      "v80-er9",
+      "Six ans"
+    ],
+    [
+      "es-A1-2",
+      "v80-el1",
+      "Sept petits-enfants"
+    ],
+    [
+      "ja-A1-2",
+      "ja80-er7",
+      "Trois sœurs cadettes"
+    ],
+    [
+      "ja-A1-2",
+      "ja80-el0",
+      "Deux frères cadets"
+    ],
+    [
+      "ja-A1-5",
+      "ja5-e33",
+      "Voie numéro cinq"
+    ]
+  ],
+  "writingUnits": [
+    [
+      "es-A1-3",
+      "ex-writing-31",
+      1,
+      "Yo leo en la tarde"
+    ],
+    [
+      "ja-A1-3",
+      "ja3-e31",
+      0,
+      "８時におきます"
+    ]
+  ]
+}

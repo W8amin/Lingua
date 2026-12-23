@@ -26,7 +26,7 @@
     },
     {
       "title": "Les possessifs",
-      "text": "Meu, minha, meus, minhas s’accordent avec ce qui est possédé, non avec le sexe du possesseur : Ana dit meu pai et Pedro dit minha mãe. Nosso/nossa/nossos/nossas signifient notre/nos. Seu/sua peut désigner votre ou son ; dele/dela après le nom précise le possesseur : a irmã dela. Au Brésil, l’article devant le possessif est souvent facultatif : minha mãe ou a minha mãe.",
+      "text": "Meu, minha, meus, minhas s’accordent avec ce qui est possédé, non avec le sexe du possesseur : Ana dit meu pai et Pedro dit minha mãe. Nosso/nossa/nossos/nossas signifient notre/nos. Seu/sua peut désigner votre ou son ; dele/dela après le nom précise le possesseur : a irmã dela. Au Brésil, l’article devant le possessif est souvent facultatif : minha mãe ou a minha mãe.\n\nPoint de consolidation : Dans minha, nh représente le son de gn dans montagne. Compare minha mãe et meu pai : le possessif dépend du nom possédé.",
       "audioExamples": [
         "Meu tio mora aqui.",
         "Nossa avó fala português.",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Genre, pluriel et nombres",
-      "text": "Un frère : um irmão ; une sœur : uma irmã. Les pluriels sont irmãos et irmãs. Deux devient dois devant un masculin et duas devant un féminin. Les adjectifs pequeno/pequena et casado/casada s’accordent ; grande ne change pas au singulier selon le genre, mais devient grandes au pluriel. Os pais désigne les parents ; parentes désigne la parenté au sens large.\nNombres de zéro à dix : zero (0), um/uma (1), dois/duas (2), três (3), quatro (4), cinco (5), seis (6), sete (7), oito (8), nove (9), dez (10). Vinte = vingt. Exemples : uma filha, dois filhos, duas filhas. Pour demander l’âge : Quantos anos você tem?",
+      "text": "Un frère : um irmão ; une sœur : uma irmã. Les pluriels sont irmãos et irmãs. Deux devient dois devant un masculin et duas devant un féminin. Les adjectifs pequeno/pequena et casado/casada s’accordent ; grande ne change pas au singulier selon le genre, mais devient grandes au pluriel. Os pais désigne les parents ; parentes désigne la parenté au sens large.\nNombres de zéro à dix : zero (0), um/uma (1), dois/duas (2), três (3), quatro (4), cinco (5), seis (6), sete (7), oito (8), nove (9), dez (10). Vinte = vingt. Exemples : uma filha, dois filhos, duas filhas. Pour demander l’âge : Quantos anos você tem?\n\nComplément de révision : Animaux domestiques : um cachorro (ou um cão) = un chien ; um gato = un chat. Tenho um gato. Professeur : um professor, uma professora. Exemples : Minha mãe é professora. Meu irmão tem um cachorro.",
       "audioExamples": [
         "Tenho duas irmãs.",
         "Meus pais são casados.",
@@ -102,7 +102,7 @@
     },
     {
       "title": "Dialogue 3 — Au travail",
-      "text": "Nina : Você mora com sua família? — Tu habites avec ta famille ?\nCaio : Não, moro sozinho. Minha família mora em Salvador. — Non, je vis seul. Ma famille habite à Salvador.\nNina : Entendi. — Je comprends.\nAu Brésil, você est courant entre collègues ; dans un contexte plus formel, o senhor/a senhora peut convenir. Parler de sa famille reste facultatif.\nSituation professionnelle : lors d’une présentation d’équipe, Este é meu colega. Ele trabalha com dados (Voici mon collègue. Il travaille dans les données). Dans un commerce : Você conhece a gerente? (Connais-tu la responsable ?). Ne demande pas de renseignements familiaux personnels sans raison.",
+      "text": "Nina : Você mora com sua família? — Tu habites avec ta famille ?\nCaio : Não, moro sozinho. Minha família mora em Salvador. — Non, je vis seul. Ma famille habite à Salvador.\nNina : Entendi. — Je comprends.\nAu Brésil, você est courant entre collègues ; dans un contexte plus formel, o senhor/a senhora peut convenir. Parler de sa famille reste facultatif.\nSituation professionnelle : lors d’une présentation d’équipe, Este é meu colega. Ele trabalha com dados (Voici mon collègue. Il travaille dans les données). Dans un commerce : Você conhece a gerente? (Connais-tu la responsable ?). Ne demande pas de renseignements familiaux personnels sans raison.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "Você mora com sua família?",
         "Não, moro sozinho.",
@@ -933,7 +933,7 @@
       "answers": [
         "tenho"
       ],
-      "explanation": "Eu se conjugue avec tenho au présent."
+      "explanation": "Eu se conjugue avec tenho au présent. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tenho."
     },
     {
       "id": "c2-0-1",
@@ -943,7 +943,7 @@
       "answers": [
         "tem"
       ],
-      "explanation": "Você se conjugue avec tem au présent."
+      "explanation": "Você se conjugue avec tem au présent. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tem."
     },
     {
       "id": "c2-0-2",
@@ -953,7 +953,7 @@
       "answers": [
         "temos"
       ],
-      "explanation": "Nós se conjugue avec temos au présent."
+      "explanation": "Nós se conjugue avec temos au présent. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : temos."
     },
     {
       "id": "c2-0-3",
@@ -963,7 +963,7 @@
       "answers": [
         "têm"
       ],
-      "explanation": "Vocês se conjugue avec têm au présent."
+      "explanation": "Vocês se conjugue avec têm au présent. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : têm."
     },
     {
       "id": "c2-0-4",
@@ -973,7 +973,7 @@
       "answers": [
         "tem"
       ],
-      "explanation": "Ele / Ela se conjugue avec tem au présent."
+      "explanation": "Ele / Ela se conjugue avec tem au présent. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tem."
     },
     {
       "id": "c2-0-5",
@@ -983,7 +983,7 @@
       "answers": [
         "têm"
       ],
-      "explanation": "Eles / Elas se conjugue avec têm au présent."
+      "explanation": "Eles / Elas se conjugue avec têm au présent. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : têm."
     },
     {
       "id": "c2-1-0",
@@ -993,7 +993,7 @@
       "answers": [
         "moro"
       ],
-      "explanation": "Eu se conjugue avec moro au présent."
+      "explanation": "Eu se conjugue avec moro au présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moro."
     },
     {
       "id": "c2-1-1",
@@ -1003,7 +1003,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "Você se conjugue avec mora au présent."
+      "explanation": "Você se conjugue avec mora au présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : mora."
     },
     {
       "id": "c2-1-2",
@@ -1013,7 +1013,7 @@
       "answers": [
         "moramos"
       ],
-      "explanation": "Nós se conjugue avec moramos au présent."
+      "explanation": "Nós se conjugue avec moramos au présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moramos."
     },
     {
       "id": "c2-1-3",
@@ -1023,7 +1023,7 @@
       "answers": [
         "moram"
       ],
-      "explanation": "Vocês se conjugue avec moram au présent."
+      "explanation": "Vocês se conjugue avec moram au présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moram."
     },
     {
       "id": "c2-1-4",
@@ -1033,7 +1033,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "Ele / Ela se conjugue avec mora au présent."
+      "explanation": "Ele / Ela se conjugue avec mora au présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : mora."
     },
     {
       "id": "c2-1-5",
@@ -1043,7 +1043,7 @@
       "answers": [
         "moram"
       ],
-      "explanation": "Eles / Elas se conjugue avec moram au présent."
+      "explanation": "Eles / Elas se conjugue avec moram au présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moram."
     },
     {
       "id": "c2-2-0",
@@ -1053,7 +1053,7 @@
       "answers": [
         "sou"
       ],
-      "explanation": "Eu se conjugue avec sou au présent."
+      "explanation": "Eu se conjugue avec sou au présent. Ser est irrégulier : mémorise chaque forme. Réponse attendue : sou."
     },
     {
       "id": "c2-2-1",
@@ -1063,7 +1063,7 @@
       "answers": [
         "é"
       ],
-      "explanation": "Você se conjugue avec é au présent."
+      "explanation": "Você se conjugue avec é au présent. Ser est irrégulier : mémorise chaque forme. Réponse attendue : é."
     },
     {
       "id": "c2-2-2",
@@ -1073,7 +1073,7 @@
       "answers": [
         "somos"
       ],
-      "explanation": "Nós se conjugue avec somos au présent."
+      "explanation": "Nós se conjugue avec somos au présent. Ser est irrégulier : mémorise chaque forme. Réponse attendue : somos."
     },
     {
       "id": "c2-2-3",
@@ -1083,7 +1083,7 @@
       "answers": [
         "são"
       ],
-      "explanation": "Vocês se conjugue avec são au présent."
+      "explanation": "Vocês se conjugue avec são au présent. Ser est irrégulier : mémorise chaque forme. Réponse attendue : são."
     },
     {
       "id": "c2-2-4",
@@ -1093,7 +1093,7 @@
       "answers": [
         "é"
       ],
-      "explanation": "Ele / Ela se conjugue avec é au présent."
+      "explanation": "Ele / Ela se conjugue avec é au présent. Ser est irrégulier : mémorise chaque forme. Réponse attendue : é."
     },
     {
       "id": "c2-2-5",
@@ -1103,7 +1103,7 @@
       "answers": [
         "são"
       ],
-      "explanation": "Eles / Elas se conjugue avec são au présent."
+      "explanation": "Eles / Elas se conjugue avec são au présent. Ser est irrégulier : mémorise chaque forme. Réponse attendue : são."
     },
     {
       "id": "l4",
@@ -1235,7 +1235,7 @@
       "answers": [
         "tens"
       ],
-      "explanation": "Tu tens — Tu as"
+      "explanation": "Tu tens — Tu as. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tens."
     },
     {
       "id": "rc6-conj-0-5",
@@ -1245,7 +1245,7 @@
       "answers": [
         "tem"
       ],
-      "explanation": "A gente tem — Nous avons"
+      "explanation": "A gente tem — Nous avons. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tem."
     },
     {
       "id": "rc6-conj-1-1",
@@ -1255,7 +1255,7 @@
       "answers": [
         "moras"
       ],
-      "explanation": "Tu moras — Tu habites"
+      "explanation": "Tu moras — Tu habites. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moras."
     },
     {
       "id": "rc6-conj-1-5",
@@ -1265,7 +1265,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "A gente mora — Nous habitons"
+      "explanation": "A gente mora — Nous habitons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : mora."
     },
     {
       "id": "rc6-conj-2-1",
@@ -1275,7 +1275,7 @@
       "answers": [
         "és"
       ],
-      "explanation": "Tu és — Tu es"
+      "explanation": "Tu és — Tu es. Ser est irrégulier : mémorise chaque forme. Réponse attendue : és."
     },
     {
       "id": "rc6-conj-2-5",
@@ -1285,7 +1285,7 @@
       "answers": [
         "é"
       ],
-      "explanation": "A gente é — Nous sommes"
+      "explanation": "A gente é — Nous sommes. Ser est irrégulier : mémorise chaque forme. Réponse attendue : é."
     }
   ],
   "exam": [
@@ -1340,7 +1340,8 @@
       "prompt": "Traduis en français : a esposa",
       "answers": [
         "l’épouse",
-        "la femme"
+        "la femme",
+        "épouse"
       ],
       "explanation": "a esposa — l’épouse"
     },
@@ -1370,7 +1371,8 @@
       "kind": "text",
       "prompt": "Traduis en français : a foto",
       "answers": [
-        "la photo"
+        "la photo",
+        "photo"
       ],
       "explanation": "a foto — la photo"
     },
@@ -1382,7 +1384,7 @@
       "answers": [
         "célibataire"
       ],
-      "explanation": "solteiro — célibataire"
+      "explanation": "Solteiro est masculin ; solteira est féminin."
     },
     {
       "id": "v80-ev9-reverse",
@@ -1403,7 +1405,7 @@
       "answers": [
         "têm"
       ],
-      "explanation": "Vocês exige têm."
+      "explanation": "Vocês prend la troisième personne du pluriel de ter : têm, avec accent circonflexe. Réponse de référence : têm."
     },
     {
       "id": "v80-eg1",
@@ -1413,7 +1415,7 @@
       "answers": [
         "nossas"
       ],
-      "explanation": "Féminin pluriel."
+      "explanation": "Le possessif s’accorde avec netas, féminin pluriel. Réponse de référence : nossas."
     },
     {
       "id": "v80-eg2",
@@ -1423,7 +1425,7 @@
       "answers": [
         "meu"
       ],
-      "explanation": "Masculin singulier."
+      "explanation": "Le possessif s’accorde avec marido, masculin singulier. Réponse de référence : meu."
     },
     {
       "id": "v80-eg3",
@@ -1433,7 +1435,7 @@
       "answers": [
         "duas"
       ],
-      "explanation": "Féminin pluriel."
+      "explanation": "Duas est la forme féminine de dois devant filhas. Réponse : duas."
     },
     {
       "id": "v80-eg4",
@@ -1443,7 +1445,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "Sujet singulier."
+      "explanation": "Le verbe s’accorde avec le sujet singulier. Réponse de référence : mora."
     },
     {
       "id": "v80-eg5",
@@ -1453,7 +1455,7 @@
       "answers": [
         "solteiros"
       ],
-      "explanation": "Masculin pluriel."
+      "explanation": "Le possessif ou adjectif prend ici le masculin pluriel du nom. Réponse de référence : solteiros."
     },
     {
       "id": "v80-eg6",
@@ -1467,7 +1469,7 @@
         "Não tem irmã.",
         "Não tem irmãs."
       ],
-      "explanation": "Não avant tem."
+      "explanation": "Não se place avant tem pour nier la possession. Réponse de référence : Ele não tem irmã.."
     },
     {
       "id": "v80-eg7",
@@ -1477,7 +1479,7 @@
       "answers": [
         "Quantos"
       ],
-      "explanation": "Masculin pluriel."
+      "explanation": "Quantos s’accorde avec primos, masculin pluriel, pour demander combien. Réponse : Quantos."
     },
     {
       "id": "v80-eg8",
@@ -1487,7 +1489,7 @@
       "answers": [
         "somos"
       ],
-      "explanation": "Nós exige somos."
+      "explanation": "Ser avec nós donne somos. Réponse de référence : somos."
     },
     {
       "id": "v80-eg9",
@@ -1497,120 +1499,122 @@
       "answers": [
         "dele"
       ],
-      "explanation": "Dele indique le possesseur."
+      "explanation": "Dele désigne un possesseur masculin et évite l’ambiguïté de seu. Réponse de référence : dele."
     },
     {
       "id": "v80-er0",
       "section": "reading",
       "kind": "text",
-      "prompt": "Paula mora em Belém com a mãe.\nDans quelle ville habite Paula ? Réponds en français.",
+      "prompt": "Paula mora em Belém com a mãe. Seu irmão Rafael tem uma filha e dois filhos. Paula tem amigos: Bruno, Lúcia e Eva. A tia de Bruno é casada. Lúcia não tem irmãos. O avô de Eva mora sozinho.\nDans quelle ville habite Paula ? Réponds en français.",
       "answers": [
         "Belém",
         "Elle habite à Belém"
       ],
-      "explanation": "Dans le texte : « Paula mora em Belém com a mãe. ». Le texte indique : Paula mora em Belém com a mãe. Réponse : Belém"
+      "explanation": "Indice : « Paula mora em Belém ». Réponse : Belém."
     },
     {
       "id": "v80-er1",
       "section": "reading",
       "kind": "text",
-      "prompt": "Rafael tem uma filha e dois filhos.\nCombien a-t-il d’enfants ? Réponds en français.",
+      "prompt": "Paula mora em Belém com a mãe. Seu irmão Rafael tem uma filha e dois filhos. Paula tem amigos: Bruno, Lúcia e Eva. A tia de Bruno é casada. Lúcia não tem irmãos. O avô de Eva mora sozinho.\nCombien Rafael a-t-il d’enfants ? Réponds en français.",
       "answers": [
         "trois",
         "3",
         "Il a trois enfants"
       ],
-      "explanation": "Dans le texte : « Rafael tem uma filha e dois filhos. ». Le texte indique : Rafael tem uma filha e dois filhos. Réponse : trois"
+      "explanation": "Indice : « uma filha e dois filhos ». Réponse : trois."
     },
     {
       "id": "v80-er2",
       "section": "reading",
       "kind": "text",
-      "prompt": "A tia de Bruno é casada.\nQuel est son état civil ? Réponds en français.",
+      "prompt": "Paula mora em Belém com a mãe. Seu irmão Rafael tem uma filha e dois filhos. Paula tem amigos: Bruno, Lúcia e Eva. A tia de Bruno é casada. Lúcia não tem irmãos. O avô de Eva mora sozinho.\nQuel est l’état civil de la tante de Bruno ? Réponds en français.",
       "answers": [
         "mariée",
         "elle est mariée"
       ],
-      "explanation": "Dans le texte : « A tia de Bruno é casada. ». Le texte indique : A tia de Bruno é casada. Réponse : mariée"
+      "explanation": "Indice : « A tia de Bruno é casada ». Réponse : mariée."
     },
     {
       "id": "v80-er3",
       "section": "reading",
       "kind": "text",
-      "prompt": "Lúcia não tem irmãos.\nA-t-elle des frères ou sœurs ? Réponds en français.",
+      "prompt": "Paula mora em Belém com a mãe. Seu irmão Rafael tem uma filha e dois filhos. Paula tem amigos: Bruno, Lúcia e Eva. A tia de Bruno é casada. Lúcia não tem irmãos. O avô de Eva mora sozinho.\nLúcia a-t-elle des frères ou sœurs ? Réponds en français.",
       "answers": [
         "non",
         "non, elle n’en a pas"
       ],
-      "explanation": "Dans le texte : « Lúcia não tem irmãos. ». Le texte indique : Lúcia não tem irmãos. Réponse : non"
+      "explanation": "Indice : « Lúcia não tem irmãos ». Réponse : non."
     },
     {
       "id": "v80-er4",
       "section": "reading",
       "kind": "text",
-      "prompt": "O avô de Eva mora sozinho.\nAvec qui vit son grand-père ? Réponds en français.",
+      "prompt": "Paula mora em Belém com a mãe. Seu irmão Rafael tem uma filha e dois filhos. Paula tem amigos: Bruno, Lúcia e Eva. A tia de Bruno é casada. Lúcia não tem irmãos. O avô de Eva mora sozinho.\nAvec qui vit le grand-père d’Eva ? Réponds en français.",
       "answers": [
         "seul",
         "il vit seul",
         "personne"
       ],
-      "explanation": "Dans le texte : « O avô de Eva mora sozinho. ». Le texte indique : O avô de Eva mora sozinho. Réponse : seul"
+      "explanation": "Indice : « O avô de Eva mora sozinho ». Réponse : seul."
     },
     {
       "id": "v80-er5",
       "section": "reading",
       "kind": "text",
-      "prompt": "Marcos e Ana são vizinhos.\nQuel est leur lien ? Réponds en français.",
+      "prompt": "Meu nome é Joana. Minha família tem seis pessoas. Meu pai fala francês e minha mãe fala português. Marcos e Ana são vizinhos. Clara tem duas primas em Recife. Pedro mora com a esposa.\nQuel lien unit Marcos et Ana ? Réponds en français.",
       "answers": [
         "voisins",
         "ils sont voisins"
       ],
-      "explanation": "Dans le texte : « Marcos e Ana são vizinhos. ». Le texte indique : Marcos e Ana são vizinhos. Réponse : voisins"
+      "explanation": "Indice : « Marcos e Ana são vizinhos ». Réponse : voisins."
     },
     {
       "id": "v80-er6",
       "section": "reading",
       "kind": "text",
-      "prompt": "Clara tem duas primas em Recife.\nCombien de cousines à Recife ? Réponds en français.",
+      "prompt": "Meu nome é Joana. Minha família tem seis pessoas. Meu pai fala francês e minha mãe fala português. Marcos e Ana são vizinhos. Clara tem duas primas em Recife. Pedro mora com a esposa.\nCombien Clara a-t-elle de cousines à Recife ? Réponds en français.",
       "answers": [
         "deux",
-        "2"
+        "2",
+        "Clara a deux cousines"
       ],
-      "explanation": "Dans le texte : « Clara tem duas primas em Recife. ». Le texte indique : Clara tem duas primas em Recife. Réponse : deux"
+      "explanation": "Indice : « duas primas em Recife ». Réponse : deux."
     },
     {
       "id": "v80-er7",
       "section": "reading",
       "kind": "text",
-      "prompt": "Meu pai fala francês e minha mãe fala português.\nQuelle langue parle la mère ? Réponds en français.",
+      "prompt": "Meu nome é Joana. Minha família tem seis pessoas. Meu pai fala francês e minha mãe fala português. Marcos e Ana são vizinhos. Clara tem duas primas em Recife. Pedro mora com a esposa.\nQuelle langue parle la mère du narrateur ? Réponds en français.",
       "answers": [
         "portugais",
         "le portugais"
       ],
-      "explanation": "Dans le texte : « Meu pai fala francês e minha mãe fala português. ». Le texte indique : Meu pai fala francês e minha mãe fala português. Réponse : portugais"
+      "explanation": "Indice : « minha mãe fala português ». Réponse : portugais."
     },
     {
       "id": "v80-er8",
       "section": "reading",
       "kind": "text",
-      "prompt": "Pedro mora com a esposa.\nAvec qui vit Pedro ? Réponds en français.",
+      "prompt": "Meu nome é Joana. Minha família tem seis pessoas. Meu pai fala francês e minha mãe fala português. Marcos e Ana são vizinhos. Clara tem duas primas em Recife. Pedro mora com a esposa.\nAvec qui vit Pedro ? Réponds en français.",
       "answers": [
         "sa femme",
         "son épouse",
         "Avec sa femme"
       ],
-      "explanation": "Dans le texte : « Pedro mora com a esposa. ». Le texte indique : Pedro mora com a esposa. Réponse : sa femme"
+      "explanation": "Indice : « Pedro mora com a esposa ». Réponse : sa femme."
     },
     {
       "id": "v80-er9",
       "section": "reading",
       "kind": "text",
-      "prompt": "A família de Joana tem seis pessoas.\nCombien de personnes ? Réponds en français.",
+      "prompt": "Meu nome é Joana. Minha família tem seis pessoas. Meu pai fala francês e minha mãe fala português. Marcos e Ana são vizinhos. Clara tem duas primas em Recife. Pedro mora com a esposa.\nCombien de personnes compte la famille de Joana ? Réponds en français.",
       "answers": [
         "six",
-        "6"
+        "6",
+        "Six personnes"
       ],
-      "explanation": "Dans le texte : « A família de Joana tem seis pessoas. ». Le texte indique : A família de Joana tem seis pessoas. Réponse : six"
+      "explanation": "Indice : « Minha família tem seis pessoas ». Réponse : six."
     },
     {
       "id": "v80-ew0",
@@ -1676,7 +1680,8 @@
       "prompt": "Écoute puis réponds en français : Combien de cousins a la personne ?",
       "answers": [
         "quatre",
-        "4"
+        "4",
+        "Quatre cousins"
       ],
       "explanation": "Dans l’audio : « Tenho quatro primos. ». Tenho quatro primos. — quatre",
       "audio": "Tenho quatro primos."
@@ -1717,7 +1722,7 @@
         "non",
         "non, elle n’en a pas"
       ],
-      "explanation": "Não tenho netos. — non",
+      "explanation": "Dans l’extrait « Não tenho netos. », repère l’information demandée. Réponse : non.",
       "audio": "Não tenho netos."
     },
     {
@@ -1729,7 +1734,7 @@
         "Meu primo é solteiro.",
         "O meu primo é solteiro."
       ],
-      "explanation": "Modèle : Meu primo é solteiro."
+      "explanation": "Meu s’accorde avec primo ; solteiro est masculin. Réponse de référence : Meu primo é solteiro."
     },
     {
       "id": "v80-es1",
@@ -1738,9 +1743,10 @@
       "prompt": "Dis à voix haute puis transcris : As-tu des enfants ?",
       "answers": [
         "Você tem filhos?",
-        "Tu tens filhos?"
+        "Tu tens filhos?",
+        "Tem filhos?"
       ],
-      "explanation": "Modèle : Você tem filhos?"
+      "explanation": "Você prend tem à la troisième personne du singulier. Réponse de référence : Você tem filhos?"
     },
     {
       "id": "v80-es2",
@@ -1763,7 +1769,7 @@
         "Nós temos três vizinhos.",
         "A gente tem três vizinhos."
       ],
-      "explanation": "Modèle : Temos três vizinhos."
+      "explanation": "Temos correspond à nós ; três indique le nombre. Réponse de référence : Temos três vizinhos."
     },
     {
       "id": "v80-es4",
@@ -1780,7 +1786,7 @@
         "Eu vivo com minha irmã.",
         "Eu vivo com a minha irmã."
       ],
-      "explanation": "Modèle : Moro com minha irmã."
+      "explanation": "Moro correspond à eu ; com indique l’accompagnement. Réponse de référence : Moro com minha irmã."
     }
   ]
 }

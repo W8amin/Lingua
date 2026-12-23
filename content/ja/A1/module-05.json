@@ -31,7 +31,7 @@
     },
     {
       "title": "場所 — Localiser",
-      "text": "あります indique la présence d’un objet ou lieu ; います celle d’une personne ou d’un animal. Lieu + に + nom + が + あります introduit une existence. Nom + は + lieu + に + あります localise un élément connu. 駅の前 signifie devant la gare : の relie le repère au nom de position. 右, 左, 隣, 近く, 前, 後ろ sont des noms de position.",
+      "text": "あります indique la présence d’un objet ou lieu ; います celle d’une personne ou d’un animal. Lieu + に + nom + が + あります introduit une existence. Nom + は + lieu + に + あります localise un élément connu. 駅の前 signifie devant la gare : の relie le repère au nom de position. 右, 左, 隣, 近く, 前, 後ろ sont des noms de position.\n\nPoint de consolidation : Dans 切符（きっぷ）, le petit っ marque une fermeture avant p. 行く devient 行って, exception à la transformation habituelle des verbes en く.",
       "audioExamples": [
         "駅の前に銀行があります。",
         "ホテルは駅の隣にあります。",
@@ -132,7 +132,7 @@
     },
     {
       "title": "切符 — Acheter un billet",
-      "text": "Dialogue : destination + まで signifie jusqu’à. 片道 est un aller simple, 往復 un aller-retour. 切符を一枚ください demande un billet ; 枚 compte les objets plats : 一枚 いちまい, 二枚 にまい, 三枚 さんまい. Les prix en 円 sont des yens. Les cartes de transport rechargeables sont courantes, mais ne remplacent pas nécessairement les billets ou réservations de tous les trains.\n\n客：京都までの切符を二枚ください。駅員：片道ですか。客：はい、片道でお願いします。 — Deux billets pour Kyoto. Aller simple ? Oui, aller simple.",
+      "text": "Dialogue : destination + まで signifie jusqu’à. 片道 est un aller simple, 往復 un aller-retour. 切符を一枚ください demande un billet ; 枚 compte les objets plats : 一枚 いちまい, 二枚 にまい, 三枚 さんまい. Les prix en 円 sont des yens. Les cartes de transport rechargeables sont courantes, mais ne remplacent pas nécessairement les billets ou réservations de tous les trains.\n\n客：京都までの切符を二枚ください。駅員：片道ですか。客：はい、片道でお願いします。 — Deux billets pour Kyoto. Aller simple ? Oui, aller simple.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "京都までの切符を一枚ください。",
         "片道ですか。",
@@ -1518,7 +1518,7 @@
         "行って",
         "いって"
       ],
-      "explanation": "Forme en て : 行って ; ください ajoute une demande polie."
+      "explanation": "行く est une exception : sa forme en て est 行って, et non 行いて. La consigne demande cette forme seule. exception : 行く devient 行って. Écris uniquement la forme en て (ou で). Réponse attendue : 行って."
     },
     {
       "id": "ja-A1-5-lab-02",
@@ -1529,7 +1529,7 @@
         "行ってください",
         "いってください"
       ],
-      "explanation": "Forme en て : 行って ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 行って ; ください ajoute une demande polie. exception : 行く devient 行って. Ajoute ください pour une demande polie. Réponse attendue : 行ってください."
     },
     {
       "id": "ja-A1-5-lab-03",
@@ -1540,7 +1540,7 @@
         "曲がって",
         "まがって"
       ],
-      "explanation": "Forme en て : 曲がって ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 曲がって ; ください ajoute une demande polie. verbe godan : る devient って. Écris uniquement la forme en て (ou で). Réponse attendue : 曲がって."
     },
     {
       "id": "ja-A1-5-lab-04",
@@ -1551,7 +1551,7 @@
         "曲がってください",
         "まがってください"
       ],
-      "explanation": "Forme en て : 曲がって ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 曲がって ; ください ajoute une demande polie. verbe godan : る devient って. Ajoute ください pour une demande polie. Réponse attendue : 曲がってください."
     },
     {
       "id": "ja-A1-5-lab-05",
@@ -1562,7 +1562,7 @@
         "渡って",
         "わたって"
       ],
-      "explanation": "Forme en て : 渡って ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 渡って ; ください ajoute une demande polie. verbe godan : る devient って. Écris uniquement la forme en て (ou で). Réponse attendue : 渡って."
     },
     {
       "id": "ja-A1-5-lab-06",
@@ -1573,7 +1573,7 @@
         "渡ってください",
         "わたってください"
       ],
-      "explanation": "Forme en て : 渡って ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 渡って ; ください ajoute une demande polie. verbe godan : る devient って. Ajoute ください pour une demande polie. Réponse attendue : 渡ってください."
     },
     {
       "id": "ja-A1-5-lab-07",
@@ -1584,7 +1584,7 @@
         "乗って",
         "のって"
       ],
-      "explanation": "Forme en て : 乗って ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 乗って ; ください ajoute une demande polie. verbe godan : る devient って. Écris uniquement la forme en て (ou で). Réponse attendue : 乗って."
     },
     {
       "id": "ja-A1-5-lab-08",
@@ -1595,7 +1595,7 @@
         "乗ってください",
         "のってください"
       ],
-      "explanation": "Forme en て : 乗って ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 乗って ; ください ajoute une demande polie. verbe godan : る devient って. Ajoute ください pour une demande polie. Réponse attendue : 乗ってください."
     },
     {
       "id": "ja-A1-5-lab-09",
@@ -1606,7 +1606,7 @@
         "降りて",
         "おりて"
       ],
-      "explanation": "Forme en て : 降りて ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 降りて ; ください ajoute une demande polie. verbe ichidan : retire る et ajoute て. Écris uniquement la forme en て (ou で). Réponse attendue : 降りて."
     },
     {
       "id": "ja-A1-5-lab-10",
@@ -1617,7 +1617,7 @@
         "降りてください",
         "おりてください"
       ],
-      "explanation": "Forme en て : 降りて ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 降りて ; ください ajoute une demande polie. verbe ichidan : retire る et ajoute て. Ajoute ください pour une demande polie. Réponse attendue : 降りてください."
     },
     {
       "id": "ja-A1-5-lab-11",
@@ -1628,7 +1628,7 @@
         "食べて",
         "たべて"
       ],
-      "explanation": "Forme en て : 食べて ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 食べて ; ください ajoute une demande polie. verbe ichidan : retire る et ajoute て. Écris uniquement la forme en て (ou で). Réponse attendue : 食べて."
     },
     {
       "id": "ja-A1-5-lab-12",
@@ -1639,7 +1639,7 @@
         "食べてください",
         "たべてください"
       ],
-      "explanation": "Forme en て : 食べて ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 食べて ; ください ajoute une demande polie. verbe ichidan : retire る et ajoute て. Ajoute ください pour une demande polie. Réponse attendue : 食べてください."
     },
     {
       "id": "ja-A1-5-lab-13",
@@ -1650,7 +1650,7 @@
         "飲んで",
         "のんで"
       ],
-      "explanation": "Forme en て : 飲んで ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 飲んで ; ください ajoute une demande polie. verbe godan : む devient んで. Écris uniquement la forme en て (ou で). Réponse attendue : 飲んで."
     },
     {
       "id": "ja-A1-5-lab-14",
@@ -1661,7 +1661,7 @@
         "飲んでください",
         "のんでください"
       ],
-      "explanation": "Forme en て : 飲んで ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 飲んで ; ください ajoute une demande polie. verbe godan : む devient んで. Ajoute ください pour une demande polie. Réponse attendue : 飲んでください."
     },
     {
       "id": "ja-A1-5-lab-15",
@@ -1672,7 +1672,7 @@
         "読んで",
         "よんで"
       ],
-      "explanation": "Forme en て : 読んで ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 読んで ; ください ajoute une demande polie. verbe godan : む devient んで. Écris uniquement la forme en て (ou で). Réponse attendue : 読んで."
     },
     {
       "id": "ja-A1-5-lab-16",
@@ -1683,7 +1683,7 @@
         "読んでください",
         "よんでください"
       ],
-      "explanation": "Forme en て : 読んで ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 読んで ; ください ajoute une demande polie. verbe godan : む devient んで. Ajoute ください pour une demande polie. Réponse attendue : 読んでください."
     },
     {
       "id": "ja-A1-5-lab-17",
@@ -1694,7 +1694,7 @@
         "聞いて",
         "きいて"
       ],
-      "explanation": "Forme en て : 聞いて ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 聞いて ; ください ajoute une demande polie. verbe godan : く devient いて. Écris uniquement la forme en て (ou で). Réponse attendue : 聞いて."
     },
     {
       "id": "ja-A1-5-lab-18",
@@ -1705,7 +1705,7 @@
         "聞いてください",
         "きいてください"
       ],
-      "explanation": "Forme en て : 聞いて ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 聞いて ; ください ajoute une demande polie. verbe godan : く devient いて. Ajoute ください pour une demande polie. Réponse attendue : 聞いてください."
     },
     {
       "id": "ja-A1-5-lab-19",
@@ -1716,7 +1716,7 @@
         "見て",
         "みて"
       ],
-      "explanation": "Forme en て : 見て ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 見て ; ください ajoute une demande polie. verbe ichidan : retire る et ajoute て. Écris uniquement la forme en て (ou で). Réponse attendue : 見て."
     },
     {
       "id": "ja-A1-5-lab-20",
@@ -1727,7 +1727,7 @@
         "見てください",
         "みてください"
       ],
-      "explanation": "Forme en て : 見て ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 見て ; ください ajoute une demande polie. verbe ichidan : retire る et ajoute て. Ajoute ください pour une demande polie. Réponse attendue : 見てください."
     },
     {
       "id": "ja-A1-5-lab-21",
@@ -1737,7 +1737,7 @@
       "answers": [
         "して"
       ],
-      "explanation": "Forme en て : して ; ください ajoute une demande polie."
+      "explanation": "Forme en て : して ; ください ajoute une demande polie. irrégulier : する devient して. Écris uniquement la forme en て (ou で). Réponse attendue : して."
     },
     {
       "id": "ja-A1-5-lab-22",
@@ -1747,7 +1747,7 @@
       "answers": [
         "してください"
       ],
-      "explanation": "Forme en て : して ; ください ajoute une demande polie."
+      "explanation": "Forme en て : して ; ください ajoute une demande polie. irrégulier : する devient して. Ajoute ください pour une demande polie. Réponse attendue : してください."
     },
     {
       "id": "ja-A1-5-lab-23",
@@ -1758,7 +1758,7 @@
         "来て",
         "きて"
       ],
-      "explanation": "Forme en て : 来て ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 来て ; ください ajoute une demande polie. irrégulier : 来る devient 来て (きて). Écris uniquement la forme en て (ou で). Réponse attendue : 来て."
     },
     {
       "id": "ja-A1-5-lab-24",
@@ -1769,7 +1769,7 @@
         "来てください",
         "きてください"
       ],
-      "explanation": "Forme en て : 来て ; ください ajoute une demande polie."
+      "explanation": "Forme en て : 来て ; ください ajoute une demande polie. irrégulier : 来る devient 来て (きて). Ajoute ください pour une demande polie. Réponse attendue : 来てください."
     }
   ],
   "exam": [
@@ -1815,7 +1815,7 @@
         "切符",
         "きっぷ"
       ],
-      "explanation": "切符 (きっぷ) : billet"
+      "explanation": "切符 (きっぷ) désigne un billet de transport ; le petit っ marque une consonne géminée."
     },
     {
       "id": "ja5-e5",
@@ -1834,7 +1834,8 @@
       "kind": "text",
       "prompt": "Traduis en français : 自転車",
       "answers": [
-        "vélo"
+        "vélo",
+        "un vélo"
       ],
       "explanation": "自転車 (じてんしゃ) : vélo"
     },
@@ -1844,7 +1845,8 @@
       "kind": "text",
       "prompt": "Traduis en français : 郵便局",
       "answers": [
-        "bureau de poste"
+        "bureau de poste",
+        "la poste"
       ],
       "explanation": "郵便局 (ゆうびんきょく) : bureau de poste"
     },
@@ -1854,9 +1856,10 @@
       "kind": "text",
       "prompt": "Traduis en français : 隣",
       "answers": [
-        "à côté"
+        "à côté",
+        "à côté de"
       ],
-      "explanation": "隣 (となり) : à côté"
+      "explanation": "隣 (となり) indique le voisinage immédiat, à côté."
     },
     {
       "id": "ja5-e9",
@@ -1866,7 +1869,7 @@
       "answers": [
         "aller simple"
       ],
-      "explanation": "片道 (かたみち) : aller simple"
+      "explanation": "片道 (かたみち) : aller simple — 片道 désigne un aller simple, par opposition à 往復, aller-retour."
     },
     {
       "id": "ja5-e10",
@@ -1887,7 +1890,7 @@
         "病院はどこですか。",
         "びょういんはどこですか。"
       ],
-      "explanation": "どこ demande le lieu. Modèle : 病院はどこですか。"
+      "explanation": "どこ interroge sur le lieu ; は marque le lieu dont on parle. Réponse de référence : 病院はどこですか。."
     },
     {
       "id": "ja5-e12",
@@ -1897,7 +1900,7 @@
       "answers": [
         "ホテルがあります。"
       ],
-      "explanation": "あります indique l’existence. Modèle : ホテルがあります。"
+      "explanation": "あります indique l’existence d’un objet ou bâtiment ; が marque ce qui existe. Réponse de référence : ホテルがあります。."
     },
     {
       "id": "ja5-e13",
@@ -1908,7 +1911,7 @@
         "公園に人がいます。",
         "こうえんにひとがいます。"
       ],
-      "explanation": "います pour les êtres animés. Modèle : 公園に人がいます。"
+      "explanation": "に indique le lieu de présence ; います s’emploie pour les personnes. Réponse de référence : 公園に人がいます。."
     },
     {
       "id": "ja5-e14",
@@ -1919,9 +1922,11 @@
         "大阪に行きます。",
         "おおさかにいきます。",
         "大阪へ行きます。",
-        "おおさかへいきます。"
+        "おおさかへいきます。",
+        "大阪にいきます。",
+        "おおさかに行きます。"
       ],
-      "explanation": "に marque la destination. Modèle : 大阪に行きます。"
+      "explanation": "に indique la destination avec 行きます. Réponse de référence : 大阪に行きます。."
     },
     {
       "id": "ja5-e15",
@@ -1932,7 +1937,7 @@
         "バスで行きます。",
         "バスでいきます。"
       ],
-      "explanation": "で marque le moyen. Modèle : バスで行きます。"
+      "explanation": "で indique le moyen de déplacement, ici le bus. Réponse de référence : バスで行きます。."
     },
     {
       "id": "ja5-e16",
@@ -1943,7 +1948,7 @@
         "地下鉄に乗ります。",
         "ちかてつにのります。"
       ],
-      "explanation": "に marque le véhicule. Modèle : 地下鉄に乗ります。"
+      "explanation": "に marque le véhicule dans lequel on monte avec 乗ります. Réponse de référence : 地下鉄に乗ります。."
     },
     {
       "id": "ja5-e17",
@@ -1954,7 +1959,7 @@
         "電車を降ります。",
         "でんしゃをおります。"
       ],
-      "explanation": "を marque le véhicule quitté. Modèle : 電車を降ります。"
+      "explanation": "を marque le véhicule quitté avec 降ります. Réponse de référence : 電車を降ります。."
     },
     {
       "id": "ja5-e18",
@@ -1965,7 +1970,7 @@
         "バスを降りてください。",
         "バスをおりてください。"
       ],
-      "explanation": "降りて + ください. Modèle : バスを降りてください。"
+      "explanation": "降りる est un ichidan : retire る et ajoute てください pour demander poliment. Réponse de référence : バスを降りてください。."
     },
     {
       "id": "ja5-e19",
@@ -1981,7 +1986,7 @@
         "きっぷを3枚ください。",
         "きっぷを３枚ください。"
       ],
-      "explanation": "三枚 compte trois billets. Modèle : 切符を三枚ください。"
+      "explanation": "枚 compte les objets plats, notamment les billets ; 三枚 se lit さんまい. Réponse de référence : 切符を三枚ください。."
     },
     {
       "id": "ja5-e20",
@@ -1991,9 +1996,11 @@
       "answers": [
         "午前七時に出ます。",
         "ごぜんしちじにでます。",
-        "ごぜんななじにでます。"
+        "ごぜんななじにでます。",
+        "午前7時に出ます。",
+        "午前７時に出ます。"
       ],
-      "explanation": "午前 indique AM. Modèle : 午前七時に出ます。"
+      "explanation": "午前 indique le matin ; に marque l’heure précise du départ. Réponse de référence : 午前七時に出ます。."
     },
     {
       "id": "ja5-e21",
@@ -2181,7 +2188,8 @@
         "５",
         "Voie ５",
         "La voie numéro 5",
-        "La voie numéro ５"
+        "La voie numéro ５",
+        "Voie numéro cinq"
       ],
       "explanation": "« 五番線です。 » : 五番線 indique la voie cinq.",
       "audio": "五番線です。"
@@ -2271,7 +2279,9 @@
       "prompt": "Dis en japonais : Je vais en vélo.",
       "answers": [
         "自転車で行きます。",
-        "じてんしゃでいきます。"
+        "じてんしゃでいきます。",
+        "自転車でいきます。",
+        "じてんしゃで行きます。"
       ],
       "explanation": "で marque le moyen. Modèle : 自転車で行きます。"
     },

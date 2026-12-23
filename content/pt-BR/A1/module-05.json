@@ -27,7 +27,7 @@
     },
     {
       "title": "Localiser et comprendre les prépositions",
-      "text": "Perto de, longe de, ao lado de, em frente a, atrás de et entre situent les lieux. De + o/a = do/da ; em + o/a = no/na ; a + o/a = ao/à. Ainsi em frente à escola signifie en face de l’école. Entre o banco e a praça signifie entre la banque et la place. Aqui = ici, ali = là, lá = là-bas.",
+      "text": "Perto de, longe de, ao lado de, em frente a, atrás de et entre situent les lieux. De + o/a = do/da ; em + o/a = no/na ; a + o/a = ao/à. Ainsi em frente à escola signifie en face de l’école. Entre o banco e a praça signifie entre la banque et la place. Aqui = ici, ali = là, lá = là-bas.\n\nPoint de consolidation : Dans ônibus, l’accent écrit indique la syllabe tonique initiale. Vou de ônibus indique le moyen de transport ; vou ao banco indique la destination.",
       "audioExamples": [
         "O banco fica ao lado da farmácia.",
         "A escola fica em frente à praça.",
@@ -97,7 +97,7 @@
     },
     {
       "title": "Dialogue : acheter un billet",
-      "text": "A : Queria uma passagem para o centro, por favor. B : São seis reais e cinquenta centavos. A : A que horas sai o ônibus? B : Às oito da manhã. A : Posso pagar com cartão? Passagem désigne un billet de transport ; bilhete est également utilisé selon le réseau. Revois les heures du M3 et les prix du M4 : R$ 6,50 = seis reais e cinquenta centavos.",
+      "text": "A : Queria uma passagem para o centro, por favor. B : São seis reais e cinquenta centavos. A : A que horas sai o ônibus? B : Às oito da manhã. A : Posso pagar com cartão? Passagem désigne un billet de transport ; bilhete est également utilisé selon le réseau. Revois les heures du M3 et les prix du M4 : R$ 6,50 = seis reais e cinquenta centavos.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "Queria uma passagem para o centro.",
         "São seis reais e cinquenta centavos.",
@@ -939,7 +939,7 @@
       "answers": [
         "vou"
       ],
-      "explanation": "Eu vou : forme du présent."
+      "explanation": "Eu vou : forme du présent. Ir est irrégulier : vou, vai, vão. Réponse attendue : vou."
     },
     {
       "id": "activities-conjugation-26",
@@ -949,7 +949,7 @@
       "answers": [
         "vais"
       ],
-      "explanation": "Tu vais : forme du présent."
+      "explanation": "Tu vais : forme du présent. Ir est irrégulier : vou, vai, vão. Réponse attendue : vais."
     },
     {
       "id": "activities-conjugation-27",
@@ -959,7 +959,7 @@
       "answers": [
         "vai"
       ],
-      "explanation": "Ela vai : forme du présent."
+      "explanation": "Ela vai : forme du présent. Ir est irrégulier : vou, vai, vão. Réponse attendue : vai."
     },
     {
       "id": "activities-conjugation-28",
@@ -969,7 +969,7 @@
       "answers": [
         "vamos"
       ],
-      "explanation": "Nós vamos : forme du présent."
+      "explanation": "Nós vamos : forme du présent. Ir est irrégulier : vou, vai, vão. Réponse attendue : vamos."
     },
     {
       "id": "activities-conjugation-29",
@@ -979,7 +979,7 @@
       "answers": [
         "vão"
       ],
-      "explanation": "Vocês vão : forme du présent."
+      "explanation": "Vocês vão : forme du présent. Ir est irrégulier : vou, vai, vão. Réponse attendue : vão."
     },
     {
       "id": "activities-conjugation-30",
@@ -989,7 +989,7 @@
       "answers": [
         "vai"
       ],
-      "explanation": "A gente vai : forme du présent."
+      "explanation": "A gente vai : forme du présent. Ir est irrégulier : vou, vai, vão. Réponse attendue : vai."
     },
     {
       "id": "activities-conjugation-31",
@@ -999,7 +999,7 @@
       "answers": [
         "fico"
       ],
-      "explanation": "Eu fico : forme du présent."
+      "explanation": "Eu fico : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : fico."
     },
     {
       "id": "activities-conjugation-32",
@@ -1009,7 +1009,7 @@
       "answers": [
         "ficas"
       ],
-      "explanation": "Tu ficas : forme du présent."
+      "explanation": "Tu ficas : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : ficas."
     },
     {
       "id": "activities-conjugation-33",
@@ -1019,7 +1019,7 @@
       "answers": [
         "fica"
       ],
-      "explanation": "Ela fica : forme du présent."
+      "explanation": "Ela fica : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : fica."
     },
     {
       "id": "activities-conjugation-34",
@@ -1029,7 +1029,7 @@
       "answers": [
         "ficamos"
       ],
-      "explanation": "Nós ficamos : forme du présent."
+      "explanation": "Nós ficamos : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : ficamos."
     },
     {
       "id": "activities-conjugation-35",
@@ -1039,7 +1039,7 @@
       "answers": [
         "ficam"
       ],
-      "explanation": "Vocês ficam : forme du présent."
+      "explanation": "Vocês ficam : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : ficam."
     },
     {
       "id": "activities-conjugation-36",
@@ -1049,7 +1049,7 @@
       "answers": [
         "fica"
       ],
-      "explanation": "A gente fica : forme du présent."
+      "explanation": "A gente fica : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : fica."
     },
     {
       "id": "activities-conjugation-37",
@@ -1059,7 +1059,7 @@
       "answers": [
         "pego"
       ],
-      "explanation": "Eu pego : forme du présent."
+      "explanation": "Eu pego : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pego."
     },
     {
       "id": "activities-conjugation-38",
@@ -1069,7 +1069,7 @@
       "answers": [
         "pegas"
       ],
-      "explanation": "Tu pegas : forme du présent."
+      "explanation": "Tu pegas : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pegas."
     },
     {
       "id": "activities-conjugation-39",
@@ -1079,7 +1079,7 @@
       "answers": [
         "pega"
       ],
-      "explanation": "Ela pega : forme du présent."
+      "explanation": "Ela pega : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pega."
     },
     {
       "id": "activities-conjugation-40",
@@ -1089,7 +1089,7 @@
       "answers": [
         "pegamos"
       ],
-      "explanation": "Nós pegamos : forme du présent."
+      "explanation": "Nós pegamos : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pegamos."
     },
     {
       "id": "activities-conjugation-41",
@@ -1099,7 +1099,7 @@
       "answers": [
         "pegam"
       ],
-      "explanation": "Vocês pegam : forme du présent."
+      "explanation": "Vocês pegam : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pegam."
     },
     {
       "id": "activities-conjugation-42",
@@ -1109,7 +1109,7 @@
       "answers": [
         "pega"
       ],
-      "explanation": "A gente pega : forme du présent."
+      "explanation": "A gente pega : forme du présent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pega."
     },
     {
       "id": "activities-listening-43",
@@ -1380,7 +1380,7 @@
       "answers": [
         "saio"
       ],
-      "explanation": "Eu saio — Je sors"
+      "explanation": "Eu saio — Je sors. Sair présente un hiatus : saio, sai, saímos. Réponse attendue : saio."
     },
     {
       "id": "rc6-conj-3-1",
@@ -1390,7 +1390,7 @@
       "answers": [
         "sais"
       ],
-      "explanation": "Tu sais — Tu sors"
+      "explanation": "Tu sais — Tu sors. Sair présente un hiatus : saio, sai, saímos. Réponse attendue : sais."
     },
     {
       "id": "rc6-conj-3-2",
@@ -1400,7 +1400,7 @@
       "answers": [
         "sai"
       ],
-      "explanation": "Você / Ele / Ela sai — Tu sors / Il ou elle sort"
+      "explanation": "Você / Ele / Ela sai — Tu sors / Il ou elle sort. Sair présente un hiatus : saio, sai, saímos. Réponse attendue : sai."
     },
     {
       "id": "rc6-conj-3-3",
@@ -1410,7 +1410,7 @@
       "answers": [
         "saímos"
       ],
-      "explanation": "Nós saímos — Nous sortons"
+      "explanation": "Nós saímos — Nous sortons. Sair présente un hiatus : saio, sai, saímos. Réponse attendue : saímos."
     },
     {
       "id": "rc6-conj-3-4",
@@ -1420,7 +1420,7 @@
       "answers": [
         "saem"
       ],
-      "explanation": "Vocês / Eles / Elas saem — Vous sortez / Ils ou elles sortent"
+      "explanation": "Vocês / Eles / Elas saem — Vous sortez / Ils ou elles sortent. Sair présente un hiatus : saio, sai, saímos. Réponse attendue : saem."
     },
     {
       "id": "rc6-conj-3-5",
@@ -1430,7 +1430,7 @@
       "answers": [
         "sai"
       ],
-      "explanation": "A gente sai — Nous sortons"
+      "explanation": "A gente sai — Nous sortons. Sair présente un hiatus : saio, sai, saímos. Réponse attendue : sai."
     },
     {
       "id": "rc6-conj-4-0",
@@ -1440,7 +1440,7 @@
       "answers": [
         "chego"
       ],
-      "explanation": "Eu chego — J’arrive"
+      "explanation": "Eu chego — J’arrive. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : chego."
     },
     {
       "id": "rc6-conj-4-1",
@@ -1450,7 +1450,7 @@
       "answers": [
         "chegas"
       ],
-      "explanation": "Tu chegas — Tu arrives"
+      "explanation": "Tu chegas — Tu arrives. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : chegas."
     },
     {
       "id": "rc6-conj-4-2",
@@ -1460,7 +1460,7 @@
       "answers": [
         "chega"
       ],
-      "explanation": "Você / Ele / Ela chega — Tu arrives / Il ou elle arrive"
+      "explanation": "Você / Ele / Ela chega — Tu arrives / Il ou elle arrive. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : chega."
     },
     {
       "id": "rc6-conj-4-3",
@@ -1470,7 +1470,7 @@
       "answers": [
         "chegamos"
       ],
-      "explanation": "Nós chegamos — Nous arrivons"
+      "explanation": "Nós chegamos — Nous arrivons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : chegamos."
     },
     {
       "id": "rc6-conj-4-4",
@@ -1480,7 +1480,7 @@
       "answers": [
         "chegam"
       ],
-      "explanation": "Vocês / Eles / Elas chegam — Vous arrivez / Ils ou elles arrivent"
+      "explanation": "Vocês / Eles / Elas chegam — Vous arrivez / Ils ou elles arrivent. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : chegam."
     },
     {
       "id": "rc6-conj-4-5",
@@ -1490,7 +1490,7 @@
       "answers": [
         "chega"
       ],
-      "explanation": "A gente chega — Nous arrivons"
+      "explanation": "A gente chega — Nous arrivons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : chega."
     },
     {
       "id": "rc6-conj-5-0",
@@ -1500,7 +1500,7 @@
       "answers": [
         "desço"
       ],
-      "explanation": "Eu desço — Je descends"
+      "explanation": "Eu desço — Je descends. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : desço."
     },
     {
       "id": "rc6-conj-5-1",
@@ -1510,7 +1510,7 @@
       "answers": [
         "desces"
       ],
-      "explanation": "Tu desces — Tu descends"
+      "explanation": "Tu desces — Tu descends. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : desces."
     },
     {
       "id": "rc6-conj-5-2",
@@ -1520,7 +1520,7 @@
       "answers": [
         "desce"
       ],
-      "explanation": "Você / Ele / Ela desce — Tu descends / Il ou elle descend"
+      "explanation": "Você / Ele / Ela desce — Tu descends / Il ou elle descend. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : desce."
     },
     {
       "id": "rc6-conj-5-3",
@@ -1530,7 +1530,7 @@
       "answers": [
         "descemos"
       ],
-      "explanation": "Nós descemos — Nous descendons"
+      "explanation": "Nós descemos — Nous descendons. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : descemos."
     },
     {
       "id": "rc6-conj-5-4",
@@ -1540,7 +1540,7 @@
       "answers": [
         "descem"
       ],
-      "explanation": "Vocês / Eles / Elas descem — Vous descendez / Ils ou elles descendent"
+      "explanation": "Vocês / Eles / Elas descem — Vous descendez / Ils ou elles descendent. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : descem."
     },
     {
       "id": "rc6-conj-5-5",
@@ -1550,7 +1550,7 @@
       "answers": [
         "desce"
       ],
-      "explanation": "A gente desce — Nous descendons"
+      "explanation": "A gente desce — Nous descendons. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : desce."
     }
   ],
   "exam": [
@@ -1615,7 +1615,8 @@
       "kind": "text",
       "prompt": "Traduis en français : a ponte",
       "answers": [
-        "le pont"
+        "le pont",
+        "pont"
       ],
       "explanation": "a ponte = le pont"
     },
@@ -1626,9 +1627,11 @@
       "prompt": "Traduis en français : a estação",
       "answers": [
         "la gare",
-        "la station"
+        "la station",
+        "gare",
+        "station"
       ],
-      "explanation": "a estação = la gare"
+      "explanation": "a estação = la gare — Dans le contexte des transports, estação désigne une gare ou station."
     },
     {
       "id": "exam-vocabulary-8",
@@ -1636,9 +1639,10 @@
       "kind": "text",
       "prompt": "Traduis en français : o metrô",
       "answers": [
-        "le métro"
+        "le métro",
+        "métro"
       ],
-      "explanation": "o metrô = le métro"
+      "explanation": "Metrô est la forme brésilienne ; le portugais européen emploie metro."
     },
     {
       "id": "exam-vocabulary-9",
@@ -1646,9 +1650,10 @@
       "kind": "text",
       "prompt": "Traduis en français : a saída",
       "answers": [
-        "la sortie"
+        "la sortie",
+        "sortie"
       ],
-      "explanation": "a saída = la sortie"
+      "explanation": "Saída signifie sortie ; l’accent marque le hiatus a-í."
     },
     {
       "id": "exam-vocabulary-10",
@@ -1669,7 +1674,7 @@
         "O museu fica perto da estação.",
         "O museu está perto da estação."
       ],
-      "explanation": "Perto de + a = perto da. Museu signifie musée."
+      "explanation": "Perto de exprime la proximité ; de + a devient da devant estação. Réponse de référence : O museu fica perto da estação.."
     },
     {
       "id": "exam-grammar-12",
@@ -1684,7 +1689,7 @@
         "Vou pro aeroporto.",
         "Eu vou pro aeroporto"
       ],
-      "explanation": "Ao ou para o."
+      "explanation": "Ir peut introduire la destination avec a ou para ; a + o devient ao. Réponse de référence : Vou ao aeroporto.."
     },
     {
       "id": "exam-grammar-13",
@@ -1695,7 +1700,7 @@
         "Tu pegas o metrô.",
         "Pegas o metrô."
       ],
-      "explanation": "Tu pegas."
+      "explanation": "Pegar prend -as avec tu. Réponse de référence : Tu pegas o metrô.."
     },
     {
       "id": "exam-grammar-14",
@@ -1705,7 +1710,7 @@
       "answers": [
         "Ela sai do hotel."
       ],
-      "explanation": "De + o = do."
+      "explanation": "De + o se contracte en do. Réponse de référence : Ela sai do hotel.."
     },
     {
       "id": "exam-grammar-15",
@@ -1717,7 +1722,7 @@
         "Nós vamos de trem.",
         "A gente vai de trem."
       ],
-      "explanation": "De trem indique le moyen."
+      "explanation": "De trem indique le moyen de transport. Réponse de référence : Vamos de trem.."
     },
     {
       "id": "exam-grammar-16",
@@ -1727,7 +1732,7 @@
       "answers": [
         "Vocês chegam ao meio-dia."
       ],
-      "explanation": "Chegam au pluriel."
+      "explanation": "Chegar prend -am avec un sujet pluriel de troisième personne. Réponse de référence : Vocês chegam ao meio-dia.."
     },
     {
       "id": "exam-grammar-17",
@@ -1737,7 +1742,7 @@
       "answers": [
         "A gente desce aqui."
       ],
-      "explanation": "A gente prend le singulier."
+      "explanation": "A gente prend le verbe à la troisième personne du singulier. Réponse de référence : A gente desce aqui.."
     },
     {
       "id": "exam-grammar-18",
@@ -1748,7 +1753,7 @@
         "O supermercado fica em frente à escola.",
         "O supermercado está em frente à escola."
       ],
-      "explanation": "A + a = à."
+      "explanation": "A + a se contracte en à devant un nom féminin avec article. Réponse de référence : O supermercado fica em frente à escola.."
     },
     {
       "id": "exam-grammar-19",
@@ -1759,7 +1764,7 @@
         "Tem um táxi aqui?",
         "Há um táxi aqui?"
       ],
-      "explanation": "Tem ou há pour la présence."
+      "explanation": "Há et tem existentiel sont possibles ; tem est courant à l’oral brésilien. Réponse de référence : Tem um táxi aqui?."
     },
     {
       "id": "exam-grammar-20",
@@ -1769,7 +1774,7 @@
       "answers": [
         "Vire à esquerda na próxima esquina."
       ],
-      "explanation": "Na = em + a."
+      "explanation": "Na est la contraction de em + a, pour un lieu féminin avec article. Réponse de référence : Vire à esquerda na próxima esquina.."
     },
     {
       "id": "exam-reading-21",
@@ -1818,7 +1823,8 @@
       "answers": [
         "À pied",
         "Elle y va à pied",
-        "Elle va à pied"
+        "Elle va à pied",
+        "En marchant"
       ],
       "explanation": "Indice : « vai a pé ao mercado » signifie aller à pied."
     },
@@ -1957,7 +1963,7 @@
         "Six heures du soir",
         "À six heures du soir"
       ],
-      "explanation": "Seis da tarde = 18 h.",
+      "explanation": "Dans l’extrait « O trem sai às seis da tarde. », repère l’information demandée. Réponse : 18 h.",
       "audio": "O trem sai às seis da tarde."
     },
     {
@@ -1968,9 +1974,10 @@
       "answers": [
         "À droite",
         "Droite",
-        "Sur la droite"
+        "Sur la droite",
+        "Du côté droit"
       ],
-      "explanation": "À direita = à droite.",
+      "explanation": "Dans l’extrait « A saída fica à direita. », repère l’information demandée. Réponse : À droite.",
       "audio": "A saída fica à direita."
     },
     {
@@ -1983,7 +1990,7 @@
         "En taxi",
         "Un taxi"
       ],
-      "explanation": "De táxi = en taxi.",
+      "explanation": "Dans l’extrait « Vou ao aeroporto de táxi. », repère l’information demandée. Réponse : Le taxi.",
       "audio": "Vou ao aeroporto de táxi."
     },
     {
@@ -2009,7 +2016,8 @@
       "prompt": "Où se trouve l’école ? Réponds en français.",
       "answers": [
         "À côté du parc",
-        "Elle est à côté du parc"
+        "Elle est à côté du parc",
+        "L’école est à côté du parc"
       ],
       "explanation": "Ao lado do parque = à côté du parc.",
       "audio": "A escola fica ao lado do parque."
@@ -2034,9 +2042,11 @@
         "Queria uma passagem para o centro.",
         "Eu queria uma passagem para o centro.",
         "Gostaria de uma passagem para o centro.",
-        "Queria um bilhete para o centro."
+        "Queria um bilhete para o centro.",
+        "Gostaria de um bilhete para o centro.",
+        "Eu gostaria de uma passagem para o centro."
       ],
-      "explanation": "Queria ou gostaria de."
+      "explanation": "Queria adoucit la demande ; para indique la destination. Réponse de référence : Queria uma passagem para o centro."
     },
     {
       "id": "exam-speaking-40",
@@ -2047,7 +2057,7 @@
         "O trem chega às nove da manhã.",
         "O trem chega às nove horas da manhã."
       ],
-      "explanation": "Às nove da manhã = 9 h."
+      "explanation": "Às indique une heure plurielle ; da manhã précise le moment. Réponse de référence : O trem chega às nove da manhã."
     },
     {
       "id": "rc6-exam-speaking-41",
@@ -2071,9 +2081,10 @@
       "prompt": "Traduis en portugais : Pouvez-vous traverser la rue ?",
       "answers": [
         "Pode atravessar a rua?",
-        "Você pode atravessar a rua?"
+        "Você pode atravessar a rua?",
+        "Você consegue atravessar a rua?"
       ],
-      "explanation": "Pode + infinitif."
+      "explanation": "Pode est suivi de l’infinitif atravessar. Réponse de référence : Pode atravessar a rua?"
     }
   ]
 }

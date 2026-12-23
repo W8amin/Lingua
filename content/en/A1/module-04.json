@@ -26,7 +26,7 @@
     },
     {
       "title": "Countable and uncountable nouns",
-      "text": "Apple est dénombrable : one apple, two apples. Water, rice, bread et milk sont généralement indénombrables : some water, a slice of bread. Some apparaît souvent dans les affirmations et les offres ou demandes où une réponse positive est attendue. Any est fréquent dans les questions neutres et les négations. Many accompagne les pluriels dénombrables, much les indénombrables ; a lot of convient aux deux. Two coffees est possible pour deux portions de café.",
+      "text": "Apple est dénombrable : one apple, two apples. Water, rice, bread et milk sont généralement indénombrables : some water, a slice of bread. Some apparaît souvent dans les affirmations et les offres ou demandes où une réponse positive est attendue. Any est fréquent dans les questions neutres et les négations. Many accompagne les pluriels dénombrables, much les indénombrables ; a lot of convient aux deux. Two coffees est possible pour deux portions de café.\n\nPoint de consolidation : Dans would, le l est muet. Would like est une demande polie ; like seul exprime généralement un goût.",
       "audioExamples": [
         "There are some apples.",
         "There isn't any milk.",
@@ -104,7 +104,7 @@
     },
     {
       "title": "Dialogue — Paying the bill",
-      "text": "Bill est courant au Royaume-Uni, check aux États-Unis. Pay by card ou pay in cash. Can we split the bill? demande de partager l’addition. Les habitudes de pourboire varient selon le pays et le service ; vérifie si le service est inclus. Dans le dialogue, le restaurant est à Londres.",
+      "text": "Bill est courant au Royaume-Uni, check aux États-Unis. Pay by card ou pay in cash. Can we split the bill? demande de partager l’addition. Les habitudes de pourboire varient selon le pays et le service ; vérifie si le service est inclus. Dans le dialogue, le restaurant est à Londres.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "Could we have the bill, please?",
         "Of course. That is twelve pounds forty.",
@@ -564,7 +564,7 @@
       "answers": [
         "I like"
       ],
-      "explanation": "Avec ce sujet, utilise la base like."
+      "explanation": "Avec ce sujet, utilise la base like. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base like. Réponse attendue : I like."
     },
     {
       "id": "tr-conjugation-2",
@@ -574,7 +574,7 @@
       "answers": [
         "You like"
       ],
-      "explanation": "Avec ce sujet, utilise la base like."
+      "explanation": "Avec ce sujet, utilise la base like. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base like. Réponse attendue : You like."
     },
     {
       "id": "tr-conjugation-3",
@@ -584,7 +584,7 @@
       "answers": [
         "He likes"
       ],
-      "explanation": "He/she/it : likes."
+      "explanation": "He/she/it : likes. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base like. Réponse attendue : He likes."
     },
     {
       "id": "tr-conjugation-4",
@@ -594,7 +594,7 @@
       "answers": [
         "We like"
       ],
-      "explanation": "Avec ce sujet, utilise la base like."
+      "explanation": "Avec ce sujet, utilise la base like. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base like. Réponse attendue : We like."
     },
     {
       "id": "tr-conjugation-5",
@@ -604,7 +604,7 @@
       "answers": [
         "You like"
       ],
-      "explanation": "Avec ce sujet, utilise la base like."
+      "explanation": "Avec ce sujet, utilise la base like. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base like. Réponse attendue : You like."
     },
     {
       "id": "tr-conjugation-6",
@@ -614,7 +614,7 @@
       "answers": [
         "They like"
       ],
-      "explanation": "Avec ce sujet, utilise la base like."
+      "explanation": "Avec ce sujet, utilise la base like. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base like. Réponse attendue : They like."
     },
     {
       "id": "tr-conjugation-7",
@@ -624,7 +624,7 @@
       "answers": [
         "I prefer"
       ],
-      "explanation": "Avec ce sujet, utilise la base prefer."
+      "explanation": "Avec ce sujet, utilise la base prefer. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base prefer. Réponse attendue : I prefer."
     },
     {
       "id": "tr-conjugation-8",
@@ -634,7 +634,7 @@
       "answers": [
         "You prefer"
       ],
-      "explanation": "Avec ce sujet, utilise la base prefer."
+      "explanation": "Avec ce sujet, utilise la base prefer. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base prefer. Réponse attendue : You prefer."
     },
     {
       "id": "tr-conjugation-9",
@@ -644,7 +644,7 @@
       "answers": [
         "He prefers"
       ],
-      "explanation": "He/she/it : prefers."
+      "explanation": "He/she/it : prefers. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base prefer. Réponse attendue : He prefers."
     },
     {
       "id": "tr-conjugation-10",
@@ -654,7 +654,7 @@
       "answers": [
         "We prefer"
       ],
-      "explanation": "Avec ce sujet, utilise la base prefer."
+      "explanation": "Avec ce sujet, utilise la base prefer. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base prefer. Réponse attendue : We prefer."
     },
     {
       "id": "tr-conjugation-11",
@@ -664,7 +664,7 @@
       "answers": [
         "You prefer"
       ],
-      "explanation": "Avec ce sujet, utilise la base prefer."
+      "explanation": "Avec ce sujet, utilise la base prefer. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base prefer. Réponse attendue : You prefer."
     },
     {
       "id": "tr-conjugation-12",
@@ -674,7 +674,7 @@
       "answers": [
         "They prefer"
       ],
-      "explanation": "Avec ce sujet, utilise la base prefer."
+      "explanation": "Avec ce sujet, utilise la base prefer. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base prefer. Réponse attendue : They prefer."
     },
     {
       "id": "tr-conjugation-13",
@@ -684,7 +684,7 @@
       "answers": [
         "I want"
       ],
-      "explanation": "Avec ce sujet, utilise la base want."
+      "explanation": "Avec ce sujet, utilise la base want. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base want. Réponse attendue : I want."
     },
     {
       "id": "tr-conjugation-14",
@@ -694,7 +694,7 @@
       "answers": [
         "You want"
       ],
-      "explanation": "Avec ce sujet, utilise la base want."
+      "explanation": "Avec ce sujet, utilise la base want. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base want. Réponse attendue : You want."
     },
     {
       "id": "tr-conjugation-15",
@@ -704,7 +704,7 @@
       "answers": [
         "He wants"
       ],
-      "explanation": "He/she/it : wants."
+      "explanation": "He/she/it : wants. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base want. Réponse attendue : He wants."
     },
     {
       "id": "tr-conjugation-16",
@@ -714,7 +714,7 @@
       "answers": [
         "We want"
       ],
-      "explanation": "Avec ce sujet, utilise la base want."
+      "explanation": "Avec ce sujet, utilise la base want. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base want. Réponse attendue : We want."
     },
     {
       "id": "tr-conjugation-17",
@@ -724,7 +724,7 @@
       "answers": [
         "You want"
       ],
-      "explanation": "Avec ce sujet, utilise la base want."
+      "explanation": "Avec ce sujet, utilise la base want. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base want. Réponse attendue : You want."
     },
     {
       "id": "tr-conjugation-18",
@@ -734,7 +734,7 @@
       "answers": [
         "They want"
       ],
-      "explanation": "Avec ce sujet, utilise la base want."
+      "explanation": "Avec ce sujet, utilise la base want. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base want. Réponse attendue : They want."
     },
     {
       "id": "tr-conjugation-19",
@@ -744,7 +744,7 @@
       "answers": [
         "I order"
       ],
-      "explanation": "Avec ce sujet, utilise la base order."
+      "explanation": "Avec ce sujet, utilise la base order. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base order. Réponse attendue : I order."
     },
     {
       "id": "tr-conjugation-20",
@@ -754,7 +754,7 @@
       "answers": [
         "You order"
       ],
-      "explanation": "Avec ce sujet, utilise la base order."
+      "explanation": "Avec ce sujet, utilise la base order. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base order. Réponse attendue : You order."
     },
     {
       "id": "tr-conjugation-21",
@@ -764,7 +764,7 @@
       "answers": [
         "He orders"
       ],
-      "explanation": "He/she/it : orders."
+      "explanation": "He/she/it : orders. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base order. Réponse attendue : He orders."
     },
     {
       "id": "tr-conjugation-22",
@@ -774,7 +774,7 @@
       "answers": [
         "We order"
       ],
-      "explanation": "Avec ce sujet, utilise la base order."
+      "explanation": "Avec ce sujet, utilise la base order. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base order. Réponse attendue : We order."
     },
     {
       "id": "tr-conjugation-23",
@@ -784,7 +784,7 @@
       "answers": [
         "You order"
       ],
-      "explanation": "Avec ce sujet, utilise la base order."
+      "explanation": "Avec ce sujet, utilise la base order. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base order. Réponse attendue : You order."
     },
     {
       "id": "tr-conjugation-24",
@@ -794,7 +794,7 @@
       "answers": [
         "They order"
       ],
-      "explanation": "Avec ce sujet, utilise la base order."
+      "explanation": "Avec ce sujet, utilise la base order. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base order. Réponse attendue : They order."
     },
     {
       "id": "tr-conjugation-25",
@@ -804,7 +804,7 @@
       "answers": [
         "I pay"
       ],
-      "explanation": "Avec ce sujet, utilise la base pay."
+      "explanation": "Avec ce sujet, utilise la base pay. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base pay. Réponse attendue : I pay."
     },
     {
       "id": "tr-conjugation-26",
@@ -814,7 +814,7 @@
       "answers": [
         "You pay"
       ],
-      "explanation": "Avec ce sujet, utilise la base pay."
+      "explanation": "Avec ce sujet, utilise la base pay. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base pay. Réponse attendue : You pay."
     },
     {
       "id": "tr-conjugation-27",
@@ -824,7 +824,7 @@
       "answers": [
         "He pays"
       ],
-      "explanation": "He/she/it : pays."
+      "explanation": "He/she/it : pays. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base pay. Réponse attendue : He pays."
     },
     {
       "id": "tr-conjugation-28",
@@ -834,7 +834,7 @@
       "answers": [
         "We pay"
       ],
-      "explanation": "Avec ce sujet, utilise la base pay."
+      "explanation": "Avec ce sujet, utilise la base pay. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base pay. Réponse attendue : We pay."
     },
     {
       "id": "tr-conjugation-29",
@@ -844,7 +844,7 @@
       "answers": [
         "You pay"
       ],
-      "explanation": "Avec ce sujet, utilise la base pay."
+      "explanation": "Avec ce sujet, utilise la base pay. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base pay. Réponse attendue : You pay."
     },
     {
       "id": "tr-conjugation-30",
@@ -854,7 +854,7 @@
       "answers": [
         "They pay"
       ],
-      "explanation": "Avec ce sujet, utilise la base pay."
+      "explanation": "Avec ce sujet, utilise la base pay. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base pay. Réponse attendue : They pay."
     },
     {
       "id": "tr-conjugation-31",
@@ -864,7 +864,7 @@
       "answers": [
         "I need"
       ],
-      "explanation": "Avec ce sujet, utilise la base need."
+      "explanation": "Avec ce sujet, utilise la base need. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base need. Réponse attendue : I need."
     },
     {
       "id": "tr-conjugation-32",
@@ -874,7 +874,7 @@
       "answers": [
         "You need"
       ],
-      "explanation": "Avec ce sujet, utilise la base need."
+      "explanation": "Avec ce sujet, utilise la base need. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base need. Réponse attendue : You need."
     },
     {
       "id": "tr-conjugation-33",
@@ -884,7 +884,7 @@
       "answers": [
         "He needs"
       ],
-      "explanation": "He/she/it : needs."
+      "explanation": "He/she/it : needs. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base need. Réponse attendue : He needs."
     },
     {
       "id": "tr-conjugation-34",
@@ -894,7 +894,7 @@
       "answers": [
         "We need"
       ],
-      "explanation": "Avec ce sujet, utilise la base need."
+      "explanation": "Avec ce sujet, utilise la base need. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base need. Réponse attendue : We need."
     },
     {
       "id": "tr-conjugation-35",
@@ -904,7 +904,7 @@
       "answers": [
         "You need"
       ],
-      "explanation": "Avec ce sujet, utilise la base need."
+      "explanation": "Avec ce sujet, utilise la base need. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base need. Réponse attendue : You need."
     },
     {
       "id": "tr-conjugation-36",
@@ -914,7 +914,7 @@
       "answers": [
         "They need"
       ],
-      "explanation": "Avec ce sujet, utilise la base need."
+      "explanation": "Avec ce sujet, utilise la base need. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base need. Réponse attendue : They need."
     },
     {
       "id": "tr-grammar-37",
@@ -1464,7 +1464,7 @@
         "bill",
         "check"
       ],
-      "explanation": "bill = addition"
+      "explanation": "bill = addition — Bill au restaurant en anglais britannique ; check en anglais américain."
     },
     {
       "id": "ex-vocabulary-6",
@@ -1502,9 +1502,11 @@
       "kind": "text",
       "prompt": "Traduis en français : cash",
       "answers": [
-        "espèces"
+        "espèces",
+        "argent liquide",
+        "liquide"
       ],
-      "explanation": "cash = espèces"
+      "explanation": "Cash désigne les espèces, par opposition au paiement par carte."
     },
     {
       "id": "ex-vocabulary-10",
@@ -1514,7 +1516,7 @@
       "answers": [
         "pourboire"
       ],
-      "explanation": "tip = pourboire"
+      "explanation": "tip = pourboire — Au restaurant, tip désigne le pourboire."
     },
     {
       "id": "ex-grammar-11",
@@ -1524,7 +1526,7 @@
       "answers": [
         "She wants a banana."
       ],
-      "explanation": "Wants avec she."
+      "explanation": "Want prend -s avec she au présent affirmatif. Réponse de référence : She wants a banana.."
     },
     {
       "id": "ex-grammar-12",
@@ -1532,9 +1534,10 @@
       "kind": "text",
       "prompt": "Traduis en anglais : Nous avons du fromage.",
       "answers": [
-        "We have some cheese."
+        "We have some cheese.",
+        "We have cheese."
       ],
-      "explanation": "Some avec cheese."
+      "explanation": "Cheese est indénombrable dans ce contexte : some exprime une quantité non précisée. Réponse de référence : We have some cheese.."
     },
     {
       "id": "ex-grammar-13",
@@ -1546,7 +1549,7 @@
         "He doesn't have any bread.",
         "He has no bread."
       ],
-      "explanation": "Any dans la négation."
+      "explanation": "Any est usuel dans une négation avec un nom indénombrable. Réponse de référence : He does not have any bread.."
     },
     {
       "id": "ex-grammar-14",
@@ -1556,7 +1559,7 @@
       "answers": [
         "How many apples do you have?"
       ],
-      "explanation": "Many avec pluriel."
+      "explanation": "Many accompagne un nom dénombrable au pluriel. Réponse de référence : How many apples do you have?."
     },
     {
       "id": "ex-grammar-15",
@@ -1566,7 +1569,7 @@
       "answers": [
         "How much milk do you want?"
       ],
-      "explanation": "Much avec milk."
+      "explanation": "Much accompagne un nom indénombrable comme milk. Réponse de référence : How much milk do you want?."
     },
     {
       "id": "ex-grammar-16",
@@ -1576,9 +1579,10 @@
       "answers": [
         "I would like a soup, please.",
         "I'd like a soup, please.",
-        "I'd like some soup, please."
+        "I'd like some soup, please.",
+        "I would like some soup, please."
       ],
-      "explanation": "Would like pour une demande."
+      "explanation": "Would like permet d’exprimer poliment un souhait, contrairement à like qui décrit un goût. Réponse de référence : I would like a soup, please.."
     },
     {
       "id": "ex-grammar-17",
@@ -1589,7 +1593,7 @@
         "She orders fish.",
         "She orders some fish."
       ],
-      "explanation": "Orders avec she."
+      "explanation": "Order prend -s avec she au présent affirmatif. Réponse de référence : She orders fish.."
     },
     {
       "id": "ex-grammar-18",
@@ -1599,7 +1603,7 @@
       "answers": [
         "Could we have the menu?"
       ],
-      "explanation": "Could + we + have."
+      "explanation": "Could est suivi du sujet we puis de la base have dans une question. Réponse de référence : Could we have the menu?."
     },
     {
       "id": "ex-grammar-19",
@@ -1609,7 +1613,7 @@
       "answers": [
         "Two cups of tea."
       ],
-      "explanation": "Cups au pluriel et of."
+      "explanation": "Le nombre porte sur cups ; of introduit le contenu. Réponse de référence : Two cups of tea.."
     },
     {
       "id": "ex-grammar-20",
@@ -1619,7 +1623,7 @@
       "answers": [
         "Would you like some juice?"
       ],
-      "explanation": "Some dans une offre."
+      "explanation": "Some est naturel dans une offre où une réponse positive est envisagée. Réponse de référence : Would you like some juice?."
     },
     {
       "id": "ex-reading-21",
@@ -1753,7 +1757,7 @@
       "answers": [
         "I'd like a sandwich. I pay by card."
       ],
-      "explanation": "Would like ; by card.",
+      "explanation": "Réponse de référence : I'd like a sandwich. I pay by card. Would like exprime un souhait poli ; any est courant dans les questions de quantité. Vérifie les deux phrases séparément.",
       "units": [
         [
           "I'd like a sandwich",
@@ -1772,7 +1776,7 @@
       "answers": [
         "He prefers tea. He doesn't want any sugar."
       ],
-      "explanation": "Prefers ; does not + want.",
+      "explanation": "Réponse de référence : He prefers tea. He doesn't want any sugar. Would like exprime un souhait poli ; any est courant dans les questions de quantité. Vérifie les deux phrases séparément.",
       "units": [
         [
           "He prefers tea"
@@ -1849,7 +1853,8 @@
       "answers": [
         "Par carte",
         "Ils paient par carte",
-        "Avec une carte"
+        "Avec une carte",
+        "Ils règlent par carte"
       ],
       "explanation": "By card, not in cash. Réponse attendue : Par carte. Repère cet indice dans la phrase entendue.",
       "audio": "We pay by card, not in cash."
@@ -1863,7 +1868,7 @@
         "Could I have the bill?",
         "Could I have the check?"
       ],
-      "explanation": "Bill UK, check US."
+      "explanation": "Could I have est une demande polie ; bill est britannique. Réponse de référence : Could I have the bill?"
     },
     {
       "id": "ex-speaking-39",
@@ -1874,7 +1879,7 @@
         "I'd like two coffees, please.",
         "I would like two coffees, please."
       ],
-      "explanation": "Coffees désigne deux portions."
+      "explanation": "Would like se contracte en ’d like ; coffees désigne des portions. Réponse de référence : I'd like two coffees, please."
     },
     {
       "id": "ex-speaking-40",
@@ -1882,9 +1887,10 @@
       "kind": "text",
       "prompt": "Dis puis transcris en anglais : Avez-vous du fromage ?",
       "answers": [
-        "Do you have any cheese?"
+        "Do you have any cheese?",
+        "Have you got any cheese?"
       ],
-      "explanation": "Any dans une question."
+      "explanation": "Any est naturel dans cette question avec cheese. Réponse de référence : Do you have any cheese?"
     },
     {
       "id": "ex-speaking-41",
@@ -1895,7 +1901,7 @@
         "I am allergic to eggs.",
         "I'm allergic to eggs."
       ],
-      "explanation": "Allergic to."
+      "explanation": "Allergic se construit avec to. Réponse de référence : I am allergic to eggs."
     },
     {
       "id": "ex-speaking-42",
@@ -1905,9 +1911,10 @@
       "answers": [
         "Can I have some chips to take away?",
         "Can I have some fries to go?",
-        "Can I have some fries for takeout?"
+        "Can I have some fries for takeout?",
+        "Can I have some fries to take away?"
       ],
-      "explanation": "Variantes UK et US."
+      "explanation": "Chips et take away sont britanniques ; fries et takeout sont américains. Réponse de référence : Can I have some chips to take away?"
     }
   ]
 }

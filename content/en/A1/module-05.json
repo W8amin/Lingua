@@ -26,7 +26,7 @@
     },
     {
       "title": "Finding your way",
-      "text": "Next to signifie à côté de, opposite ou across from en face de, between entre deux éléments, behind derrière, in front of devant. Near ne prend pas obligatoirement to. At désigne un point, in un espace, on une surface ou une rue dans certains usages. On dit at the station mais in the city. Street et road ne sont pas toujours interchangeables.",
+      "text": "Next to signifie à côté de, opposite ou across from en face de, between entre deux éléments, behind derrière, in front of devant. Near ne prend pas obligatoirement to. At désigne un point, in un espace, on une surface ou une rue dans certains usages. On dit at the station mais in the city. Street et road ne sont pas toujours interchangeables.\n\nPoint de consolidation : Dans right, gh est muet. Dans une question indirecte, Where is the station? devient Could you tell me where the station is? sans inversion dans la proposition intégrée.",
       "audioExamples": [
         "The bank is next to the hotel.",
         "The park is opposite the museum.",
@@ -100,7 +100,7 @@
     },
     {
       "title": "Dialogue — Buying a ticket",
-      "text": "Single ticket et return ticket sont britanniques ; one-way et round-trip ticket sont américains. À Londres, £12.50 se lit twelve pounds fifty. Aux États-Unis, $12.50 se lit twelve dollars and fifty cents. Le point décimal anglais devient une virgule en français. Quarter past six signifie six heures et quart ; précise a.m. ou p.m. si nécessaire.",
+      "text": "Single ticket et return ticket sont britanniques ; one-way et round-trip ticket sont américains. À Londres, £12.50 se lit twelve pounds fifty. Aux États-Unis, $12.50 se lit twelve dollars and fifty cents. Le point décimal anglais devient une virgule en français. Quarter past six signifie six heures et quart ; précise a.m. ou p.m. si nécessaire.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "I'd like a return ticket to Oxford, please.",
         "That's twelve pounds fifty.",
@@ -594,7 +594,7 @@
       "answers": [
         "I go"
       ],
-      "explanation": "Avec ce sujet, utilise la base go."
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : I go."
     },
     {
       "id": "tr-conjugation-2",
@@ -604,7 +604,7 @@
       "answers": [
         "You go"
       ],
-      "explanation": "Avec ce sujet, utilise la base go."
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : You go."
     },
     {
       "id": "tr-conjugation-3",
@@ -614,7 +614,7 @@
       "answers": [
         "He goes"
       ],
-      "explanation": "He/she/it : goes."
+      "explanation": "He/she/it : goes. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : He goes."
     },
     {
       "id": "tr-conjugation-4",
@@ -624,7 +624,7 @@
       "answers": [
         "We go"
       ],
-      "explanation": "Avec ce sujet, utilise la base go."
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : We go."
     },
     {
       "id": "tr-conjugation-5",
@@ -634,7 +634,7 @@
       "answers": [
         "You go"
       ],
-      "explanation": "Avec ce sujet, utilise la base go."
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : You go."
     },
     {
       "id": "tr-conjugation-6",
@@ -644,7 +644,7 @@
       "answers": [
         "They go"
       ],
-      "explanation": "Avec ce sujet, utilise la base go."
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : They go."
     },
     {
       "id": "tr-conjugation-7",
@@ -654,7 +654,7 @@
       "answers": [
         "I take"
       ],
-      "explanation": "Avec ce sujet, utilise la base take."
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : I take."
     },
     {
       "id": "tr-conjugation-8",
@@ -664,7 +664,7 @@
       "answers": [
         "You take"
       ],
-      "explanation": "Avec ce sujet, utilise la base take."
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : You take."
     },
     {
       "id": "tr-conjugation-9",
@@ -674,7 +674,7 @@
       "answers": [
         "He takes"
       ],
-      "explanation": "He/she/it : takes."
+      "explanation": "He/she/it : takes. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : He takes."
     },
     {
       "id": "tr-conjugation-10",
@@ -684,7 +684,7 @@
       "answers": [
         "We take"
       ],
-      "explanation": "Avec ce sujet, utilise la base take."
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : We take."
     },
     {
       "id": "tr-conjugation-11",
@@ -694,7 +694,7 @@
       "answers": [
         "You take"
       ],
-      "explanation": "Avec ce sujet, utilise la base take."
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : You take."
     },
     {
       "id": "tr-conjugation-12",
@@ -704,7 +704,7 @@
       "answers": [
         "They take"
       ],
-      "explanation": "Avec ce sujet, utilise la base take."
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : They take."
     },
     {
       "id": "tr-conjugation-13",
@@ -714,7 +714,7 @@
       "answers": [
         "I walk"
       ],
-      "explanation": "Avec ce sujet, utilise la base walk."
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : I walk."
     },
     {
       "id": "tr-conjugation-14",
@@ -724,7 +724,7 @@
       "answers": [
         "You walk"
       ],
-      "explanation": "Avec ce sujet, utilise la base walk."
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : You walk."
     },
     {
       "id": "tr-conjugation-15",
@@ -734,7 +734,7 @@
       "answers": [
         "He walks"
       ],
-      "explanation": "He/she/it : walks."
+      "explanation": "He/she/it : walks. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : He walks."
     },
     {
       "id": "tr-conjugation-16",
@@ -744,7 +744,7 @@
       "answers": [
         "We walk"
       ],
-      "explanation": "Avec ce sujet, utilise la base walk."
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : We walk."
     },
     {
       "id": "tr-conjugation-17",
@@ -754,7 +754,7 @@
       "answers": [
         "You walk"
       ],
-      "explanation": "Avec ce sujet, utilise la base walk."
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : You walk."
     },
     {
       "id": "tr-conjugation-18",
@@ -764,7 +764,7 @@
       "answers": [
         "They walk"
       ],
-      "explanation": "Avec ce sujet, utilise la base walk."
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : They walk."
     },
     {
       "id": "tr-conjugation-19",
@@ -774,7 +774,7 @@
       "answers": [
         "I leave"
       ],
-      "explanation": "Avec ce sujet, utilise la base leave."
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : I leave."
     },
     {
       "id": "tr-conjugation-20",
@@ -784,7 +784,7 @@
       "answers": [
         "You leave"
       ],
-      "explanation": "Avec ce sujet, utilise la base leave."
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : You leave."
     },
     {
       "id": "tr-conjugation-21",
@@ -794,7 +794,7 @@
       "answers": [
         "He leaves"
       ],
-      "explanation": "He/she/it : leaves."
+      "explanation": "He/she/it : leaves. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : He leaves."
     },
     {
       "id": "tr-conjugation-22",
@@ -804,7 +804,7 @@
       "answers": [
         "We leave"
       ],
-      "explanation": "Avec ce sujet, utilise la base leave."
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : We leave."
     },
     {
       "id": "tr-conjugation-23",
@@ -814,7 +814,7 @@
       "answers": [
         "You leave"
       ],
-      "explanation": "Avec ce sujet, utilise la base leave."
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : You leave."
     },
     {
       "id": "tr-conjugation-24",
@@ -824,7 +824,7 @@
       "answers": [
         "They leave"
       ],
-      "explanation": "Avec ce sujet, utilise la base leave."
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : They leave."
     },
     {
       "id": "tr-conjugation-25",
@@ -834,7 +834,7 @@
       "answers": [
         "I arrive"
       ],
-      "explanation": "Avec ce sujet, utilise la base arrive."
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : I arrive."
     },
     {
       "id": "tr-conjugation-26",
@@ -844,7 +844,7 @@
       "answers": [
         "You arrive"
       ],
-      "explanation": "Avec ce sujet, utilise la base arrive."
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : You arrive."
     },
     {
       "id": "tr-conjugation-27",
@@ -854,7 +854,7 @@
       "answers": [
         "He arrives"
       ],
-      "explanation": "He/she/it : arrives."
+      "explanation": "He/she/it : arrives. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : He arrives."
     },
     {
       "id": "tr-conjugation-28",
@@ -864,7 +864,7 @@
       "answers": [
         "We arrive"
       ],
-      "explanation": "Avec ce sujet, utilise la base arrive."
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : We arrive."
     },
     {
       "id": "tr-conjugation-29",
@@ -874,7 +874,7 @@
       "answers": [
         "You arrive"
       ],
-      "explanation": "Avec ce sujet, utilise la base arrive."
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : You arrive."
     },
     {
       "id": "tr-conjugation-30",
@@ -884,7 +884,7 @@
       "answers": [
         "They arrive"
       ],
-      "explanation": "Avec ce sujet, utilise la base arrive."
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : They arrive."
     },
     {
       "id": "tr-conjugation-31",
@@ -894,7 +894,7 @@
       "answers": [
         "I get"
       ],
-      "explanation": "Avec ce sujet, utilise la base get."
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : I get."
     },
     {
       "id": "tr-conjugation-32",
@@ -904,7 +904,7 @@
       "answers": [
         "You get"
       ],
-      "explanation": "Avec ce sujet, utilise la base get."
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : You get."
     },
     {
       "id": "tr-conjugation-33",
@@ -914,7 +914,7 @@
       "answers": [
         "He gets"
       ],
-      "explanation": "He/she/it : gets."
+      "explanation": "He/she/it : gets. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : He gets."
     },
     {
       "id": "tr-conjugation-34",
@@ -924,7 +924,7 @@
       "answers": [
         "We get"
       ],
-      "explanation": "Avec ce sujet, utilise la base get."
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : We get."
     },
     {
       "id": "tr-conjugation-35",
@@ -934,7 +934,7 @@
       "answers": [
         "You get"
       ],
-      "explanation": "Avec ce sujet, utilise la base get."
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : You get."
     },
     {
       "id": "tr-conjugation-36",
@@ -944,7 +944,7 @@
       "answers": [
         "They get"
       ],
-      "explanation": "Avec ce sujet, utilise la base get."
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : They get."
     },
     {
       "id": "tr-grammar-37",
@@ -1487,7 +1487,7 @@
         "pavement",
         "sidewalk"
       ],
-      "explanation": "pavement = trottoir"
+      "explanation": "pavement = trottoir — Pavement au Royaume-Uni ; sidewalk aux États-Unis."
     },
     {
       "id": "ex-vocabulary-4",
@@ -1529,7 +1529,7 @@
       "answers": [
         "quai"
       ],
-      "explanation": "platform = quai"
+      "explanation": "platform = quai — Dans une gare, platform désigne le quai."
     },
     {
       "id": "ex-vocabulary-8",
@@ -1539,7 +1539,7 @@
       "answers": [
         "file d'attente"
       ],
-      "explanation": "queue = file d'attente"
+      "explanation": "Queue est courant en anglais britannique ; line est courant aux États-Unis."
     },
     {
       "id": "ex-vocabulary-9",
@@ -1569,7 +1569,7 @@
       "answers": [
         "There are three banks."
       ],
-      "explanation": "There are + pluriel."
+      "explanation": "There are introduit une existence au pluriel ; there is au singulier. Réponse de référence : There are three banks.."
     },
     {
       "id": "ex-grammar-12",
@@ -1579,7 +1579,7 @@
       "answers": [
         "Is there a hotel?"
       ],
-      "explanation": "Is there + singulier."
+      "explanation": "Pour interroger sur une existence singulière, inverse is et there. Réponse de référence : Is there a hotel?."
     },
     {
       "id": "ex-grammar-13",
@@ -1587,9 +1587,10 @@
       "kind": "text",
       "prompt": "Traduis en anglais : La gare est à côté du parc.",
       "answers": [
-        "The station is next to the park."
+        "The station is next to the park.",
+        "The train station is next to the park."
       ],
-      "explanation": "Next to."
+      "explanation": "Next to exprime la proximité immédiate, contrairement à near qui est moins précis. Réponse de référence : The station is next to the park.."
     },
     {
       "id": "ex-grammar-14",
@@ -1597,9 +1598,10 @@
       "kind": "text",
       "prompt": "Traduis en anglais : Elle va à l'aéroport en taxi.",
       "answers": [
-        "She goes to the airport by taxi."
+        "She goes to the airport by taxi.",
+        "She takes a taxi to the airport."
       ],
-      "explanation": "Goes avec she ; by taxi."
+      "explanation": "She exige goes ; by taxi indique le moyen de transport. Réponse de référence : She goes to the airport by taxi.."
     },
     {
       "id": "ex-grammar-15",
@@ -1609,7 +1611,7 @@
       "answers": [
         "He takes the bus."
       ],
-      "explanation": "Takes avec he."
+      "explanation": "Take prend -s avec he au présent affirmatif. Réponse de référence : He takes the bus.."
     },
     {
       "id": "ex-grammar-16",
@@ -1619,7 +1621,7 @@
       "answers": [
         "They arrive in New York."
       ],
-      "explanation": "In + ville."
+      "explanation": "In introduit la ville où se trouve une personne ou un lieu. Réponse de référence : They arrive in New York.."
     },
     {
       "id": "ex-grammar-17",
@@ -1630,7 +1632,7 @@
         "We leave the hotel at noon.",
         "We leave the hotel at midday."
       ],
-      "explanation": "Leave + lieu ; at noon."
+      "explanation": "Leave peut prendre directement le lieu quitté ; at noon indique l’heure. Réponse de référence : We leave the hotel at noon.."
     },
     {
       "id": "ex-grammar-18",
@@ -1641,7 +1643,7 @@
         "Don't cross the road.",
         "Do not cross the road."
       ],
-      "explanation": "Don't + base."
+      "explanation": "La défense se construit avec don’t suivi de la base verbale. Réponse de référence : Don't cross the road.."
     },
     {
       "id": "ex-grammar-19",
@@ -1651,7 +1653,7 @@
       "answers": [
         "Get on the train."
       ],
-      "explanation": "Get on + train."
+      "explanation": "Get on signifie monter dans un transport collectif comme le train. Réponse de référence : Get on the train.."
     },
     {
       "id": "ex-grammar-20",
@@ -1662,7 +1664,7 @@
         "Where is the bank?",
         "Where's the bank?"
       ],
-      "explanation": "Where + is."
+      "explanation": "Where demande un lieu ; dans une question directe avec be, inverse le sujet et le verbe. Réponse de référence : Where is the bank?."
     },
     {
       "id": "ex-reading-21",
@@ -1695,7 +1697,8 @@
       "answers": [
         "À pied",
         "Elle y va à pied",
-        "En marchant"
+        "En marchant",
+        "Elle marche jusqu’à la station de métro"
       ],
       "explanation": "She walks. Réponse attendue : À pied. Repère cet indice dans le texte."
     },
@@ -1800,7 +1803,7 @@
       "answers": [
         "I go to the museum on foot. It is behind the bank."
       ],
-      "explanation": "On foot ; behind.",
+      "explanation": "Réponse de référence : I go to the museum on foot. It is behind the bank. To indique la destination ; at indique un point précis ; get off signifie descendre. Vérifie les deux phrases séparément.",
       "units": [
         [
           "I go to the museum on foot",
@@ -1820,7 +1823,7 @@
       "answers": [
         "She takes the train. She arrives at the station at noon."
       ],
-      "explanation": "Takes et arrives avec she.",
+      "explanation": "Réponse de référence : She takes the train. She arrives at the station at noon. To indique la destination ; at indique un point précis ; get off signifie descendre. Vérifie les deux phrases séparément.",
       "units": [
         [
           "She takes the train"
@@ -1867,7 +1870,8 @@
       "prompt": "Réponds en français : Où est la pharmacie ?",
       "answers": [
         "En face de la banque",
-        "La pharmacie est en face de la banque"
+        "La pharmacie est en face de la banque",
+        "Elle est en face de la banque"
       ],
       "explanation": "Across from. Réponse attendue : En face de la banque. Repère cet indice dans la phrase entendue.",
       "audio": "The pharmacy is across from the bank."
@@ -1905,7 +1909,8 @@
       "kind": "text",
       "prompt": "Dis puis transcris en anglais : Pourriez-vous me dire où est la gare ?",
       "answers": [
-        "Could you tell me where the station is?"
+        "Could you tell me where the station is?",
+        "Could you tell me where the train station is?"
       ],
       "explanation": "Question indirecte : sujet avant verbe."
     },
@@ -1915,9 +1920,10 @@
       "kind": "text",
       "prompt": "Dis puis transcris en anglais : Prenez la deuxième rue à gauche.",
       "answers": [
-        "Take the second left."
+        "Take the second left.",
+        "Take the second street on the left."
       ],
-      "explanation": "Second left."
+      "explanation": "Take the second left est une instruction à l’impératif. Réponse de référence : Take the second left."
     },
     {
       "id": "ex-speaking-40",
@@ -1930,7 +1936,7 @@
         "I'd like a round-trip ticket to Oxford.",
         "I would like a round-trip ticket to Oxford."
       ],
-      "explanation": "Return UK, round-trip US."
+      "explanation": "Return ticket est britannique ; round-trip ticket est américain. Réponse de référence : I'd like a return ticket to Oxford."
     },
     {
       "id": "ex-speaking-41",
@@ -1940,7 +1946,7 @@
       "answers": [
         "Does this train go to London?"
       ],
-      "explanation": "Does + go."
+      "explanation": "Does porte la marque du présent ; go reste à la base. Réponse de référence : Does this train go to London?"
     },
     {
       "id": "ex-speaking-42",
@@ -1951,7 +1957,7 @@
         "Can I get off here?",
         "Could I get off here?"
       ],
-      "explanation": "Get off pour train ou bus."
+      "explanation": "Get off signifie descendre d’un transport. Réponse de référence : Can I get off here?"
     }
   ]
 }

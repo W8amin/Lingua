@@ -33,7 +33,7 @@
     },
     {
       "title": "2. Sons et orthographe",
-      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?.\nDans la majeure partie de l’Amérique latine, s, z et c devant e/i se prononcent /s/ ; dans une grande partie de l’Espagne, z et c devant e/i se prononcent /θ/.\n\nÀ retenir : Le h est muet dans hola. Le ñ de español est distinct du n.\n\nDans pero, la pointe de la langue touche brièvement les alvéoles derrière les dents supérieures ; dans perro, elle vibre plusieurs fois. En début de mot, le r est également fort, comme dans rojo.",
+      "text": "L’espagnol possède cinq voyelles relativement stables. Écoute les exemples : casa, gente, niño, perro. La lettre h est muette dans hola. Le ñ est distinct de n ; le r simple et le rr contrastent dans pero et perro. Les accents écrits indiquent parfois la syllabe tonique ou distinguent des mots : tú (tu) et tu (ton). Les questions portent ¿ et ?.\nDans la majeure partie de l’Amérique latine, s, z et c devant e/i se prononcent /s/ ; dans une grande partie de l’Espagne, z et c devant e/i se prononcent /θ/.\n\nÀ retenir : Le h est muet dans hola. Le ñ de español est distinct du n.\n\nDans pero, la pointe de la langue touche brièvement les alvéoles derrière les dents supérieures ; dans perro, elle vibre plusieurs fois. En début de mot, le r est également fort, comme dans rojo.\n\nPoint de consolidation : Dans hola, le h est muet. Dans gracias, la prononciation de ci varie selon la région : /s/ dans la majeure partie de l’Amérique latine, /θ/ dans une grande partie de l’Espagne.",
       "audioExamples": [
         "casa",
         "gente",
@@ -121,7 +121,7 @@
     },
     {
       "title": "7. Dialogues : travail et café",
-      "text": "A: ¿Dónde trabajas? — Où travailles-tu ?\nB: Trabajo en una oficina. — Je travaille dans un bureau.\nA: ¿Hablas inglés? — Parles-tu anglais ?\nB: Sí, un poco. — Oui, un peu.\nAu café : Un café, por favor. — Un café, s’il vous plaît.\nAquí tiene. — Voici.\nMuchas gracias. — Merci beaucoup.\n\nÀ retenir : Un café, por favor est une commande polie. Gracias et de nada permettent de remercier et de répondre.",
+      "text": "A: ¿Dónde trabajas? — Où travailles-tu ?\nB: Trabajo en una oficina. — Je travaille dans un bureau.\nA: ¿Hablas inglés? — Parles-tu anglais ?\nB: Sí, un poco. — Oui, un peu.\nAu café : Un café, por favor. — Un café, s’il vous plaît.\nAquí tiene. — Voici.\nMuchas gracias. — Merci beaucoup.\n\nÀ retenir : Un café, por favor est une commande polie. Gracias et de nada permettent de remercier et de répondre.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "¿Dónde trabajas?",
         "Trabajo en una oficina",
@@ -1180,7 +1180,7 @@
         "soy",
         "Yo soy"
       ],
-      "explanation": "Yo soy — Je suis."
+      "explanation": "Yo soy — Je suis. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : soy."
     },
     {
       "id": "rc7-c0-1",
@@ -1191,7 +1191,7 @@
         "eres",
         "Tú eres"
       ],
-      "explanation": "Tú eres — Tu es."
+      "explanation": "Tú eres — Tu es. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : eres."
     },
     {
       "id": "rc7-c0-2",
@@ -1202,7 +1202,7 @@
         "sos",
         "Vos sos"
       ],
-      "explanation": "Vos sos — Tu es (voseo)."
+      "explanation": "Vos sos — Tu es (voseo). Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : sos."
     },
     {
       "id": "rc7-c0-3",
@@ -1215,7 +1215,7 @@
         "Ella es",
         "Usted es"
       ],
-      "explanation": "Él / Ella / Usted es — Il/elle est, vous êtes (politesse)."
+      "explanation": "Él / Ella / Usted es — Il/elle est, vous êtes (politesse). Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : es."
     },
     {
       "id": "rc7-c0-4",
@@ -1227,7 +1227,7 @@
         "Nosotros somos",
         "Nosotras somos"
       ],
-      "explanation": "Nosotros / Nosotras somos — Nous sommes."
+      "explanation": "Nosotros / Nosotras somos — Nous sommes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : somos."
     },
     {
       "id": "rc7-c0-5",
@@ -1239,7 +1239,7 @@
         "Vosotros sois",
         "Vosotras sois"
       ],
-      "explanation": "Vosotros / Vosotras sois — Vous êtes."
+      "explanation": "Vosotros / Vosotras sois — Vous êtes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : sois."
     },
     {
       "id": "rc7-c0-6",
@@ -1252,7 +1252,7 @@
         "Ellas son",
         "Ustedes son"
       ],
-      "explanation": "Ellos / Ellas / Ustedes son — Ils/elles sont, vous êtes."
+      "explanation": "Ellos / Ellas / Ustedes son — Ils/elles sont, vous êtes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : son."
     },
     {
       "id": "rc7-c1-0",
@@ -1263,7 +1263,7 @@
         "estoy",
         "Yo estoy"
       ],
-      "explanation": "Yo estoy — Je suis."
+      "explanation": "Yo estoy — Je suis. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estoy."
     },
     {
       "id": "rc7-c1-1",
@@ -1274,7 +1274,7 @@
         "estás",
         "Tú estás"
       ],
-      "explanation": "Tú estás — Tu es."
+      "explanation": "Tú estás — Tu es. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estás."
     },
     {
       "id": "rc7-c1-2",
@@ -1285,7 +1285,7 @@
         "estás",
         "Vos estás"
       ],
-      "explanation": "Vos estás — Tu es (voseo)."
+      "explanation": "Vos estás — Tu es (voseo). Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estás."
     },
     {
       "id": "rc7-c1-3",
@@ -1298,7 +1298,7 @@
         "Ella está",
         "Usted está"
       ],
-      "explanation": "Él / Ella / Usted está — Il/elle est, vous êtes."
+      "explanation": "Él / Ella / Usted está — Il/elle est, vous êtes. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : está."
     },
     {
       "id": "rc7-c1-4",
@@ -1310,7 +1310,7 @@
         "Nosotros estamos",
         "Nosotras estamos"
       ],
-      "explanation": "Nosotros / Nosotras estamos — Nous sommes."
+      "explanation": "Nosotros / Nosotras estamos — Nous sommes. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estamos."
     },
     {
       "id": "rc7-c1-5",
@@ -1322,7 +1322,7 @@
         "Vosotros estáis",
         "Vosotras estáis"
       ],
-      "explanation": "Vosotros / Vosotras estáis — Vous êtes."
+      "explanation": "Vosotros / Vosotras estáis — Vous êtes. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estáis."
     },
     {
       "id": "rc7-c1-6",
@@ -1335,7 +1335,7 @@
         "Ellas están",
         "Ustedes están"
       ],
-      "explanation": "Ellos / Ellas / Ustedes están — Ils/elles sont, vous êtes."
+      "explanation": "Ellos / Ellas / Ustedes están — Ils/elles sont, vous êtes. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : están."
     },
     {
       "id": "rc7-c2-0",
@@ -1346,7 +1346,7 @@
         "tengo",
         "Yo tengo"
       ],
-      "explanation": "Yo tengo — J’ai."
+      "explanation": "Yo tengo — J’ai. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tengo."
     },
     {
       "id": "rc7-c2-1",
@@ -1357,7 +1357,7 @@
         "tienes",
         "Tú tienes"
       ],
-      "explanation": "Tú tienes — Tu as."
+      "explanation": "Tú tienes — Tu as. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tienes."
     },
     {
       "id": "rc7-c2-2",
@@ -1368,7 +1368,7 @@
         "tenés",
         "Vos tenés"
       ],
-      "explanation": "Vos tenés — Tu as (voseo)."
+      "explanation": "Vos tenés — Tu as (voseo). Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tenés."
     },
     {
       "id": "rc7-c2-3",
@@ -1381,7 +1381,7 @@
         "Ella tiene",
         "Usted tiene"
       ],
-      "explanation": "Él / Ella / Usted tiene — Il/elle a, vous avez."
+      "explanation": "Él / Ella / Usted tiene — Il/elle a, vous avez. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tiene."
     },
     {
       "id": "rc7-c2-4",
@@ -1393,7 +1393,7 @@
         "Nosotros tenemos",
         "Nosotras tenemos"
       ],
-      "explanation": "Nosotros / Nosotras tenemos — Nous avons."
+      "explanation": "Nosotros / Nosotras tenemos — Nous avons. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tenemos."
     },
     {
       "id": "rc7-c2-5",
@@ -1405,7 +1405,7 @@
         "Vosotros tenéis",
         "Vosotras tenéis"
       ],
-      "explanation": "Vosotros / Vosotras tenéis — Vous avez."
+      "explanation": "Vosotros / Vosotras tenéis — Vous avez. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tenéis."
     },
     {
       "id": "rc7-c2-6",
@@ -1418,7 +1418,7 @@
         "Ellas tienen",
         "Ustedes tienen"
       ],
-      "explanation": "Ellos / Ellas / Ustedes tienen — Ils/elles ont, vous avez."
+      "explanation": "Ellos / Ellas / Ustedes tienen — Ils/elles ont, vous avez. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tienen."
     },
     {
       "id": "rc7-c3-0",
@@ -1429,7 +1429,7 @@
         "hablo",
         "Yo hablo"
       ],
-      "explanation": "Yo hablo — Je parle."
+      "explanation": "Yo hablo — Je parle. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : hablo."
     },
     {
       "id": "rc7-c3-1",
@@ -1440,7 +1440,7 @@
         "hablas",
         "Tú hablas"
       ],
-      "explanation": "Tú hablas — Tu parles."
+      "explanation": "Tú hablas — Tu parles. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : hablas."
     },
     {
       "id": "rc7-c3-2",
@@ -1451,7 +1451,7 @@
         "hablás",
         "Vos hablás"
       ],
-      "explanation": "Vos hablás — Tu parles (voseo)."
+      "explanation": "Vos hablás — Tu parles (voseo). Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : hablás."
     },
     {
       "id": "rc7-c3-3",
@@ -1464,7 +1464,7 @@
         "Ella habla",
         "Usted habla"
       ],
-      "explanation": "Él / Ella / Usted habla — Il/elle parle, vous parlez."
+      "explanation": "Él / Ella / Usted habla — Il/elle parle, vous parlez. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : habla."
     },
     {
       "id": "rc7-c3-4",
@@ -1476,7 +1476,7 @@
         "Nosotros hablamos",
         "Nosotras hablamos"
       ],
-      "explanation": "Nosotros / Nosotras hablamos — Nous parlons."
+      "explanation": "Nosotros / Nosotras hablamos — Nous parlons. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : hablamos."
     },
     {
       "id": "rc7-c3-5",
@@ -1488,7 +1488,7 @@
         "Vosotros habláis",
         "Vosotras habláis"
       ],
-      "explanation": "Vosotros / Vosotras habláis — Vous parlez."
+      "explanation": "Vosotros / Vosotras habláis — Vous parlez. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : habláis."
     },
     {
       "id": "rc7-c3-6",
@@ -1501,7 +1501,7 @@
         "Ellas hablan",
         "Ustedes hablan"
       ],
-      "explanation": "Ellos / Ellas / Ustedes hablan — Ils/elles parlent, vous parlez."
+      "explanation": "Ellos / Ellas / Ustedes hablan — Ils/elles parlent, vous parlez. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : hablan."
     },
     {
       "id": "rc7-c4-0",
@@ -1512,7 +1512,7 @@
         "vivo",
         "Yo vivo"
       ],
-      "explanation": "Yo vivo — Je vis."
+      "explanation": "Yo vivo — Je vis. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivo."
     },
     {
       "id": "rc7-c4-1",
@@ -1523,7 +1523,7 @@
         "vives",
         "Tú vives"
       ],
-      "explanation": "Tú vives — Tu vis."
+      "explanation": "Tú vives — Tu vis. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vives."
     },
     {
       "id": "rc7-c4-2",
@@ -1534,7 +1534,7 @@
         "vivís",
         "Vos vivís"
       ],
-      "explanation": "Vos vivís — Tu vis (voseo)."
+      "explanation": "Vos vivís — Tu vis (voseo). Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivís."
     },
     {
       "id": "rc7-c4-3",
@@ -1547,7 +1547,7 @@
         "Ella vive",
         "Usted vive"
       ],
-      "explanation": "Él / Ella / Usted vive — Il/elle vit, vous vivez."
+      "explanation": "Él / Ella / Usted vive — Il/elle vit, vous vivez. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vive."
     },
     {
       "id": "rc7-c4-4",
@@ -1559,7 +1559,7 @@
         "Nosotros vivimos",
         "Nosotras vivimos"
       ],
-      "explanation": "Nosotros / Nosotras vivimos — Nous vivons."
+      "explanation": "Nosotros / Nosotras vivimos — Nous vivons. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivimos."
     },
     {
       "id": "rc7-c4-5",
@@ -1571,7 +1571,7 @@
         "Vosotros vivís",
         "Vosotras vivís"
       ],
-      "explanation": "Vosotros / Vosotras vivís — Vous vivez."
+      "explanation": "Vosotros / Vosotras vivís — Vous vivez. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivís."
     },
     {
       "id": "rc7-c4-6",
@@ -1584,7 +1584,7 @@
         "Ellas viven",
         "Ustedes viven"
       ],
-      "explanation": "Ellos / Ellas / Ustedes viven — Ils/elles vivent, vous vivez."
+      "explanation": "Ellos / Ellas / Ustedes viven — Ils/elles vivent, vous vivez. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : viven."
     },
     {
       "id": "rc7-c5-0",
@@ -1595,7 +1595,7 @@
         "trabajo",
         "Yo trabajo"
       ],
-      "explanation": "Yo trabajo — Je travaille."
+      "explanation": "Yo trabajo — Je travaille. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabajo."
     },
     {
       "id": "rc7-c5-1",
@@ -1606,7 +1606,7 @@
         "trabajas",
         "Tú trabajas"
       ],
-      "explanation": "Tú trabajas — Tu travailles."
+      "explanation": "Tú trabajas — Tu travailles. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabajas."
     },
     {
       "id": "rc7-c5-2",
@@ -1617,7 +1617,7 @@
         "trabajás",
         "Vos trabajás"
       ],
-      "explanation": "Vos trabajás — Tu travailles (voseo)."
+      "explanation": "Vos trabajás — Tu travailles (voseo). Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabajás."
     },
     {
       "id": "rc7-c5-3",
@@ -1630,7 +1630,7 @@
         "Ella trabaja",
         "Usted trabaja"
       ],
-      "explanation": "Él / Ella / Usted trabaja — Il/elle travaille, vous travaillez."
+      "explanation": "Él / Ella / Usted trabaja — Il/elle travaille, vous travaillez. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabaja."
     },
     {
       "id": "rc7-c5-4",
@@ -1642,7 +1642,7 @@
         "Nosotros trabajamos",
         "Nosotras trabajamos"
       ],
-      "explanation": "Nosotros / Nosotras trabajamos — Nous travaillons."
+      "explanation": "Nosotros / Nosotras trabajamos — Nous travaillons. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabajamos."
     },
     {
       "id": "rc7-c5-5",
@@ -1654,7 +1654,7 @@
         "Vosotros trabajáis",
         "Vosotras trabajáis"
       ],
-      "explanation": "Vosotros / Vosotras trabajáis — Vous travaillez."
+      "explanation": "Vosotros / Vosotras trabajáis — Vous travaillez. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabajáis."
     },
     {
       "id": "rc7-c5-6",
@@ -1667,7 +1667,7 @@
         "Ellas trabajan",
         "Ustedes trabajan"
       ],
-      "explanation": "Ellos / Ellas / Ustedes trabajan — Ils/elles travaillent, vous travaillez."
+      "explanation": "Ellos / Ellas / Ustedes trabajan — Ils/elles travaillent, vous travaillez. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : trabajan."
     }
   ],
   "scripts": [],
@@ -1691,7 +1691,7 @@
       "answers": [
         "demain"
       ],
-      "explanation": "Mañana — demain"
+      "explanation": "Mañana sans article signifie demain ; la mañana désigne le matin."
     },
     {
       "id": "exam-v3-stab",
@@ -1751,7 +1751,7 @@
       "answers": [
         "l’eau"
       ],
-      "explanation": "El agua — l’eau"
+      "explanation": "El agua — l’eau — Agua est féminin : el au singulier devant le a tonique, las aguas au pluriel."
     },
     {
       "id": "exam-v9",
@@ -1773,7 +1773,7 @@
         "Disculpa",
         "Disculpe"
       ],
-      "explanation": "Perdón porte un accent."
+      "explanation": "Perdón sert à s’excuser ou à attirer poliment l’attention."
     },
     {
       "id": "exam-g1",
@@ -1783,7 +1783,7 @@
       "answers": [
         "es"
       ],
-      "explanation": "Identité : ser."
+      "explanation": "Ser exprime ici la profession, caractéristique d’identité. Réponse de référence : es."
     },
     {
       "id": "exam-g2",
@@ -1793,7 +1793,7 @@
       "answers": [
         "estamos"
       ],
-      "explanation": "Localisation : estar."
+      "explanation": "Estar localise une personne ; Pablo y yo correspond à nosotros. Réponse de référence : estamos."
     },
     {
       "id": "exam-g3",
@@ -1803,7 +1803,7 @@
       "answers": [
         "tienen"
       ],
-      "explanation": "Troisième personne du pluriel."
+      "explanation": "Tener devient tienen avec un sujet pluriel de troisième personne. Réponse de référence : tienen."
     },
     {
       "id": "exam-g4",
@@ -1813,7 +1813,7 @@
       "answers": [
         "vivís"
       ],
-      "explanation": "Vivir au pluriel familier."
+      "explanation": "Vosotros prend vivís au présent de vivir. Réponse de référence : vivís."
     },
     {
       "id": "exam-g5",
@@ -1823,7 +1823,7 @@
       "answers": [
         "trabajo"
       ],
-      "explanation": "Première personne."
+      "explanation": "La première personne du singulier prend la forme correspondant à yo. Réponse de référence : trabajo."
     },
     {
       "id": "exam-g6",
@@ -1833,7 +1833,7 @@
       "answers": [
         "habla"
       ],
-      "explanation": "Troisième personne."
+      "explanation": "Le sujet de troisième personne exige la forme correspondante du verbe. Réponse de référence : habla."
     },
     {
       "id": "exam-g7",
@@ -1843,7 +1843,7 @@
       "answers": [
         "la"
       ],
-      "explanation": "Oficina est féminin."
+      "explanation": "Oficina est féminin : utilise un article féminin. Réponse de référence : la."
     },
     {
       "id": "exam-g8",
@@ -1853,7 +1853,7 @@
       "answers": [
         "española"
       ],
-      "explanation": "Accord féminin."
+      "explanation": "L’adjectif s’accorde avec le nom féminin. Réponse de référence : española."
     },
     {
       "id": "exam-g9",
@@ -1863,7 +1863,7 @@
       "answers": [
         "Cómo"
       ],
-      "explanation": "Interrogatif cómo."
+      "explanation": "Cómo porte un accent écrit dans une interrogation. Réponse de référence : Cómo."
     },
     {
       "id": "exam-g10",
@@ -1873,7 +1873,7 @@
       "answers": [
         "hablo"
       ],
-      "explanation": "No précède le verbe."
+      "explanation": "No précède le verbe conjugué pour former la négation. Réponse de référence : hablo."
     },
     {
       "id": "exam-r1",

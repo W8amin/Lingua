@@ -29,7 +29,7 @@
     },
     {
       "title": "Relier deux noms avec の",
-      "text": "La particule の se place entre le possesseur et le nom possédé : 私の母, littéralement moi-de-mère. Elle sert aussi à préciser une relation : 家族の写真, une photo de famille. Elle ne varie ni en genre ni en nombre. Le possesseur peut être omis quand le contexte est clair. Ne confonds pas の avec は, qui introduit le thème, ni avec が, qui marque notamment le sujet de います.\n\nExemples :\n私の弟です。 — C’est mon frère cadet.\n家族の写真です。 — C’est une photo de famille.",
+      "text": "La particule の se place entre le possesseur et le nom possédé : 私の母, littéralement moi-de-mère. Elle sert aussi à préciser une relation : 家族の写真, une photo de famille. Elle ne varie ni en genre ni en nombre. Le possesseur peut être omis quand le contexte est clair. Ne confonds pas の avec は, qui introduit le thème, ni avec が, qui marque notamment le sujet de います.\n\nExemples :\n私の弟です。 — C’est mon frère cadet.\n家族の写真です。 — C’est une photo de famille.\n\nPoint de consolidation : お父さん se lit おとうさん : la voyelle longue compte deux mores. 父（ちち）est employé notamment pour parler de son père à une personne extérieure.",
       "audioExamples": [
         "私の弟です。",
         "家族の写真です。"
@@ -112,7 +112,7 @@
     },
     {
       "title": "Dialogue 3 — Au travail",
-      "text": "A : ご両親はフランスに住んでいますか。 — Vos parents habitent-ils en France ?\nB : はい、フランスに住んでいます。 — Oui.\nA : 兄弟はいますか。 — Avez-vous des frères et sœurs ?\nB : いいえ、いません。 — Non.\nRepère culturel : les questions familiales peuvent être personnelles ; dans un cadre professionnel, ne les pose que si la conversation s’y prête. Les réponses courtes polies sont naturelles. Écriture : après les séries あ・か・さ du module 1, apprends les séries た・な・は. ち se lit chi, つ tsu, ふ fu ; は se lit wa comme particule de thème.\n\nExemples :\nご両親はフランスに住んでいますか。 — Vos parents habitent-ils en France ?\nいいえ、いません。 — Non.",
+      "text": "A : ご両親はフランスに住んでいますか。 — Vos parents habitent-ils en France ?\nB : はい、フランスに住んでいます。 — Oui.\nA : 兄弟はいますか。 — Avez-vous des frères et sœurs ?\nB : いいえ、いません。 — Non.\nRepère culturel : les questions familiales peuvent être personnelles ; dans un cadre professionnel, ne les pose que si la conversation s’y prête. Les réponses courtes polies sont naturelles. Écriture : après les séries あ・か・さ du module 1, apprends les séries た・な・は. ち se lit chi, つ tsu, ふ fu ; は se lit wa comme particule de thème.\n\nExemples :\nご両親はフランスに住んでいますか。 — Vos parents habitent-ils en France ?\nいいえ、いません。 — Non.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "ご両親はフランスに住んでいますか。",
         "いいえ、いません。"
@@ -1443,18 +1443,18 @@
         "弟がいます",
         "おとうとがいます"
       ],
-      "explanation": "います pour un être animé ; は marque ici le contraste négatif."
+      "explanation": "弟 désigne son frère cadet ; が introduit la personne présente et います exprime son existence. Pour un être animé, が + います exprime la présence. Réponse attendue : 弟がいます."
     },
     {
       "id": "ja-A1-2-lab-02",
       "kind": "text",
       "section": "conjugation",
-      "prompt": "弟 : exprime la absence avec います en japonais.",
+      "prompt": "弟 : exprime l’absence avec います en japonais.",
       "answers": [
         "弟はいません",
         "おとうとはいません"
       ],
-      "explanation": "います pour un être animé ; は marque ici le contraste négatif."
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, は + いません exprime ici l’absence. Réponse attendue : 弟はいません."
     },
     {
       "id": "ja-A1-2-lab-03",
@@ -1465,18 +1465,18 @@
         "妹がいます",
         "いもうとがいます"
       ],
-      "explanation": "います pour un être animé ; は marque ici le contraste négatif."
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, が + います exprime la présence. Réponse attendue : 妹がいます."
     },
     {
       "id": "ja-A1-2-lab-04",
       "kind": "text",
       "section": "conjugation",
-      "prompt": "妹 : exprime la absence avec います en japonais.",
+      "prompt": "妹 : exprime l’absence avec います en japonais.",
       "answers": [
         "妹はいません",
         "いもうとはいません"
       ],
-      "explanation": "います pour un être animé ; は marque ici le contraste négatif."
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, は + いません exprime ici l’absence. Réponse attendue : 妹はいません."
     },
     {
       "id": "ja-A1-2-lab-05",
@@ -1487,18 +1487,18 @@
         "犬がいます",
         "いぬがいます"
       ],
-      "explanation": "います pour un être animé ; は marque ici le contraste négatif."
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, が + います exprime la présence. Réponse attendue : 犬がいます."
     },
     {
       "id": "ja-A1-2-lab-06",
       "kind": "text",
       "section": "conjugation",
-      "prompt": "犬 : exprime la absence avec います en japonais.",
+      "prompt": "犬 : exprime l’absence avec います en japonais.",
       "answers": [
         "犬はいません",
         "いぬはいません"
       ],
-      "explanation": "います pour un être animé ; は marque ici le contraste négatif."
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, は + いません exprime ici l’absence. Réponse attendue : 犬はいません."
     },
     {
       "id": "ja-A1-2-lab-07",
@@ -1508,7 +1508,7 @@
       "answers": [
         "ひとり"
       ],
-      "explanation": "Lecture du compteur 人 : ひとり"
+      "explanation": "Lecture du compteur 人 : ひとり. Lecture imposée en hiragana : ひとり ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ひとり."
     },
     {
       "id": "ja-A1-2-lab-08",
@@ -1518,7 +1518,7 @@
       "answers": [
         "ふたり"
       ],
-      "explanation": "Lecture du compteur 人 : ふたり"
+      "explanation": "Lecture du compteur 人 : ふたり. Lecture imposée en hiragana : ふたり ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ふたり."
     },
     {
       "id": "ja-A1-2-lab-09",
@@ -1528,7 +1528,7 @@
       "answers": [
         "さんにん"
       ],
-      "explanation": "Lecture du compteur 人 : さんにん"
+      "explanation": "Lecture du compteur 人 : さんにん. Lecture imposée en hiragana : さんにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : さんにん."
     },
     {
       "id": "ja-A1-2-lab-10",
@@ -1538,7 +1538,7 @@
       "answers": [
         "よにん"
       ],
-      "explanation": "Lecture du compteur 人 : よにん"
+      "explanation": "Lecture du compteur 人 : よにん. Lecture imposée en hiragana : よにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : よにん."
     },
     {
       "id": "ja-A1-2-lab-11",
@@ -1548,7 +1548,7 @@
       "answers": [
         "ごにん"
       ],
-      "explanation": "Lecture du compteur 人 : ごにん"
+      "explanation": "Lecture du compteur 人 : ごにん. Lecture imposée en hiragana : ごにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ごにん."
     },
     {
       "id": "ja-A1-2-lab-12",
@@ -1558,7 +1558,7 @@
       "answers": [
         "ろくにん"
       ],
-      "explanation": "Lecture du compteur 人 : ろくにん"
+      "explanation": "Lecture du compteur 人 : ろくにん. Lecture imposée en hiragana : ろくにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ろくにん."
     }
   ],
   "exam": [
@@ -1573,7 +1573,7 @@
         "私の弟",
         "わたしのおとうと"
       ],
-      "explanation": "Réponse : 弟"
+      "explanation": "Réponse : 弟 — 弟 désigne son propre frère cadet ; 弟さん peut désigner celui de son interlocuteur."
     },
     {
       "id": "ja80-ev1",
@@ -1586,7 +1586,7 @@
         "私の妹",
         "わたしのいもうと"
       ],
-      "explanation": "Réponse : 妹"
+      "explanation": "Réponse : 妹 — 妹 désigne sa propre sœur cadette ; 妹さん peut désigner celle de son interlocuteur."
     },
     {
       "id": "ja80-ev2",
@@ -1597,7 +1597,7 @@
         "ご両親",
         "ごりょうしん"
       ],
-      "explanation": "Réponse : ご両親"
+      "explanation": "Réponse : ご両親 — Forme respectueuse pour parler des parents de quelqu’un."
     },
     {
       "id": "ja80-ev3-fr",
@@ -1644,7 +1644,7 @@
         "私の夫",
         "わたしのおっと"
       ],
-      "explanation": "Réponse : 夫"
+      "explanation": "夫 (おっと) désigne son propre mari ; ご主人 désigne souvent celui d’autrui."
     },
     {
       "id": "ja80-ev7",
@@ -1657,7 +1657,7 @@
         "私の妻",
         "わたしのつま"
       ],
-      "explanation": "Réponse : 妻"
+      "explanation": "妻 (つま) désigne sa propre épouse ; 奥さん désigne souvent celle d’autrui."
     },
     {
       "id": "ja80-ev8",
@@ -1691,7 +1691,7 @@
       "answers": [
         "の"
       ],
-      "explanation": "Réponse : の"
+      "explanation": "の relie le nom de la personne au membre de sa famille. Réponse de référence : の."
     },
     {
       "id": "ja80-eg1",
@@ -1701,7 +1701,7 @@
       "answers": [
         "が"
       ],
-      "explanation": "が introduit un être animé présent."
+      "explanation": "が marque ici l’être dont on indique la présence ; います convient aux êtres animés. Réponse de référence : が."
     },
     {
       "id": "ja80-eg2",
@@ -1711,7 +1711,7 @@
       "answers": [
         "に"
       ],
-      "explanation": "Réponse : に"
+      "explanation": "に indique le lieu de résidence avec 住んでいます. Réponse de référence : に."
     },
     {
       "id": "ja80-eg3",
@@ -1721,7 +1721,7 @@
       "answers": [
         "と"
       ],
-      "explanation": "Réponse : と"
+      "explanation": "と relie des noms ou indique la personne qui accompagne. Réponse de référence : と."
     },
     {
       "id": "ja80-eg4",
@@ -1731,7 +1731,7 @@
       "answers": [
         "か"
       ],
-      "explanation": "Réponse : か"
+      "explanation": "か marque une interrogation en fin de phrase polie. Réponse de référence : か."
     },
     {
       "id": "ja80-eg5",
@@ -1741,7 +1741,7 @@
       "answers": [
         "ひとり"
       ],
-      "explanation": "Réponse : ひとり",
+      "explanation": "一人 se lit ひとり : lecture irrégulière du compteur de personnes. Réponse de référence : ひとり.",
       "correctionPolicy": {
         "objective": "script"
       }
@@ -1754,7 +1754,7 @@
       "answers": [
         "ふたり"
       ],
-      "explanation": "Réponse : ふたり",
+      "explanation": "二人 se lit ふたり : lecture irrégulière du compteur de personnes. Réponse de référence : ふたり.",
       "correctionPolicy": {
         "objective": "script"
       }
@@ -1767,7 +1767,7 @@
       "answers": [
         "よにん"
       ],
-      "explanation": "Réponse : よにん",
+      "explanation": "四人 se lit よにん, et non しにん. Réponse de référence : よにん.",
       "correctionPolicy": {
         "objective": "script"
       }
@@ -1780,7 +1780,7 @@
       "answers": [
         "います"
       ],
-      "explanation": "Réponse : います"
+      "explanation": "います indique la présence d’un être animé. Réponse de référence : います."
     },
     {
       "id": "ja80-eg9",
@@ -1790,7 +1790,7 @@
       "answers": [
         "いません"
       ],
-      "explanation": "Réponse : いません"
+      "explanation": "いません est la négation polie de います. Réponse de référence : いません."
     },
     {
       "id": "ja80-er0",
@@ -1882,7 +1882,8 @@
       "answers": [
         "trois",
         "3",
-        "３"
+        "３",
+        "Trois sœurs cadettes"
       ],
       "explanation": "Indice : 妹が三人います。 — Réponse : trois. Réponse : trois"
     },
@@ -1949,7 +1950,7 @@
         "いもうとがふたりいます。ははは先生です。",
         "いもうとがふたりいます。はははせんせいです。"
       ],
-      "explanation": "Réponse : 妹が二人います。母は先生です。",
+      "explanation": "Réponse de référence : 妹が二人います。母は先生です。 の relie deux noms ; います indique la présence d’un être animé. Vérifie les deux phrases séparément.",
       "units": [
         [
           "妹が二人います",
@@ -1993,7 +1994,7 @@
         "あにはがくせいです。おおさかに住んでいます。",
         "あにはがくせいです。おおさかにすんでいます。"
       ],
-      "explanation": "Réponse : 兄は学生です。大阪に住んでいます。",
+      "explanation": "Réponse de référence : 兄は学生です。大阪に住んでいます。 の relie deux noms ; います indique la présence d’un être animé. Vérifie les deux phrases séparément.",
       "units": [
         [
           "兄は学生です",
@@ -2017,9 +2018,10 @@
       "answers": [
         "deux",
         "2",
-        "２"
+        "２",
+        "Deux frères cadets"
       ],
-      "explanation": "弟が二人います。 — deux",
+      "explanation": "Dans l’extrait « 弟が二人います。 », repère l’information demandée. Réponse : deux.",
       "audio": "弟が二人います。"
     },
     {
@@ -2031,7 +2033,7 @@
         "Osaka",
         "à Osaka"
       ],
-      "explanation": "姉は大阪に住んでいます。 — Osaka",
+      "explanation": "Dans l’extrait « 姉は大阪に住んでいます。 », repère l’information demandée. Réponse : Osaka.",
       "audio": "姉は大阪に住んでいます。"
     },
     {
@@ -2043,7 +2045,7 @@
         "enseignant",
         "professeur"
       ],
-      "explanation": "父は先生です。 — enseignant",
+      "explanation": "Dans l’extrait « 父は先生です。 », repère l’information demandée. Réponse : enseignant.",
       "audio": "父は先生です。"
     },
     {
@@ -2056,7 +2058,7 @@
         "3",
         "３"
       ],
-      "explanation": "家族は三人です。 — trois",
+      "explanation": "Dans l’extrait « 家族は三人です。 », repère l’information demandée. Réponse : trois.",
       "audio": "家族は三人です。"
     },
     {
@@ -2068,7 +2070,7 @@
         "non",
         "Non, elle n’a pas de chien"
       ],
-      "explanation": "犬はいません。 — non",
+      "explanation": "Dans l’extrait « 犬はいません。 », repère l’information demandée. Réponse : non.",
       "audio": "犬はいません。"
     },
     {
@@ -2086,7 +2088,7 @@
         "おとうとが3人います。",
         "おとうとが３人います。"
       ],
-      "explanation": "Réponse : 弟が三人います。"
+      "explanation": "三人 se lit さんにん ; います indique la présence. Réponse de référence : 弟が三人います。"
     },
     {
       "id": "ja80-es1",
@@ -2105,7 +2107,7 @@
         "私の母は大阪に住んでいます。",
         "わたしのはははおおさかにすんでいます。"
       ],
-      "explanation": "Réponse : 母は大阪に住んでいます。"
+      "explanation": "に indique le lieu de résidence avec 住んでいます. Réponse de référence : 母は大阪に住んでいます。"
     },
     {
       "id": "ja80-es2",
@@ -2116,7 +2118,7 @@
         "家族の写真です。",
         "かぞくのしゃしんです。"
       ],
-      "explanation": "Réponse : 家族の写真です。"
+      "explanation": "の relie 家族 à 写真. Réponse de référence : 家族の写真です。"
     },
     {
       "id": "ja80-es3",
@@ -2125,9 +2127,11 @@
       "prompt": "Dis puis transcris : Je n’ai pas de frère aîné.",
       "answers": [
         "兄はいません。",
-        "あにはいません。"
+        "あにはいません。",
+        "兄がいません。",
+        "あにがいません。"
       ],
-      "explanation": "Réponse : 兄はいません。"
+      "explanation": "いません est la négation de います. Réponse de référence : 兄はいません。"
     },
     {
       "id": "ja80-es4",
@@ -2140,7 +2144,7 @@
         "お父さんはがくせいですか。",
         "おとうさんは学生ですか。"
       ],
-      "explanation": "Réponse : お父さんは学生ですか。"
+      "explanation": "お父さん désigne ici le père de l’interlocuteur ; か marque la question. Réponse de référence : お父さんは学生ですか。"
     }
   ]
 }

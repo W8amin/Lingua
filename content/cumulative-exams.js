@@ -291,7 +291,8 @@ export const blocks = {
         "explanation": "Minha mãe trabalha em casa. — Ma mère travaille à la maison. Notion révisée : famille et possession.",
         "sourceModule": "pt-BR-A1-2",
         "sourceModules": [
-          "pt-BR-A1-2"
+          "pt-BR-A1-2",
+          "pt-BR-A1-5"
         ]
       },
       {
@@ -482,7 +483,8 @@ export const blocks = {
         "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Avec qui habite-t-elle ?",
         "answers": [
           "Sa sœur",
-          "Avec sa sœur"
+          "Avec sa sœur",
+          "Elle habite avec sa sœur"
         ],
         "explanation": "Indice : « com minha irmã ». Réponse : Sa sœur.",
         "sourceModules": [
@@ -499,7 +501,8 @@ export const blocks = {
         "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Où travaille-t-elle ?",
         "answers": [
           "Dans un hôtel",
-          "Un hôtel"
+          "Un hôtel",
+          "Elle travaille dans un hôtel"
         ],
         "explanation": "Indice : « Trabalho em um hotel ». Réponse : Dans un hôtel.",
         "sourceModules": [
@@ -516,7 +519,8 @@ export const blocks = {
         "prompt": "Meu nome é Bia. Moro em Curitiba com minha irmã. Trabalho em um hotel. Acordo às seis horas e tomo café da manhã em casa. Vou ao trabalho de ônibus.\nRéponds en français : Comment va-t-elle au travail ?",
         "answers": [
           "En bus",
-          "En autobus"
+          "En autobus",
+          "Elle va au travail en bus"
         ],
         "explanation": "Indice : « de ônibus ». Réponse : En bus.",
         "sourceModules": [
@@ -548,7 +552,8 @@ export const blocks = {
         "section": "reading",
         "prompt": "Rafael está no centro. Ele quer almoçar. O restaurante fica ao lado do banco. Ele pede arroz e peixe. O almoço custa vinte reais. Ele paga com cartão.\nRéponds en français : Où est le restaurant ?",
         "answers": [
-          "À côté de la banque"
+          "À côté de la banque",
+          "Le restaurant est à côté de la banque"
         ],
         "explanation": "Indice : « ao lado do banco ». Réponse : À côté de la banque.",
         "sourceModules": [
@@ -746,7 +751,8 @@ export const blocks = {
         "prompt": "Écoute et réponds en français : Combien d’enfants ?",
         "answers": [
           "4",
-          "Quatre"
+          "Quatre",
+          "Quatre enfants"
         ],
         "explanation": "Indice entendu : Tenho quatro filhos. Réponse : 4",
         "audio": "Tenho quatro filhos.",
@@ -774,7 +780,7 @@ export const blocks = {
         "id": "pt-BR-block1-r2-49",
         "kind": "listen",
         "section": "listening",
-        "prompt": "Écoute et réponds en français : À quelle heure sort-elle ?",
+        "prompt": "Écoute et réponds en français : À quelle heure la personne sort-elle ?",
         "answers": [
           "7h30",
           "7:30",
@@ -808,7 +814,8 @@ export const blocks = {
         "answers": [
           "18 reais",
           "18 R$",
-          "Dix-huit reais"
+          "Dix-huit reais",
+          "R$ 18"
         ],
         "explanation": "Indice entendu : São dezoito reais. Réponse : 18 reais",
         "audio": "São dezoito reais.",
@@ -1207,7 +1214,8 @@ export const blocks = {
         "explanation": "Somos profesores. — Nous sommes professeurs. Notion révisée : identité et présent.",
         "sourceModule": "es-A1-1",
         "sourceModules": [
-          "es-A1-1"
+          "es-A1-1",
+          "es-A1-2"
         ]
       },
       {
@@ -1427,7 +1435,8 @@ export const blocks = {
         "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Avec qui habite-t-elle ?",
         "answers": [
           "Son frère",
-          "Avec son frère"
+          "Avec son frère",
+          "Elle habite avec son frère"
         ],
         "explanation": "Indice : « con mi hermano ». Réponse : Son frère.",
         "sourceModules": [
@@ -1461,7 +1470,8 @@ export const blocks = {
         "prompt": "Me llamo Inés. Vivo en Valencia con mi hermano. Soy estudiante. Me levanto a las siete y desayuno en casa. Voy a la universidad a pie.\nRéponds en français : Comment va-t-elle à l’université ?",
         "answers": [
           "À pied",
-          "En marchant"
+          "En marchant",
+          "Elle va à l’université à pied"
         ],
         "explanation": "Indice : « a pie ». Réponse : À pied.",
         "sourceModules": [
@@ -1537,7 +1547,8 @@ export const blocks = {
         "prompt": "Diego está en el centro. Tiene hambre. El restaurante está enfrente del hotel. Pide pollo y una ensalada. La comida cuesta doce euros. Paga en efectivo.\nRéponds en français : Comment paie-t-il ?",
         "answers": [
           "En espèces",
-          "En liquide"
+          "En liquide",
+          "Il paie en espèces"
         ],
         "explanation": "Indice : « en efectivo ». Réponse : En espèces.",
         "sourceModules": [
@@ -1681,7 +1692,8 @@ export const blocks = {
         "prompt": "Écoute et réponds en français : Combien d’enfants ?",
         "answers": [
           "4",
-          "Quatre"
+          "Quatre",
+          "Quatre enfants"
         ],
         "explanation": "Indice entendu : Tengo cuatro hijos. Réponse : 4",
         "audio": "Tengo cuatro hijos.",
@@ -1709,7 +1721,7 @@ export const blocks = {
         "id": "es-block1-r2-49",
         "kind": "listen",
         "section": "listening",
-        "prompt": "Écoute et réponds en français : À quelle heure sort-elle ?",
+        "prompt": "Écoute et réponds en français : À quelle heure la personne sort-elle ?",
         "answers": [
           "8h30",
           "8:30",
@@ -1743,7 +1755,8 @@ export const blocks = {
         "answers": [
           "16 euros",
           "16 €",
-          "Seize euros"
+          "Seize euros",
+          "16 EUR"
         ],
         "explanation": "Indice entendu : Son dieciséis euros. Réponse : 16 euros",
         "audio": "Son dieciséis euros.",
@@ -2139,7 +2152,8 @@ export const blocks = {
         "explanation": "We are teachers. — Nous sommes enseignants. Notion révisée : identité et présent.",
         "sourceModule": "en-A1-1",
         "sourceModules": [
-          "en-A1-1"
+          "en-A1-1",
+          "en-A1-2"
         ]
       },
       {
@@ -2168,7 +2182,8 @@ export const blocks = {
         "explanation": "My mother works at home. — Ma mère travaille à la maison. Notion révisée : famille et possession.",
         "sourceModule": "en-A1-2",
         "sourceModules": [
-          "en-A1-2"
+          "en-A1-2",
+          "en-A1-5"
         ]
       },
       {
@@ -2358,7 +2373,8 @@ export const blocks = {
         "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Avec qui habite-t-elle ?",
         "answers": [
           "Son frère",
-          "Avec son frère"
+          "Avec son frère",
+          "Elle habite avec son frère"
         ],
         "explanation": "Indice : « with my brother ». Réponse : Son frère.",
         "sourceModules": [
@@ -2375,7 +2391,8 @@ export const blocks = {
         "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Où travaille-t-elle ?",
         "answers": [
           "Dans un hôpital",
-          "À l’hôpital"
+          "À l’hôpital",
+          "Elle travaille dans un hôpital"
         ],
         "explanation": "Indice : « I work in a hospital ». Réponse : Dans un hôpital.",
         "sourceModules": [
@@ -2392,7 +2409,8 @@ export const blocks = {
         "prompt": "My name is Alice. I live in Oxford with my brother. I work in a hospital. I get up at half past six and have breakfast at home. I walk to work.\nRéponds en français : Comment va-t-elle au travail ?",
         "answers": [
           "À pied",
-          "En marchant"
+          "En marchant",
+          "Elle va au travail à pied"
         ],
         "explanation": "Indice : « I walk to work ». Réponse : À pied.",
         "sourceModules": [
@@ -2424,7 +2442,8 @@ export const blocks = {
         "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Où est le café ?",
         "answers": [
           "En face de la gare",
-          "Il est en face de la gare."
+          "Il est en face de la gare.",
+          "Le café est en face de la gare"
         ],
         "explanation": "Indice : « opposite the station ». Réponse : En face de la gare.",
         "sourceModules": [
@@ -2472,7 +2491,8 @@ export const blocks = {
         "prompt": "Ben is in the city centre. He wants lunch. The café is opposite the station. He orders soup and a sandwich. Lunch costs nine pounds. He pays by card.\nRéponds en français : Comment paie-t-il ?",
         "answers": [
           "Par carte",
-          "Avec une carte"
+          "Avec une carte",
+          "Il paie par carte"
         ],
         "explanation": "Indice : « by card ». Réponse : Par carte.",
         "sourceModules": [
@@ -2502,7 +2522,8 @@ export const blocks = {
         ],
         "sourceModules": [
           "en-A1-1",
-          "en-A1-2"
+          "en-A1-2",
+          "en-A1-5"
         ]
       },
       {
@@ -2622,7 +2643,8 @@ export const blocks = {
         "prompt": "Écoute et réponds en français : Combien d’enfants ?",
         "answers": [
           "4",
-          "Quatre"
+          "Quatre",
+          "Quatre enfants"
         ],
         "explanation": "Indice entendu : I have four children. Réponse : 4",
         "audio": "I have four children.",
@@ -2650,7 +2672,7 @@ export const blocks = {
         "id": "en-block1-r2-49",
         "kind": "listen",
         "section": "listening",
-        "prompt": "Écoute et réponds en français : À quelle heure sort-elle ?",
+        "prompt": "Écoute et réponds en français : À quelle heure la personne sort-elle ?",
         "answers": [
           "7h30",
           "7:30",
@@ -2686,7 +2708,8 @@ export const blocks = {
           "11 GBP",
           "£11",
           "11 £",
-          "11£"
+          "11£",
+          "11 livres sterling"
         ],
         "explanation": "Indice entendu : That is eleven pounds. Réponse : 11 livres",
         "audio": "That is eleven pounds.",
@@ -3327,7 +3350,8 @@ export const blocks = {
           "Sa sœur aînée",
           "Avec sa sœur aînée",
           "Sa grande sœur",
-          "Avec sa grande sœur"
+          "Avec sa grande sœur",
+          "Elle habite avec sa sœur aînée"
         ],
         "explanation": "Indice : « 姉と住んでいます ». Réponse : Sa sœur aînée.",
         "sourceModules": [
@@ -3361,7 +3385,8 @@ export const blocks = {
         "section": "reading",
         "prompt": "私はまいです。大阪に住んでいます。姉と住んでいます。会社員です。朝六時に起きます。電車で会社に行きます。\nRéponds en français : Comment va-t-elle au travail ?",
         "answers": [
-          "En train"
+          "En train",
+          "Elle va au travail en train"
         ],
         "explanation": "Indice : « 電車で会社に行きます ». Réponse : En train.",
         "sourceModules": [
@@ -3392,7 +3417,8 @@ export const blocks = {
         "section": "reading",
         "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nRéponds en français : Où est le restaurant ?",
         "answers": [
-          "Devant la gare"
+          "Devant la gare",
+          "Le restaurant est devant la gare"
         ],
         "explanation": "Indice : « 駅の前に ». Réponse : Devant la gare.",
         "sourceModules": [
@@ -3444,7 +3470,8 @@ export const blocks = {
         "prompt": "けんさんは駅にいます。駅の前にレストランがあります。けんさんはカレーと水をお願いします。カレーは九百円です。カードで払います。\nRéponds en français : Comment paie-t-il ?",
         "answers": [
           "Par carte",
-          "Avec une carte"
+          "Avec une carte",
+          "Il paie par carte"
         ],
         "explanation": "Indice : « カードで払います ». Réponse : Par carte.",
         "sourceModules": [
@@ -3601,7 +3628,8 @@ export const blocks = {
         "answers": [
           "2",
           "Deux",
-          "２"
+          "２",
+          "Deux petites sœurs"
         ],
         "explanation": "Indice entendu : 妹が二人います。 Réponse : 2",
         "audio": "妹が二人います。",
@@ -3629,7 +3657,7 @@ export const blocks = {
         "id": "ja-block1-r2-49",
         "kind": "listen",
         "section": "listening",
-        "prompt": "Écoute et réponds en français : À quelle heure se lève-t-elle ?",
+        "prompt": "Écoute et réponds en français : À quelle heure la personne se lève-t-elle ?",
         "answers": [
           "7h30",
           "7:30",
@@ -3672,7 +3700,10 @@ export const blocks = {
           "１２００",
           "１２００ yens",
           "１ ２００ yens",
-          "１２００ JPY"
+          "１２００ JPY",
+          "1 200 ¥",
+          "¥1200",
+          "1200円"
         ],
         "explanation": "Indice entendu : 千二百円です。 Réponse : 1200 yens",
         "audio": "千二百円です。",

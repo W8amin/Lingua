@@ -26,7 +26,7 @@
     },
     {
       "title": "Se repérer",
-      "text": "Cerca de et lejos de indiquent la distance ; al lado de, enfrente de, detrás de et entre situent les lieux. A + el devient al ; de + el devient del, mais pas devant la : a la estación, de la plaza. Aquí indique la proximité, allí un lieu plus éloigné. Dans señal, ñ correspond à un son palatal : le milieu de la langue se rapproche du palais. Esquina contient un n ordinaire.",
+      "text": "Cerca de et lejos de indiquent la distance ; al lado de, enfrente de, detrás de et entre situent les lieux. A + el devient al ; de + el devient del, mais pas devant la : a la estación, de la plaza. Aquí indique la proximité, allí un lieu plus éloigné. Dans señal, ñ correspond à un son palatal : le milieu de la langue se rapproche du palais. Esquina contient un n ordinaire.\n\nPoint de consolidation : Dans estación, l’accent écrit indique la dernière syllabe tonique. Gira a la derecha indique une direction, a la derecha de indique une position relative.",
       "audioExamples": [
         "El banco está al lado del hotel.",
         "La parada está enfrente de la plaza.",
@@ -96,7 +96,7 @@
     },
     {
       "title": "Dialogue au guichet",
-      "text": "Client : Quisiera un billete de ida y vuelta a Toledo. Employée : Son quince euros con cuarenta céntimos. Client : ¿A qué hora sale el tren? Employée : A las nueve y cuarto. Billete est courant en Espagne, boleto au Mexique, pasaje dans plusieurs pays sud-américains. Les prix et horaires ici sont fictifs. A la una mais a las dos ; y cuarto indique quinze minutes.",
+      "text": "Client : Quisiera un billete de ida y vuelta a Toledo. Employée : Son quince euros con cuarenta céntimos. Client : ¿A qué hora sale el tren? Employée : A las nueve y cuarto. Billete est courant en Espagne, boleto au Mexique, pasaje dans plusieurs pays sud-américains. Les prix et horaires ici sont fictifs. A la una mais a las dos ; y cuarto indique quinze minutes.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "Un billete de ida y vuelta, por favor.",
         "Son quince euros con cuarenta céntimos.",
@@ -786,7 +786,7 @@
         "estoy",
         "yo estoy"
       ],
-      "explanation": "yo : estoy, présent de estar."
+      "explanation": "yo : estoy, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estoy."
     },
     {
       "id": "tr-conjugation-2",
@@ -797,7 +797,7 @@
         "estás",
         "tú estás"
       ],
-      "explanation": "tú : estás, présent de estar."
+      "explanation": "tú : estás, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estás."
     },
     {
       "id": "tr-conjugation-3",
@@ -808,7 +808,7 @@
         "estás",
         "vos estás"
       ],
-      "explanation": "vos : estás, présent de estar."
+      "explanation": "vos : estás, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estás."
     },
     {
       "id": "tr-conjugation-4",
@@ -821,7 +821,7 @@
         "ella está",
         "usted está"
       ],
-      "explanation": "él / ella / usted : está, présent de estar."
+      "explanation": "él / ella / usted : está, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : está."
     },
     {
       "id": "tr-conjugation-5",
@@ -833,7 +833,7 @@
         "nosotros estamos",
         "nosotras estamos"
       ],
-      "explanation": "nosotros / nosotras : estamos, présent de estar."
+      "explanation": "nosotros / nosotras : estamos, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estamos."
     },
     {
       "id": "tr-conjugation-6",
@@ -845,7 +845,7 @@
         "vosotros estáis",
         "vosotras estáis"
       ],
-      "explanation": "vosotros / vosotras : estáis, présent de estar."
+      "explanation": "vosotros / vosotras : estáis, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estáis."
     },
     {
       "id": "tr-conjugation-7",
@@ -858,7 +858,7 @@
         "ellas están",
         "ustedes están"
       ],
-      "explanation": "ellos / ellas / ustedes : están, présent de estar."
+      "explanation": "ellos / ellas / ustedes : están, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : están."
     },
     {
       "id": "tr-conjugation-8",
@@ -869,7 +869,7 @@
         "voy",
         "yo voy"
       ],
-      "explanation": "yo : voy, présent de ir."
+      "explanation": "yo : voy, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : voy."
     },
     {
       "id": "tr-conjugation-9",
@@ -880,7 +880,7 @@
         "vas",
         "tú vas"
       ],
-      "explanation": "tú : vas, présent de ir."
+      "explanation": "tú : vas, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vas."
     },
     {
       "id": "tr-conjugation-10",
@@ -891,7 +891,7 @@
         "vas",
         "vos vas"
       ],
-      "explanation": "vos : vas, présent de ir."
+      "explanation": "vos : vas, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vas."
     },
     {
       "id": "tr-conjugation-11",
@@ -904,7 +904,7 @@
         "ella va",
         "usted va"
       ],
-      "explanation": "él / ella / usted : va, présent de ir."
+      "explanation": "él / ella / usted : va, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : va."
     },
     {
       "id": "tr-conjugation-12",
@@ -916,7 +916,7 @@
         "nosotros vamos",
         "nosotras vamos"
       ],
-      "explanation": "nosotros / nosotras : vamos, présent de ir."
+      "explanation": "nosotros / nosotras : vamos, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vamos."
     },
     {
       "id": "tr-conjugation-13",
@@ -928,7 +928,7 @@
         "vosotros vais",
         "vosotras vais"
       ],
-      "explanation": "vosotros / vosotras : vais, présent de ir."
+      "explanation": "vosotros / vosotras : vais, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vais."
     },
     {
       "id": "tr-conjugation-14",
@@ -941,7 +941,7 @@
         "ellas van",
         "ustedes van"
       ],
-      "explanation": "ellos / ellas / ustedes : van, présent de ir."
+      "explanation": "ellos / ellas / ustedes : van, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : van."
     },
     {
       "id": "tr-conjugation-15",
@@ -952,7 +952,7 @@
         "tomo",
         "yo tomo"
       ],
-      "explanation": "yo : tomo, présent de tomar."
+      "explanation": "yo : tomo, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomo."
     },
     {
       "id": "tr-conjugation-16",
@@ -963,7 +963,7 @@
         "tomas",
         "tú tomas"
       ],
-      "explanation": "tú : tomas, présent de tomar."
+      "explanation": "tú : tomas, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomas."
     },
     {
       "id": "tr-conjugation-17",
@@ -974,7 +974,7 @@
         "tomás",
         "vos tomás"
       ],
-      "explanation": "vos : tomás, présent de tomar."
+      "explanation": "vos : tomás, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomás."
     },
     {
       "id": "tr-conjugation-18",
@@ -987,7 +987,7 @@
         "ella toma",
         "usted toma"
       ],
-      "explanation": "él / ella / usted : toma, présent de tomar."
+      "explanation": "él / ella / usted : toma, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : toma."
     },
     {
       "id": "tr-conjugation-19",
@@ -999,7 +999,7 @@
         "nosotros tomamos",
         "nosotras tomamos"
       ],
-      "explanation": "nosotros / nosotras : tomamos, présent de tomar."
+      "explanation": "nosotros / nosotras : tomamos, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomamos."
     },
     {
       "id": "tr-conjugation-20",
@@ -1011,7 +1011,7 @@
         "vosotros tomáis",
         "vosotras tomáis"
       ],
-      "explanation": "vosotros / vosotras : tomáis, présent de tomar."
+      "explanation": "vosotros / vosotras : tomáis, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomáis."
     },
     {
       "id": "tr-conjugation-21",
@@ -1024,7 +1024,7 @@
         "ellas toman",
         "ustedes toman"
       ],
-      "explanation": "ellos / ellas / ustedes : toman, présent de tomar."
+      "explanation": "ellos / ellas / ustedes : toman, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : toman."
     },
     {
       "id": "tr-conjugation-22",
@@ -1035,7 +1035,7 @@
         "salgo",
         "yo salgo"
       ],
-      "explanation": "yo : salgo, présent de salir."
+      "explanation": "yo : salgo, présent de salir. Salir donne salgo avec yo. Réponse attendue : salgo."
     },
     {
       "id": "tr-conjugation-23",
@@ -1046,7 +1046,7 @@
         "sales",
         "tú sales"
       ],
-      "explanation": "tú : sales, présent de salir."
+      "explanation": "tú : sales, présent de salir. Salir donne salgo avec yo. Réponse attendue : sales."
     },
     {
       "id": "tr-conjugation-24",
@@ -1057,7 +1057,7 @@
         "salís",
         "vos salís"
       ],
-      "explanation": "vos : salís, présent de salir."
+      "explanation": "vos : salís, présent de salir. Salir donne salgo avec yo. Réponse attendue : salís."
     },
     {
       "id": "tr-conjugation-25",
@@ -1070,7 +1070,7 @@
         "ella sale",
         "usted sale"
       ],
-      "explanation": "él / ella / usted : sale, présent de salir."
+      "explanation": "él / ella / usted : sale, présent de salir. Salir donne salgo avec yo. Réponse attendue : sale."
     },
     {
       "id": "tr-conjugation-26",
@@ -1082,7 +1082,7 @@
         "nosotros salimos",
         "nosotras salimos"
       ],
-      "explanation": "nosotros / nosotras : salimos, présent de salir."
+      "explanation": "nosotros / nosotras : salimos, présent de salir. Salir donne salgo avec yo. Réponse attendue : salimos."
     },
     {
       "id": "tr-conjugation-27",
@@ -1094,7 +1094,7 @@
         "vosotros salís",
         "vosotras salís"
       ],
-      "explanation": "vosotros / vosotras : salís, présent de salir."
+      "explanation": "vosotros / vosotras : salís, présent de salir. Salir donne salgo avec yo. Réponse attendue : salís."
     },
     {
       "id": "tr-conjugation-28",
@@ -1107,7 +1107,7 @@
         "ellas salen",
         "ustedes salen"
       ],
-      "explanation": "ellos / ellas / ustedes : salen, présent de salir."
+      "explanation": "ellos / ellas / ustedes : salen, présent de salir. Salir donne salgo avec yo. Réponse attendue : salen."
     },
     {
       "id": "tr-conjugation-29",
@@ -1118,7 +1118,7 @@
         "llego",
         "yo llego"
       ],
-      "explanation": "yo : llego, présent de llegar."
+      "explanation": "yo : llego, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llego."
     },
     {
       "id": "tr-conjugation-30",
@@ -1129,7 +1129,7 @@
         "llegas",
         "tú llegas"
       ],
-      "explanation": "tú : llegas, présent de llegar."
+      "explanation": "tú : llegas, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegas."
     },
     {
       "id": "tr-conjugation-31",
@@ -1140,7 +1140,7 @@
         "llegás",
         "vos llegás"
       ],
-      "explanation": "vos : llegás, présent de llegar."
+      "explanation": "vos : llegás, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegás."
     },
     {
       "id": "tr-conjugation-32",
@@ -1153,7 +1153,7 @@
         "ella llega",
         "usted llega"
       ],
-      "explanation": "él / ella / usted : llega, présent de llegar."
+      "explanation": "él / ella / usted : llega, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llega."
     },
     {
       "id": "tr-conjugation-33",
@@ -1165,7 +1165,7 @@
         "nosotros llegamos",
         "nosotras llegamos"
       ],
-      "explanation": "nosotros / nosotras : llegamos, présent de llegar."
+      "explanation": "nosotros / nosotras : llegamos, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegamos."
     },
     {
       "id": "tr-conjugation-34",
@@ -1177,7 +1177,7 @@
         "vosotros llegáis",
         "vosotras llegáis"
       ],
-      "explanation": "vosotros / vosotras : llegáis, présent de llegar."
+      "explanation": "vosotros / vosotras : llegáis, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegáis."
     },
     {
       "id": "tr-conjugation-35",
@@ -1190,7 +1190,7 @@
         "ellas llegan",
         "ustedes llegan"
       ],
-      "explanation": "ellos / ellas / ustedes : llegan, présent de llegar."
+      "explanation": "ellos / ellas / ustedes : llegan, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegan."
     },
     {
       "id": "tr-conjugation-36",
@@ -1201,7 +1201,7 @@
         "bajo",
         "yo bajo"
       ],
-      "explanation": "yo : bajo, présent de bajar."
+      "explanation": "yo : bajo, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajo."
     },
     {
       "id": "tr-conjugation-37",
@@ -1212,7 +1212,7 @@
         "bajas",
         "tú bajas"
       ],
-      "explanation": "tú : bajas, présent de bajar."
+      "explanation": "tú : bajas, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajas."
     },
     {
       "id": "tr-conjugation-38",
@@ -1223,7 +1223,7 @@
         "bajás",
         "vos bajás"
       ],
-      "explanation": "vos : bajás, présent de bajar."
+      "explanation": "vos : bajás, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajás."
     },
     {
       "id": "tr-conjugation-39",
@@ -1236,7 +1236,7 @@
         "ella baja",
         "usted baja"
       ],
-      "explanation": "él / ella / usted : baja, présent de bajar."
+      "explanation": "él / ella / usted : baja, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : baja."
     },
     {
       "id": "tr-conjugation-40",
@@ -1248,7 +1248,7 @@
         "nosotros bajamos",
         "nosotras bajamos"
       ],
-      "explanation": "nosotros / nosotras : bajamos, présent de bajar."
+      "explanation": "nosotros / nosotras : bajamos, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajamos."
     },
     {
       "id": "tr-conjugation-41",
@@ -1260,7 +1260,7 @@
         "vosotros bajáis",
         "vosotras bajáis"
       ],
-      "explanation": "vosotros / vosotras : bajáis, présent de bajar."
+      "explanation": "vosotros / vosotras : bajáis, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajáis."
     },
     {
       "id": "tr-conjugation-42",
@@ -1273,7 +1273,7 @@
         "ellas bajan",
         "ustedes bajan"
       ],
-      "explanation": "ellos / ellas / ustedes : bajan, présent de bajar."
+      "explanation": "ellos / ellas / ustedes : bajan, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajan."
     },
     {
       "id": "tr-grammar-43",
@@ -1815,7 +1815,7 @@
         "el banco",
         "banco"
       ],
-      "explanation": "el banco = la banque"
+      "explanation": "El banco désigne ici la banque ; il peut aussi désigner un banc."
     },
     {
       "id": "ex-vocabulary-4",
@@ -1848,7 +1848,7 @@
         "le billet",
         "billet"
       ],
-      "explanation": "el billete = le billet"
+      "explanation": "el billete = le billet — Billete désigne un billet ; boleto est courant dans plusieurs pays latino-américains."
     },
     {
       "id": "ex-vocabulary-7",
@@ -1856,7 +1856,8 @@
       "kind": "text",
       "prompt": "Traduis en français : la ida",
       "answers": [
-        "l’aller"
+        "l’aller",
+        "aller"
       ],
       "explanation": "la ida = l’aller"
     },
@@ -1901,7 +1902,7 @@
       "answers": [
         "Hay tres hoteles."
       ],
-      "explanation": "Hay invariable."
+      "explanation": "Hay est invariable : il introduit une existence même au pluriel. Réponse de référence : Hay tres hoteles.."
     },
     {
       "id": "ex-grammar-12",
@@ -1912,7 +1913,7 @@
         "El parque está allí.",
         "El parque está allá."
       ],
-      "explanation": "Estar localise."
+      "explanation": "Estar localise un lieu identifié, contrairement à hay qui introduit son existence. Réponse de référence : El parque está allí.."
     },
     {
       "id": "ex-grammar-13",
@@ -1922,7 +1923,7 @@
       "answers": [
         "Al lado del museo."
       ],
-      "explanation": "De + el."
+      "explanation": "De + el se contracte en del. Réponse de référence : Al lado del museo.."
     },
     {
       "id": "ex-grammar-14",
@@ -1933,7 +1934,7 @@
         "Va a la farmacia.",
         "Ella va a la farmacia."
       ],
-      "explanation": "A la."
+      "explanation": "A la reste en deux mots devant un nom féminin. Réponse de référence : Va a la farmacia.."
     },
     {
       "id": "ex-grammar-15",
@@ -1948,7 +1949,7 @@
         "Van en camión.",
         "Ustedes van en camión."
       ],
-      "explanation": "Ustedes van."
+      "explanation": "Ustedes prend la troisième personne du pluriel : van. Réponse de référence : Van en autobús.."
     },
     {
       "id": "ex-grammar-16",
@@ -1959,7 +1960,7 @@
         "Vos tomás un taxi.",
         "Tomás un taxi."
       ],
-      "explanation": "Vos tomás."
+      "explanation": "Tomás est la forme du présent avec vos. Réponse de référence : Vos tomás un taxi.."
     },
     {
       "id": "ex-grammar-17",
@@ -1971,7 +1972,7 @@
         "El colectivo sale de la estación.",
         "El camión sale de la estación."
       ],
-      "explanation": "Salir de."
+      "explanation": "Salir de indique le lieu que l’on quitte. Réponse de référence : El autobús sale de la estación.."
     },
     {
       "id": "ex-grammar-18",
@@ -1982,7 +1983,7 @@
         "Gire a la derecha.",
         "Gire usted a la derecha."
       ],
-      "explanation": "Gire avec usted."
+      "explanation": "Gire est la forme de demande ou instruction adressée à usted. Réponse de référence : Gire a la derecha.."
     },
     {
       "id": "ex-grammar-19",
@@ -1994,7 +1995,7 @@
         "Nosotros tenemos que cambiar.",
         "Nosotras tenemos que cambiar."
       ],
-      "explanation": "Tener que."
+      "explanation": "Tener que suivi de l’infinitif exprime une obligation. Réponse de référence : Tenemos que cambiar.."
     },
     {
       "id": "ex-grammar-20",
@@ -2004,7 +2005,7 @@
       "answers": [
         "A las dos."
       ],
-      "explanation": "A las au pluriel."
+      "explanation": "A las introduit une heure plurielle ; a la una au singulier. Réponse de référence : A las dos.."
     },
     {
       "id": "ex-reading-21",
@@ -2017,7 +2018,7 @@
         "Valencia",
         "Elle est à Valence"
       ],
-      "explanation": "« en Valencia » : Valence."
+      "explanation": "« en Valencia » : Valence. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-22",
@@ -2028,7 +2029,7 @@
         "Au musée",
         "Elle va au musée"
       ],
-      "explanation": "« al museo » : Au musée."
+      "explanation": "« al museo » : Au musée. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-23",
@@ -2040,7 +2041,7 @@
         "En vélo",
         "Elle va à vélo"
       ],
-      "explanation": "« en bicicleta » : À vélo."
+      "explanation": "« en bicicleta » : À vélo. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-24",
@@ -2074,7 +2075,7 @@
         "Puebla",
         "À Puebla"
       ],
-      "explanation": "« a Puebla » : Puebla."
+      "explanation": "« a Puebla » : Puebla. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-27",
@@ -2085,7 +2086,7 @@
         "Aller simple",
         "Un aller simple"
       ],
-      "explanation": "« de ida » : Aller simple."
+      "explanation": "« de ida » : Aller simple. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-28",
@@ -2112,7 +2113,7 @@
         "2",
         "Du quai numéro deux"
       ],
-      "explanation": "« andén dos » : Quai 2."
+      "explanation": "« andén dos » : Quai 2. Ce passage fournit directement l’information demandée."
     },
     {
       "id": "ex-reading-30",
@@ -2135,7 +2136,7 @@
       "answers": [
         "Voy a la estación. Tomo un taxi."
       ],
-      "explanation": "A la puis tomar.",
+      "explanation": "Réponse de référence : Voy a la estación. Tomo un taxi. Estar situe un lieu identifié ; a indique la destination et de la provenance. Vérifie les deux phrases séparément.",
       "units": [
         [
           "Voy a la estación",
@@ -2155,7 +2156,7 @@
       "answers": [
         "El museo está cerca del centro. Vamos en autobús."
       ],
-      "explanation": "Estar et en.",
+      "explanation": "Réponse de référence : El museo está cerca del centro. Vamos en autobús. Estar situe un lieu identifié ; a indique la destination et de la provenance. Vérifie les deux phrases séparément.",
       "units": [
         [
           "El museo está cerca del centro"
@@ -2195,7 +2196,7 @@
         "Six heures et quart du soir",
         "À six heures et quart du soir"
       ],
-      "explanation": "Seis y cuarto de la tarde.",
+      "explanation": "Dans l’extrait « El tren sale a las seis y cuarto de la tarde. », repère l’information demandée. Réponse : 18 h 15.",
       "audio": "El tren sale a las seis y cuarto de la tarde."
     },
     {
@@ -2207,7 +2208,7 @@
         "Tout droit",
         "Continuer tout droit"
       ],
-      "explanation": "Todo recto.",
+      "explanation": "Dans l’extrait « Siga todo recto. », repère l’information demandée. Réponse : Tout droit.",
       "audio": "Siga todo recto."
     },
     {
@@ -2219,7 +2220,7 @@
         "Le quatrième arrêt",
         "Au quatrième arrêt"
       ],
-      "explanation": "Cuarta parada.",
+      "explanation": "Dans l’extrait « Baje en la cuarta parada. », repère l’information demandée. Réponse : Le quatrième arrêt.",
       "audio": "Baje en la cuarta parada."
     },
     {
@@ -2231,7 +2232,7 @@
         "En métro",
         "Le métro"
       ],
-      "explanation": "En metro.",
+      "explanation": "Dans l’extrait « Vamos al aeropuerto en metro. », repère l’information demandée. Réponse : En métro.",
       "audio": "Vamos al aeropuerto en metro."
     },
     {
@@ -2243,7 +2244,7 @@
         "¿Dónde está el banco?",
         "¿Dónde queda el banco?"
       ],
-      "explanation": "Localisation."
+      "explanation": "Dónde porte un accent interrogatif ; está localise. Réponse de référence : ¿Dónde está el banco?"
     },
     {
       "id": "ex-speaking-39",
@@ -2254,9 +2255,12 @@
         "Quisiera un billete a Madrid.",
         "Quisiera un boleto a Madrid.",
         "Quisiera un pasaje a Madrid.",
-        "Quisiera un billete para Madrid."
+        "Quisiera un billete para Madrid.",
+        "Me gustaría un billete para Madrid.",
+        "Quisiera un boleto para Madrid.",
+        "Quisiera un pasaje para Madrid."
       ],
-      "explanation": "Destination."
+      "explanation": "Quisiera est une demande polie ; a indique la destination. Réponse de référence : Quisiera un billete a Madrid."
     },
     {
       "id": "ex-speaking-40",
@@ -2267,9 +2271,11 @@
         "Salimos a mediodía.",
         "Nosotros salimos a mediodía.",
         "Nosotras salimos a mediodía.",
-        "Salimos al mediodía."
+        "Salimos al mediodía.",
+        "Nosotros salimos al mediodía.",
+        "Nosotras salimos al mediodía."
       ],
-      "explanation": "Horaire."
+      "explanation": "Salimos correspond à nosotros ; a mediodía indique midi. Réponse de référence : Salimos a mediodía."
     },
     {
       "id": "ex-speaking-41",
@@ -2279,7 +2285,7 @@
       "answers": [
         "El taxi está cerca del hotel."
       ],
-      "explanation": "De + el."
+      "explanation": "Cerca de exprime la proximité ; de + el donne del. Réponse de référence : El taxi está cerca del hotel."
     },
     {
       "id": "ex-speaking-42",
@@ -2289,7 +2295,7 @@
       "answers": [
         "¿A qué hora llega el tren?"
       ],
-      "explanation": "Llegar."
+      "explanation": "A qué hora interroge sur l’heure ; llega est au singulier. Réponse de référence : ¿A qué hora llega el tren?"
     }
   ]
 }

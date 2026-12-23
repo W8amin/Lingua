@@ -32,7 +32,7 @@
     },
     {
       "title": "Les particules et les lieux",
-      "text": "を (prononcé o) marque l’objet direct : 本を読みます. で marque le lieu d’une action : 家で勉強します. に marque notamment la destination ou un horaire précis ; へ (prononcé e) indique la direction. 学校に行きます et 学校へ行きます sont possibles. は (prononcé wa) introduit le thème ; il peut marquer un contraste. Ne confondez pas 家で食べます (manger à la maison) et 家に帰ります (rentrer chez soi). パン (pain) est un emprunt écrit en katakana.",
+      "text": "を (prononcé o) marque l’objet direct : 本を読みます. で marque le lieu d’une action : 家で勉強します. に marque notamment la destination ou un horaire précis ; へ (prononcé e) indique la direction. 学校に行きます et 学校へ行きます sont possibles. は (prononcé wa) introduit le thème ; il peut marquer un contraste. Ne confondez pas 家で食べます (manger à la maison) et 家に帰ります (rentrer chez soi). パン (pain) est un emprunt écrit en katakana.\n\nPoint de consolidation : Dans 六時半, ろくじはん, conserve le rythme de chaque more.",
       "audioExamples": [
         "本を読みます。",
         "家で勉強します。",
@@ -51,7 +51,7 @@
     },
     {
       "title": "Heures et fréquence",
-      "text": "時 se lit じ pour les heures : 四時 よじ, 七時 しちじ, 九時 くじ. 半 はん signifie et demie. 分 se lit notamment ふん ou ぷん : 五分 ごふん, 十分 じゅっぷん (aussi じっぷん). 午前 = avant midi, 午後 = après midi. 七時に起きます : je me lève à sept heures. 毎日 et 今日 ne prennent normalement pas に. よく signifie souvent, ときどき parfois, あまり avec un verbe négatif signifie pas beaucoup / pas souvent. 全然 avec la négation signifie pas du tout. Pour les minutes, 分 peut aussi se lire ぷん selon le nombre. Les heures peuvent s’écrire en chiffres arabes (7時) ou en kanji (七時).\n\nMinutes : 一分 いっぷん、二分 にふん、三分 さんぷん、四分 よんぷん、五分 ごふん、六分 ろっぷん、七分 ななふん、八分 はっぷん、九分 きゅうふん、十分 じゅっぷん ou じっぷん. 今日も働きます : も signifie aussi ou encore selon le contexte.",
+      "text": "時 se lit じ pour les heures : 四時 よじ, 七時 しちじ, 九時 くじ. 半 はん signifie et demie. 分 se lit notamment ふん ou ぷん : 五分 ごふん, 十分 じゅっぷん (aussi じっぷん). 午前 = avant midi, 午後 = après midi. 七時に起きます : je me lève à sept heures. 毎日 et 今日 ne prennent normalement pas に. よく signifie souvent, ときどき parfois, あまり avec un verbe négatif signifie pas beaucoup / pas souvent. 全然 avec la négation signifie pas du tout. Pour les minutes, 分 peut aussi se lire ぷん selon le nombre. Les heures peuvent s’écrire en chiffres arabes (7時) ou en kanji (七時).\n\nMinutes : 一分 いっぷん、二分 にふん、三分 さんぷん、四分 よんぷん、五分 ごふん、六分 ろっぷん、七分 ななふん、八分 はっぷん、九分 きゅうふん、十分 じゅっぷん ou じっぷん. 今日も働きます : も signifie aussi ou encore selon le contexte.\n\nComplément de révision : 十二時（じゅうにじ） signifie douze heures ; 午後十二時 ou 正午（しょうご） désigne midi. 十二時に食べます : je mange à midi si le contexte est diurne.",
       "audioExamples": [
         "午前七時半に起きます。",
         "毎日勉強します。",
@@ -127,7 +127,7 @@
     },
     {
       "title": "Dialogue 3 — Le week-end",
-      "text": "A : 日曜日は働きますか。 B : いいえ、働きません。母と公園に行きます。 A : よく散歩しますか。 B : はい、よく散歩します。\nLe dimanche, B ne travaille pas et va au parc avec sa mère. と indique ici l’accompagnement. Au Japon, les habitudes de travail et de loisirs varient selon les personnes ; ne supposez pas que tout le monde suit les mêmes horaires. La forme polie convient aux échanges avec une personne peu connue.",
+      "text": "A : 日曜日は働きますか。 B : いいえ、働きません。母と公園に行きます。 A : よく散歩しますか。 B : はい、よく散歩します。\nLe dimanche, B ne travaille pas et va au parc avec sa mère. と indique ici l’accompagnement. Au Japon, les habitudes de travail et de loisirs varient selon les personnes ; ne supposez pas que tout le monde suit les mêmes horaires. La forme polie convient aux échanges avec une personne peu connue.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "日曜日は働きません。",
         "母と公園に行きます。",
@@ -1738,7 +1738,7 @@
         "食べます",
         "たべます"
       ],
-      "explanation": "Base polie 食べ + ます."
+      "explanation": "Base polie 食べ + ます. La base polie est 食べ ; ajoute ます pour affirmer. Réponse attendue : 食べます."
     },
     {
       "id": "ja-A1-3-lab-02",
@@ -1749,7 +1749,7 @@
         "食べません",
         "たべません"
       ],
-      "explanation": "Base polie 食べ + ません."
+      "explanation": "Base polie 食べ + ません. La base polie est 食べ ; ajoute ません pour nier. Réponse attendue : 食べません."
     },
     {
       "id": "ja-A1-3-lab-03",
@@ -1760,7 +1760,7 @@
         "起きます",
         "おきます"
       ],
-      "explanation": "Base polie 起き + ます."
+      "explanation": "Base polie 起き + ます. La base polie est 起き ; ajoute ます pour affirmer. Réponse attendue : 起きます."
     },
     {
       "id": "ja-A1-3-lab-04",
@@ -1771,7 +1771,7 @@
         "起きません",
         "おきません"
       ],
-      "explanation": "Base polie 起き + ません."
+      "explanation": "Base polie 起き + ません. La base polie est 起き ; ajoute ません pour nier. Réponse attendue : 起きません."
     },
     {
       "id": "ja-A1-3-lab-05",
@@ -1782,7 +1782,7 @@
         "見ます",
         "みます"
       ],
-      "explanation": "Base polie 見 + ます."
+      "explanation": "Base polie 見 + ます. La base polie est 見 ; ajoute ます pour affirmer. Réponse attendue : 見ます."
     },
     {
       "id": "ja-A1-3-lab-06",
@@ -1793,7 +1793,7 @@
         "見ません",
         "みません"
       ],
-      "explanation": "Base polie 見 + ません."
+      "explanation": "Base polie 見 + ません. La base polie est 見 ; ajoute ません pour nier. Réponse attendue : 見ません."
     },
     {
       "id": "ja-A1-3-lab-07",
@@ -1804,7 +1804,7 @@
         "飲みます",
         "のみます"
       ],
-      "explanation": "Base polie 飲み + ます."
+      "explanation": "Base polie 飲み + ます. La base polie est 飲み ; ajoute ます pour affirmer. Réponse attendue : 飲みます."
     },
     {
       "id": "ja-A1-3-lab-08",
@@ -1815,7 +1815,7 @@
         "飲みません",
         "のみません"
       ],
-      "explanation": "Base polie 飲み + ません."
+      "explanation": "Base polie 飲み + ません. La base polie est 飲み ; ajoute ません pour nier. Réponse attendue : 飲みません."
     },
     {
       "id": "ja-A1-3-lab-09",
@@ -1826,7 +1826,7 @@
         "行きます",
         "いきます"
       ],
-      "explanation": "Base polie 行き + ます."
+      "explanation": "Base polie 行き + ます. La base polie est 行き ; ajoute ます pour affirmer. Réponse attendue : 行きます."
     },
     {
       "id": "ja-A1-3-lab-10",
@@ -1837,7 +1837,7 @@
         "行きません",
         "いきません"
       ],
-      "explanation": "Base polie 行き + ません."
+      "explanation": "Base polie 行き + ません. La base polie est 行き ; ajoute ません pour nier. Réponse attendue : 行きません."
     },
     {
       "id": "ja-A1-3-lab-11",
@@ -1848,7 +1848,7 @@
         "帰ります",
         "かえります"
       ],
-      "explanation": "Base polie 帰り + ます."
+      "explanation": "Base polie 帰り + ます. La base polie est 帰り ; ajoute ます pour affirmer. Réponse attendue : 帰ります."
     },
     {
       "id": "ja-A1-3-lab-12",
@@ -1859,7 +1859,7 @@
         "帰りません",
         "かえりません"
       ],
-      "explanation": "Base polie 帰り + ません."
+      "explanation": "Base polie 帰り + ません. La base polie est 帰り ; ajoute ません pour nier. Réponse attendue : 帰りません."
     },
     {
       "id": "ja-A1-3-lab-13",
@@ -1870,7 +1870,7 @@
         "読みます",
         "よみます"
       ],
-      "explanation": "Base polie 読み + ます."
+      "explanation": "Base polie 読み + ます. La base polie est 読み ; ajoute ます pour affirmer. Réponse attendue : 読みます."
     },
     {
       "id": "ja-A1-3-lab-14",
@@ -1881,7 +1881,7 @@
         "読みません",
         "よみません"
       ],
-      "explanation": "Base polie 読み + ません."
+      "explanation": "Base polie 読み + ません. La base polie est 読み ; ajoute ません pour nier. Réponse attendue : 読みません."
     },
     {
       "id": "ja-A1-3-lab-15",
@@ -1891,7 +1891,7 @@
       "answers": [
         "します"
       ],
-      "explanation": "Base polie し + ます."
+      "explanation": "Base polie し + ます. La base polie est し ; ajoute ます pour affirmer. Réponse attendue : します."
     },
     {
       "id": "ja-A1-3-lab-16",
@@ -1901,7 +1901,7 @@
       "answers": [
         "しません"
       ],
-      "explanation": "Base polie し + ません."
+      "explanation": "Base polie し + ません. La base polie est し ; ajoute ません pour nier. Réponse attendue : しません."
     },
     {
       "id": "ja-A1-3-lab-17",
@@ -1912,7 +1912,7 @@
         "来ます",
         "きます"
       ],
-      "explanation": "Base polie 来 + ます."
+      "explanation": "Base polie 来 + ます. La base polie est 来 ; ajoute ます pour affirmer. Réponse attendue : 来ます."
     },
     {
       "id": "ja-A1-3-lab-18",
@@ -1923,7 +1923,7 @@
         "来ません",
         "きません"
       ],
-      "explanation": "Base polie 来 + ません."
+      "explanation": "Base polie 来 + ません. La base polie est 来 ; ajoute ません pour nier. Réponse attendue : 来ません."
     },
     {
       "id": "ja-A1-3-lab-19",
@@ -1934,7 +1934,7 @@
         "働きます",
         "はたらきます"
       ],
-      "explanation": "Base polie 働き + ます."
+      "explanation": "Base polie 働き + ます. La base polie est 働き ; ajoute ます pour affirmer. Réponse attendue : 働きます."
     },
     {
       "id": "ja-A1-3-lab-20",
@@ -1945,7 +1945,7 @@
         "働きません",
         "はたらきません"
       ],
-      "explanation": "Base polie 働き + ません."
+      "explanation": "Base polie 働き + ません. La base polie est 働き ; ajoute ません pour nier. Réponse attendue : 働きません."
     },
     {
       "id": "ja-A1-3-lab-21",
@@ -1956,7 +1956,7 @@
         "聞きます",
         "ききます"
       ],
-      "explanation": "Base polie 聞き + ます."
+      "explanation": "Base polie 聞き + ます. La base polie est 聞き ; ajoute ます pour affirmer. Réponse attendue : 聞きます."
     },
     {
       "id": "ja-A1-3-lab-22",
@@ -1967,7 +1967,7 @@
         "聞きません",
         "ききません"
       ],
-      "explanation": "Base polie 聞き + ません."
+      "explanation": "Base polie 聞き + ません. La base polie est 聞き ; ajoute ません pour nier. Réponse attendue : 聞きません."
     },
     {
       "id": "ja-A1-3-lab-23",
@@ -1978,7 +1978,7 @@
         "書きます",
         "かきます"
       ],
-      "explanation": "Base polie 書き + ます."
+      "explanation": "Base polie 書き + ます. La base polie est 書き ; ajoute ます pour affirmer. Réponse attendue : 書きます."
     },
     {
       "id": "ja-A1-3-lab-24",
@@ -1989,7 +1989,7 @@
         "書きません",
         "かきません"
       ],
-      "explanation": "Base polie 書き + ません."
+      "explanation": "Base polie 書き + ません. La base polie est 書き ; ajoute ません pour nier. Réponse attendue : 書きません."
     }
   ],
   "exam": [
@@ -2013,7 +2013,7 @@
         "帰ります",
         "かえります"
       ],
-      "explanation": "« 帰ります » (かえります) : rentrer"
+      "explanation": "帰ります (かえります) signifie rentrer ou retourner chez soi."
     },
     {
       "id": "ja3-e3",
@@ -2022,7 +2022,8 @@
       "prompt": "Traduis en japonais : le déjeuner",
       "answers": [
         "昼ご飯",
-        "ひるごはん"
+        "ひるごはん",
+        "昼ごはん"
       ],
       "explanation": "« 昼ご飯 » (ひるごはん) : le déjeuner"
     },
@@ -2119,7 +2120,7 @@
         "私はおちゃを飲みます。",
         "わたしはおちゃを飲みます。"
       ],
-      "explanation": "« お茶を飲みます。 » signifie : Je bois du thé. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "を marque le thé comme objet de 飲みます, forme polie de boire. Réponse de référence : お茶を飲みます。."
     },
     {
       "id": "ja3-e12",
@@ -2137,7 +2138,7 @@
         "わたしはいえでたべません。",
         "わたしは家でたべません。"
       ],
-      "explanation": "« 家で食べません。 » signifie : Je ne mange pas à la maison. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "で indique le lieu de l’action ; 食べません est la négation polie de manger. Réponse de référence : 家で食べません。."
     },
     {
       "id": "ja3-e13",
@@ -2156,9 +2157,11 @@
         "わたしは公園に行きます。",
         "わたしは公園へ行きます。",
         "わたしはこうえんにいきます。",
-        "わたしはこうえんへいきます。"
+        "わたしはこうえんへいきます。",
+        "公園にいきます。",
+        "こうえんに行きます。"
       ],
-      "explanation": "« 公園に行きます。 » signifie : Je vais au parc. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "に indique la destination ; 行きます est la forme polie de aller. Réponse de référence : 公園に行きます。."
     },
     {
       "id": "ja3-e14",
@@ -2182,7 +2185,7 @@
         "私は８時に帰ります。",
         "わたしは８時に帰ります。"
       ],
-      "explanation": "« 八時に帰ります。 » signifie : Je rentre à huit heures. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "に marque l’heure précise ; 帰ります signifie rentrer. Réponse de référence : 八時に帰ります。."
     },
     {
       "id": "ja3-e15",
@@ -2194,7 +2197,7 @@
         "しんぶんをよみますか。",
         "新聞をよみますか。"
       ],
-      "explanation": "« 新聞を読みますか。 » signifie : Vous lisez le journal ? La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "を marque le journal comme objet ; か transforme la phrase polie en question. Réponse de référence : 新聞を読みますか。."
     },
     {
       "id": "ja3-e16",
@@ -2209,9 +2212,11 @@
         "私は今日来ません。",
         "私はきょうきません。",
         "わたしは今日来ません。",
-        "わたしはきょうきません。"
+        "わたしはきょうきません。",
+        "今日きません。",
+        "きょう来ません。"
       ],
-      "explanation": "« 今日来ません。 » signifie : Je ne viens pas aujourd’hui. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "来ません est la négation polie irrégulière de 来る ; 今日 situe l’action aujourd’hui. Réponse de référence : 今日来ません。."
     },
     {
       "id": "ja3-e17",
@@ -2229,7 +2234,7 @@
         "わたしはちちとさんぽします。",
         "わたしは父とさんぽします。"
       ],
-      "explanation": "« 父と散歩します。 » signifie : Je me promène avec mon père. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "と indique ici la personne qui accompagne ; 散歩します signifie se promener. Réponse de référence : 父と散歩します。."
     },
     {
       "id": "ja3-e18",
@@ -2247,7 +2252,7 @@
         "わたしはまいあさたべます。",
         "わたしは毎朝たべます。"
       ],
-      "explanation": "« 毎朝食べます。 » signifie : Je mange chaque matin. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "毎朝 exprime une fréquence et ne nécessite pas に ici. Réponse de référence : 毎朝食べます。."
     },
     {
       "id": "ja3-e19",
@@ -2262,7 +2267,7 @@
         "わたしはあまり読みません。",
         "わたしはあまりよみません。"
       ],
-      "explanation": "« あまり読みません。 » signifie : Je ne lis pas beaucoup. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "あまり avec une forme négative signifie pas beaucoup. Réponse de référence : あまり読みません。."
     },
     {
       "id": "ja3-e20",
@@ -2280,7 +2285,7 @@
         "わたしはいえではたらきます。",
         "わたしは家ではたらきます。"
       ],
-      "explanation": "« 家で働きます。 » signifie : Je travaille à la maison. La forme polie se termine par ます ou ません ; か marque une question."
+      "explanation": "で marque le lieu de l’action ; 働きます signifie travailler. Réponse de référence : 家で働きます。."
     },
     {
       "id": "ja3-e21",
@@ -2449,7 +2454,8 @@
           "8時に起きます",
           "はちじにおきます",
           "私は八時に起きます",
-          "８時に起きます"
+          "８時に起きます",
+          "８時におきます"
         ],
         [
           "新聞を読みます",
@@ -2515,7 +2521,7 @@
         "Elle dîne à ２０ h",
         "À ２０ heures"
       ],
-      "explanation": "« 午後八時に晩ご飯を食べます。 » : À 20 h.",
+      "explanation": "Dans l’extrait « 午後八時に晩ご飯を食べます。 », repère l’information demandée. Réponse : À 20 h.",
       "audio": "午後八時に晩ご飯を食べます。"
     },
     {
@@ -2527,7 +2533,7 @@
         "Vendredi",
         "Le vendredi"
       ],
-      "explanation": "« 金曜日に母と散歩します。 » : Vendredi.",
+      "explanation": "Dans l’extrait « 金曜日に母と散歩します。 », repère l’information demandée. Réponse : Vendredi.",
       "audio": "金曜日に母と散歩します。"
     },
     {
@@ -2539,7 +2545,7 @@
         "Chaque soir",
         "Tous les soirs"
       ],
-      "explanation": "« 毎晩新聞を読みます。 » : Chaque soir.",
+      "explanation": "Dans l’extrait « 毎晩新聞を読みます。 », repère l’information demandée. Réponse : Chaque soir.",
       "audio": "毎晩新聞を読みます。"
     },
     {
@@ -2551,7 +2557,7 @@
         "À la gare",
         "Dans la gare"
       ],
-      "explanation": "« 駅で水を飲みます。 » : À la gare.",
+      "explanation": "Dans l’extrait « 駅で水を飲みます。 », repère l’information demandée. Réponse : À la gare.",
       "audio": "駅で水を飲みます。"
     },
     {
@@ -2568,7 +2574,7 @@
         "１０ h ３０",
         "１０h３０"
       ],
-      "explanation": "« 午前十時半に来ます。 » : À 10 h 30.",
+      "explanation": "Dans l’extrait « 午前十時半に来ます。 », repère l’information demandée. Réponse : À 10 h 30.",
       "audio": "午前十時半に来ます。"
     },
     {

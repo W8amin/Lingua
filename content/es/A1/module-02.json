@@ -32,7 +32,7 @@
     },
     {
       "title": "Les possessifs",
-      "text": "Mi et tu ne changent pas selon le genre : mi padre, mi madre. Ils prennent un s devant un nom pluriel : mis padres, tus hermanas. Su et sus peuvent désigner son, sa, ses, votre ou leur selon le contexte. Nuestro et vuestro s’accordent en genre et en nombre avec le nom possédé, pas avec le possesseur. On ne met normalement pas d’article devant ces possessifs courts : mi casa, non la mi casa. Pour lever une ambiguïté, on peut dire la madre de Ana.",
+      "text": "Mi et tu ne changent pas selon le genre : mi padre, mi madre. Ils prennent un s devant un nom pluriel : mis padres, tus hermanas. Su et sus peuvent désigner son, sa, ses, votre ou leur selon le contexte. Nuestro et vuestro s’accordent en genre et en nombre avec le nom possédé, pas avec le possesseur. On ne met normalement pas d’article devant ces possessifs courts : mi casa, non la mi casa. Pour lever une ambiguïté, on peut dire la madre de Ana.\n\nPoint de consolidation : Dans hijo, le h est muet et le j représente une consonne fricative dont la réalisation varie selon les régions. Mi hermano et mis hermanos distinguent le nombre du nom possédé.",
       "audioExamples": [
         "Mi madre vive aquí.",
         "Nuestras primas estudian.",
@@ -46,7 +46,7 @@
     },
     {
       "title": "Genre, nombre et description",
-      "text": "Les noms de parenté distinguent souvent le masculin en -o et le féminin en -a : abuelo, abuela. Les pluriels se forment généralement avec -s après une voyelle et -es après une consonne. Los padres désigne les parents ; los hermanos peut désigner les frères ou une fratrie mixte. Grande garde la même forme au masculin et au féminin ; pequeño devient pequeña avec familia. Ser décrit une caractéristique, vivir indique le lieu de résidence.",
+      "text": "Les noms de parenté distinguent souvent le masculin en -o et le féminin en -a : abuelo, abuela. Les pluriels se forment généralement avec -s après une voyelle et -es après une consonne. Los padres désigne les parents ; los hermanos peut désigner les frères ou une fratrie mixte. Grande garde la même forme au masculin et au féminin ; pequeño devient pequeña avec familia. Ser décrit une caractéristique, vivir indique le lieu de résidence.\n\nComplément de révision : Animaux domestiques : un perro = un chien, un gato = un chat. Profesor/profesora désigne un enseignant ; profesores est le pluriel masculin ou mixte. Somos profesores.",
       "audioExamples": [
         "Mis abuelos viven en Lima.",
         "Mi familia es pequeña.",
@@ -108,7 +108,7 @@
     },
     {
       "title": "Dialogue — Au travail",
-      "text": "Eva : ¿Tu familia vive aquí?\nDiego : No, mis padres viven en Bogotá. Mi pareja trabaja aquí.\nEva : ¿Tienen hijos?\nDiego : No, no tenemos hijos.\nTraduction : Ta famille vit ici ? Non, mes parents vivent à Bogotá. Mon ou ma partenaire travaille ici. Vous avez des enfants ? Non. Pareja est un nom féminin qui peut désigner une personne de tout genre. Dans une conversation professionnelle, les questions personnelles restent facultatives ; on peut changer de sujet poliment.",
+      "text": "Eva : ¿Tu familia vive aquí?\nDiego : No, mis padres viven en Bogotá. Mi pareja trabaja aquí.\nEva : ¿Tienen hijos?\nDiego : No, no tenemos hijos.\nTraduction : Ta famille vit ici ? Non, mes parents vivent à Bogotá. Mon ou ma partenaire travaille ici. Vous avez des enfants ? Non. Pareja est un nom féminin qui peut désigner une personne de tout genre. Dans une conversation professionnelle, les questions personnelles restent facultatives ; on peut changer de sujet poliment.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "Mis padres viven en Bogotá.",
         "Mi pareja trabaja aquí.",
@@ -1062,7 +1062,7 @@
         "tengo",
         "Yo tengo"
       ],
-      "explanation": "Yo tengo — J’ai."
+      "explanation": "Yo tengo — J’ai. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tengo."
     },
     {
       "id": "rc7-c0-1",
@@ -1073,7 +1073,7 @@
         "tienes",
         "Tú tienes"
       ],
-      "explanation": "Tú tienes — Tu as."
+      "explanation": "Tú tienes — Tu as. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tienes."
     },
     {
       "id": "rc7-c0-2",
@@ -1084,7 +1084,7 @@
         "tenés",
         "Vos tenés"
       ],
-      "explanation": "Vos tenés — Tu as (voseo)."
+      "explanation": "Vos tenés — Tu as (voseo). Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tenés."
     },
     {
       "id": "rc7-c0-3",
@@ -1097,7 +1097,7 @@
         "Ella tiene",
         "Usted tiene"
       ],
-      "explanation": "Él / Ella / Usted tiene — Il / Elle a, vous avez."
+      "explanation": "Él / Ella / Usted tiene — Il / Elle a, vous avez. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tiene."
     },
     {
       "id": "rc7-c0-4",
@@ -1109,7 +1109,7 @@
         "Nosotros tenemos",
         "Nosotras tenemos"
       ],
-      "explanation": "Nosotros / Nosotras tenemos — Nous avons."
+      "explanation": "Nosotros / Nosotras tenemos — Nous avons. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tenemos."
     },
     {
       "id": "rc7-c0-5",
@@ -1121,7 +1121,7 @@
         "Vosotros tenéis",
         "Vosotras tenéis"
       ],
-      "explanation": "Vosotros / Vosotras tenéis — Vous avez."
+      "explanation": "Vosotros / Vosotras tenéis — Vous avez. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tenéis."
     },
     {
       "id": "rc7-c0-6",
@@ -1134,7 +1134,7 @@
         "Ellas tienen",
         "Ustedes tienen"
       ],
-      "explanation": "Ellos / Ellas / Ustedes tienen — Ils / Elles ont, vous avez."
+      "explanation": "Ellos / Ellas / Ustedes tienen — Ils / Elles ont, vous avez. Tener donne tengo avec yo et tiene avec él ; vos tenés. Réponse attendue : tienen."
     },
     {
       "id": "rc7-c1-0",
@@ -1145,7 +1145,7 @@
         "vivo",
         "Yo vivo"
       ],
-      "explanation": "Yo vivo — Je vis."
+      "explanation": "Yo vivo — Je vis. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivo."
     },
     {
       "id": "rc7-c1-1",
@@ -1156,7 +1156,7 @@
         "vives",
         "Tú vives"
       ],
-      "explanation": "Tú vives — Tu vis."
+      "explanation": "Tú vives — Tu vis. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vives."
     },
     {
       "id": "rc7-c1-2",
@@ -1167,7 +1167,7 @@
         "vivís",
         "Vos vivís"
       ],
-      "explanation": "Vos vivís — Tu vis (voseo)."
+      "explanation": "Vos vivís — Tu vis (voseo). Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivís."
     },
     {
       "id": "rc7-c1-3",
@@ -1180,7 +1180,7 @@
         "Ella vive",
         "Usted vive"
       ],
-      "explanation": "Él / Ella / Usted vive — Il / Elle vit, vous vivez."
+      "explanation": "Él / Ella / Usted vive — Il / Elle vit, vous vivez. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vive."
     },
     {
       "id": "rc7-c1-4",
@@ -1192,7 +1192,7 @@
         "Nosotros vivimos",
         "Nosotras vivimos"
       ],
-      "explanation": "Nosotros / Nosotras vivimos — Nous vivons."
+      "explanation": "Nosotros / Nosotras vivimos — Nous vivons. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivimos."
     },
     {
       "id": "rc7-c1-5",
@@ -1204,7 +1204,7 @@
         "Vosotros vivís",
         "Vosotras vivís"
       ],
-      "explanation": "Vosotros / Vosotras vivís — Vous vivez."
+      "explanation": "Vosotros / Vosotras vivís — Vous vivez. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : vivís."
     },
     {
       "id": "rc7-c1-6",
@@ -1217,7 +1217,7 @@
         "Ellas viven",
         "Ustedes viven"
       ],
-      "explanation": "Ellos / Ellas / Ustedes viven — Ils / Elles vivent, vous vivez."
+      "explanation": "Ellos / Ellas / Ustedes viven — Ils / Elles vivent, vous vivez. Verbe régulier en -ir : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : viven."
     },
     {
       "id": "rc7-c2-0",
@@ -1228,7 +1228,7 @@
         "soy",
         "Yo soy"
       ],
-      "explanation": "Yo soy — Je suis."
+      "explanation": "Yo soy — Je suis. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : soy."
     },
     {
       "id": "rc7-c2-1",
@@ -1239,7 +1239,7 @@
         "eres",
         "Tú eres"
       ],
-      "explanation": "Tú eres — Tu es."
+      "explanation": "Tú eres — Tu es. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : eres."
     },
     {
       "id": "rc7-c2-2",
@@ -1250,7 +1250,7 @@
         "sos",
         "Vos sos"
       ],
-      "explanation": "Vos sos — Tu es (voseo)."
+      "explanation": "Vos sos — Tu es (voseo). Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : sos."
     },
     {
       "id": "rc7-c2-3",
@@ -1263,7 +1263,7 @@
         "Ella es",
         "Usted es"
       ],
-      "explanation": "Él / Ella / Usted es — Il / Elle est, vous êtes."
+      "explanation": "Él / Ella / Usted es — Il / Elle est, vous êtes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : es."
     },
     {
       "id": "rc7-c2-4",
@@ -1275,7 +1275,7 @@
         "Nosotros somos",
         "Nosotras somos"
       ],
-      "explanation": "Nosotros / Nosotras somos — Nous sommes."
+      "explanation": "Nosotros / Nosotras somos — Nous sommes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : somos."
     },
     {
       "id": "rc7-c2-5",
@@ -1287,7 +1287,7 @@
         "Vosotros sois",
         "Vosotras sois"
       ],
-      "explanation": "Vosotros / Vosotras sois — Vous êtes."
+      "explanation": "Vosotros / Vosotras sois — Vous êtes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : sois."
     },
     {
       "id": "rc7-c2-6",
@@ -1300,7 +1300,7 @@
         "Ellas son",
         "Ustedes son"
       ],
-      "explanation": "Ellos / Ellas / Ustedes son — Ils / Elles sont, vous êtes."
+      "explanation": "Ellos / Ellas / Ustedes son — Ils / Elles sont, vous êtes. Ser est irrégulier : soy, eres, es, somos, sois, son ; vos sos. Réponse attendue : son."
     }
   ],
   "exam": [
@@ -1365,7 +1365,8 @@
       "kind": "text",
       "prompt": "Traduis en français : la nieta",
       "answers": [
-        "la petite-fille"
+        "la petite-fille",
+        "petite-fille"
       ],
       "explanation": "la nieta — la petite-fille"
     },
@@ -1375,7 +1376,8 @@
       "kind": "text",
       "prompt": "Traduis en français : el marido",
       "answers": [
-        "le mari"
+        "le mari",
+        "mari"
       ],
       "explanation": "el marido — le mari"
     },
@@ -1386,7 +1388,8 @@
       "prompt": "Traduis en français : la esposa",
       "answers": [
         "l’épouse",
-        "la femme"
+        "la femme",
+        "épouse"
       ],
       "explanation": "la esposa — l’épouse"
     },
@@ -1410,7 +1413,9 @@
       "prompt": "Traduis en français : el esposo",
       "answers": [
         "l’époux",
-        "le mari"
+        "le mari",
+        "époux",
+        "mari"
       ],
       "explanation": "el esposo — l’époux"
     },
@@ -1422,7 +1427,7 @@
       "answers": [
         "tienen"
       ],
-      "explanation": "Tercera persona plural de tener."
+      "explanation": "Tener devient tienen avec mis tíos, troisième personne du pluriel. Réponse de référence : tienen."
     },
     {
       "id": "v80-eg1",
@@ -1432,7 +1437,7 @@
       "answers": [
         "tengo"
       ],
-      "explanation": "Tengo exprime l’âge."
+      "explanation": "L’âge se construit avec tener, ici tengo avec yo. Réponse de référence : tengo."
     },
     {
       "id": "v80-eg2",
@@ -1442,7 +1447,7 @@
       "answers": [
         "Nuestra"
       ],
-      "explanation": "Abuela est féminin singulier."
+      "explanation": "Nuestra s’accorde avec abuela, féminin singulier. Réponse de référence : Nuestra."
     },
     {
       "id": "v80-eg3",
@@ -1452,7 +1457,7 @@
       "answers": [
         "Tus"
       ],
-      "explanation": "Tus est pluriel."
+      "explanation": "Tus s’accorde avec un nom possédé pluriel. Réponse de référence : Tus."
     },
     {
       "id": "v80-eg4",
@@ -1462,7 +1467,7 @@
       "answers": [
         "Cuántas"
       ],
-      "explanation": "Accord féminin pluriel et accent."
+      "explanation": "L’adjectif s’accorde au féminin pluriel ; conserve son accent écrit. Réponse de référence : Cuántas."
     },
     {
       "id": "v80-eg5",
@@ -1472,7 +1477,7 @@
       "answers": [
         "es"
       ],
-      "explanation": "Ser exprime l’origine."
+      "explanation": "Ser de exprime la provenance. Réponse de référence : es."
     },
     {
       "id": "v80-eg6",
@@ -1482,7 +1487,7 @@
       "answers": [
         "vivimos"
       ],
-      "explanation": "Première personne plurielle."
+      "explanation": "Nosotros exige la première personne du pluriel. Réponse de référence : vivimos."
     },
     {
       "id": "v80-eg7",
@@ -1492,7 +1497,7 @@
       "answers": [
         "tenéis"
       ],
-      "explanation": "Accent de tenéis."
+      "explanation": "Tenéis porte un accent écrit sur é avec vosotros. Réponse de référence : tenéis."
     },
     {
       "id": "v80-eg8",
@@ -1502,7 +1507,7 @@
       "answers": [
         "No"
       ],
-      "explanation": "No précède le verbe."
+      "explanation": "No se place avant le verbe conjugué. Réponse de référence : No."
     },
     {
       "id": "v80-eg9",
@@ -1512,112 +1517,114 @@
       "answers": [
         "pequeñas"
       ],
-      "explanation": "Accord féminin pluriel."
+      "explanation": "L’adjectif prend le féminin pluriel du nom auquel il se rapporte. Réponse de référence : pequeñas."
     },
     {
       "id": "v80-er0",
       "section": "reading",
       "kind": "text",
-      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara.\nComment s’appelle la mère ? (Réponds en français.)",
+      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara. Mi padre vive en Málaga y mi madre en Córdoba. Tengo dos amigos, Pablo y Carlos. Pablo dice: «Somos tres hermanos. Mi tía tiene una hija. Se llama Inés». Carlos no tiene hijos. Vive con su pareja.\nComment s’appelle la mère d’Alba et Sara ? Réponds en français.",
       "answers": [
         "Irene"
       ],
-      "explanation": "« Me llamo Irene » : Irene. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « Me llamo Irene. Tengo dos hijas, Alba y Sara ». Réponse : Irene."
     },
     {
       "id": "v80-er1",
       "section": "reading",
       "kind": "text",
-      "prompt": "Mi padre vive en Málaga y mi madre en Córdoba.\nOù vit la mère ? (Réponds en français.)",
+      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara. Mi padre vive en Málaga y mi madre en Córdoba. Tengo dos amigos, Pablo y Carlos. Pablo dice: «Somos tres hermanos. Mi tía tiene una hija. Se llama Inés». Carlos no tiene hijos. Vive con su pareja.\nOù vit la mère d’Irene ? Réponds en français.",
       "answers": [
         "Córdoba",
         "Elle vit à Córdoba"
       ],
-      "explanation": "« mi madre en Córdoba » : Córdoba. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « mi madre en Córdoba ». Réponse : Córdoba."
     },
     {
       "id": "v80-er2",
       "section": "reading",
       "kind": "text",
-      "prompt": "Somos tres hermanos. Yo soy Pablo.\nCombien de personnes dans la fratrie ? (chiffre) Réponds en français.",
+      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara. Mi padre vive en Málaga y mi madre en Córdoba. Tengo dos amigos, Pablo y Carlos. Pablo dice: «Somos tres hermanos. Mi tía tiene una hija. Se llama Inés». Carlos no tiene hijos. Vive con su pareja.\nCombien de personnes compte la fratrie de Pablo ? Réponds en français.",
       "answers": [
-        "3"
+        "3",
+        "Trois personnes"
       ],
-      "explanation": "« Somos tres hermanos » : 3. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « Somos tres hermanos ». Réponse : 3."
     },
     {
       "id": "v80-er3",
       "section": "reading",
       "kind": "text",
-      "prompt": "Mi tía tiene una hija. Se llama Inés.\nQuel est le prénom de la cousine ? (Réponds en français.)",
+      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara. Mi padre vive en Málaga y mi madre en Córdoba. Tengo dos amigos, Pablo y Carlos. Pablo dice: «Somos tres hermanos. Mi tía tiene una hija. Se llama Inés». Carlos no tiene hijos. Vive con su pareja.\nQuel est le prénom de la cousine de Pablo ? Réponds en français.",
       "answers": [
         "Inés"
       ],
-      "explanation": "« Se llama Inés » : Inés. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « Mi tía tiene una hija. Se llama Inés ». Réponse : Inés."
     },
     {
       "id": "v80-er4",
       "section": "reading",
       "kind": "text",
-      "prompt": "Carlos no tiene hijos. Vive con su pareja.\nCarlos a-t-il des enfants ? (oui/non) Réponds en français.",
+      "prompt": "Me llamo Irene. Tengo dos hijas, Alba y Sara. Mi padre vive en Málaga y mi madre en Córdoba. Tengo dos amigos, Pablo y Carlos. Pablo dice: «Somos tres hermanos. Mi tía tiene una hija. Se llama Inés». Carlos no tiene hijos. Vive con su pareja.\nCarlos a-t-il des enfants ? Réponds en français.",
       "answers": [
         "non"
       ],
-      "explanation": "« no tiene hijos » : non. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « Carlos no tiene hijos ». Réponse : non."
     },
     {
       "id": "v80-er5",
       "section": "reading",
       "kind": "text",
-      "prompt": "Mis abuelos viven en Perú. Mi primo vive en Chile.\nDans quel pays vivent les grands-parents ? (Réponds en français.)",
+      "prompt": "Tengo una hermana y dos hermanos. Mis abuelos viven en Perú y mi primo vive en Chile. Mi vecino se llama Andrés. Su esposa es Laura. Tengo dos amigas, Julia y Marta. La hermana de Julia trabaja en un hospital. El hijo de Marta tiene seis años.\nDans quel pays vivent les grands-parents du narrateur ? Réponds en français.",
       "answers": [
         "Pérou"
       ],
-      "explanation": "« Mis abuelos viven en Perú » : Pérou. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « Mis abuelos viven en Perú ». Réponse : Pérou."
     },
     {
       "id": "v80-er6",
       "section": "reading",
       "kind": "text",
-      "prompt": "La hermana de Julia trabaja en un hospital.\nOù travaille la sœur ? (Réponds en français.)",
+      "prompt": "Tengo una hermana y dos hermanos. Mis abuelos viven en Perú y mi primo vive en Chile. Mi vecino se llama Andrés. Su esposa es Laura. Tengo dos amigas, Julia y Marta. La hermana de Julia trabaja en un hospital. El hijo de Marta tiene seis años.\nOù travaille la sœur de Julia ? Réponds en français.",
       "answers": [
         "un hôpital",
         "Dans un hôpital",
         "À l’hôpital",
         "Elle travaille dans un hôpital"
       ],
-      "explanation": "« trabaja en un hospital » : un hôpital. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « La hermana de Julia trabaja en un hospital ». Réponse : un hôpital."
     },
     {
       "id": "v80-er7",
       "section": "reading",
       "kind": "text",
-      "prompt": "Tengo una hermana y dos hermanos.\nCombien de frères ? (chiffre) Réponds en français.",
+      "prompt": "Tengo una hermana y dos hermanos. Mis abuelos viven en Perú y mi primo vive en Chile. Mi vecino se llama Andrés. Su esposa es Laura. Tengo dos amigas, Julia y Marta. La hermana de Julia trabaja en un hospital. El hijo de Marta tiene seis años.\nCombien de frères a le narrateur ? Réponds en français.",
       "answers": [
         "2"
       ],
-      "explanation": "« dos hermanos » : 2. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « una hermana y dos hermanos ». Réponse : 2."
     },
     {
       "id": "v80-er8",
       "section": "reading",
       "kind": "text",
-      "prompt": "Mi vecino se llama Andrés. Su esposa es Laura.\nQuel est le prénom de son épouse ? (Réponds en français.)",
+      "prompt": "Tengo una hermana y dos hermanos. Mis abuelos viven en Perú y mi primo vive en Chile. Mi vecino se llama Andrés. Su esposa es Laura. Tengo dos amigas, Julia y Marta. La hermana de Julia trabaja en un hospital. El hijo de Marta tiene seis años.\nQuel est le prénom de l’épouse d’Andrés ? Réponds en français.",
       "answers": [
         "Laura"
       ],
-      "explanation": "« Su esposa es Laura » : Laura. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « Su esposa es Laura ». Réponse : Laura."
     },
     {
       "id": "v80-er9",
       "section": "reading",
       "kind": "text",
-      "prompt": "El hijo de Marta tiene seis años.\nQuel âge a son fils ? (chiffre) Réponds en français.",
+      "prompt": "Tengo una hermana y dos hermanos. Mis abuelos viven en Perú y mi primo vive en Chile. Mi vecino se llama Andrés. Su esposa es Laura. Tengo dos amigas, Julia y Marta. La hermana de Julia trabaja en un hospital. El hijo de Marta tiene seis años.\nQuel âge a le fils de Marta ? Réponds en français.",
       "answers": [
         "6",
-        "6 ans"
+        "6 ans",
+        "Six ans"
       ],
-      "explanation": "« tiene seis años » : 6. Repère ce groupe de mots dans le texte."
+      "explanation": "Indice : « El hijo de Marta tiene seis años ». Réponse : 6."
     },
     {
       "id": "v80-ew0",
@@ -1672,7 +1679,7 @@
       "answers": [
         "Javier"
       ],
-      "explanation": "Se llama Javier.",
+      "explanation": "Dans l’extrait « Mi hermano se llama Javier y vive en León. », repère l’information demandée. Réponse : Javier.",
       "audio": "Mi hermano se llama Javier y vive en León."
     },
     {
@@ -1681,9 +1688,10 @@
       "kind": "listen",
       "prompt": "Combien de petits-enfants ont les personnes qui parlent ? (Réponds en français.)",
       "answers": [
-        "7"
+        "7",
+        "Sept petits-enfants"
       ],
-      "explanation": "Siete signifie sept.",
+      "explanation": "Dans l’extrait « Tenemos siete nietos. », repère l’information demandée. Réponse : 7.",
       "audio": "Tenemos siete nietos."
     },
     {
@@ -1695,7 +1703,7 @@
         "une école",
         "Dans une école"
       ],
-      "explanation": "Escuela signifie école.",
+      "explanation": "Dans l’extrait « Mi prima trabaja en una escuela. », repère l’information demandée. Réponse : une école.",
       "audio": "Mi prima trabaja en una escuela."
     },
     {
@@ -1717,7 +1725,7 @@
       "answers": [
         "40"
       ],
-      "explanation": "Cuarenta signifie quarante.",
+      "explanation": "Dans l’extrait « Mi madre tiene cuarenta años. », repère l’information demandée. Réponse : 40.",
       "audio": "Mi madre tiene cuarenta años."
     },
     {
@@ -1728,7 +1736,7 @@
       "answers": [
         "Mi prima vive en Barcelona."
       ],
-      "explanation": "Prima est féminin."
+      "explanation": "Mi précède prima ; vive prend la troisième personne. Réponse de référence : Mi prima vive en Barcelona."
     },
     {
       "id": "v80-es1",
@@ -1738,7 +1746,8 @@
       "answers": [
         "No tengo hermanos.",
         "No tengo hermanos ni hermanas.",
-        "Yo no tengo hermanos ni hermanas."
+        "Yo no tengo hermanos ni hermanas.",
+        "Yo no tengo hermanos."
       ],
       "explanation": "Hermanos peut désigner la fratrie."
     },
@@ -1750,7 +1759,7 @@
       "answers": [
         "Nuestro padre trabaja en Bogotá."
       ],
-      "explanation": "Nuestro s’accorde avec padre."
+      "explanation": "Nuestro s’accorde avec padre ; trabaja est au singulier. Réponse de référence : Nuestro padre trabaja en Bogotá."
     },
     {
       "id": "v80-es3",
@@ -1761,7 +1770,7 @@
         "Ella tiene dos nietos.",
         "Tiene dos nietos."
       ],
-      "explanation": "Tiene correspond à ella."
+      "explanation": "Tiene est la forme de tener avec ella. Réponse de référence : Ella tiene dos nietos."
     },
     {
       "id": "v80-es4",
@@ -1771,7 +1780,7 @@
       "answers": [
         "Mis tías viven aquí."
       ],
-      "explanation": "Mis et viven sont au pluriel."
+      "explanation": "Mis est pluriel ; viven s’accorde avec tías. Réponse de référence : Mis tías viven aquí."
     }
   ]
 }

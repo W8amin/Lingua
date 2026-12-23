@@ -1,0 +1,1492 @@
+[
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-16",
+    "reference": "Sou de Recife.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-17",
+    "reference": "Ela mora em Salvador.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-18",
+    "reference": "Nós somos estudantes.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-19",
+    "reference": "Meu irmão tem dois filhos.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-20",
+    "reference": "Minha mãe trabalha em casa.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "module": "pt-BR-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-21",
+    "reference": "Eles têm um gato.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-22",
+    "reference": "Acordo às seis horas.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-23",
+    "reference": "Ela estuda de manhã.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-24",
+    "reference": "Jantamos às oito horas em casa.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "pt-BR-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-25",
+    "reference": "Prefiro peixe.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-26",
+    "reference": "Ele não come carne.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-27",
+    "reference": "Queremos dois cafés.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-28",
+    "reference": "O banco fica perto do hotel.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-29",
+    "reference": "Vou de ônibus até a estação.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-30",
+    "reference": "Tem uma farmácia aqui.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-41",
+    "reference": "Meu nome é Bruno. Moro em Natal.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "pt-BR-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-42",
+    "reference": "Minha irmã mora em São Paulo. Ela tem um cachorro.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-43",
+    "reference": "Trabalho às nove horas. Tomo café da manhã em casa.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-44",
+    "reference": "Eu gostaria de uma sopa. Pago em dinheiro.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "pt-BR-A1-block-1",
+    "id": "pt-BR-block1-r2-45",
+    "reference": "Onde fica a rodoviária? Vou a pé.",
+    "lessonCandidates": [
+      {
+        "module": "pt-BR-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-16",
+    "reference": "Soy de Lima.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-17",
+    "reference": "Ella vive en Madrid.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-18",
+    "reference": "Somos profesores.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-19",
+    "reference": "Mi hermano tiene dos hijas.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-20",
+    "reference": "Mi madre es médica.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-21",
+    "reference": "Ellos tienen un perro.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-22",
+    "reference": "Me levanto a las siete.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-23",
+    "reference": "Ella trabaja por la mañana.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-24",
+    "reference": "Cenamos a las nueve con nuestra madre.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "es-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-25",
+    "reference": "Me gusta el arroz.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-26",
+    "reference": "No me gustan los huevos.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-27",
+    "reference": "Queremos dos tés.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-28",
+    "reference": "El banco está cerca del parque.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-29",
+    "reference": "Voy al centro en autobús.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-30",
+    "reference": "Hay una farmacia aquí.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-41",
+    "reference": "Me llamo Elena. Vivo en Sevilla.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-42",
+    "reference": "Mi padre vive en Quito. Tiene un gato.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-43",
+    "reference": "Empiezo a las ocho. Desayuno en casa.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-44",
+    "reference": "Quisiera una ensalada. Pago en efectivo.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "es-A1-block-1",
+    "id": "es-block1-r2-45",
+    "reference": "¿Dónde está el puente? Voy a pie.",
+    "lessonCandidates": [
+      {
+        "module": "es-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-16",
+    "reference": "I am from Bristol.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-17",
+    "reference": "She lives in Leeds.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-18",
+    "reference": "We are teachers.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-19",
+    "reference": "My brother has two daughters.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-20",
+    "reference": "My mother works at home.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "module": "en-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-21",
+    "reference": "They have a dog.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-22",
+    "reference": "I wake up at six.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-23",
+    "reference": "She studies in the morning.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-24",
+    "reference": "We watch TV with our brother in the evening.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "en-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-25",
+    "reference": "I prefer rice.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-26",
+    "reference": "He does not eat fish.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-27",
+    "reference": "We would like two coffees.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-28",
+    "reference": "The bank is near the park.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-29",
+    "reference": "I go to the station by bus.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-30",
+    "reference": "There are two hotels here.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-41",
+    "reference": "My name is Lucy. I work in a hotel here.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "en-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-42",
+    "reference": "My sister lives in York. She has a cat.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-43",
+    "reference": "I start at nine. I have breakfast at home.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-44",
+    "reference": "I would like a salad. I pay in cash.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "en-A1-block-1",
+    "id": "en-block1-r2-45",
+    "reference": "Where is the bus stop? I walk.",
+    "lessonCandidates": [
+      {
+        "module": "en-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-16",
+    "reference": "学生です。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-17",
+    "reference": "フランス人です。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-18",
+    "reference": "先生ではありません。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-19",
+    "reference": "姉が二人います。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-20",
+    "reference": "家に猫がいます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-21",
+    "reference": "父は会社員です。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-22",
+    "reference": "六時に起きます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-23",
+    "reference": "コーヒーを飲みません。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-24",
+    "reference": "朝、家で働きます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "ja-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-25",
+    "reference": "野菜が好きです。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-26",
+    "reference": "お茶を二杯ください。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-27",
+    "reference": "現金で払います。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-28",
+    "reference": "駅の前にホテルがあります。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-29",
+    "reference": "電車で京都に行きます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-30",
+    "reference": "右に曲がってください。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-41",
+    "reference": "ゆいです。先生です。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-1",
+        "lessons": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "module": "ja-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-42",
+    "reference": "弟が一人います。家に犬がいます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-2",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-43",
+    "reference": "十二時に食べます。お茶を飲みます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-3",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-44",
+    "reference": "カレーにします。水をお願いします。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-4",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  },
+  {
+    "module": "ja-A1-block-1",
+    "id": "ja-block1-r2-45",
+    "reference": "公園はどこですか。バスで行きます。",
+    "lessonCandidates": [
+      {
+        "module": "ja-A1-5",
+        "lessons": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "status": "repérage thématique ciblé, validation détaillée restante"
+  }
+]

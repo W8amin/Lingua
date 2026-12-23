@@ -32,7 +32,7 @@
     },
     {
       "title": "好きです — Les goûts",
-      "text": "好き est un adjectif en な, pas un verbe. Dans 私は魚が好きです, は introduit le thème et が marque ce qui plaît. 好きではありません ou 好きじゃありません expriment la négation polie. 苦手です indique une difficulté ou une aversion, souvent plus douce que 嫌いです. 大好きです signifie adorer. おいしい est un adjectif en い : おいしいです, おいしくないです. Ne dites pas 好きます.\n\n嫌い exprime une aversion plus directe que 苦手, qui peut exprimer une difficulté ou un manque de goût. 大好き renforce 好き. Les adjectifs en い perdent い devant くないです.",
+      "text": "好き est un adjectif en な, pas un verbe. Dans 私は魚が好きです, は introduit le thème et が marque ce qui plaît. 好きではありません ou 好きじゃありません expriment la négation polie. 苦手です indique une difficulté ou une aversion, souvent plus douce que 嫌いです. 大好きです signifie adorer. おいしい est un adjectif en い : おいしいです, おいしくないです. Ne dites pas 好きます.\n\n嫌い exprime une aversion plus directe que 苦手, qui peut exprimer une difficulté ou un manque de goût. 大好き renforce 好き. Les adjectifs en い perdent い devant くないです.\n\nPoint de consolidation : Dans 一杯（いっぱい）, le petit っ marque une fermeture avant p ; dans 二杯（にはい）, il n’y a pas de fermeture. Le compteur change de lecture selon le nombre.",
       "audioExamples": [
         "魚が好きです。",
         "肉は苦手です。",
@@ -133,7 +133,7 @@
     },
     {
       "title": "お会計 — Payer",
-      "text": "Dialogue : お会計お願いします permet de demander l’addition. カードで払います utilise で pour le moyen de paiement, comme 現金で. Certains établissements demandent de payer à la caisse ; le pourboire n’est généralement pas attendu au Japon. ありがとうございます remercie poliment. Pour les nombres, écoutez la longueur des voyelles et les consonnes doubles plutôt que de calquer la prononciation française.",
+      "text": "Dialogue : お会計お願いします permet de demander l’addition. カードで払います utilise で pour le moyen de paiement, comme 現金で. Certains établissements demandent de payer à la caisse ; le pourboire n’est généralement pas attendu au Japon. ありがとうございます remercie poliment. Pour les nombres, écoutez la longueur des voyelles et les consonnes doubles plutôt que de calquer la prononciation française.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "お会計お願いします。",
         "千二百円です。",
@@ -1527,7 +1527,7 @@
       "answers": [
         "おいしいです"
       ],
-      "explanation": "Adjectif en い : おいしいです"
+      "explanation": "Adjectif en い : おいしいです. Adjectif en い : conserve le い final et ajoute です. Réponse attendue : おいしいです."
     },
     {
       "id": "ja-A1-4-lab-02",
@@ -1537,7 +1537,7 @@
       "answers": [
         "おいしくないです"
       ],
-      "explanation": "Adjectif en い : おいしくないです"
+      "explanation": "Adjectif en い : おいしくないです. Adjectif en い : remplace le い final par くない, puis ajoute です. Réponse attendue : おいしくないです."
     },
     {
       "id": "ja-A1-4-lab-03",
@@ -1548,7 +1548,7 @@
         "高いです",
         "たかいです"
       ],
-      "explanation": "Adjectif en い : 高いです"
+      "explanation": "Adjectif en い : 高いです. Adjectif en い : conserve le い final et ajoute です. Réponse attendue : 高いです."
     },
     {
       "id": "ja-A1-4-lab-04",
@@ -1559,7 +1559,7 @@
         "高くないです",
         "たかくないです"
       ],
-      "explanation": "Adjectif en い : 高くないです"
+      "explanation": "Adjectif en い : 高くないです. Adjectif en い : remplace le い final par くない, puis ajoute です. Réponse attendue : 高くないです."
     },
     {
       "id": "ja-A1-4-lab-05",
@@ -1570,7 +1570,7 @@
         "安いです",
         "やすいです"
       ],
-      "explanation": "Adjectif en い : 安いです"
+      "explanation": "Adjectif en い : 安いです. Adjectif en い : conserve le い final et ajoute です. Réponse attendue : 安いです."
     },
     {
       "id": "ja-A1-4-lab-06",
@@ -1581,7 +1581,7 @@
         "安くないです",
         "やすくないです"
       ],
-      "explanation": "Adjectif en い : 安くないです"
+      "explanation": "Adjectif en い : 安くないです. Adjectif en い : remplace le い final par くない, puis ajoute です. Réponse attendue : 安くないです."
     },
     {
       "id": "ja-A1-4-lab-07",
@@ -1592,7 +1592,7 @@
         "辛いです",
         "からいです"
       ],
-      "explanation": "Adjectif en い : 辛いです"
+      "explanation": "Adjectif en い : 辛いです. Adjectif en い : conserve le い final et ajoute です. Réponse attendue : 辛いです."
     },
     {
       "id": "ja-A1-4-lab-08",
@@ -1603,7 +1603,7 @@
         "辛くないです",
         "からくないです"
       ],
-      "explanation": "Adjectif en い : 辛くないです"
+      "explanation": "Adjectif en い : 辛くないです. Adjectif en い : remplace le い final par くない, puis ajoute です. Réponse attendue : 辛くないです."
     },
     {
       "id": "ja-A1-4-lab-09",
@@ -1614,7 +1614,7 @@
         "甘いです",
         "あまいです"
       ],
-      "explanation": "Adjectif en い : 甘いです"
+      "explanation": "Adjectif en い : 甘いです. Adjectif en い : conserve le い final et ajoute です. Réponse attendue : 甘いです."
     },
     {
       "id": "ja-A1-4-lab-10",
@@ -1625,7 +1625,7 @@
         "甘くないです",
         "あまくないです"
       ],
-      "explanation": "Adjectif en い : 甘くないです"
+      "explanation": "Adjectif en い : 甘くないです. Adjectif en い : remplace le い final par くない, puis ajoute です. Réponse attendue : 甘くないです."
     },
     {
       "id": "ja-A1-4-lab-11",
@@ -1636,7 +1636,7 @@
         "熱いです",
         "あついです"
       ],
-      "explanation": "Adjectif en い : 熱いです"
+      "explanation": "Adjectif en い : 熱いです. Adjectif en い : conserve le い final et ajoute です. Réponse attendue : 熱いです."
     },
     {
       "id": "ja-A1-4-lab-12",
@@ -1647,7 +1647,7 @@
         "熱くないです",
         "あつくないです"
       ],
-      "explanation": "Adjectif en い : 熱くないです"
+      "explanation": "Adjectif en い : 熱くないです. Adjectif en い : remplace le い final par くない, puis ajoute です. Réponse attendue : 熱くないです."
     },
     {
       "id": "ja-A1-4-lab-13",
@@ -1657,7 +1657,7 @@
       "answers": [
         "ひとつ"
       ],
-      "explanation": "Lecture du compteur : ひとつ"
+      "explanation": "Lecture du compteur : ひとつ. Lecture imposée en hiragana : ひとつ ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ひとつ."
     },
     {
       "id": "ja-A1-4-lab-14",
@@ -1667,7 +1667,7 @@
       "answers": [
         "ふたつ"
       ],
-      "explanation": "Lecture du compteur : ふたつ"
+      "explanation": "Lecture du compteur : ふたつ. Lecture imposée en hiragana : ふたつ ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ふたつ."
     },
     {
       "id": "ja-A1-4-lab-15",
@@ -1677,7 +1677,7 @@
       "answers": [
         "みっつ"
       ],
-      "explanation": "Lecture du compteur : みっつ"
+      "explanation": "Lecture du compteur : みっつ. Lecture imposée en hiragana : みっつ ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : みっつ."
     },
     {
       "id": "ja-A1-4-lab-16",
@@ -1687,7 +1687,7 @@
       "answers": [
         "よっつ"
       ],
-      "explanation": "Lecture du compteur : よっつ"
+      "explanation": "Lecture du compteur : よっつ. Lecture imposée en hiragana : よっつ ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : よっつ."
     },
     {
       "id": "ja-A1-4-lab-17",
@@ -1697,7 +1697,7 @@
       "answers": [
         "いつつ"
       ],
-      "explanation": "Lecture du compteur : いつつ"
+      "explanation": "Lecture du compteur : いつつ. Lecture imposée en hiragana : いつつ ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : いつつ."
     },
     {
       "id": "ja-A1-4-lab-18",
@@ -1707,7 +1707,7 @@
       "answers": [
         "むっつ"
       ],
-      "explanation": "Lecture du compteur : むっつ"
+      "explanation": "Lecture du compteur : むっつ. Lecture imposée en hiragana : むっつ ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : むっつ."
     },
     {
       "id": "ja-A1-4-lab-19",
@@ -1717,7 +1717,7 @@
       "answers": [
         "いっぱい"
       ],
-      "explanation": "Lecture du compteur : いっぱい"
+      "explanation": "Lecture du compteur : いっぱい. Lecture imposée en hiragana : いっぱい ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : いっぱい."
     },
     {
       "id": "ja-A1-4-lab-20",
@@ -1727,7 +1727,7 @@
       "answers": [
         "にはい"
       ],
-      "explanation": "Lecture du compteur : にはい"
+      "explanation": "Lecture du compteur : にはい. Lecture imposée en hiragana : にはい ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : にはい."
     },
     {
       "id": "ja-A1-4-lab-21",
@@ -1737,7 +1737,7 @@
       "answers": [
         "さんばい"
       ],
-      "explanation": "Lecture du compteur : さんばい"
+      "explanation": "Lecture du compteur : さんばい. Lecture imposée en hiragana : さんばい ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : さんばい."
     },
     {
       "id": "ja-A1-4-lab-22",
@@ -1747,7 +1747,7 @@
       "answers": [
         "よんはい"
       ],
-      "explanation": "Lecture du compteur : よんはい"
+      "explanation": "Lecture du compteur : よんはい. Lecture imposée en hiragana : よんはい ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : よんはい."
     },
     {
       "id": "ja-A1-4-lab-23",
@@ -1757,7 +1757,7 @@
       "answers": [
         "ごはい"
       ],
-      "explanation": "Lecture du compteur : ごはい"
+      "explanation": "Lecture du compteur : ごはい. Lecture imposée en hiragana : ごはい ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ごはい."
     },
     {
       "id": "ja-A1-4-lab-24",
@@ -1767,7 +1767,7 @@
       "answers": [
         "ろっぱい"
       ],
-      "explanation": "Lecture du compteur : ろっぱい"
+      "explanation": "Lecture du compteur : ろっぱい. Lecture imposée en hiragana : ろっぱい ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ろっぱい."
     }
   ],
   "exam": [
@@ -1853,7 +1853,7 @@
       "answers": [
         "adorer"
       ],
-      "explanation": "大好き (だいすき) : adorer"
+      "explanation": "大好き (だいすき) : adorer — 大好き exprime une forte préférence ; 好き exprime le fait d’aimer."
     },
     {
       "id": "ja4-e9",
@@ -1863,7 +1863,7 @@
       "answers": [
         "yen"
       ],
-      "explanation": "円 (えん) : yen"
+      "explanation": "円 (えん) : yen — 円 se lit えん pour la devise japonaise."
     },
     {
       "id": "ja4-e10",
@@ -1886,9 +1886,11 @@
         "私は牛乳が好きです。",
         "わたしは牛乳が好きです。",
         "私はぎゅうにゅうがすきです。",
-        "わたしはぎゅうにゅうがすきです。"
+        "わたしはぎゅうにゅうがすきです。",
+        "牛乳がすきです。",
+        "ぎゅうにゅうが好きです。"
       ],
-      "explanation": "が marque ce qui plaît. Modèle : 牛乳が好きです。"
+      "explanation": "が marque ce qui plaît avec 好きです ; le sujet peut rester implicite. Réponse de référence : 牛乳が好きです。."
     },
     {
       "id": "ja4-e12",
@@ -1909,7 +1911,7 @@
         "私はやさいがすきではありません。",
         "わたしはやさいがすきではありません。"
       ],
-      "explanation": "Négation polie de 好き. Modèle : 野菜が好きじゃありません。"
+      "explanation": "好き est un adjectif en な : la négation polie utilise じゃありません. Réponse de référence : 野菜が好きじゃありません。."
     },
     {
       "id": "ja4-e13",
@@ -1920,7 +1922,7 @@
         "この魚はおいしいです。",
         "このさかなはおいしいです。"
       ],
-      "explanation": "この précède le nom. Modèle : この魚はおいしいです。"
+      "explanation": "この précède directement le nom ; おいしい est un adjectif en い. Réponse de référence : この魚はおいしいです。."
     },
     {
       "id": "ja4-e14",
@@ -1930,7 +1932,7 @@
       "answers": [
         "ジュースをください。"
       ],
-      "explanation": "を marque l’objet demandé. Modèle : ジュースをください。"
+      "explanation": "を marque l’objet demandé devant ください. Réponse de référence : ジュースをください。."
     },
     {
       "id": "ja4-e15",
@@ -1942,7 +1944,7 @@
         "私はサラダにします。",
         "わたしはサラダにします。"
       ],
-      "explanation": "にします exprime le choix. Modèle : サラダにします。"
+      "explanation": "にします indique le choix que l’on fait parmi des possibilités. Réponse de référence : サラダにします。."
     },
     {
       "id": "ja4-e16",
@@ -1955,7 +1957,7 @@
         "パンを3つください。",
         "パンを３つください。"
       ],
-      "explanation": "三つ compte trois objets. Modèle : パンを三つください。"
+      "explanation": "三つ est le compteur général pour trois objets ; を marque l’objet demandé. Réponse de référence : パンを三つください。."
     },
     {
       "id": "ja4-e17",
@@ -1971,7 +1973,7 @@
         "おちゃを2杯ください。",
         "おちゃを２杯ください。"
       ],
-      "explanation": "二杯 compte deux tasses. Modèle : お茶を二杯ください。"
+      "explanation": "二杯 se lit にはい et compte deux tasses ou verres. Réponse de référence : お茶を二杯ください。."
     },
     {
       "id": "ja4-e18",
@@ -1984,7 +1986,7 @@
         "900円です。",
         "９００円です。"
       ],
-      "explanation": "九百 signifie neuf cents. Modèle : 九百円です。"
+      "explanation": "九百 se lit きゅうひゃく ; 円 indique le yen. Réponse de référence : 九百円です。."
     },
     {
       "id": "ja4-e19",
@@ -1999,7 +2001,7 @@
         "私はレストランでコーヒーをのみます。",
         "わたしはレストランでコーヒーをのみます。"
       ],
-      "explanation": "で indique le lieu, を l’objet. Modèle : レストランでコーヒーを飲みます。"
+      "explanation": "で marque le lieu de consommation ; を marque la boisson consommée. Réponse de référence : レストランでコーヒーを飲みます。."
     },
     {
       "id": "ja4-e20",
@@ -2014,7 +2016,7 @@
         "私はにくをたべません。",
         "わたしはにくをたべません。"
       ],
-      "explanation": "ません marque la négation. Modèle : 肉を食べません。"
+      "explanation": "食べません est la négation polie de 食べます ; を marque l’objet. Réponse de référence : 肉を食べません。."
     },
     {
       "id": "ja4-e21",
@@ -2297,7 +2299,9 @@
         "私はすしが大好きです。",
         "わたしはすしが大好きです。",
         "私はすしがだいすきです。",
-        "わたしはすしがだいすきです。"
+        "わたしはすしがだいすきです。",
+        "寿司が大好きです。",
+        "寿司がだいすきです。"
       ],
       "explanation": "大好き renforce le goût. Modèle : すしが大好きです。"
     },

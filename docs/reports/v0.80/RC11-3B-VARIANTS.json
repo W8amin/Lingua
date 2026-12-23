@@ -1,0 +1,277 @@
+[
+  [
+    "en-A1-3",
+    "ex-grammar-13",
+    "We don't work on Sunday."
+  ],
+  [
+    "en-A1-3",
+    "ex-grammar-13",
+    "We do not work on Sunday."
+  ],
+  [
+    "en-A1-3",
+    "ex-grammar-15",
+    "He eats breakfast at seven."
+  ],
+  [
+    "en-A1-3",
+    "ex-speaking-38",
+    "I eat breakfast at six."
+  ],
+  [
+    "en-A1-3",
+    "ex-speaking-39",
+    "She gets up early on Monday."
+  ],
+  [
+    "en-A1-3",
+    "ex-speaking-40",
+    "We don't watch television."
+  ],
+  [
+    "en-A1-3",
+    "ex-speaking-40",
+    "We do not watch television."
+  ],
+  [
+    "en-A1-4",
+    "ex-grammar-12",
+    "We have cheese."
+  ],
+  [
+    "en-A1-4",
+    "ex-grammar-16",
+    "I would like some soup, please."
+  ],
+  [
+    "en-A1-4",
+    "ex-speaking-40",
+    "Have you got any cheese?"
+  ],
+  [
+    "en-A1-4",
+    "ex-speaking-42",
+    "Can I have some fries to take away?"
+  ],
+  [
+    "en-A1-5",
+    "ex-grammar-13",
+    "The train station is next to the park."
+  ],
+  [
+    "en-A1-5",
+    "ex-grammar-14",
+    "She takes a taxi to the airport."
+  ],
+  [
+    "en-A1-5",
+    "ex-speaking-38",
+    "Could you tell me where the train station is?"
+  ],
+  [
+    "en-A1-5",
+    "ex-speaking-39",
+    "Take the second street on the left."
+  ],
+  [
+    "es-A1-2",
+    "v80-es1",
+    "Yo no tengo hermanos."
+  ],
+  [
+    "es-A1-3",
+    "ex-grammar-11",
+    "Yo trabajo en la noche."
+  ],
+  [
+    "es-A1-3",
+    "ex-grammar-13",
+    "Nosotras salimos a las seis."
+  ],
+  [
+    "es-A1-3",
+    "ex-grammar-13",
+    "Nosotros salimos a las seis horas."
+  ],
+  [
+    "es-A1-3",
+    "ex-grammar-19",
+    "Va al parque el miércoles."
+  ],
+  [
+    "es-A1-3",
+    "ex-speaking-38",
+    "Yo hago deporte el sábado."
+  ],
+  [
+    "es-A1-3",
+    "ex-speaking-42",
+    "Caminamos a veces en la mañana."
+  ],
+  [
+    "es-A1-4",
+    "ex-speaking-40",
+    "¿Yo puedo pagar con tarjeta?"
+  ],
+  [
+    "es-A1-5",
+    "ex-speaking-39",
+    "Me gustaría un billete para Madrid."
+  ],
+  [
+    "es-A1-5",
+    "ex-speaking-39",
+    "Quisiera un boleto para Madrid."
+  ],
+  [
+    "es-A1-5",
+    "ex-speaking-39",
+    "Quisiera un pasaje para Madrid."
+  ],
+  [
+    "es-A1-5",
+    "ex-speaking-40",
+    "Nosotros salimos al mediodía."
+  ],
+  [
+    "es-A1-5",
+    "ex-speaking-40",
+    "Nosotras salimos al mediodía."
+  ],
+  [
+    "pt-BR-A1-2",
+    "v80-es1",
+    "Tem filhos?"
+  ],
+  [
+    "pt-BR-A1-4",
+    "exam-grammar-14",
+    "Gostamos do chá."
+  ],
+  [
+    "pt-BR-A1-4",
+    "exam-grammar-14",
+    "A gente gosta do chá."
+  ],
+  [
+    "pt-BR-A1-4",
+    "exam-speaking-38",
+    "Eu gostaria de um chá, por favor."
+  ],
+  [
+    "pt-BR-A1-4",
+    "exam-speaking-39",
+    "Você poderia trazer a conta?"
+  ],
+  [
+    "pt-BR-A1-4",
+    "exam-speaking-40",
+    "Eu prefiro o frango sem sal."
+  ],
+  [
+    "pt-BR-A1-5",
+    "exam-speaking-39",
+    "Gostaria de um bilhete para o centro."
+  ],
+  [
+    "pt-BR-A1-5",
+    "exam-speaking-39",
+    "Eu gostaria de uma passagem para o centro."
+  ],
+  [
+    "pt-BR-A1-5",
+    "exam-speaking-42",
+    "Você consegue atravessar a rua?"
+  ],
+  [
+    "ja-A1-1",
+    "exam-s3-guided",
+    "わたしも先生です。"
+  ],
+  [
+    "ja-A1-1",
+    "exam-s3-guided",
+    "わたしもせんせいです。"
+  ],
+  [
+    "ja-A1-2",
+    "ja80-es3",
+    "兄がいません。"
+  ],
+  [
+    "ja-A1-2",
+    "ja80-es3",
+    "あにがいません。"
+  ],
+  [
+    "ja-A1-3",
+    "ja3-e13",
+    "公園にいきます。"
+  ],
+  [
+    "ja-A1-3",
+    "ja3-e13",
+    "こうえんに行きます。"
+  ],
+  [
+    "ja-A1-3",
+    "ja3-e16",
+    "今日きません。"
+  ],
+  [
+    "ja-A1-3",
+    "ja3-e16",
+    "きょう来ません。"
+  ],
+  [
+    "ja-A1-4",
+    "ja4-e11",
+    "牛乳がすきです。"
+  ],
+  [
+    "ja-A1-4",
+    "ja4-e11",
+    "ぎゅうにゅうが好きです。"
+  ],
+  [
+    "ja-A1-4",
+    "ja4-e40",
+    "寿司が大好きです。"
+  ],
+  [
+    "ja-A1-4",
+    "ja4-e40",
+    "寿司がだいすきです。"
+  ],
+  [
+    "ja-A1-5",
+    "ja5-e14",
+    "大阪にいきます。"
+  ],
+  [
+    "ja-A1-5",
+    "ja5-e14",
+    "おおさかに行きます。"
+  ],
+  [
+    "ja-A1-5",
+    "ja5-e20",
+    "午前7時に出ます。"
+  ],
+  [
+    "ja-A1-5",
+    "ja5-e20",
+    "午前７時に出ます。"
+  ],
+  [
+    "ja-A1-5",
+    "ja5-e39",
+    "自転車でいきます。"
+  ],
+  [
+    "ja-A1-5",
+    "ja5-e39",
+    "じてんしゃで行きます。"
+  ]
+]

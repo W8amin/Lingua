@@ -28,7 +28,7 @@
     },
     {
       "title": "Possessifs et génitif",
-      "text": "My, your, his, her, its, our, their précèdent le nom et ne changent pas au pluriel : my brother, my brothers. His désigne un possesseur masculin, her un possesseur féminin, indépendamment du genre du nom. Their peut aussi désigner une personne dont le genre est inconnu. Ne mets pas the devant my. Le génitif en ’s indique un lien : Anna’s father. Après un pluriel régulier en s, seule l’apostrophe est ajoutée : my parents’ house. Its est possessif ; it’s signifie it is ou it has.",
+      "text": "My, your, his, her, its, our, their précèdent le nom et ne changent pas au pluriel : my brother, my brothers. His désigne un possesseur masculin, her un possesseur féminin, indépendamment du genre du nom. Their peut aussi désigner une personne dont le genre est inconnu. Ne mets pas the devant my. Le génitif en ’s indique un lien : Anna’s father. Après un pluriel régulier en s, seule l’apostrophe est ajoutée : my parents’ house. Its est possessif ; it’s signifie it is ou it has.\n\nPoint de consolidation : Dans brothers, la terminaison du pluriel se prononce /z/. Have got est courant en anglais britannique pour la possession ; do you have est également correct.",
       "audioExamples": [
         "Her brother is here.",
         "Their children live in London.",
@@ -42,7 +42,7 @@
     },
     {
       "title": "Genre, pluriels et description",
-      "text": "Les adjectifs sont invariables : a small family, two small families. Ils précèdent généralement le nom ou suivent be. Le pluriel prend souvent -s ; consonne + y devient -ies (family, families). Child devient children, person devient people dans l’usage courant, man devient men et woman devient women. A/an ne s’emploie qu’avec un nom dénombrable singulier ; an précède un son vocalique : an uncle. Siblings désigne les frères et sœurs sans préciser leur genre.\n\nPour compter les membres d’un groupe dont on fait partie : There are four of us at home. — Nous sommes quatre à la maison. There are three of us. — Nous sommes trois.",
+      "text": "Les adjectifs sont invariables : a small family, two small families. Ils précèdent généralement le nom ou suivent be. Le pluriel prend souvent -s ; consonne + y devient -ies (family, families). Child devient children, person devient people dans l’usage courant, man devient men et woman devient women. A/an ne s’emploie qu’avec un nom dénombrable singulier ; an précède un son vocalique : an uncle. Siblings désigne les frères et sœurs sans préciser leur genre.\n\nPour compter les membres d’un groupe dont on fait partie : There are four of us at home. — Nous sommes quatre à la maison. There are three of us. — Nous sommes trois.\n\nComplément de révision : Pets and jobs: a dog (un chien), a cat (un chat), a teacher (un enseignant), a hospital (un hôpital), a nurse (un infirmier ou une infirmière). We are teachers. She works in a hospital. He has a dog.",
       "audioExamples": [
         "Two children live here.",
         "She has an uncle.",
@@ -104,7 +104,7 @@
     },
     {
       "title": "Dialogue — Au travail",
-      "text": "Alex: Is that your family? — C’est ta famille ?\nJo: Yes, these are my parents. — Oui, ce sont mes parents.\nAlex: Do they live nearby? — Habitent-ils près d’ici ?\nJo: No, they live in Canada. — Non, ils vivent au Canada.\nAu travail, les questions familiales sont facultatives et parfois personnelles. On peut répondre brièvement ou parler de ses amis. Parents signifie père et mère, tandis que relatives désigne la parenté au sens large.",
+      "text": "Alex: Is that your family? — C’est ta famille ?\nJo: Yes, these are my parents. — Oui, ce sont mes parents.\nAlex: Do they live nearby? — Habitent-ils près d’ici ?\nJo: No, they live in Canada. — Non, ils vivent au Canada.\nAu travail, les questions familiales sont facultatives et parfois personnelles. On peut répondre brièvement ou parler de ses amis. Parents signifie père et mère, tandis que relatives désigne la parenté au sens large.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "Is that your family?",
         "These are my parents.",
@@ -892,7 +892,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "I have."
+      "explanation": "I have. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "c0-1",
@@ -902,7 +902,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "You have."
+      "explanation": "You have. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "c0-2",
@@ -912,7 +912,7 @@
       "answers": [
         "has"
       ],
-      "explanation": "She has."
+      "explanation": "She has. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : has."
     },
     {
       "id": "c0-3",
@@ -922,7 +922,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "We have."
+      "explanation": "We have. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "c0-4",
@@ -932,7 +932,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "You have."
+      "explanation": "You have. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "c0-5",
@@ -942,7 +942,7 @@
       "answers": [
         "have"
       ],
-      "explanation": "They have."
+      "explanation": "They have. Have devient has avec he/she/it ; les autres sujets gardent have. Réponse attendue : have."
     },
     {
       "id": "c1-0",
@@ -952,7 +952,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "I live."
+      "explanation": "I live. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "c1-1",
@@ -962,7 +962,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "You live."
+      "explanation": "You live. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "c1-2",
@@ -972,7 +972,7 @@
       "answers": [
         "lives"
       ],
-      "explanation": "She lives."
+      "explanation": "She lives. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : lives."
     },
     {
       "id": "c1-3",
@@ -982,7 +982,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "We live."
+      "explanation": "We live. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "c1-4",
@@ -992,7 +992,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "You live."
+      "explanation": "You live. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "c1-5",
@@ -1002,7 +1002,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "They live."
+      "explanation": "They live. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base live. Réponse attendue : live."
     },
     {
       "id": "c2-0",
@@ -1012,7 +1012,7 @@
       "answers": [
         "am"
       ],
-      "explanation": "I am."
+      "explanation": "I am. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : am."
     },
     {
       "id": "c2-1",
@@ -1022,7 +1022,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "You are."
+      "explanation": "You are. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "c2-2",
@@ -1032,7 +1032,7 @@
       "answers": [
         "is"
       ],
-      "explanation": "She is."
+      "explanation": "She is. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : is."
     },
     {
       "id": "c2-3",
@@ -1042,7 +1042,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "We are."
+      "explanation": "We are. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "c2-4",
@@ -1052,7 +1052,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "You are."
+      "explanation": "You are. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "c2-5",
@@ -1062,7 +1062,7 @@
       "answers": [
         "are"
       ],
-      "explanation": "They are."
+      "explanation": "They are. Be est irrégulier : I am, he/she/it is, you/we/they are. Réponse attendue : are."
     },
     {
       "id": "l4",
@@ -1203,7 +1203,8 @@
       "prompt": "Traduis en français : a niece",
       "answers": [
         "une nièce",
-        "la nièce"
+        "la nièce",
+        "nièce"
       ],
       "explanation": "a niece — une nièce"
     },
@@ -1214,7 +1215,8 @@
       "prompt": "Traduis en français : grandparents",
       "answers": [
         "les grands-parents",
-        "des grands-parents"
+        "des grands-parents",
+        "grands-parents"
       ],
       "explanation": "grandparents — les grands-parents"
     },
@@ -1225,7 +1227,9 @@
       "prompt": "Traduis en français : a wife",
       "answers": [
         "une épouse",
-        "une femme"
+        "une femme",
+        "épouse",
+        "femme"
       ],
       "explanation": "a wife — une épouse"
     },
@@ -1252,7 +1256,7 @@
       "answers": [
         "children"
       ],
-      "explanation": "Réponse : children"
+      "explanation": "Réponse : children — Children est le pluriel irrégulier de child."
     },
     {
       "id": "en-audit-m2-v6-target",
@@ -1262,7 +1266,7 @@
       "answers": [
         "relatives"
       ],
-      "explanation": "Réponse : relatives"
+      "explanation": "Réponse : relatives — Relatives désigne la parenté ; parents signifie père et mère."
     },
     {
       "id": "en-audit-m2-v7-target",
@@ -1273,7 +1277,7 @@
         "friendly",
         "nice"
       ],
-      "explanation": "Réponse : friendly"
+      "explanation": "Friendly signifie aimable ou sympathique, pas nécessairement ami."
     },
     {
       "id": "en-audit-m2-v8-target",
@@ -1303,7 +1307,7 @@
       "answers": [
         "has"
       ],
-      "explanation": "Cousin est singulier."
+      "explanation": "My cousin est singulier : have devient has. Réponse de référence : has."
     },
     {
       "id": "v80-eg1",
@@ -1313,7 +1317,7 @@
       "answers": [
         "Does"
       ],
-      "explanation": "Does avec she."
+      "explanation": "Your aunt correspond à she : utilise does pour interroger. Réponse de référence : Does."
     },
     {
       "id": "v80-eg2",
@@ -1323,7 +1327,7 @@
       "answers": [
         "do"
       ],
-      "explanation": "Do avec they."
+      "explanation": "They exige do, et not marque la négation. Réponse de référence : do."
     },
     {
       "id": "v80-eg3",
@@ -1333,7 +1337,7 @@
       "answers": [
         "live"
       ],
-      "explanation": "Base après does."
+      "explanation": "Après does, have reste à la base, sans -s. Réponse de référence : live."
     },
     {
       "id": "v80-eg4",
@@ -1343,7 +1347,7 @@
       "answers": [
         "Her"
       ],
-      "explanation": "Her renvoie à Eva."
+      "explanation": "Her désigne une possesseuse, indépendamment du genre du nom possédé. Réponse de référence : Her."
     },
     {
       "id": "v80-eg5",
@@ -1353,7 +1357,7 @@
       "answers": [
         "His"
       ],
-      "explanation": "His renvoie à Ben."
+      "explanation": "His désigne un possesseur masculin. Réponse de référence : His."
     },
     {
       "id": "v80-eg6",
@@ -1363,7 +1367,7 @@
       "answers": [
         "people"
       ],
-      "explanation": "People est le pluriel courant."
+      "explanation": "People est le pluriel courant de person. Réponse de référence : people."
     },
     {
       "id": "v80-eg7",
@@ -1373,7 +1377,7 @@
       "answers": [
         "women"
       ],
-      "explanation": "Pluriel irrégulier."
+      "explanation": "Le pluriel irrégulier doit être mémorisé : il ne suffit pas d’ajouter -s. Réponse de référence : women."
     },
     {
       "id": "v80-eg8",
@@ -1383,7 +1387,7 @@
       "answers": [
         "Is"
       ],
-      "explanation": "Inversion avec be."
+      "explanation": "Avec be, place le verbe avant le sujet pour poser une question. Réponse de référence : Is."
     },
     {
       "id": "v80-eg9",
@@ -1393,122 +1397,124 @@
       "answers": [
         "am"
       ],
-      "explanation": "Âge avec be."
+      "explanation": "L’âge se construit avec be, suivi du nombre. Réponse de référence : am."
     },
     {
       "id": "v80-er0",
       "section": "reading",
       "kind": "text",
-      "prompt": "Nora has two sisters. One lives in Bath, the other in Oxford. — Combien de sœurs ? (chiffre) — Réponds en français.",
+      "prompt": "I live in Cork, but my parents live in Dublin. My brother is twenty-one. My uncle Eli is a nurse. I have two friends, Nora and Lucy. Nora has two sisters. One lives in Bath, the other in Oxford. Lucy has no children.\nCombien de sœurs Nora a-t-elle ? Réponds en français.",
       "answers": [
         "2",
-        "deux"
+        "deux",
+        "Nora a deux sœurs"
       ],
-      "explanation": "Two sisters. Réponse attendue : 2. Repère cet indice dans le texte."
+      "explanation": "Indice : « Nora has two sisters ». Réponse : 2."
     },
     {
       "id": "v80-er1",
       "section": "reading",
       "kind": "text",
-      "prompt": "Eli is my uncle. He is a nurse. — Quel métier ? — Réponds en français.",
+      "prompt": "I live in Cork, but my parents live in Dublin. My brother is twenty-one. My uncle Eli is a nurse. I have two friends, Nora and Lucy. Nora has two sisters. One lives in Bath, the other in Oxford. Lucy has no children.\nQuel est le métier d’Eli ? Réponds en français.",
       "answers": [
         "infirmier",
         "un infirmier",
         "Il est infirmier"
       ],
-      "explanation": "Nurse = infirmier. Réponse attendue : infirmier. Repère cet indice dans le texte."
+      "explanation": "Indice : « My uncle Eli is a nurse ». Réponse : infirmier."
     },
     {
       "id": "v80-er2",
       "section": "reading",
       "kind": "text",
-      "prompt": "My parents live in Dublin, but I live in Cork. — Où vivent les parents ? — Réponds en français.",
+      "prompt": "I live in Cork, but my parents live in Dublin. My brother is twenty-one. My uncle Eli is a nurse. I have two friends, Nora and Lucy. Nora has two sisters. One lives in Bath, the other in Oxford. Lucy has no children.\nOù vivent les parents du narrateur ? Réponds en français.",
       "answers": [
-        "Dublin"
+        "Dublin",
+        "Ils vivent à Dublin"
       ],
-      "explanation": "Parents live in Dublin. Réponse attendue : Dublin. Repère cet indice dans le texte."
+      "explanation": "Indice : « my parents live in Dublin ». Réponse : Dublin."
     },
     {
       "id": "v80-er3",
       "section": "reading",
       "kind": "text",
-      "prompt": "Lucy has no children. — A-t-elle des enfants ? — Réponds en français.",
+      "prompt": "I live in Cork, but my parents live in Dublin. My brother is twenty-one. My uncle Eli is a nurse. I have two friends, Nora and Lucy. Nora has two sisters. One lives in Bath, the other in Oxford. Lucy has no children.\nLucy a-t-elle des enfants ? Réponds en français.",
       "answers": [
         "non",
         "Non, elle n’a pas d’enfants",
         "Elle n’a pas d’enfants",
         "Non, elle n’en a pas"
       ],
-      "explanation": "No children. Réponse attendue : non. Repère cet indice dans le texte."
+      "explanation": "Indice : « Lucy has no children ». Réponse : non."
     },
     {
       "id": "v80-er4",
       "section": "reading",
       "kind": "text",
-      "prompt": "My brother is twenty-one. — Quel âge a le frère du narrateur ? (chiffre ou âge complet) — Réponds en français.",
+      "prompt": "I live in Cork, but my parents live in Dublin. My brother is twenty-one. My uncle Eli is a nurse. I have two friends, Nora and Lucy. Nora has two sisters. One lives in Bath, the other in Oxford. Lucy has no children.\nQuel âge a le frère du narrateur ? Réponds en français.",
       "answers": [
         "21",
         "vingt et un",
         "21 ans"
       ],
-      "explanation": "Twenty-one. Réponse attendue : 21. Repère cet indice dans le texte."
+      "explanation": "Indice : « My brother is twenty-one ». Réponse : 21."
     },
     {
       "id": "v80-er5",
       "section": "reading",
       "kind": "text",
-      "prompt": "This is our daughter, Rose. — Quel prénom ? — Réponds en français.",
+      "prompt": "This is our daughter, Rose. I have a brother and a sister. My aunt works in a school. Our friends Tom and his wife live together. They have a small house, but their garden is big.\nQuel est le prénom de la fille ? Réponds en français.",
       "answers": [
         "Rose"
       ],
-      "explanation": "Rose est le prénom. Réponse attendue : Rose. Repère cet indice dans le texte."
+      "explanation": "Indice : « our daughter, Rose ». Réponse : Rose."
     },
     {
       "id": "v80-er6",
       "section": "reading",
       "kind": "text",
-      "prompt": "Tom and his wife live together. — Quel lien unit les deux personnes ? — Réponds en français.",
+      "prompt": "This is our daughter, Rose. I have a brother and a sister. My aunt works in a school. Our friends Tom and his wife live together. They have a small house, but their garden is big.\nQuel lien unit Tom et la femme mentionnée ? Réponds en français.",
       "answers": [
         "mari et femme",
         "époux",
         "un couple"
       ],
-      "explanation": "Wife = épouse. Réponse attendue : mari et femme. Repère cet indice dans le texte."
+      "explanation": "Indice : « Tom and his wife ». Réponse : mari et femme."
     },
     {
       "id": "v80-er7",
       "section": "reading",
       "kind": "text",
-      "prompt": "My aunt works in a school. — Où travaille-t-elle ? — Réponds en français.",
+      "prompt": "This is our daughter, Rose. I have a brother and a sister. My aunt works in a school. Our friends Tom and his wife live together. They have a small house, but their garden is big.\nOù travaille la tante du narrateur ? Réponds en français.",
       "answers": [
         "une école",
         "dans une école",
         "école"
       ],
-      "explanation": "School = école. Réponse attendue : une école. Repère cet indice dans le texte."
+      "explanation": "Indice : « My aunt works in a school ». Réponse : une école."
     },
     {
       "id": "v80-er8",
       "section": "reading",
       "kind": "text",
-      "prompt": "I have a brother and a sister. — Combien de personnes dans la fratrie en comptant le narrateur ? — Réponds en français.",
+      "prompt": "This is our daughter, Rose. I have a brother and a sister. My aunt works in a school. Our friends Tom and his wife live together. They have a small house, but their garden is big.\nCombien de personnes dans la fratrie en comptant le narrateur ? Réponds en français.",
       "answers": [
         "3",
         "trois"
       ],
-      "explanation": "Deux proches plus le narrateur. Réponse attendue : 3. Repère cet indice dans le texte."
+      "explanation": "Indice : « I have a brother and a sister ». Réponse : 3."
     },
     {
       "id": "v80-er9",
       "section": "reading",
       "kind": "text",
-      "prompt": "Their house is small, but their garden is big. — Qu’est-ce qui est grand ? — Réponds en français.",
+      "prompt": "This is our daughter, Rose. I have a brother and a sister. My aunt works in a school. Our friends Tom and his wife live together. They have a small house, but their garden is big.\nQu’est-ce qui est grand ? Réponds en français.",
       "answers": [
         "le jardin",
         "jardin",
         "leur jardin"
       ],
-      "explanation": "Garden is big. Réponse attendue : le jardin. Repère cet indice dans le texte."
+      "explanation": "Indice : « their garden is big ». Réponse : le jardin."
     },
     {
       "id": "v80-ew0",
@@ -1569,7 +1575,8 @@
       "prompt": "Quel âge a la nièce de la personne ? — Réponds en français.",
       "answers": [
         "7",
-        "sept"
+        "sept",
+        "Elle a sept ans"
       ],
       "explanation": "Seven. Réponse attendue : 7. Repère cet indice dans la phrase entendue.",
       "audio": "My niece is seven."
@@ -1592,7 +1599,8 @@
       "prompt": "Combien de petits-enfants a la personne ? — Réponds en français.",
       "answers": [
         "4",
-        "quatre"
+        "quatre",
+        "Quatre petits-enfants"
       ],
       "explanation": "Four. Réponse attendue : 4. Repère cet indice dans la phrase entendue.",
       "audio": "I have four grandchildren."
@@ -1632,7 +1640,7 @@
         "Our grandmother lives here.",
         "Our grandma lives here."
       ],
-      "explanation": "Our + grandmother."
+      "explanation": "Our précède grandmother ; lives prend -s. Réponse de référence : Our grandmother lives here."
     },
     {
       "id": "v80-es1",
@@ -1643,7 +1651,7 @@
         "Does he have a daughter?",
         "Has he got a daughter?"
       ],
-      "explanation": "Does + have."
+      "explanation": "Does précède he ; have reste à la base. Réponse de référence : Does he have a daughter?"
     },
     {
       "id": "v80-es2",
@@ -1653,7 +1661,7 @@
       "answers": [
         "My cousins are young."
       ],
-      "explanation": "Are au pluriel."
+      "explanation": "My ne varie pas ; cousins exige are. Réponse de référence : My cousins are young."
     },
     {
       "id": "v80-es3",
@@ -1664,7 +1672,7 @@
         "I am single.",
         "I’m single."
       ],
-      "explanation": "Be + single."
+      "explanation": "Single est un adjectif après be. Réponse de référence : I am single."
     },
     {
       "id": "v80-es4",
@@ -1674,7 +1682,7 @@
       "answers": [
         "Their son works in Boston."
       ],
-      "explanation": "Their + son ; works."
+      "explanation": "Their précède son ; works prend -s. Réponse de référence : Their son works in Boston."
     }
   ]
 }

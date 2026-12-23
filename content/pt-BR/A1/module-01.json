@@ -37,7 +37,7 @@
     },
     {
       "title": "2. Sons et alphabet",
-      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).\nLe ç se prononce comme s dans açúcar. Les lettres k, w et y sont notamment utilisées dans des noms et emprunts.\n\nÀ retenir : Le h initial est muet dans hoje (aujourd’hui). Le son de r varie selon sa position et la région.\n\nEntraîne-toi à opposer avó (grand-mère, voyelle ouverte) et avô (grand-père, voyelle fermée). Pour pão, laisse résonner la voyelle par le nez sans ajouter un n final. Dans banho, nh forme un seul son, proche de gn dans montagne. Écoute puis répète lentement.",
+      "text": "Le portugais utilise 26 lettres. Écoute les exemples : banho (nh), filho (lh), chuva (ch), janela (j), pão et não (voyelles nasales). Le o final non accentué se rapproche souvent de u au Brésil. Les réalisations de di et ti varient selon les régions. Les accents écrits indiquent notamment le timbre ou la place de l’accent tonique.\nAlphabet : A (á), B (bê), C (cê), D (dê), E (é), F (efe), G (gê), H (agá), I (i), J (jota), K (cá), L (ele), M (eme), N (ene), O (ó), P (pê), Q (quê), R (erre), S (esse), T (tê), U (u), V (vê), W (dáblio), X (xis), Y (ípsilon), Z (zê).\nLe ç se prononce comme s dans açúcar. Les lettres k, w et y sont notamment utilisées dans des noms et emprunts.\n\nÀ retenir : Le h initial est muet dans hoje (aujourd’hui). Le son de r varie selon sa position et la région.\n\nEntraîne-toi à opposer avó (grand-mère, voyelle ouverte) et avô (grand-père, voyelle fermée). Pour pão, laisse résonner la voyelle par le nez sans ajouter un n final. Dans banho, nh forme un seul son, proche de gn dans montagne. Écoute puis répète lentement.\n\nPoint de consolidation : Dans bom dia, le m final marque la nasalisation de la voyelle : ne prononce pas un m français distinct.",
       "audioExamples": [
         "banho",
         "filho",
@@ -127,7 +127,7 @@
     },
     {
       "title": "7. Dialogues : au travail et au café",
-      "text": "Au travail : O que você faz? — Trabalho com dados. Você fala inglês? — Sim, falo inglês. (Que fais-tu ? — Je travaille dans les données. Tu parles anglais ? — Oui.)\nAu café : Você gosta de café? — Sim, gosto muito. — Até logo! (Tu aimes le café ? — Oui, beaucoup. — À bientôt !)\n\nÀ retenir : Pour commander poliment : Um café, por favor. Pour remercier, obrigado ou obrigada selon le genre de la personne qui parle.",
+      "text": "Au travail : O que você faz? — Trabalho com dados. Você fala inglês? — Sim, falo inglês. (Que fais-tu ? — Je travaille dans les données. Tu parles anglais ? — Oui.)\nAu café : Você gosta de café? — Sim, gosto muito. — Até logo! (Tu aimes le café ? — Oui, beaucoup. — À bientôt !)\n\nÀ retenir : Pour commander poliment : Um café, por favor. Pour remercier, obrigado ou obrigada selon le genre de la personne qui parle.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
       "audioExamples": [
         "O que você faz?",
         "Trabalho com dados.",
@@ -1059,7 +1059,7 @@
       "answers": [
         "sou"
       ],
-      "explanation": "Réponse : sou"
+      "explanation": "Réponse : sou. Ser est irrégulier : mémorise chaque forme. Réponse attendue : sou."
     },
     {
       "id": "c0-2",
@@ -1069,7 +1069,7 @@
       "answers": [
         "somos"
       ],
-      "explanation": "Réponse : somos"
+      "explanation": "Réponse : somos. Ser est irrégulier : mémorise chaque forme. Réponse attendue : somos."
     },
     {
       "id": "c1-0",
@@ -1079,7 +1079,7 @@
       "answers": [
         "estou"
       ],
-      "explanation": "Réponse : estou"
+      "explanation": "Réponse : estou. Estar est irrégulier : distingue estou, está et estão. Réponse attendue : estou."
     },
     {
       "id": "c1-2",
@@ -1089,7 +1089,7 @@
       "answers": [
         "estamos"
       ],
-      "explanation": "Réponse : estamos"
+      "explanation": "Réponse : estamos. Estar est irrégulier : distingue estou, está et estão. Réponse attendue : estamos."
     },
     {
       "id": "c2-0",
@@ -1099,7 +1099,7 @@
       "answers": [
         "tenho"
       ],
-      "explanation": "Réponse : tenho"
+      "explanation": "Réponse : tenho. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tenho."
     },
     {
       "id": "c2-2",
@@ -1109,7 +1109,7 @@
       "answers": [
         "temos"
       ],
-      "explanation": "Réponse : temos"
+      "explanation": "Réponse : temos. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : temos."
     },
     {
       "id": "c3-0",
@@ -1119,7 +1119,7 @@
       "answers": [
         "falo"
       ],
-      "explanation": "Réponse : falo"
+      "explanation": "Réponse : falo. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : falo."
     },
     {
       "id": "c3-2",
@@ -1129,7 +1129,7 @@
       "answers": [
         "falamos"
       ],
-      "explanation": "Réponse : falamos"
+      "explanation": "Réponse : falamos. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : falamos."
     },
     {
       "id": "c4-0",
@@ -1139,7 +1139,7 @@
       "answers": [
         "moro"
       ],
-      "explanation": "Réponse : moro"
+      "explanation": "Réponse : moro. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moro."
     },
     {
       "id": "c4-2",
@@ -1149,7 +1149,7 @@
       "answers": [
         "moramos"
       ],
-      "explanation": "Réponse : moramos"
+      "explanation": "Réponse : moramos. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moramos."
     },
     {
       "id": "c5-0",
@@ -1159,7 +1159,7 @@
       "answers": [
         "trabalho"
       ],
-      "explanation": "Réponse : trabalho"
+      "explanation": "Réponse : trabalho. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : trabalho."
     },
     {
       "id": "c5-2",
@@ -1169,7 +1169,7 @@
       "answers": [
         "trabalhamos"
       ],
-      "explanation": "Réponse : trabalhamos"
+      "explanation": "Réponse : trabalhamos. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : trabalhamos."
     },
     {
       "id": "c6-0",
@@ -1179,7 +1179,7 @@
       "answers": [
         "gosto"
       ],
-      "explanation": "Réponse : gosto"
+      "explanation": "Réponse : gosto. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gosto."
     },
     {
       "id": "c6-2",
@@ -1189,7 +1189,7 @@
       "answers": [
         "gostamos"
       ],
-      "explanation": "Réponse : gostamos"
+      "explanation": "Réponse : gostamos. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gostamos."
     },
     {
       "id": "c7-0",
@@ -1199,7 +1199,7 @@
       "answers": [
         "aprendo"
       ],
-      "explanation": "Réponse : aprendo"
+      "explanation": "Réponse : aprendo. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : aprendo."
     },
     {
       "id": "c7-2",
@@ -1209,7 +1209,7 @@
       "answers": [
         "aprendemos"
       ],
-      "explanation": "Réponse : aprendemos"
+      "explanation": "Réponse : aprendemos. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : aprendemos."
     },
     {
       "id": "c8-0",
@@ -1219,7 +1219,7 @@
       "answers": [
         "quero"
       ],
-      "explanation": "Réponse : quero"
+      "explanation": "Réponse : quero. Querer est irrégulier : quero, quer, querem. Réponse attendue : quero."
     },
     {
       "id": "c8-2",
@@ -1229,7 +1229,7 @@
       "answers": [
         "queremos"
       ],
-      "explanation": "Réponse : queremos"
+      "explanation": "Réponse : queremos. Querer est irrégulier : quero, quer, querem. Réponse attendue : queremos."
     },
     {
       "id": "l0",
@@ -1424,7 +1424,7 @@
       "answers": [
         "és"
       ],
-      "explanation": "Tu és — Tu es"
+      "explanation": "Tu és — Tu es. Ser est irrégulier : mémorise chaque forme. Réponse attendue : és."
     },
     {
       "id": "rc6-conj-0-2",
@@ -1434,7 +1434,7 @@
       "answers": [
         "é"
       ],
-      "explanation": "Você é — Tu es / Vous êtes"
+      "explanation": "Você é — Tu es / Vous êtes. Ser est irrégulier : mémorise chaque forme. Réponse attendue : é."
     },
     {
       "id": "rc6-conj-0-4",
@@ -1444,7 +1444,7 @@
       "answers": [
         "são"
       ],
-      "explanation": "Vocês são — Vous êtes"
+      "explanation": "Vocês são — Vous êtes. Ser est irrégulier : mémorise chaque forme. Réponse attendue : são."
     },
     {
       "id": "rc6-conj-0-5",
@@ -1454,7 +1454,7 @@
       "answers": [
         "é"
       ],
-      "explanation": "A gente é — Nous sommes"
+      "explanation": "A gente é — Nous sommes. Ser est irrégulier : mémorise chaque forme. Réponse attendue : é."
     },
     {
       "id": "rc6-conj-1-1",
@@ -1464,7 +1464,7 @@
       "answers": [
         "estás"
       ],
-      "explanation": "Tu estás — Tu es"
+      "explanation": "Tu estás — Tu es. Estar est irrégulier : distingue estou, está et estão. Réponse attendue : estás."
     },
     {
       "id": "rc6-conj-1-2",
@@ -1474,7 +1474,7 @@
       "answers": [
         "está"
       ],
-      "explanation": "Você está — Tu es / Vous êtes"
+      "explanation": "Você está — Tu es / Vous êtes. Estar est irrégulier : distingue estou, está et estão. Réponse attendue : está."
     },
     {
       "id": "rc6-conj-1-4",
@@ -1484,7 +1484,7 @@
       "answers": [
         "estão"
       ],
-      "explanation": "Vocês estão — Vous êtes"
+      "explanation": "Vocês estão — Vous êtes. Estar est irrégulier : distingue estou, está et estão. Réponse attendue : estão."
     },
     {
       "id": "rc6-conj-1-5",
@@ -1494,7 +1494,7 @@
       "answers": [
         "está"
       ],
-      "explanation": "A gente está — Nous sommes"
+      "explanation": "A gente está — Nous sommes. Estar est irrégulier : distingue estou, está et estão. Réponse attendue : está."
     },
     {
       "id": "rc6-conj-2-1",
@@ -1504,7 +1504,7 @@
       "answers": [
         "tens"
       ],
-      "explanation": "Tu tens — Tu as"
+      "explanation": "Tu tens — Tu as. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tens."
     },
     {
       "id": "rc6-conj-2-2",
@@ -1514,7 +1514,7 @@
       "answers": [
         "tem"
       ],
-      "explanation": "Você tem — Tu as / Vous avez"
+      "explanation": "Você tem — Tu as / Vous avez. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tem."
     },
     {
       "id": "rc6-conj-2-4",
@@ -1524,7 +1524,7 @@
       "answers": [
         "têm"
       ],
-      "explanation": "Vocês têm — Vous avez"
+      "explanation": "Vocês têm — Vous avez. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : têm."
     },
     {
       "id": "rc6-conj-2-5",
@@ -1534,7 +1534,7 @@
       "answers": [
         "tem"
       ],
-      "explanation": "A gente tem — Nous avons"
+      "explanation": "A gente tem — Nous avons. Ter est irrégulier ; tem au singulier et têm au pluriel. Réponse attendue : tem."
     },
     {
       "id": "rc6-conj-3-1",
@@ -1544,7 +1544,7 @@
       "answers": [
         "falas"
       ],
-      "explanation": "Tu falas — Tu parles"
+      "explanation": "Tu falas — Tu parles. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : falas."
     },
     {
       "id": "rc6-conj-3-2",
@@ -1554,7 +1554,7 @@
       "answers": [
         "fala"
       ],
-      "explanation": "Você fala — Tu parles / Vous parlez"
+      "explanation": "Você fala — Tu parles / Vous parlez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : fala."
     },
     {
       "id": "rc6-conj-3-4",
@@ -1564,7 +1564,7 @@
       "answers": [
         "falam"
       ],
-      "explanation": "Vocês falam — Vous parlez"
+      "explanation": "Vocês falam — Vous parlez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : falam."
     },
     {
       "id": "rc6-conj-3-5",
@@ -1574,7 +1574,7 @@
       "answers": [
         "fala"
       ],
-      "explanation": "A gente fala — Nous parlons"
+      "explanation": "A gente fala — Nous parlons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : fala."
     },
     {
       "id": "rc6-conj-4-1",
@@ -1584,7 +1584,7 @@
       "answers": [
         "moras"
       ],
-      "explanation": "Tu moras — Tu habites"
+      "explanation": "Tu moras — Tu habites. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moras."
     },
     {
       "id": "rc6-conj-4-2",
@@ -1594,7 +1594,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "Você mora — Tu habites / Vous habitez"
+      "explanation": "Você mora — Tu habites / Vous habitez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : mora."
     },
     {
       "id": "rc6-conj-4-4",
@@ -1604,7 +1604,7 @@
       "answers": [
         "moram"
       ],
-      "explanation": "Vocês moram — Vous habitez"
+      "explanation": "Vocês moram — Vous habitez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : moram."
     },
     {
       "id": "rc6-conj-4-5",
@@ -1614,7 +1614,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "A gente mora — Nous habitons"
+      "explanation": "A gente mora — Nous habitons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : mora."
     },
     {
       "id": "rc6-conj-5-1",
@@ -1624,7 +1624,7 @@
       "answers": [
         "trabalhas"
       ],
-      "explanation": "Tu trabalhas — Tu travailles"
+      "explanation": "Tu trabalhas — Tu travailles. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : trabalhas."
     },
     {
       "id": "rc6-conj-5-2",
@@ -1634,7 +1634,7 @@
       "answers": [
         "trabalha"
       ],
-      "explanation": "Você trabalha — Tu travailles / Vous travaillez"
+      "explanation": "Você trabalha — Tu travailles / Vous travaillez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : trabalha."
     },
     {
       "id": "rc6-conj-5-4",
@@ -1644,7 +1644,7 @@
       "answers": [
         "trabalham"
       ],
-      "explanation": "Vocês trabalham — Vous travaillez"
+      "explanation": "Vocês trabalham — Vous travaillez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : trabalham."
     },
     {
       "id": "rc6-conj-5-5",
@@ -1654,7 +1654,7 @@
       "answers": [
         "trabalha"
       ],
-      "explanation": "A gente trabalha — Nous travaillons"
+      "explanation": "A gente trabalha — Nous travaillons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : trabalha."
     },
     {
       "id": "rc6-conj-6-1",
@@ -1664,7 +1664,7 @@
       "answers": [
         "gostas"
       ],
-      "explanation": "Tu gostas — Tu aimes"
+      "explanation": "Tu gostas — Tu aimes. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gostas."
     },
     {
       "id": "rc6-conj-6-2",
@@ -1674,7 +1674,7 @@
       "answers": [
         "gosta"
       ],
-      "explanation": "Você gosta — Tu aimes / Vous aimez"
+      "explanation": "Você gosta — Tu aimes / Vous aimez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gosta."
     },
     {
       "id": "rc6-conj-6-4",
@@ -1684,7 +1684,7 @@
       "answers": [
         "gostam"
       ],
-      "explanation": "Vocês gostam — Vous aimez"
+      "explanation": "Vocês gostam — Vous aimez. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gostam."
     },
     {
       "id": "rc6-conj-6-5",
@@ -1694,7 +1694,7 @@
       "answers": [
         "gosta"
       ],
-      "explanation": "A gente gosta — Nous aimons"
+      "explanation": "A gente gosta — Nous aimons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gosta."
     },
     {
       "id": "rc6-conj-7-1",
@@ -1704,7 +1704,7 @@
       "answers": [
         "aprendes"
       ],
-      "explanation": "Tu aprendes — Tu apprends"
+      "explanation": "Tu aprendes — Tu apprends. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : aprendes."
     },
     {
       "id": "rc6-conj-7-2",
@@ -1714,7 +1714,7 @@
       "answers": [
         "aprende"
       ],
-      "explanation": "Você aprende — Tu apprends / Vous apprenez"
+      "explanation": "Você aprende — Tu apprends / Vous apprenez. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : aprende."
     },
     {
       "id": "rc6-conj-7-4",
@@ -1724,7 +1724,7 @@
       "answers": [
         "aprendem"
       ],
-      "explanation": "Vocês aprendem — Vous apprenez"
+      "explanation": "Vocês aprendem — Vous apprenez. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : aprendem."
     },
     {
       "id": "rc6-conj-7-5",
@@ -1734,7 +1734,7 @@
       "answers": [
         "aprende"
       ],
-      "explanation": "A gente aprende — Nous apprenons"
+      "explanation": "A gente aprende — Nous apprenons. Verbe régulier au présent en -er. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : aprende."
     },
     {
       "id": "rc6-conj-8-1",
@@ -1744,7 +1744,7 @@
       "answers": [
         "queres"
       ],
-      "explanation": "Tu queres — Tu veux"
+      "explanation": "Tu queres — Tu veux. Querer est irrégulier : quero, quer, querem. Réponse attendue : queres."
     },
     {
       "id": "rc6-conj-8-2",
@@ -1754,7 +1754,7 @@
       "answers": [
         "quer"
       ],
-      "explanation": "Você quer — Tu veux / Vous voulez"
+      "explanation": "Você quer — Tu veux / Vous voulez. Querer est irrégulier : quero, quer, querem. Réponse attendue : quer."
     },
     {
       "id": "rc6-conj-8-4",
@@ -1764,7 +1764,7 @@
       "answers": [
         "querem"
       ],
-      "explanation": "Vocês querem — Vous voulez"
+      "explanation": "Vocês querem — Vous voulez. Querer est irrégulier : quero, quer, querem. Réponse attendue : querem."
     },
     {
       "id": "rc6-conj-8-5",
@@ -1774,7 +1774,7 @@
       "answers": [
         "quer"
       ],
-      "explanation": "A gente quer — Nous voulons"
+      "explanation": "A gente quer — Nous voulons. Querer est irrégulier : quero, quer, querem. Réponse attendue : quer."
     }
   ],
   "scripts": [],
@@ -1847,7 +1847,7 @@
       "answers": [
         "Peu"
       ],
-      "explanation": "Réponse : Peu"
+      "explanation": "Pouco indique une petite quantité ; um pouco signifie un peu."
     },
     {
       "id": "exam-v8",
@@ -1878,7 +1878,7 @@
         "Bonjour l’après-midi",
         "Bon après-midi"
       ],
-      "explanation": "Réponse : Bonjour l’après-midi"
+      "explanation": "Réponse : Bonjour l’après-midi — Salutation utilisée l’après-midi."
     },
     {
       "id": "exam-g1",
@@ -1888,7 +1888,7 @@
       "answers": [
         "somos"
       ],
-      "explanation": "Réponse : somos"
+      "explanation": "Com nós, ser devient somos : il indique ici la nationalité. Réponse de référence : somos."
     },
     {
       "id": "exam-g2",
@@ -1898,7 +1898,7 @@
       "answers": [
         "está"
       ],
-      "explanation": "Réponse : está"
+      "explanation": "Estar indique ici la localisation ; você prend está. Réponse de référence : está."
     },
     {
       "id": "exam-g3",
@@ -1908,7 +1908,7 @@
       "answers": [
         "falam"
       ],
-      "explanation": "Réponse : falam"
+      "explanation": "Eles exige la terminaison -am de falar. Réponse de référence : falam."
     },
     {
       "id": "exam-g4",
@@ -1918,7 +1918,7 @@
       "answers": [
         "tenho"
       ],
-      "explanation": "Réponse : tenho"
+      "explanation": "Ter à la première personne du singulier donne tenho. Réponse de référence : tenho."
     },
     {
       "id": "exam-g5",
@@ -1928,7 +1928,7 @@
       "answers": [
         "de"
       ],
-      "explanation": "Réponse : de"
+      "explanation": "De introduit la provenance ou l’origine. Réponse de référence : de."
     },
     {
       "id": "exam-g6",
@@ -1938,7 +1938,7 @@
       "answers": [
         "em"
       ],
-      "explanation": "Réponse : em"
+      "explanation": "Em introduit le lieu où l’on se trouve. Réponse de référence : em."
     },
     {
       "id": "exam-g7",
@@ -1948,7 +1948,7 @@
       "answers": [
         "não"
       ],
-      "explanation": "Réponse : não"
+      "explanation": "Não précède normalement le verbe pour former la négation. Réponse de référence : não."
     },
     {
       "id": "exam-g8",
@@ -1958,7 +1958,7 @@
       "answers": [
         "querem"
       ],
-      "explanation": "Réponse : querem"
+      "explanation": "Querer devient querem avec un sujet pluriel de troisième personne. Réponse de référence : querem."
     },
     {
       "id": "exam-g9",
@@ -1968,7 +1968,7 @@
       "answers": [
         "mora"
       ],
-      "explanation": "Réponse : mora"
+      "explanation": "Morar prend -a à la troisième personne du singulier. Réponse de référence : mora."
     },
     {
       "id": "exam-g10",
@@ -1978,7 +1978,7 @@
       "answers": [
         "gosta de"
       ],
-      "explanation": "Réponse : gosta de"
+      "explanation": "Gostar se construit avec de devant son complément. Réponse de référence : gosta de."
     },
     {
       "id": "exam-r1",
@@ -2227,7 +2227,7 @@
       "answers": [
         "Boa noite!"
       ],
-      "explanation": "Réponse attendue : Boa noite!"
+      "explanation": "Boa noite sert à saluer le soir ou à prendre congé. Réponse de référence : Boa noite!"
     },
     {
       "id": "exam-s2-guided",

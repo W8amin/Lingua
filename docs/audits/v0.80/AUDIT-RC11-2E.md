@@ -1,0 +1,2 @@
+# RC11.2e — Laboratoires grammaticaux
+667 explications enrichies : PT 192, ES 217, EN 162, JA 96. Règles par verbe ou famille de transformation, réponse de référence. 20 consignes de jeu de rôle ajoutées aux dernières leçons, sans nouvel audio. 57 commandes Node réussies. Les réponses et identifiants sont inchangés. Les règles répétées ne constituent pas une validation linguistique indépendante exhaustive ; les 171 corrections lexicales courtes et la cohérence narrative restent à examiner. Aucun test navigateur exécuté. Pas de certification 90/100.
