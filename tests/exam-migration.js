@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {valid,migratePilot} from '../src/services/storage.js';
+import {pilotStorage} from '../src/services/pilot-storage.js';
+import {fill} from './official-fixture.js';
+const m='pt-BR-A1-1',k=(...a)=>JSON.stringify(a),reward=`official:${m}:v1`,h=k(m,'history','attempts');
+let saved=null;const s=pilotStorage({getItem:()=>saved,setItem:(_,v)=>saved=v},'/Lingua');
+assert(s.beginExam(m));assert(s.finishExam(m,fill(s,m),{generation:'0'}));
+const check=x=>valid('lingua-pilot-v1',JSON.stringify(x));
+let x=JSON.parse(saved);delete x.successProofs;let rows=JSON.parse(x.answers[h]);rows[0].snapshot[0].section='bogus';x.answers[h]=JSON.stringify(rows);assert(!check(x));
+x=JSON.parse(saved);delete x.successProofs;rows=JSON.parse(x.answers[h]);delete rows[0].snapshot;delete rows[0].proofVersion;delete rows[0].referenceVersion;x.answers[h]=JSON.stringify(rows);assert(!check(x));
+const migrated=JSON.parse(migratePilot(JSON.stringify(x)));assert(check(migrated));assert(!migrated.earned.includes(reward));assert(migrated.legacyRewards.includes(reward));assert.equal(migrated.answers[h],x.answers[h]);
+x={schema:1,answers:{[k('global','exam-session','active')]:'pt-BR-A1-2'},earned:[]};assert(!check(x));assert(check(JSON.parse(migratePilot(JSON.stringify(x)))));
+console.log('B.2 : preuves versionnées, compétence, migration explicite et prérequis restaurés.');
