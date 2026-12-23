@@ -31,6 +31,36 @@
         "Bonsoir",
         "Bonne nuit",
         "Enchanté"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 168,
+          "kind": "paragraph"
+        },
+        {
+          "start": 168,
+          "end": 260,
+          "kind": "paragraph"
+        },
+        {
+          "start": 262,
+          "end": 516,
+          "kind": "section",
+          "label": "Repère culturel"
+        },
+        {
+          "start": 518,
+          "end": 626,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 627,
+          "end": 737,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -53,6 +83,55 @@
         "Ceci",
         "Penser",
         "Remercier"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 110,
+          "kind": "paragraph"
+        },
+        {
+          "start": 111,
+          "end": 142,
+          "kind": "paragraph"
+        },
+        {
+          "start": 143,
+          "end": 237,
+          "kind": "paragraph"
+        },
+        {
+          "start": 238,
+          "end": 287,
+          "kind": "paragraph"
+        },
+        {
+          "start": 288,
+          "end": 473,
+          "kind": "paragraph"
+        },
+        {
+          "start": 475,
+          "end": 616,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 618,
+          "end": 822,
+          "kind": "paragraph"
+        },
+        {
+          "start": 822,
+          "end": 970,
+          "kind": "paragraph"
+        },
+        {
+          "start": 972,
+          "end": 1128,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -69,6 +148,29 @@
         "Je suis fatigué",
         "J’ai vingt ans",
         "Es-tu étudiant ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 163,
+          "kind": "paragraph"
+        },
+        {
+          "start": 163,
+          "end": 240,
+          "kind": "paragraph"
+        },
+        {
+          "start": 242,
+          "end": 374,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 376,
+          "end": 530,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -85,6 +187,24 @@
         "Il travaille",
         "Elle étudie",
         "Travaille-t-elle ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 182,
+          "kind": "paragraph"
+        },
+        {
+          "start": 182,
+          "end": 281,
+          "kind": "paragraph"
+        },
+        {
+          "start": 283,
+          "end": 369,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -101,6 +221,24 @@
         "Elle a un livre",
         "Un ingénieur",
         "Je ne parle pas allemand"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 165,
+          "kind": "paragraph"
+        },
+        {
+          "start": 165,
+          "end": 259,
+          "kind": "paragraph"
+        },
+        {
+          "start": 261,
+          "end": 372,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -117,6 +255,34 @@
         "Je suis Ben. Et toi ?",
         "Je suis Maya. Je viens du Canada",
         "Enchanté"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 61,
+          "kind": "dialogue"
+        },
+        {
+          "start": 62,
+          "end": 108,
+          "kind": "dialogue"
+        },
+        {
+          "start": 109,
+          "end": 177,
+          "kind": "dialogue"
+        },
+        {
+          "start": 178,
+          "end": 212,
+          "kind": "dialogue"
+        },
+        {
+          "start": 214,
+          "end": 314,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -139,6 +305,56 @@
         "Un café, s’il vous plaît",
         "Voilà",
         "Merci"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 46,
+          "kind": "dialogue"
+        },
+        {
+          "start": 47,
+          "end": 101,
+          "kind": "dialogue"
+        },
+        {
+          "start": 102,
+          "end": 148,
+          "kind": "dialogue"
+        },
+        {
+          "start": 149,
+          "end": 181,
+          "kind": "dialogue"
+        },
+        {
+          "start": 182,
+          "end": 237,
+          "kind": "section",
+          "label": "Au café"
+        },
+        {
+          "start": 238,
+          "end": 260,
+          "kind": "paragraph"
+        },
+        {
+          "start": 261,
+          "end": 280,
+          "kind": "paragraph"
+        },
+        {
+          "start": 282,
+          "end": 376,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 378,
+          "end": 616,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

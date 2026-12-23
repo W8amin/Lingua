@@ -1,0 +1,2 @@
+# RC1.C
+240 entrées lexicales et 111 exemples audio romanisés manuellement. 35 leçons concernées. Les textes en ligne, tableaux grammaticaux et exercices ne reçoivent pas encore de romanisation systématique. Aides masquées via le bouton existant. Aucun changement de correction ni de graphie. Tests Node réussis; scénario navigateur créé mais non exécuté. Relecture linguistique indépendante et recette nécessaires.

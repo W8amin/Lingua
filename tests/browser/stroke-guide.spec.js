@@ -1,0 +1,21 @@
+import {test,expect} from '@playwright/test';
+test('guide de tracé, étapes et entraînement libre',async({page})=>{
+ await page.goto('/Lingua/pilot.html?lang=ja');
+ await page.getByRole('button',{name:'Pratiquer',exact:true}).click();
+ await page.getByRole('button',{name:'Laboratoires japonais'}).click();
+ await page.getByRole('button',{name:'Tracer — non noté'}).click();
+ await expect(page.locator('.stroke-number')).toHaveCount(3);
+ await expect(page.getByRole('button',{name:'Trait suivant'})).toBeDisabled();
+ await page.getByRole('button',{name:'Trait précédent'}).click();
+ await expect(page.getByText('Trait 2 / 3',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Masquer le guide'}).click();
+ await expect(page.locator('.stroke-guide')).toBeHidden();
+ await expect(page.getByRole('button',{name:'Animer le tracé'})).toBeDisabled();
+ await page.getByRole('button',{name:'Afficher le guide'}).click();
+ await expect(page.locator('.stroke-guide')).toBeVisible();
+ await page.getByRole('button',{name:'Katakana',exact:true}).click();
+ await expect(page.locator('.stroke-number')).toHaveCount(2);
+ await page.getByRole('button',{name:'Kanji',exact:true}).click();
+ await expect(page.locator('.stroke-number')).toHaveCount(1);
+ await expect(page.locator('canvas')).toBeVisible();
+});

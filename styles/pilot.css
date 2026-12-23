@@ -27,3 +27,19 @@ button,input,textarea,select{border-color:#74828c}
 summary:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
 .skip-link{color:var(--primary);border:2px solid var(--primary)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+
+/* Navigation pédagogique : une leçon par écran. */
+.lesson-controls{margin-block:12px 16px}.lesson-controls label{display:grid;gap:6px}.lesson-controls select{width:100%;min-width:0}.lesson-navigation{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin-block:16px}.lesson-navigation button{flex:1 1 140px}.lesson h2{scroll-margin-top:16px}
+
+/* Structured lesson content: readable line lengths and distinct teaching sections. */
+.lesson-body{display:grid;gap:14px;max-width:68ch;line-height:1.75;overflow-wrap:break-word}.lesson-block{min-width:0}.lesson-block p{margin:0;white-space:pre-line}.lesson-block h3{font-size:1rem;line-height:1.4;margin:0 0 8px;color:var(--heading);font-weight:750}.lesson-block--section{background:#fff;border-inline-start:3px solid var(--primary);border-radius:8px;padding:12px 14px}.lesson-block--dialogue{background:#fff;border-radius:8px;padding:8px 12px}.lesson-block--dialogue+.lesson-block--dialogue{margin-top:-8px}.lesson-body+.audio-examples{margin-top:20px}@media(max-width:360px){.lesson-body{gap:12px}.lesson-block--section{padding:10px}}
+
+/* Romanisation distincte de la traduction, masquée avec les aides. */
+.ja-romaji{font-family:inherit;font-style:italic;font-size:15px;margin:2px 0 6px;overflow-wrap:anywhere}
+
+/* Aides intégrées au texte, masquées avec le réglage commun. */
+.ja-inline-romaji{font-family:inherit;font-style:italic;font-size:.88em;overflow-wrap:anywhere}
+
+.stroke-guide{display:block;width:min(100%,240px);height:auto;color:#343039;background:#fff;border:1px solid var(--edge);border-radius:12px;margin:12px 0}.stroke-number{fill:#a32949;font-weight:700}
+/* Distingue une indication de prononciation d'une transcription latine. */
+.ja-phonetic-note{font-style:normal;font-weight:600}

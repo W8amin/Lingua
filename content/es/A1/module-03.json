@@ -22,6 +22,24 @@
         "J’étudie l’espagnol.",
         "Tu manges du pain.",
         "Nous vivons ici."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 270,
+          "kind": "paragraph"
+        },
+        {
+          "start": 270,
+          "end": 481,
+          "kind": "paragraph"
+        },
+        {
+          "start": 482,
+          "end": 725,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -44,6 +62,35 @@
         "Je me réveille à six heures.",
         "Je rentre à la maison.",
         "Je déjeune à une heure."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 192,
+          "kind": "paragraph"
+        },
+        {
+          "start": 192,
+          "end": 392,
+          "kind": "paragraph"
+        },
+        {
+          "start": 392,
+          "end": 656,
+          "kind": "paragraph"
+        },
+        {
+          "start": 658,
+          "end": 799,
+          "kind": "section",
+          "label": "Point de consolidation"
+        },
+        {
+          "start": 801,
+          "end": 1077,
+          "kind": "section",
+          "label": "Complément de révision"
+        }
       ]
     },
     {
@@ -58,6 +105,23 @@
         "Je me lève tôt.",
         "Tu te douches le matin.",
         "Nous nous couchons tard."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 173,
+          "kind": "paragraph"
+        },
+        {
+          "start": 173,
+          "end": 353,
+          "kind": "paragraph"
+        },
+        {
+          "start": 353,
+          "end": 428,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -74,6 +138,28 @@
         "Il est sept heures et demie.",
         "Je dîne à vingt heures.",
         "Je ne travaille jamais le dimanche."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 206,
+          "kind": "paragraph"
+        },
+        {
+          "start": 206,
+          "end": 420,
+          "kind": "paragraph"
+        },
+        {
+          "start": 420,
+          "end": 619,
+          "kind": "paragraph"
+        },
+        {
+          "start": 619,
+          "end": 711,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -92,6 +178,33 @@
         "Ensuite je me douche et je prends mon petit-déjeuner.",
         "Prends-tu ton petit-déjeuner chez toi ?",
         "Oui, je prends toujours mon petit-déjeuner chez moi."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 30,
+          "kind": "dialogue"
+        },
+        {
+          "start": 31,
+          "end": 90,
+          "kind": "dialogue"
+        },
+        {
+          "start": 91,
+          "end": 116,
+          "kind": "dialogue"
+        },
+        {
+          "start": 117,
+          "end": 153,
+          "kind": "dialogue"
+        },
+        {
+          "start": 154,
+          "end": 273,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -108,6 +221,33 @@
         "Je sors du travail à cinq heures et je vais au parc.",
         "Marches-tu tous les jours ?",
         "Non, parfois je lis chez moi."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 32,
+          "kind": "dialogue"
+        },
+        {
+          "start": 33,
+          "end": 87,
+          "kind": "dialogue"
+        },
+        {
+          "start": 88,
+          "end": 120,
+          "kind": "dialogue"
+        },
+        {
+          "start": 121,
+          "end": 153,
+          "kind": "dialogue"
+        },
+        {
+          "start": 154,
+          "end": 284,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -124,6 +264,44 @@
         "Je rends visite à ma sœur et nous déjeunons ensemble.",
         "Et le dimanche ?",
         "Je me repose et je me couche tôt."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 31,
+          "kind": "dialogue"
+        },
+        {
+          "start": 32,
+          "end": 80,
+          "kind": "dialogue"
+        },
+        {
+          "start": 81,
+          "end": 105,
+          "kind": "dialogue"
+        },
+        {
+          "start": 106,
+          "end": 145,
+          "kind": "dialogue"
+        },
+        {
+          "start": 146,
+          "end": 369,
+          "kind": "paragraph"
+        },
+        {
+          "start": 369,
+          "end": 440,
+          "kind": "paragraph"
+        },
+        {
+          "start": 442,
+          "end": 680,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

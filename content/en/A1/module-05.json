@@ -22,6 +22,24 @@
         "Il y a une banque près d’ici.",
         "Il y a deux parcs.",
         "Y a-t-il une pharmacie ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 171,
+          "kind": "paragraph"
+        },
+        {
+          "start": 171,
+          "end": 340,
+          "kind": "paragraph"
+        },
+        {
+          "start": 341,
+          "end": 427,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -36,6 +54,24 @@
         "La banque est à côté de l’hôtel.",
         "Le parc est en face du musée.",
         "Le magasin est entre la banque et le café."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 168,
+          "kind": "paragraph"
+        },
+        {
+          "start": 168,
+          "end": 344,
+          "kind": "paragraph"
+        },
+        {
+          "start": 346,
+          "end": 539,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -50,6 +86,23 @@
         "Elle va au travail en train.",
         "Nous arrivons à la gare.",
         "Ils descendent au prochain arrêt."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 191,
+          "kind": "paragraph"
+        },
+        {
+          "start": 191,
+          "end": 461,
+          "kind": "paragraph"
+        },
+        {
+          "start": 462,
+          "end": 645,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -64,6 +117,28 @@
         "Excusez-moi, où est la gare ?",
         "Continuez tout droit.",
         "Ne traversez pas la route ici."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 167,
+          "kind": "paragraph"
+        },
+        {
+          "start": 167,
+          "end": 409,
+          "kind": "paragraph"
+        },
+        {
+          "start": 410,
+          "end": 568,
+          "kind": "paragraph"
+        },
+        {
+          "start": 569,
+          "end": 692,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -80,6 +155,18 @@
         "Oui. Continuez tout droit et tournez à droite au feu.",
         "Est-ce loin ?",
         "Non, c’est à côté du parc."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 207,
+          "kind": "paragraph"
+        },
+        {
+          "start": 207,
+          "end": 274,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -96,6 +183,18 @@
         "Oui, descendez au troisième arrêt.",
         "Dois-je changer de bus ?",
         "Non, c’est un bus direct."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 179,
+          "kind": "paragraph"
+        },
+        {
+          "start": 179,
+          "end": 349,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -112,6 +211,24 @@
         "Cela fait douze livres cinquante.",
         "À quelle heure part le train ?",
         "À six heures et quart du soir, du quai deux."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 205,
+          "kind": "paragraph"
+        },
+        {
+          "start": 205,
+          "end": 346,
+          "kind": "paragraph"
+        },
+        {
+          "start": 348,
+          "end": 586,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],
