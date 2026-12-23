@@ -130,3 +130,20 @@ RC3 : module ES A1-03, voir docs/audits/v0.80/AUDIT-ES3.md et docs/reports/v0.80
 
 ## V0.80.0 — livraison F4
 20 modules A1, 24 examens, 4 langues. Voir docs/releases/v0.80/RELEASE-FINAL.md. Livraison pour recette develop ; certification pédagogique et UX non acquise.
+
+## V0.81 RC2.C.2.D.1 — incrément de migration IndexedDB (0.81.0-rc.2.13)
+Le nouveau service `src/services/indexed-pedagogy.js` est un **candidat isolé**, à valider avant le branchement des écrans. Le runtime de la RC précédente conserve sa source LocalStorage ; aucune migration destructive n'est déclenchée à l'ouverture. Le candidat copie et valide les sept clés critiques dans une base IndexedDB indépendante par environnement, conserve la copie brute et refuse une réouverture si la source historique a changé. Il dispose d'une lecture par module (avec ou sans historique), de transactions officielles via les moteurs v1, d'un chemin rapide pour les réponses non notées, d'une restauration et d'une réinitialisation transactionnelles. Le format d'échange pédagogique reste compatible avec schema 3 ; les préférences et la personnalisation ne font pas partie de cette base.
+
+Tests : `npm test` ; pour la recette native, `npm install`, `npx playwright install --with-deps chromium`, `npm run test:browser -- --grep 'D.1 IndexedDB natif'` (ou `npm run test:indexed-browser`). Les anciens tests sont conservés. Ne pas fusionner main : le branchement UI, la stratégie de bascule/repli et les validations navigateur, charge et quota restent obligatoires. Voir `docs/audits/v0.81/AUDIT-RC2C2D1.md`.
+
+## V0.81 RC2.C.2.D.1 — intégration des écrans (0.81.0-rc.2.14)
+
+**Candidat pour develop uniquement, pas de fusion main.** À l'adresse `/Lingua-dev/`, les écrans utilisent désormais `runtime-storage.js` et IndexedDB (`lingua-active-dev`) pour l'ensemble des clés autorisées. La base du candidat isolé D.1 est conservée à part. La copie historique LocalStorage n'est jamais effacée ; toute divergence détectée bloque les écritures et propose d'exporter les deux sources. Le chemin de production garde le service historique.
+
+Les commandes et réponses d'examen attendent la validation réelle de la transaction avant d'afficher leur réussite ou de changer d'écran. Restauration et réinitialisation globales sont atomiques. L'absence de Web Locks et les sources incompatibles déclenchent une récupération en lecture seule. La réconciliation des sources reste manuelle ; aucune fusion automatique ni suppression des clés historiques.
+
+Recette : `npm test`, `npm run test:runtime-exams`, `npm run test:volume`, puis `npm install --no-audit --no-fund`, `npx playwright install --with-deps chromium firefox webkit`, `npm run test:browser`, `npm run test:browser:cross`. Le workflow GitHub prévoit la matrice native ; il n'a pas été exécuté ici. Les tests Node emploient un double IndexedDB, qui ne certifie ni le stockage réel ni les mobiles. Voir `docs/audits/v0.81/AUDIT-RC2C2D1-INTEGRATION.md` pour les limites et la décision GO/NO GO.
+
+## V0.81.0-rc.2.15 — correctif de recette navigateur
+
+À partir de la RC2.14 : protège les champs et boutons d'examen pendant les transactions et attend le commit avant leur réactivation ; le stockage historique suit aussi les écritures en attente. Le laboratoire japonais affiche le statut d'enregistrement des XP. Les tests de navigation attendent l'étape exacte et les tests de persistance contrôlent les identifiants des réponses et les valeurs sauvegardées. Aucun test désactivé et aucun changement aux contenus ou aux règles de notation. Voir `docs/audits/v0.81/AUDIT-RC2C2D1-HOTFIX.md`. Develop uniquement ; pas de fusion main avant la recette.

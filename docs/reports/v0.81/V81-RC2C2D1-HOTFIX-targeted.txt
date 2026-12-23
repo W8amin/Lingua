@@ -1,0 +1,57 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.15 test:browser
+> node node_modules/@playwright/test/cli.js test --grep session examen : verrouillage et reprise|réponses et XP persistent|RC11.4 navigation accessible (pt-BR|en)|develop IndexedDB : écrans --workers=2
+
+[2m[WebServer] [22m(node:34) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 15 tests using 2 workers
+
+(node:47) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:47) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [desktop] › tests/browser/exam-session.spec.js:2:1 › session examen : verrouillage et reprise (2.5s)
+  ✓   3 [desktop] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible pt-BR (1.2s)
+  ✓   1 [desktop] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (3.7s)
+  ✓   4 [desktop] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible en (951ms)
+(node:276) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:276) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   6 [mobile] › tests/browser/exam-session.spec.js:2:1 › session examen : verrouillage et reprise (1.9s)
+  ✓   7 [mobile] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (3.1s)
+  ✓   5 [desktop] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (7.0s)
+(node:393) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:393) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   8 [mobile] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible pt-BR (1.2s)
+  ✓  10 [mobile] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible en (1.5s)
+(node:514) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:514) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  11 [compact] › tests/browser/exam-session.spec.js:2:1 › session examen : verrouillage et reprise (2.0s)
+  ✓   9 [mobile] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (7.6s)
+  ✓  12 [compact] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (3.0s)
+(node:614) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:614) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 [compact] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible pt-BR (1.5s)
+  ✓  15 [compact] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible en (1.2s)
+  ✓  13 [compact] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (5.9s)
+
+  15 passed (28.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m
+EXIT_CODE=0

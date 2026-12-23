@@ -1,16 +1,19 @@
 import {test,expect} from '@playwright/test';
 for(const lang of ['pt-BR','es','en','ja']) test('RC11.4 navigation accessible '+lang,async({page})=>{
  await page.goto('/Lingua/pilot.html?lang='+lang);
- await page.getByRole('button',{name:'Examen',exact:true}).click();
+ await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();
  const nav=page.getByRole('navigation',{name:'Compétences de l’examen'});
  await nav.getByRole('button',{name:'Compréhension écrite',exact:true}).click();
  await expect(nav.getByRole('button',{name:'Compréhension écrite',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.getByRole('heading',{name:'Compréhension écrite — 20 pts'})).toBeFocused();
  await nav.getByRole('button',{name:'Vocabulaire',exact:true}).click();
+ await expect(nav.getByRole('button',{name:'Vocabulaire',exact:true})).toHaveAttribute('aria-pressed','true');
  await page.locator('[data-exam-id]').first().fill('test');
  await expect(page.locator('.exam-count')).toContainText('1 / 42');
  await nav.getByRole('button',{name:'Grammaire',exact:true}).click();
+ await expect(nav.getByRole('button',{name:'Grammaire',exact:true})).toHaveAttribute('aria-pressed','true');
  await nav.getByRole('button',{name:'Vocabulaire',exact:true}).click();
+ await expect(nav.getByRole('button',{name:'Vocabulaire',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('[data-exam-id]').first()).toHaveValue('test');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
 });
@@ -20,13 +23,13 @@ test('RC11.4b feedback et filtre des corrections archivées',async({page})=>{
  await page.locator('#pilot input').first().fill('zzzz');
  await page.getByRole('button',{name:'Vérifier',exact:true}).click();
  await expect(page.locator('.feedback')).toContainText('Réponse de référence');
- await page.getByRole('button',{name:'Examen',exact:true}).click();
+ await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();
  const m=await page.evaluate(async()=>await (await fetch('./content/en/A1/module-01.json')).json());
  for(const [i,s] of ['vocabulary','grammar','reading','writing','listening','speaking'].entries()){if(i)await page.getByRole('button',{name:'Étape suivante'}).click();for(const a of m.exam.filter(a=>a.section===s))await page.locator(`[data-exam-id="${a.id}"]`).fill(a.id===m.exam[0].id?'zzzz':a.answers[0]);}
  await page.getByRole('button',{name:'Terminer l’examen'}).click();
  await page.getByRole('button',{name:'Erreurs à revoir'}).click();
  await expect(page.locator('.correction-card')).toHaveCount(1);
- await page.getByRole('button',{name:'Historique des examens',exact:true}).click();
+ await page.getByRole('button',{name:'Retour aux cours'}).click();await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Historique des examens',exact:true}).click();
  await page.getByText('Consulter mes réponses et corrections',{exact:true}).click();
  await page.getByRole('button',{name:'Erreurs à revoir'}).click();
  await expect(page.locator('.correction-card')).toHaveCount(1);
