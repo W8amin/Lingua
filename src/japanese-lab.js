@@ -8,7 +8,10 @@ import {groups,matches,choices} from './services/japanese-writing.js';
  nav.setAttribute('aria-label','Écriture japonaise');tools.setAttribute('aria-label','Mode du laboratoire');score.setAttribute('role','status');
  const update=()=>score.textContent=`XP du laboratoire : ${earned.size*5} (sans effet sur la progression officielle)`;
  // Attribue les XP sous le même verrou que les sauvegardes pédagogiques.
- const award=async key=>{await write(tx=>tx.award(key));earned=store.earned();update();};
+ const pendingAwards=new Set();let awardProblem=false;
+ // Déduplique uniquement le même gain : deux caractères différents peuvent être enregistrés successivement.
+ const award=async key=>{if(pendingAwards.has(key))return;if(!pendingAwards.size)awardProblem=false;pendingAwards.add(key);score.setAttribute('aria-busy','true');score.textContent='Sauvegarde des XP en cours…';
+ try{await write(tx=>tx.award(key));earned=store.earned();if(!earned.has(key))awardProblem=true;}catch{awardProblem=true;}finally{pendingAwards.delete(key);if(!pendingAwards.size){earned=store.earned();update();if(awardProblem)score.textContent+=' — Récompense non enregistrée, réessaie.';score.removeAttribute('aria-busy');}};};
  for(const [k,t] of Object.entries({hiragana:'Hiragana',katakana:'Katakana',kanji:'Kanji'})){const b=btn(nav,t,()=>{group=k;index=0;render()});b.dataset.group=k;}
  for(const [k,t] of Object.entries({study:'Lire et écouter',visual:'Reconnaître — lecture',audio:'Reconnaître — son',draw:'Tracer — non noté'})){const b=btn(tools,t,()=>{mode=k;render()});b.dataset.mode=k;}
  const hintButton=btn(tools,'Afficher / masquer les aides',()=>{hints=!hints;render()});

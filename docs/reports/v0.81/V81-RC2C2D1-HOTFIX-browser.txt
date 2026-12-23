@@ -1,0 +1,314 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.15 test:browser
+> node node_modules/@playwright/test/cli.js test --workers=3
+
+[2m[WebServer] [22m(node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 123 tests using 3 workers
+
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓    3 [desktop] › tests/browser/en3.spec.js:3:1 › EN module 3 : accès, grammaire, A1 sans spécialisation et examen (5.5s)
+  ✘    1 [desktop] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage (6.3s)
+(node:297) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:297) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓    2 [desktop] › tests/browser/cumulative.spec.js:3:1 › bilan cumulatif : accès, notation et historique (14.4s)
+  ✓    4 [desktop] › tests/browser/en5.spec.js:3:1 › EN module 5 : accès, grammaire, A1 sans spécialisation et examen (9.2s)
+  ✓    5 [desktop] › tests/browser/es3.spec.js:3:1 › ES module 3 : accès, grammaire, A1 sans spécialisation et examen (8.2s)
+  ✓    8 [desktop] › tests/browser/exam-session.spec.js:2:1 › session examen : verrouillage et reprise (2.1s)
+  ✓    9 [desktop] › tests/browser/exam-session.spec.js:44:1 › suspension et verrouillage des autres onglets (3.8s)
+  ✓    6 [desktop] › tests/browser/es4.spec.js:3:1 › ES module 4 : accès, grammaire, A1 sans spécialisation et examen (8.5s)
+  ✓    7 [desktop] › tests/browser/es5.spec.js:3:1 › ES module 5 : accès, grammaire, A1 sans spécialisation et examen (8.6s)
+D.1 Chromium : migration 7 clés, 40 écritures concurrentes, transactions annulées, verrou examen, restauration, isolation, historique. {"rollback":true,"revoked":true,"blocked":true,"restoreBlocked":true,"stale":true,"invalid":true,"completed":true,"proof":true,"history":true,"empty":true,"recovered":true,"isolated":true}
+D.1 Chromium : persistance après rechargement et migration idempotente.
+  ✓   10 [desktop] › tests/browser/indexed-pedagogy.spec.js:4:1 › D.1 IndexedDB natif : migration et concurrence (1.5s)
+  ✓   11 [desktop] › tests/browser/ja3.spec.js:3:1 › JA module 3 : accès, grammaire, A1 sans spécialisation et examen (6.2s)
+  ✓   14 [desktop] › tests/browser/lesson-layout.spec.js:2:1 › leçon structurée et titres pédagogiques visibles (1.1s)
+  ✓   12 [desktop] › tests/browser/ja4.spec.js:3:1 › JA module 4 : accès, grammaire, A1 sans spécialisation et examen (8.0s)
+  ✓   15 [desktop] › tests/browser/lesson-navigation.spec.js:2:1 › Une leçon par écran, navigation et reprise (2.2s)
+  ✓   16 [desktop] › tests/browser/palettes.spec.js:2:1 › Palettes nationales et changement de langue (1.5s)
+  ✓   17 [desktop] › tests/browser/lesson-navigation.spec.js:53:1 › la navigation arrête la synthèse vocale (704ms)
+  ✓   13 [desktop] › tests/browser/ja5.spec.js:3:1 › JA module 5 : accès, grammaire, A1 sans spécialisation et examen (9.2s)
+  ✓   18 [desktop] › tests/browser/pilot.spec.js:2:1 › laboratoire quatre langues sans modification de progression (2.1s)
+  ✓   19 [desktop] › tests/browser/pt3.spec.js:3:1 › PT module 3 : accès, grammaire, A1 sans spécialisation et examen (6.8s)
+  ✓   20 [desktop] › tests/browser/pt4.spec.js:3:1 › PT module 4 : accès, grammaire, A1 sans spécialisation et examen (7.7s)
+  ✓   23 [desktop] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible pt-BR (2.1s)
+  ✓   24 [desktop] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible es (1.4s)
+  ✓   25 [desktop] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible en (1.7s)
+  ✓   26 [desktop] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible ja (1.7s)
+  ✓   22 [desktop] › tests/browser/pt5.spec.js:3:1 › PT module 5 : accès, grammaire, A1 sans spécialisation et examen (8.7s)
+  ✓   28 [desktop] › tests/browser/romaji.spec.js:2:1 › romanisation japonaise distincte et désactivable (1.6s)
+  ✓   27 [desktop] › tests/browser/rc11-ux.spec.js:56:1 › RC11.4b feedback et filtre des corrections archivées (5.9s)
+  ✓   30 [desktop] › tests/browser/rc11-ux.spec.js:111:1 › RC11.4c modes vocabulaire et audio grammatical (1.3s)
+  ✓   21 [desktop] › tests/browser/pilot.spec.js:63:1 › examens pilotes quatre langues : blocage et résultat complet (21.0s)
+  ✓   31 [desktop] › tests/browser/rc11-ux.spec.js:137:1 › RC11.4c laboratoire japonais conserve le focus (1.4s)
+  ✓   33 [desktop] › tests/browser/storage.spec.js:2:1 › IndexedDB : migration, restauration et isolation (731ms)
+  ✓   34 [desktop] › tests/browser/storage.spec.js:41:1 › sauvegarde unifiée du laboratoire (446ms)
+  ✓   32 [desktop] › tests/browser/pilot.spec.js:106:1 › laboratoire japonais : reconnaissance et dessin (2.1s)
+  ✓   35 [desktop] › tests/browser/stroke-guide.spec.js:2:1 › guide de tracé, étapes et entraînement libre (1.8s)
+  ✓   29 [desktop] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (10.1s)
+  ✓   37 [desktop] › tests/browser/ux.spec.js:2:1 › Navigation UX, tableaux et réglages (1.3s)
+  ✓   36 [desktop] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (3.3s)
+  ✓   38 [desktop] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (890ms)
+(node:996) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:996) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   39 [desktop] › tests/browser/ux.spec.js:40:1 › UX 09–12 : audio, règles, vocabulaire et progression (2.0s)
+(node:1020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   40 [desktop] › tests/browser/pilot.spec.js:244:1 › révisions persistantes et correction sans modifier le brouillon (2.0s)
+(node:1020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   42 [desktop] › tests/browser/pilot.spec.js:299:1 › V0.79.1 : clavier examen et absence de spécialisation A1 (1.1s)
+(node:1160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   44 [mobile] › tests/browser/en3.spec.js:3:1 › EN module 3 : accès, grammaire, A1 sans spécialisation et examen (4.0s)
+  ✘   41 [mobile] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage (6.2s)
+(node:1255) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1255) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   43 [mobile] › tests/browser/cumulative.spec.js:3:1 › bilan cumulatif : accès, notation et historique (9.0s)
+  ✓   45 [mobile] › tests/browser/en5.spec.js:3:1 › EN module 5 : accès, grammaire, A1 sans spécialisation et examen (5.0s)
+  ✓   46 [mobile] › tests/browser/es3.spec.js:3:1 › ES module 3 : accès, grammaire, A1 sans spécialisation et examen (4.1s)
+  ✓   49 [mobile] › tests/browser/exam-session.spec.js:2:1 › session examen : verrouillage et reprise (1.1s)
+  ✓   50 [mobile] › tests/browser/exam-session.spec.js:44:1 › suspension et verrouillage des autres onglets (1.6s)
+  ✓   47 [mobile] › tests/browser/es4.spec.js:3:1 › ES module 4 : accès, grammaire, A1 sans spécialisation et examen (4.5s)
+D.1 Chromium : migration 7 clés, 40 écritures concurrentes, transactions annulées, verrou examen, restauration, isolation, historique. {"rollback":true,"revoked":true,"blocked":true,"restoreBlocked":true,"stale":true,"invalid":true,"completed":true,"proof":true,"history":true,"empty":true,"recovered":true,"isolated":true}
+D.1 Chromium : persistance après rechargement et migration idempotente.
+  ✓   51 [mobile] › tests/browser/indexed-pedagogy.spec.js:4:1 › D.1 IndexedDB natif : migration et concurrence (1.4s)
+  ✓   48 [mobile] › tests/browser/es5.spec.js:3:1 › ES module 5 : accès, grammaire, A1 sans spécialisation et examen (5.9s)
+  ✓   52 [mobile] › tests/browser/ja3.spec.js:3:1 › JA module 3 : accès, grammaire, A1 sans spécialisation et examen (5.4s)
+  ✓   55 [mobile] › tests/browser/lesson-layout.spec.js:2:1 › leçon structurée et titres pédagogiques visibles (826ms)
+  ✓   53 [mobile] › tests/browser/ja4.spec.js:3:1 › JA module 4 : accès, grammaire, A1 sans spécialisation et examen (5.7s)
+  ✓   56 [mobile] › tests/browser/lesson-navigation.spec.js:2:1 › Une leçon par écran, navigation et reprise (1.4s)
+  ✓   57 [mobile] › tests/browser/palettes.spec.js:2:1 › Palettes nationales et changement de langue (923ms)
+  ✓   58 [mobile] › tests/browser/lesson-navigation.spec.js:53:1 › la navigation arrête la synthèse vocale (798ms)
+  ✓   54 [mobile] › tests/browser/ja5.spec.js:3:1 › JA module 5 : accès, grammaire, A1 sans spécialisation et examen (6.3s)
+  ✓   59 [mobile] › tests/browser/pilot.spec.js:2:1 › laboratoire quatre langues sans modification de progression (2.1s)
+  ✓   60 [mobile] › tests/browser/pt3.spec.js:3:1 › PT module 3 : accès, grammaire, A1 sans spécialisation et examen (4.2s)
+  ✓   61 [mobile] › tests/browser/pt4.spec.js:3:1 › PT module 4 : accès, grammaire, A1 sans spécialisation et examen (5.0s)
+  ✓   64 [mobile] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible pt-BR (1.2s)
+  ✓   65 [mobile] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible es (1.2s)
+  ✓   66 [mobile] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible en (1.1s)
+  ✓   63 [mobile] › tests/browser/pt5.spec.js:3:1 › PT module 5 : accès, grammaire, A1 sans spécialisation et examen (5.3s)
+  ✓   67 [mobile] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible ja (1.1s)
+  ✓   68 [mobile] › tests/browser/romaji.spec.js:2:1 › romanisation japonaise distincte et désactivable (1.1s)
+  ✓   69 [mobile] › tests/browser/rc11-ux.spec.js:56:1 › RC11.4b feedback et filtre des corrections archivées (3.6s)
+  ✓   62 [mobile] › tests/browser/pilot.spec.js:63:1 › examens pilotes quatre langues : blocage et résultat complet (13.1s)
+  ✓   71 [mobile] › tests/browser/rc11-ux.spec.js:111:1 › RC11.4c modes vocabulaire et audio grammatical (1.0s)
+  ✓   73 [mobile] › tests/browser/rc11-ux.spec.js:137:1 › RC11.4c laboratoire japonais conserve le focus (1.4s)
+  ✓   72 [mobile] › tests/browser/pilot.spec.js:106:1 › laboratoire japonais : reconnaissance et dessin (2.0s)
+  ✓   74 [mobile] › tests/browser/storage.spec.js:2:1 › IndexedDB : migration, restauration et isolation (582ms)
+  ✓   70 [mobile] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (6.5s)
+  ✓   76 [mobile] › tests/browser/storage.spec.js:41:1 › sauvegarde unifiée du laboratoire (571ms)
+  ✓   77 [mobile] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (796ms)
+  ✓   78 [mobile] › tests/browser/stroke-guide.spec.js:2:1 › guide de tracé, étapes et entraînement libre (1.4s)
+  ✓   79 [mobile] › tests/browser/ux.spec.js:2:1 › Navigation UX, tableaux et réglages (1.2s)
+  ✓   75 [mobile] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (2.8s)
+(node:1938) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1938) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   80 [mobile] › tests/browser/ux.spec.js:40:1 › UX 09–12 : audio, règles, vocabulaire et progression (898ms)
+(node:2042) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   81 [mobile] › tests/browser/pilot.spec.js:244:1 › révisions persistantes et correction sans modifier le brouillon (1.4s)
+(node:2042) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   83 [mobile] › tests/browser/pilot.spec.js:299:1 › V0.79.1 : clavier examen et absence de spécialisation A1 (1.3s)
+(node:2134) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2134) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   82 [compact] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage (5.9s)
+(node:2223) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   85 [compact] › tests/browser/en3.spec.js:3:1 › EN module 3 : accès, grammaire, A1 sans spécialisation et examen (4.1s)
+(node:2223) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   84 [compact] › tests/browser/cumulative.spec.js:3:1 › bilan cumulatif : accès, notation et historique (9.1s)
+  ✓   86 [compact] › tests/browser/es3.spec.js:3:1 › ES module 3 : accès, grammaire, A1 sans spécialisation et examen (3.7s)
+  ✓   87 [compact] › tests/browser/en5.spec.js:3:1 › EN module 5 : accès, grammaire, A1 sans spécialisation et examen (5.1s)
+  ✓   90 [compact] › tests/browser/exam-session.spec.js:2:1 › session examen : verrouillage et reprise (1.1s)
+  ✓   91 [compact] › tests/browser/exam-session.spec.js:44:1 › suspension et verrouillage des autres onglets (1.4s)
+  ✓   88 [compact] › tests/browser/es4.spec.js:3:1 › ES module 4 : accès, grammaire, A1 sans spécialisation et examen (4.6s)
+D.1 Chromium : migration 7 clés, 40 écritures concurrentes, transactions annulées, verrou examen, restauration, isolation, historique. {"rollback":true,"revoked":true,"blocked":true,"restoreBlocked":true,"stale":true,"invalid":true,"completed":true,"proof":true,"history":true,"empty":true,"recovered":true,"isolated":true}
+D.1 Chromium : persistance après rechargement et migration idempotente.
+  ✓   89 [compact] › tests/browser/es5.spec.js:3:1 › ES module 5 : accès, grammaire, A1 sans spécialisation et examen (5.2s)
+  ✓   92 [compact] › tests/browser/indexed-pedagogy.spec.js:4:1 › D.1 IndexedDB natif : migration et concurrence (864ms)
+  ✓   93 [compact] › tests/browser/ja3.spec.js:3:1 › JA module 3 : accès, grammaire, A1 sans spécialisation et examen (4.4s)
+  ✓   96 [compact] › tests/browser/lesson-layout.spec.js:2:1 › leçon structurée et titres pédagogiques visibles (857ms)
+  ✓   94 [compact] › tests/browser/ja4.spec.js:3:1 › JA module 4 : accès, grammaire, A1 sans spécialisation et examen (5.6s)
+  ✓   97 [compact] › tests/browser/lesson-navigation.spec.js:2:1 › Une leçon par écran, navigation et reprise (1.6s)
+  ✓   98 [compact] › tests/browser/palettes.spec.js:2:1 › Palettes nationales et changement de langue (771ms)
+  ✓   95 [compact] › tests/browser/ja5.spec.js:3:1 › JA module 5 : accès, grammaire, A1 sans spécialisation et examen (6.5s)
+  ✓   99 [compact] › tests/browser/lesson-navigation.spec.js:53:1 › la navigation arrête la synthèse vocale (477ms)
+  ✓  100 [compact] › tests/browser/pilot.spec.js:2:1 › laboratoire quatre langues sans modification de progression (1.6s)
+  ✓  101 [compact] › tests/browser/pt3.spec.js:3:1 › PT module 3 : accès, grammaire, A1 sans spécialisation et examen (3.4s)
+  ✓  102 [compact] › tests/browser/pt4.spec.js:3:1 › PT module 4 : accès, grammaire, A1 sans spécialisation et examen (4.2s)
+  ✓  105 [compact] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible pt-BR (1.0s)
+  ✓  106 [compact] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible es (857ms)
+  ✓  107 [compact] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible en (828ms)
+  ✓  108 [compact] › tests/browser/rc11-ux.spec.js:2:49 › RC11.4 navigation accessible ja (933ms)
+  ✓  104 [compact] › tests/browser/pt5.spec.js:3:1 › PT module 5 : accès, grammaire, A1 sans spécialisation et examen (4.7s)
+  ✓  110 [compact] › tests/browser/romaji.spec.js:2:1 › romanisation japonaise distincte et désactivable (894ms)
+  ✓  109 [compact] › tests/browser/rc11-ux.spec.js:56:1 › RC11.4b feedback et filtre des corrections archivées (2.6s)
+  ✓  112 [compact] › tests/browser/rc11-ux.spec.js:111:1 › RC11.4c modes vocabulaire et audio grammatical (657ms)
+  ✓  113 [compact] › tests/browser/rc11-ux.spec.js:137:1 › RC11.4c laboratoire japonais conserve le focus (800ms)
+  ✓  114 [compact] › tests/browser/storage.spec.js:2:1 › IndexedDB : migration, restauration et isolation (239ms)
+  ✓  115 [compact] › tests/browser/storage.spec.js:41:1 › sauvegarde unifiée du laboratoire (262ms)
+  ✓  103 [compact] › tests/browser/pilot.spec.js:63:1 › examens pilotes quatre langues : blocage et résultat complet (11.3s)
+  ✓  111 [compact] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (4.7s)
+  ✓  117 [compact] › tests/browser/pilot.spec.js:106:1 › laboratoire japonais : reconnaissance et dessin (1.2s)
+  ✓  116 [compact] › tests/browser/stroke-guide.spec.js:2:1 › guide de tracé, étapes et entraînement libre (1.3s)
+  ✓  118 [compact] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (597ms)
+  ✓  120 [compact] › tests/browser/ux.spec.js:2:1 › Navigation UX, tableaux et réglages (992ms)
+  ✓  121 [compact] › tests/browser/ux.spec.js:40:1 › UX 09–12 : audio, règles, vocabulaire et progression (1.6s)
+  ✓  119 [compact] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (2.7s)
+  ✓  122 [compact] › tests/browser/pilot.spec.js:244:1 › révisions persistantes et correction sans modifier le brouillon (1.0s)
+  ✓  123 [compact] › tests/browser/pilot.spec.js:299:1 › V0.79.1 : clavier examen et absence de spécialisation A1 (712ms)
+
+
+  1) [desktop] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('#languages27 button').nth(1)
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('#languages27 button').nth(1)[22m
+
+
+      1 | import {test,expect} from '@playwright/test';
+      2 | const profile={domain:'Data et IA',job:'',goal:'',time:'3–5 h',level:'A0'};
+    > 3 | async function start(page){await page.addInitScript(p=>{if(!localStorage.getItem('lingua37intro'))localStorage.setItem('lingua37intro',JSON.stringify({done:true,created:true}));if(!localStorage.getItem('lingua32profiles'))localStorage.setItem('lingua32profiles',JSON.stringify({0:p,1:p,2:p}));},profile);await page.goto('/Lingua/');await expect(page.locator('#languages27 button').nth(1)).toBeVisible();}
+        |                                                                                                                                                                                                                                                                                                                                                                                                      ^
+      4 | async function spanish(page,first){await page.locator('#languages27 button').nth(1).click();const form=page.locator('#formation30');await form.getByRole('button',{name:/A1 ·/}).click();if(first)await page.getByRole('button',{name:'Suivre l’immersion recommandée'}).click();return form;}
+      5 | test('Formation espagnole : examen enrichi, réussite et déblocage',async({page})=>{await start(page);let form=await spanish(page,true);await expect(form.getByRole('button',{name:/Module 2 ·/})).toBeDisabled();await form.getByRole('button',{name:/Module 1 ·/}).click();await expect(page).toHaveURL(/pilot\.html\?lang=es/);await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole("heading",{name:"42 réponse(s) manquante(s)",exact:true})).toBeVisible();const m=await page.evaluate(async()=>await (await fetch('./content/es/A1/module-01.json')).json());for(const [i,s] of ['vocabulary','grammar','reading','writing','listening','speaking'].entries()){if(i)await page.getByRole('button',{name:'Étape suivante'}).click();for(const a of m.exam.filter(a=>a.section===s))await page.locator(`[data-exam-id="${a.id}"]`).fill(a.answers[0]);}await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole('heading',{name:'Résultat : 100.0/100'})).toBeVisible();await page.getByRole('link',{name:'Retour à Língua',exact:true}).click();form=await spanish(page,false);await expect(form.getByRole('button',{name:/Module 2 ·/})).toBeEnabled();await expect(form.getByRole('button',{name:/Module 3 ·/})).toBeDisabled();});
+      6 |
+        at start (/workspace/scratch/45721971fefe/hotfix/tests/browser/course.spec.js:3:390)
+        at /workspace/scratch/45721971fefe/hotfix/tests/browser/course.spec.js:5:84
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('#languages27 button').nth(1)
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('#languages27 button').nth(1)[22m
+
+
+      1 | import {test,expect} from '@playwright/test';
+      2 | const profile={domain:'Data et IA',job:'',goal:'',time:'3–5 h',level:'A0'};
+    > 3 | async function start(page){await page.addInitScript(p=>{if(!localStorage.getItem('lingua37intro'))localStorage.setItem('lingua37intro',JSON.stringify({done:true,created:true}));if(!localStorage.getItem('lingua32profiles'))localStorage.setItem('lingua32profiles',JSON.stringify({0:p,1:p,2:p}));},profile);await page.goto('/Lingua/');await expect(page.locator('#languages27 button').nth(1)).toBeVisible();}
+        |                                                                                                                                                                                                                                                                                                                                                                                                      ^
+      4 | async function spanish(page,first){await page.locator('#languages27 button').nth(1).click();const form=page.locator('#formation30');await form.getByRole('button',{name:/A1 ·/}).click();if(first)await page.getByRole('button',{name:'Suivre l’immersion recommandée'}).click();return form;}
+      5 | test('Formation espagnole : examen enrichi, réussite et déblocage',async({page})=>{await start(page);let form=await spanish(page,true);await expect(form.getByRole('button',{name:/Module 2 ·/})).toBeDisabled();await form.getByRole('button',{name:/Module 1 ·/}).click();await expect(page).toHaveURL(/pilot\.html\?lang=es/);await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole("heading",{name:"42 réponse(s) manquante(s)",exact:true})).toBeVisible();const m=await page.evaluate(async()=>await (await fetch('./content/es/A1/module-01.json')).json());for(const [i,s] of ['vocabulary','grammar','reading','writing','listening','speaking'].entries()){if(i)await page.getByRole('button',{name:'Étape suivante'}).click();for(const a of m.exam.filter(a=>a.section===s))await page.locator(`[data-exam-id="${a.id}"]`).fill(a.answers[0]);}await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole('heading',{name:'Résultat : 100.0/100'})).toBeVisible();await page.getByRole('link',{name:'Retour à Língua',exact:true}).click();form=await spanish(page,false);await expect(form.getByRole('button',{name:/Module 2 ·/})).toBeEnabled();await expect(form.getByRole('button',{name:/Module 3 ·/})).toBeDisabled();});
+      6 |
+        at start (/workspace/scratch/45721971fefe/hotfix/tests/browser/course.spec.js:3:390)
+        at /workspace/scratch/45721971fefe/hotfix/tests/browser/course.spec.js:5:84
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [compact] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('#languages27 button').nth(1)
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('#languages27 button').nth(1)[22m
+
+
+      1 | import {test,expect} from '@playwright/test';
+      2 | const profile={domain:'Data et IA',job:'',goal:'',time:'3–5 h',level:'A0'};
+    > 3 | async function start(page){await page.addInitScript(p=>{if(!localStorage.getItem('lingua37intro'))localStorage.setItem('lingua37intro',JSON.stringify({done:true,created:true}));if(!localStorage.getItem('lingua32profiles'))localStorage.setItem('lingua32profiles',JSON.stringify({0:p,1:p,2:p}));},profile);await page.goto('/Lingua/');await expect(page.locator('#languages27 button').nth(1)).toBeVisible();}
+        |                                                                                                                                                                                                                                                                                                                                                                                                      ^
+      4 | async function spanish(page,first){await page.locator('#languages27 button').nth(1).click();const form=page.locator('#formation30');await form.getByRole('button',{name:/A1 ·/}).click();if(first)await page.getByRole('button',{name:'Suivre l’immersion recommandée'}).click();return form;}
+      5 | test('Formation espagnole : examen enrichi, réussite et déblocage',async({page})=>{await start(page);let form=await spanish(page,true);await expect(form.getByRole('button',{name:/Module 2 ·/})).toBeDisabled();await form.getByRole('button',{name:/Module 1 ·/}).click();await expect(page).toHaveURL(/pilot\.html\?lang=es/);await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole("heading",{name:"42 réponse(s) manquante(s)",exact:true})).toBeVisible();const m=await page.evaluate(async()=>await (await fetch('./content/es/A1/module-01.json')).json());for(const [i,s] of ['vocabulary','grammar','reading','writing','listening','speaking'].entries()){if(i)await page.getByRole('button',{name:'Étape suivante'}).click();for(const a of m.exam.filter(a=>a.section===s))await page.locator(`[data-exam-id="${a.id}"]`).fill(a.answers[0]);}await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole('heading',{name:'Résultat : 100.0/100'})).toBeVisible();await page.getByRole('link',{name:'Retour à Língua',exact:true}).click();form=await spanish(page,false);await expect(form.getByRole('button',{name:/Module 2 ·/})).toBeEnabled();await expect(form.getByRole('button',{name:/Module 3 ·/})).toBeDisabled();});
+      6 |
+        at start (/workspace/scratch/45721971fefe/hotfix/tests/browser/course.spec.js:3:390)
+        at /workspace/scratch/45721971fefe/hotfix/tests/browser/course.spec.js:5:84
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-compact/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-compact/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-compact/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-Formation-espagnole-79989-richi-réussite-et-déblocage-compact/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [desktop] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage 
+    [mobile] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage 
+    [compact] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage 
+  120 passed (2.5m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m
+EXIT_CODE=1

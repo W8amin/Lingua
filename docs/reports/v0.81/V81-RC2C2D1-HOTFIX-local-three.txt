@@ -1,0 +1,51 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.15 test:browser
+> node node_modules/@playwright/test/cli.js test --grep Formation espagnole : examen enrichi|laboratoire japonais : reconnaissance et dessin|réponses et XP persistent --workers=3
+
+[2m[WebServer] [22m(node:36) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 3 workers
+
+(node:48) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:48) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [desktop] › tests/browser/pilot.spec.js:106:1 › laboratoire japonais : reconnaissance et dessin (2.4s)
+  ✓  4 [desktop] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (4.4s)
+(node:317) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:317) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  5 [mobile] › tests/browser/pilot.spec.js:106:1 › laboratoire japonais : reconnaissance et dessin (2.6s)
+  ✓  6 [mobile] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (3.2s)
+(node:413) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 [mobile] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage (14.5s)
+(node:423) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:413) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 [desktop] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage (15.2s)
+(node:423) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  8 [compact] › tests/browser/pilot.spec.js:106:1 › laboratoire japonais : reconnaissance et dessin (1.4s)
+  ✓  9 [compact] › tests/browser/pilot.spec.js:166:1 › réponses et XP persistent après rechargement (1.6s)
+  ✓  7 [compact] › tests/browser/course.spec.js:35:1 › Formation espagnole : examen enrichi, réussite et déblocage (7.2s)
+
+  9 passed (24.6s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m
+EXIT_CODE=0

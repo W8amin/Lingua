@@ -12,11 +12,14 @@ const keyOf=(module,kind,id)=>JSON.stringify([module,kind,id]);
 // La production reste sur l'ancienne source jusqu'à validation de la recette develop.
 function legacyRuntime(raw,idb,path,manager){
   const storage=createStorage(raw,idb,path,manager,true),prefix=namespace(path);
-  return Object.assign(storage,{indexed:false,async setItemAsync(k,v){storage.setItem(k,String(v));return true;},
+  // Compte aussi les mutations historiques asynchrones pour protéger une fermeture immédiate.
+  const legacyWrite=storage.withPilotWrite.bind(storage);let writePending=0;
+  async function trackedWrite(operation,options){writePending++;try{return await legacyWrite(operation,options);}finally{writePending--;}}
+  return Object.assign(storage,{indexed:false,withPilotWrite:trackedWrite,async setItemAsync(k,v){storage.setItem(k,String(v));return true;},
     async savePractice(module,kind,id,value){return storage.withPilotWrite(tx=>pilotStorage({getItem:k=>tx.getItem(k.slice(prefix.length)),setItem:(k,v)=>tx.setItem(k.slice(prefix.length),v)},path).set(module,kind,id,value),{practice:true});},
     async saveExamDraft(module,kind,id,value,generation){return storage.withPilotWrite(tx=>pilotStorage({getItem:k=>tx.getItem(k.slice(prefix.length)),setItem:(k,v)=>tx.setItem(k.slice(prefix.length),v)},path).set(module,kind,id,value,generation));},
     async recordReview(module,activity,status){return storage.withPilotWrite(tx=>reviewStorage({getItem:k=>tx.getItem(k.slice(prefix.length)),setItem:(k,v)=>tx.setItem(k.slice(prefix.length),v)},path).record(module,activity,status),{practice:true});},
-    snapshotCached(){return snapshot(storage);},async snapshotFresh(){return snapshot(storage);},async refresh(){return false;},subscribe(){return ()=>{};},pending:()=>0,
+    snapshotCached(){return snapshot(storage);},async snapshotFresh(){return snapshot(storage);},async refresh(){return false;},subscribe(){return ()=>{};},pending:()=>writePending,
     async emergencyCopies(){return {historical:snapshot(storage),indexed:null};},close(){}});
 }
 

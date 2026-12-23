@@ -2,7 +2,7 @@ import {renderLessonText,appendRomanized} from './services/lesson-layout.js';
 import {blocks} from '../content/cumulative-exams.js';
 import {blockAccessible,blockCompleted,certifyBlock} from './services/pilot-progression.js';
 import {readingParts} from './services/japanese-display.js';
-import {answered,completion,readingGroups} from './services/exam-display.js';
+import {answered,completion,readingGroups,lockExamControls} from './services/exam-display.js';
 import {registry,moduleUrl} from './services/module-registry.js';
 import {completionKey,completed,accessible} from './services/pilot-progression.js';
 import {routeCorrection} from './services/correction-router.js';
@@ -19,7 +19,7 @@ import {loadPilot,vocabularyActivities} from './services/pedagogy.js';
 const root=document.querySelector('#pilot'),select=document.querySelector('#language');let generation=0;
 const notice=document.querySelector("#save-status");
 // Conserve les saisies non enregistrées jusqu’à une nouvelle tentative d’écriture.
-const pendingAnswers=new Map(),pendingPractice=new Map();
+const pendingAnswers=new Map(),pendingPractice=new Map();let localExamCommands=0;
 const shared=createRuntimeStorage(window.localStorage,window.indexedDB,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
 const prefix=namespace(location.pathname);
 const adapter={getItem:k=>shared.getItem(k.slice(prefix.length)),setItem(){throw Error('Écriture hors transaction interdite');}};
@@ -37,7 +37,7 @@ function showDraftProblem(message){notice.textContent=message;if(!document.query
 function confirmDraftStatus(){if(!pendingPractice.size&&!pendingAnswers.size){notice.textContent='Réponses sauvegardées.';document.getElementById('retry-storage-drafts')?.remove();document.getElementById('export-storage-drafts')?.remove();}}
 async function savePracticeDraft(key,draft){try{const ok=await shared.savePractice(draft.module,draft.kind,draft.id,draft.value);if(!ok)throw Error('Écriture refusée');if(pendingPractice.get(key)===draft)pendingPractice.delete(key);confirmDraftStatus();return true;}catch(e){showDraftProblem('Réponse non enregistrée : '+e.message);return false;}}
 async function saveExamInput(draft){try{const ok=await shared.saveExamDraft(draft.module,'exam',draft.id,draft.value,draft.generation);if(!ok)throw Error('Écriture refusée');if(pendingAnswers.get(draft.id)===draft)pendingAnswers.delete(draft.id);confirmDraftStatus();rememberExam();return true;}catch(e){showDraftProblem('Réponse non enregistrée : '+e.message);return false;}}
-/* Relie le champ de réponse à sa sauvegarde. */ function bindAnswer(input,m,kind,id){const key=JSON.stringify([m,kind,id]);input.value=pendingPractice.get(key)?.value??store.get(m,kind,id);input.addEventListener('input',()=>{const draft={module:m,kind,id,value:input.value};pendingPractice.set(key,draft);notice.textContent='Sauvegarde en cours…';savePracticeDraft(key,draft);});}
+/* Relie le champ de réponse à sa sauvegarde. */ function bindAnswer(input,m,kind,id){const key=JSON.stringify([m,kind,id]);input.dataset.practiceId=id;input.value=pendingPractice.get(key)?.value??store.get(m,kind,id);input.addEventListener('input',()=>{const draft={module:m,kind,id,value:input.value};pendingPractice.set(key,draft);notice.textContent='Sauvegarde en cours…';savePracticeDraft(key,draft);});}
 function el(parent,tag,text=''){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e;}
 function button(parent,text,fn){const b=el(parent,'button',text);b.type='button';if(['Vérifier','Voir un exemple','Terminer l’examen','Réessayer'].includes(text)||text.startsWith('Accéder au module'))b.classList.add('primary');b.onclick=fn;return b;}
 let voiceChoice={},readingAid=true;const orders=new Map();let recognition=null;
@@ -61,17 +61,19 @@ function examContentSignature(){const m=store.activeExam();if(!m||m==='!corrupt'
 const progressionSignature=()=>JSON.stringify([...store.earned()].filter(k=>k.startsWith('official:')).sort());
 let observedExam=examSignature(),observedContent=examContentSignature(),observedProgress=progressionSignature();
 function rememberExam(){observedExam=examSignature();observedContent=examContentSignature();observedProgress=progressionSignature();}
-function syncExam(){try{if(shared.indexed&&shared.blocked){render();return;}if(examSignature()!==observedExam||examContentSignature()!==observedContent||progressionSignature()!==observedProgress){if(pendingAnswers.size||pendingPractice.size){notice.textContent='Modification dans un autre onglet : exporte les réponses non sauvegardées avant de recharger.';if(!root.querySelector('[data-draft-export]')){const b=button(root,'Exporter mes brouillons',()=>downloadStorageCopy({exam:[...pendingAnswers.values()],practice:[...pendingPractice.values()]},'brouillons-non-confirmes'));b.dataset.draftExport='1';}return;}render();}}catch(e){notice.textContent=e.message;}}
+function syncExam(){if(localExamCommands)return;try{if(shared.indexed&&shared.blocked){render();return;}if(examSignature()!==observedExam||examContentSignature()!==observedContent||progressionSignature()!==observedProgress){if(pendingAnswers.size||pendingPractice.size){notice.textContent='Modification dans un autre onglet : exporte les réponses non sauvegardées avant de recharger.';if(!root.querySelector('[data-draft-export]')){const b=button(root,'Exporter mes brouillons',()=>downloadStorageCopy({exam:[...pendingAnswers.values()],practice:[...pendingPractice.values()]},'brouillons-non-confirmes'));b.dataset.draftExport='1';}return;}render();}}catch(e){notice.textContent=e.message;}}
 function refreshRuntime(){if(shared.indexed)shared.refresh().then(syncExam).catch(()=>syncExam());else syncExam();}
 shared.subscribe(syncExam);window.addEventListener('storage',e=>{if(shared.indexed||e.key===null||e.key===prefix+'lingua-pilot-v1')refreshRuntime();});
-window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPractice.size||(shared.indexed&&shared.pending())){e.preventDefault();e.returnValue='';}});window.addEventListener('pageshow',refreshRuntime);window.addEventListener('focus',refreshRuntime);if(shared.indexed)notice.textContent='Sauvegarde IndexedDB active sur develop.';render();
+window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPractice.size||shared.pending()){e.preventDefault();e.returnValue='';}});window.addEventListener('pageshow',refreshRuntime);window.addEventListener('focus',refreshRuntime);if(shared.indexed)notice.textContent='Sauvegarde IndexedDB active sur develop.';render();
 
 /* Construit l’interface de passage de l’examen. */ function examUI(panel,m,isBlock=false){
  // Chaque commande prépare uniquement une mutation. Les effets DOM et l'effacement des brouillons attendent le commit.
  let busy=false;
  const command=(parent,text,prepare,confirmText)=>button(parent,text,async()=>{
-   if(busy||!parent.isConnected)return;if(confirmText&&!window.confirm(confirmText))return;busy=true;panel.inert=true;
-   try{const effect=await locked(tx=>parent.isConnected?prepare(tx):false);panel.inert=false;if(typeof effect==='function'){rememberExam();effect();}else if(effect===false){if(shared.blocked){render();return;}if(pendingAnswers.size)showDraftProblem('Action non enregistrée. Réessaie sans quitter la page.');else notice.textContent='Action non enregistrée. Réessaie sans quitter la page.';}}finally{panel.inert=false;busy=false;}
+   if(busy||!parent.isConnected)return;if(confirmText&&!window.confirm(confirmText))return;busy=true;localExamCommands++;
+   // Neutralise également les champs natifs : inert seul ne signale pas toujours leur indisponibilité.
+   const restoreControls=lockExamControls(panel);
+   try{const effect=await locked(tx=>parent.isConnected?prepare(tx):false);restoreControls();if(typeof effect==='function'){rememberExam();effect();}else if(effect===false){if(shared.blocked){render();return;}if(pendingAnswers.size)showDraftProblem('Action non enregistrée. Réessaie sans quitter la page.');else notice.textContent='Action non enregistrée. Réessaie sans quitter la page.';}}finally{restoreControls();busy=false;localExamCommands--;if(!localExamCommands)refreshRuntime();}
  });
  if(!shared.lockSupported){el(panel,'p','Les examens nécessitent un navigateur récent compatible avec Web Locks.');return;}
  if(!store.examFinished(m.id)&&store.activeExam()!==m.id){el(panel,'h2','Avant de commencer');el(panel,'p','Les cours seront verrouillés jusqu’à la fin ou l’abandon. Tu peux quitter et reprendre tes réponses.');el(panel,'p',`${m.exam.length} questions · 6 compétences · seuil global 80 %, grammaire 75 %, autres compétences 60 %.`);command(panel,'Commencer l’examen',tx=>tx.beginExam(m.id)?()=>render():false);return;}
@@ -83,7 +85,7 @@ window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPracti
  const responses=Object.fromEntries(m.exam.map(a=>[a.id,store.get(m.id,'exam',a.id)]));
  // Ne retire aucun brouillon de la mémoire avant la validation effective de la transaction.
  function flushPending(tx){const staged=[];for(const [id,p] of pendingAnswers){if(p.module!==m.id||p.generation!==generation||!tx.set(m.id,'exam',id,p.value,generation))return null;staged.push([id,p]);}return staged;}
- function confirmDrafts(staged){for(const [id,p] of staged)if(pendingAnswers.get(id)===p)pendingAnswers.delete(id);confirmDraftStatus();}
+ function confirmDrafts(staged){for(const [id,p] of staged)if(pendingAnswers.get(id)===p)pendingAnswers.delete(id);if(staged.length)confirmDraftStatus();}
  command(panel,'Réessayer la sauvegarde',tx=>{const staged=flushPending(tx);return staged?()=>{confirmDrafts(staged);notice.textContent='Réponses sauvegardées.';}:false;});
  el(panel,'p',(isBlock?'Bilan cumulatif. ':'Examen du module. ')+'Productions guidées : le contenu de la transcription est évalué, pas la prononciation.');
  el(panel,'h2',isBlock?'Bilan des modules 1 à 5':'Examen du module');const progress=el(panel,'progress');progress.className='exam-progress';progress.max=6;progress.setAttribute('aria-label','Progression dans les compétences de l’examen');const controls=el(panel,'nav'),form=el(panel,'div'),result=el(panel,'div');controls.className='exam-controls';controls.setAttribute('aria-label','Navigation de l’examen');

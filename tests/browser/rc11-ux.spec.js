@@ -7,10 +7,13 @@ for(const lang of ['pt-BR','es','en','ja']) test('RC11.4 navigation accessible '
  await expect(nav.getByRole('button',{name:'Compréhension écrite',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.getByRole('heading',{name:'Compréhension écrite — 20 pts'})).toBeFocused();
  await nav.getByRole('button',{name:'Vocabulaire',exact:true}).click();
+ await expect(nav.getByRole('button',{name:'Vocabulaire',exact:true})).toHaveAttribute('aria-pressed','true');
  await page.locator('[data-exam-id]').first().fill('test');
  await expect(page.locator('.exam-count')).toContainText('1 / 42');
  await nav.getByRole('button',{name:'Grammaire',exact:true}).click();
+ await expect(nav.getByRole('button',{name:'Grammaire',exact:true})).toHaveAttribute('aria-pressed','true');
  await nav.getByRole('button',{name:'Vocabulaire',exact:true}).click();
+ await expect(nav.getByRole('button',{name:'Vocabulaire',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('[data-exam-id]').first()).toHaveValue('test');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
 });

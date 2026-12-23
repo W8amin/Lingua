@@ -5,10 +5,12 @@ async function stored(page){return page.evaluate(async()=>{const {createIndexedP
 async function begin(page){await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();await expect(page.locator('[data-exam-id]').first()).toBeVisible();}
 test('develop IndexedDB : écrans, examen, concurrence, reprise et preuve',async({page,context})=>{
  test.setTimeout(120000);
- await page.addInitScript(()=>{if(!localStorage.getItem('lingua-dev:lingua23completed'))localStorage.setItem('lingua-dev:lingua23completed','2');});
+ await page.addInitScript(()=>{Math.random=()=>0.999999;if(!localStorage.getItem('lingua-dev:lingua23completed'))localStorage.setItem('lingua-dev:lingua23completed','2');});
  await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
- await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();await page.locator('main input').first().fill('essai IndexedDB');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
- await page.reload();await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(page.locator('main input').first()).toHaveValue('essai IndexedDB');
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();const field=page.locator('main input[data-practice-id]').first(),practiceId=await field.getAttribute('data-practice-id');expect(practiceId).toBeTruthy();await field.fill('essai IndexedDB');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+ // Vérifie la donnée réellement commitée et non seulement un message de succès.
+ const savedPractice=JSON.parse((await stored(page))['lingua-pilot-v1']);expect(savedPractice.answers[JSON.stringify(['pt-BR-A1-1','practice',practiceId])]).toBe('essai IndexedDB');
+ await page.reload();await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(page.locator('main input[data-practice-id]').first()).toHaveAttribute('data-practice-id',practiceId);await expect(page.locator('main input[data-practice-id]').first()).toHaveValue('essai IndexedDB');
  const other=await context.newPage();await other.goto(path+'pilot.html?lang=ja');await expect(other.locator('#save-status')).toContainText('IndexedDB active');
  await begin(page);await expect(other.locator('#language')).toBeDisabled();await page.locator('[data-exam-id]').first().fill('brouillon');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
  await page.getByRole('button',{name:'Suspendre l’examen'}).click();await expect(other.getByRole('heading',{name:'Examen suspendu'})).toBeVisible();
