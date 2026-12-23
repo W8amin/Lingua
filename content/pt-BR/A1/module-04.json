@@ -1944,7 +1944,7 @@
       "answers": [
         "Peço peixe. Pago com cartão."
       ],
-      "explanation": "Peço : demander/commander ; pago : payer.",
+      "explanation": "Peço : demander/commander ; pago : payer. Pagar no cartão est courant au Brésil, comme pagar com cartão.",
       "units": [
         [
           "Peço peixe",
@@ -1952,7 +1952,9 @@
         ],
         [
           "Pago com cartão",
-          "Eu pago com cartão"
+          "Eu pago com cartão",
+          "Pago no cartão",
+          "Eu pago no cartão"
         ]
       ]
     },

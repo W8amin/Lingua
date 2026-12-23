@@ -1,0 +1,24 @@
+# Depuis RC11 Recovery : aucun fichier à supprimer.
+# Depuis V0.79.7 (archive de référence), fichiers absents de V0.80 :
+content/en/catalog.json
+content/en/context54.js
+content/en/pedagogy57.js
+content/en/secretContext54.js
+content/en/tracks52.js
+content/es/catalog.json
+content/es/context54.js
+content/es/pedagogy57.js
+content/es/secretContext54.js
+content/es/tracks52.js
+content/manifest.json
+content/pilot/en.json
+content/pilot/es.json
+content/pilot/ja.json
+content/pilot/pt-BR.json
+content/pt-BR/catalog.json
+content/pt-BR/context54.js
+content/pt-BR/pedagogy57.js
+content/pt-BR/secretContext54.js
+content/pt-BR/tracks52.js
+tests/catalog.js
+tests/content.js

@@ -1909,7 +1909,7 @@
         "My name is Mia. I am from France. I live in Lyon. I speak French.",
         "I am called Mia. I am from France. I live in Lyon. I speak French."
       ],
-      "explanation": "Réponse attendue : My name is Mia. I'm from France. I live in Lyon. I speak French.",
+      "explanation": "Réponse attendue : My name is Mia. I'm from France. I live in Lyon. I speak French. Come from et be from expriment ici la provenance.",
       "units": [
         [
           "My name is Mia",
@@ -1917,7 +1917,8 @@
         ],
         [
           "I'm from France",
-          "I am from France"
+          "I am from France",
+          "I come from France"
         ],
         [
           "I live in Lyon"

@@ -2136,7 +2136,7 @@
       "answers": [
         "Voy a la estación. Tomo un taxi."
       ],
-      "explanation": "Réponse de référence : Voy a la estación. Tomo un taxi. Estar situe un lieu identifié ; a indique la destination et de la provenance. Vérifie les deux phrases séparément.",
+      "explanation": "Réponse de référence : Voy a la estación. Tomo un taxi. Estar situe un lieu identifié ; a indique la destination et de la provenance. Vérifie les deux phrases séparément. En Espagne, coger un taxi est courant ; tomar est préférable dans plusieurs pays latino-américains.",
       "units": [
         [
           "Voy a la estación",
@@ -2144,7 +2144,9 @@
         ],
         [
           "Tomo un taxi",
-          "Yo tomo un taxi"
+          "Yo tomo un taxi",
+          "Cojo un taxi",
+          "Yo cojo un taxi"
         ]
       ]
     },

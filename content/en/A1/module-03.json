@@ -1755,11 +1755,13 @@
       "answers": [
         "I wake up at eight. I read in the evening."
       ],
-      "explanation": "Wake up = se réveiller ; in the evening = le soir.",
+      "explanation": "Wake up = se réveiller ; in the evening = le soir. At introduit une heure précise ; huit peut s’écrire eight ou 8.",
       "units": [
         [
           "I wake up at eight",
-          "I wake up at eight o’clock"
+          "I wake up at eight o’clock",
+          "I wake up at 8",
+          "I wake up at 8 o’clock"
         ],
         [
           "I read in the evening"

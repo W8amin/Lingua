@@ -11945,7 +11945,7 @@
     "module": "ja-A1-4",
     "id": "ja4-e31",
     "section": "writing",
-    "prompt": "Écris en japonais : J’adore le poisson. Je prends des ramen.",
+    "prompt": "Écris en japonais : J’adore le poisson. Au restaurant, je choisis des ramen.",
     "answers": [
       "魚が大好きです。ラーメンにします。",
       "さかながだいすきです。ラーメンにします。"

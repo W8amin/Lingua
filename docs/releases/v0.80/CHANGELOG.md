@@ -42,3 +42,6 @@ JA4/JA5 et corrections JA1–5, 96 transformations, variantes explicites et test
 
 ## RC10
 Quatre bilans de 60 questions, tentatives distinctes, variantes et traçabilité thématique.
+
+## 0.80.0 — F4
+F1 : oral PT1 guidé. F2b : dix variantes de rédaction et consigne JA4. F3 : parcours transversal et sauvegarde. F4 : version, cache, métadonnées export et consolidation.

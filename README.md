@@ -127,3 +127,6 @@ Voir docs/reports/v0.80/RECETTE-RC1.md et docs/reports/v0.80/TEST-REPORT-RC1.txt
 RC2 : module PT A1-03, spécialisation masquée au A1, documentation dans docs/. Voir docs/audits/v0.80/AUDIT-PT3.md.
 
 RC3 : module ES A1-03, voir docs/audits/v0.80/AUDIT-ES3.md et docs/reports/v0.80/TEST-REPORT-ES3.txt.
+
+## V0.80.0 — livraison F4
+20 modules A1, 24 examens, 4 langues. Voir docs/releases/v0.80/RELEASE-FINAL.md. Livraison pour recette develop ; certification pédagogique et UX non acquise.
