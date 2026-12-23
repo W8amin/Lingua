@@ -1,0 +1,25 @@
+import {test,expect} from '@playwright/test';
+// Recette native des écrans sur develop : elle ne touche pas aux sauvegardes production.
+const path='/Lingua-dev/';
+async function stored(page){return page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return (await db.snapshot()).data;}finally{db.close();}});}
+async function begin(page){await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();await expect(page.locator('[data-exam-id]').first()).toBeVisible();}
+test('develop IndexedDB : écrans, examen, concurrence, reprise et preuve',async({page,context})=>{
+ test.setTimeout(120000);
+ await page.addInitScript(()=>{if(!localStorage.getItem('lingua-dev:lingua23completed'))localStorage.setItem('lingua-dev:lingua23completed','2');});
+ await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();await page.locator('main input').first().fill('essai IndexedDB');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+ await page.reload();await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(page.locator('main input').first()).toHaveValue('essai IndexedDB');
+ const other=await context.newPage();await other.goto(path+'pilot.html?lang=ja');await expect(other.locator('#save-status')).toContainText('IndexedDB active');
+ await begin(page);await expect(other.locator('#language')).toBeDisabled();await page.locator('[data-exam-id]').first().fill('brouillon');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+ await page.getByRole('button',{name:'Suspendre l’examen'}).click();await expect(other.getByRole('heading',{name:'Examen suspendu'})).toBeVisible();
+ await page.goto(path+'index.html');await expect(page).toHaveURL(/pilot.html/);await page.getByRole('button',{name:'Reprendre mon examen'}).click();await expect(page.locator('[data-exam-id]').first()).toHaveValue('brouillon');
+ const m=await page.evaluate(async()=>await (await fetch('./content/pt-BR/A1/module-01.json')).json());
+ for(const [i,s] of ['vocabulary','grammar','reading','writing','listening','speaking'].entries()){if(i){await page.getByRole('button',{name:'Étape suivante'}).click();await expect(page.getByText('Étape '+(i+1)+' / 6',{exact:true})).toBeVisible();}for(const q of m.exam.filter(q=>q.section===s))await page.locator(`[data-exam-id="${q.id}"]`).fill(q.answers[0]);}
+ await page.getByRole('button',{name:'Terminer l’examen'}).click();await expect(page.getByRole('heading',{name:'Résultat : 100.0/100'})).toBeVisible();await expect(page.getByRole('button',{name:'Accéder au module 2'})).toBeVisible();await expect(other.locator('#language')).toBeEnabled();
+ const data=await stored(page),state=JSON.parse(data['lingua-pilot-v1']);expect(state.earned).toContain('official:pt-BR-A1-1:v1');expect(state.successProofs['pt-BR-A1-1']).toBeTruthy();expect(await page.evaluate(()=>localStorage.getItem('lingua-dev:lingua-pilot-v1'))).toBeNull();
+ await page.getByRole('button',{name:'Accéder au module 2'}).click();await expect(page.getByRole('button',{name:'A1 · Module 2'})).toBeDisabled();
+});
+test('develop IndexedDB : divergence historique bloquée et deux exports préservés',async({page})=>{
+ await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ await page.evaluate(()=>localStorage.setItem('lingua-dev:lingua23completed','3'));await page.reload();await expect(page.getByRole('heading',{name:'Sauvegarde à protéger'})).toBeVisible();await expect(page.getByRole('button',{name:'Exporter la source historique'})).toBeVisible();await expect(page.getByRole('button',{name:'Exporter la source IndexedDB'})).toBeVisible();
+});

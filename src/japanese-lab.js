@@ -1,13 +1,14 @@
 import {strokeGuide} from './services/stroke-guide.js';
 import {groups,matches,choices} from './services/japanese-writing.js';
-/* Construit le laboratoire des écritures japonaises. */ export function japaneseLab(panel,speak,store){
+/* Construit le laboratoire des écritures japonaises. */ export function japaneseLab(panel,speak,store,write=fn=>fn(store)){
  const el=(p,t,v='')=>{const e=document.createElement(t);e.textContent=v;p.append(e);return e};
  const btn=(p,t,f)=>{const b=el(p,'button',t);b.onclick=f;return b};
  let group='hiragana',index=0,mode='study',hints=true,earned=store.earned();
  const nav=el(panel,'nav'),tools=el(panel,'nav'),body=el(panel,'section'),score=el(panel,'p');
  nav.setAttribute('aria-label','Écriture japonaise');tools.setAttribute('aria-label','Mode du laboratoire');score.setAttribute('role','status');
  const update=()=>score.textContent=`XP du laboratoire : ${earned.size*5} (sans effet sur la progression officielle)`;
- const award=(key)=>{store.award(key);earned=store.earned();update()};
+ // Attribue les XP sous le même verrou que les sauvegardes pédagogiques.
+ const award=async key=>{await write(tx=>tx.award(key));earned=store.earned();update();};
  for(const [k,t] of Object.entries({hiragana:'Hiragana',katakana:'Katakana',kanji:'Kanji'})){const b=btn(nav,t,()=>{group=k;index=0;render()});b.dataset.group=k;}
  for(const [k,t] of Object.entries({study:'Lire et écouter',visual:'Reconnaître — lecture',audio:'Reconnaître — son',draw:'Tracer — non noté'})){const b=btn(tools,t,()=>{mode=k;render()});b.dataset.mode=k;}
  const hintButton=btn(tools,'Afficher / masquer les aides',()=>{hints=!hints;render()});

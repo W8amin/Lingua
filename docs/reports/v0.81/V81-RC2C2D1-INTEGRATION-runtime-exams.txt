@@ -1,0 +1,2 @@
+Runtime develop (double Node) : 24/24 examens à 100, réponse ciblée par examen, 24 preuves et récompenses uniques, restauration exacte.
+EXIT_CODE=0
