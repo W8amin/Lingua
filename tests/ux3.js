@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import {answered,completion,readingGroups} from '../src/services/exam-display.js';
+assert.equal(answered('   !'),false);assert.equal(answered('日本'),true);assert.equal(answered('0'),true);assert.equal(completion([{id:'a'},{id:'b'}],{a:'wrong',b:' '}),1);
+for(const lang of ['pt-BR','es','en','ja'])for(const n of [1,2]){const m=JSON.parse(fs.readFileSync(`content/${lang}/A1/module-0${n}.json`));const items=m.exam.filter(a=>a.section==='reading');const groups=readingGroups(items);assert.deepEqual(groups.flatMap(g=>g.items.map(i=>i.activity)),items);for(const g of groups)for(const i of g.items)assert.equal(g.source?g.source+'\n'+i.question:i.question,i.activity.prompt);if(n===1)assert.ok(groups.length<items.length);}
+console.log('UX3: completion and lossless reading grouping across 8 modules OK');
