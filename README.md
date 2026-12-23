@@ -164,3 +164,9 @@ Lorsqu'un ancien client modifie LocalStorage, l'écran « Sauvegarde à protége
 - Aucun effacement de la base ni de LocalStorage. Une base non vide, un fichier technique/invalide, une historique pédagogique invalide ou un examen actif dans l'historique bloquent ce parcours.
 - La sauvegarde importée et l'historique sont archivés dans la transaction ; rechargement requis. Un examen suspendu présent dans l'export peut être repris.
 - Recette locale de transition/rollback avec la version antérieure : `node tools/release-transition-probe.mjs /chemin/vers/RC2.18` depuis la racine RC2.19 (Chromium Playwright installé). Voir l'audit RC2.C.2.D.4.
+
+## Clôture technique de la RC2.19 (sans changement de version applicative)
+
+Le lot de développement IndexedDB est gelé sur develop. Voir `docs/audits/v0.81/AUDIT-INDEXEDDB-CLOSURE.md` pour la matrice des décisions et `docs/releases/v0.81/INDEXEDDB-PRODUCTION-GATE.md` pour les conditions de mise en production. La production reste sur le stockage historique.
+
+Les tests `npm run test:runtime-exams` et `npm run test:volume` utilisent maintenant un double LocalStorage complet (témoin de migration conservé). Un test navigateur vérifie la séparation des deux environnements sur la même origine. Le probe optionnel `node tools/native-quota-probe.mjs` utilise une limite de quota Chromium provoquée et un profil jetable ; si la limite ne provoque pas un rejet, il échoue explicitement, sans certifier la panne de quota réelle. Il n'est pas ajouté à la CI obligatoire.

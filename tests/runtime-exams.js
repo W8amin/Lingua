@@ -2,10 +2,11 @@ import assert from 'node:assert/strict';
 import {createRuntimeStorage} from '../src/services/runtime-storage.js';
 import {pilotStorage,pilotReader} from '../src/services/pilot-storage.js';
 import {idbDouble} from './idb-double.js';
+import {localStorageDouble} from './local-storage-double.js';
 import {officialModules} from '../content/official-exams.js';
 import {blocks} from '../content/cumulative-exams.js';
 import {gradeExam} from '../src/services/pilot-exam.js';
-const runtime=createRuntimeStorage({length:0,key:()=>null,getItem:()=>null},idbDouble(),'/Lingua-dev/',{request:async(n,o,fn)=>fn({name:n})});
+const runtime=createRuntimeStorage(localStorageDouble(),idbDouble(),'/Lingua-dev/',{request:async(n,o,fn)=>fn({name:n})});
 await runtime.initialize();
 const view=pilotReader(()=>runtime.readPilot()),access=tx=>pilotStorage(tx,'/Lingua/');let count=0;
 // Chaque examen emprunte l'adaptateur des écrans : ouverture, réponse ciblée, notation et commit.
