@@ -158,3 +158,9 @@ Lorsqu'un ancien client modifie LocalStorage, l'écran « Sauvegarde à protége
 - Connexions invalidées à la fermeture anormale ou au changement de version : rechargement requis.
 - Cache du shell develop limité à sa version, sans activation forcée ; fermer les onglets pour laisser le nouveau Service Worker prendre le contrôle.
 - Procédure de repli et limites : voir `docs/audits/v0.81/AUDIT-RC2C2D3-RESILIENCE.md`. Aucune bascule production.
+
+## V0.81.0-rc.2.19 — récupération externe develop
+- En cas de disparition IndexedDB avec témoin de migration présent, un export Lingua schema 3 valide peut être vérifié puis restauré explicitement dans une base dont les trois magasins sont vides.
+- Aucun effacement de la base ni de LocalStorage. Une base non vide, un fichier technique/invalide, une historique pédagogique invalide ou un examen actif dans l'historique bloquent ce parcours.
+- La sauvegarde importée et l'historique sont archivés dans la transaction ; rechargement requis. Un examen suspendu présent dans l'export peut être repris.
+- Recette locale de transition/rollback avec la version antérieure : `node tools/release-transition-probe.mjs /chemin/vers/RC2.18` depuis la racine RC2.19 (Chromium Playwright installé). Voir l'audit RC2.C.2.D.4.

@@ -108,14 +108,14 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   const protectedRuntime=allKeys&&prefix==='lingua-dev:', witness=prefix+'indexed-runtime-established';
   let invalidated=false;
   let opening, dbConnection;
-  function open(){
+  function open(allowMissing=false){
     if(invalidated)return Promise.reject(Error("Connexion IndexedDB invalidée : recharge Língua."));
     if(opening)return opening;
     opening=new Promise((resolve,reject)=>{
       if(!idb)return reject(Error('IndexedDB indisponible'));
       const r=idb.open(name,1);let failed=false;
       r.onupgradeneeded=()=>{if(failed){r.transaction?.abort();return;}if(protectedRuntime){
-        try{if(raw.getItem(witness)!==null){failed=true;r.transaction?.abort();reject(Error('IndexedDB disparue : migration historique interdite.'));return;}}catch(e){failed=true;r.transaction?.abort();reject(e);return;}
+        try{if(!allowMissing&&raw.getItem(witness)!==null){failed=true;r.transaction?.abort();reject(Error('IndexedDB disparue : migration historique interdite.'));return;}}catch(e){failed=true;r.transaction?.abort();reject(e);return;}
       }for(const n of ['records','meta','backups'])r.result.createObjectStore(n);};
       r.onblocked=()=>{failed=true;reject(Error('IndexedDB bloquée : ferme les autres onglets'));};
       r.onerror=()=>reject(r.error || Error('Ouverture IndexedDB impossible'));
@@ -327,6 +327,37 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       return {revision:rev,indexed,historical};
     });
   }
+  // Un fichier de progression externe est une source explicite, jamais un diagnostic brut.
+  function previewExternalRecovery(backup){
+    if(!protectedRuntime||raw.getItem(witness)!=='1')throw Error('Récupération externe réservée à une base develop précédemment activée');
+    if(backup?.app!=='Lingua'||backup.schema!==schema||!backup.data||Array.isArray(backup.data)||typeof backup.data!=='object'||!Object.keys(backup.data).length||Object.entries(backup.data).some(([k,v])=>!valid(k,v)))throw Error('Sauvegarde externe invalide : un export Lingua schema 3 est requis');
+    const data=parseBackup(backup),historical=legacySnapshot();
+    // L'historique reste intact, mais un examen éventuellement actif exige une recette supervisée.
+    if(activeExam(historical))throw Error('Examen actif dans la source historique : récupération supervisée nécessaire');
+    return {data,historical,activeExam:activeExam(data)};
+  }
+  // Création autorisée uniquement sur les trois magasins vides. Aucun effacement ni remplacement.
+  async function recoverExternal(preview){
+    if(!preview?.data||!preview.historical)throw Error('Diagnostic externe requis');
+    const verified=previewExternalRecovery({app:'Lingua',schema,data:preview.data});
+    if(!sameLegacy(verified.historical,preview.historical))throw Error('Source historique modifiée : actualise le diagnostic');
+    const records=encode(verified.data);
+    await transact(await open(true),['records','meta','backups'],'readwrite',async tx=>{
+      const store=tx.objectStore('records'),meta=tx.objectStore('meta'),backups=tx.objectStore('backups');
+      const counts=await Promise.all([store,meta,backups].map(s=>request(s.count())));
+      if(counts.some(Boolean))throw Error('IndexedDB non vide : aucune donnée ne sera remplacée');
+      if(raw.getItem(witness)!=='1'||!sameLegacy(verified.historical,legacySnapshot()))throw Error('Source historique modifiée : actualise le diagnostic');
+      const at=new Date().toISOString();
+      writeDiff(store,new Map(),records);
+      backups.put({schema,at,data:verified.historical},'before-migration');
+      backups.put({schema,at,data:verified.data},'initial');
+      backups.put({schema,at,data:verified.data},'external-recovery');
+      meta.put({revision:1,migratedAt:at,recoveredAt:at},'state');
+    });
+    baseline=verified.historical;baselineEpoch=0;
+    try{assertLegacyUnchanged();}catch{throw Error('Sauvegarde externe enregistrée, mais source historique modifiée : recharge Língua.');}
+    return 1;
+  }
   // Export de diagnostic indépendant du marqueur et du décodage, jamais importé comme progression.
   async function rawDiagnostic(){
     requireReconciliation();
@@ -337,5 +368,5 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   async function readBackup(key){return run(['backups'],'readonly',tx=>request(tx.objectStore('backups').get(key)));}
   function close(){dbConnection?.close();dbConnection=undefined;opening=undefined;}
-  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,rawDiagnostic,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
+  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,rawDiagnostic,previewExternalRecovery,recoverExternal,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
 }

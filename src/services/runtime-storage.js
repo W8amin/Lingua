@@ -128,8 +128,25 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
       blocked=Error('Réconciliation enregistrée : recharge Língua.');publish();return true;
     })).finally(()=>{writePending--;});
   }
+  // Le diagnostic est conservé en mémoire et ne peut pas être remplacé entre lecture et confirmation.
+  let externalPreview;
+  function previewExternalRecovery(backup){return enqueue(()=>lock.run(()=>{
+    if(!blocked||cache)throw Error('Récupération externe réservée à une initialisation bloquée');
+    externalPreview=undefined;
+    const preview=backend.previewExternalRecovery(backup);
+    externalPreview=preview;
+    return {keys:Object.keys(preview.data).length,activeExam:preview.activeExam, historicalKeys:Object.keys(preview.historical).length};
+  }));}
+  function recoverExternal(){
+    writePending++;return enqueue(()=>lock.run(async()=>{
+      if(!blocked||cache||!externalPreview)throw Error('Diagnostic externe requis');
+      const preview=externalPreview;externalPreview=undefined;
+      revision=await backend.recoverExternal(preview);
+      blocked=Error('Sauvegarde externe enregistrée : recharge Língua.');publish();return true;
+    })).finally(()=>{writePending--;});
+  }
   function close(){channel?.close();backend.close();listeners.clear();}
   return {indexed:true,lockSupported:lock.supported,initialize,keys,getItem,readPilot,get revision(){return revision},get blocked(){return blocked},
     setItem(){throw Error('Utilise une sauvegarde asynchrone')},removeItem(){throw Error('Suppression directe interdite')},setItemAsync,savePractice,saveExamDraft,recordReview,withPilotWrite,refresh,subscribe,snapshotCached,snapshotFresh,checkpoint,read,restore,reset:options=>restore({},options),
-    pending:()=>writePending,emergencyCopies,rawDiagnostic:()=>backend.rawDiagnostic(),previewReconciliation,reconcile,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};
+    pending:()=>writePending,emergencyCopies,rawDiagnostic:()=>backend.rawDiagnostic(),previewReconciliation,reconcile,previewExternalRecovery,recoverExternal,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};
 }

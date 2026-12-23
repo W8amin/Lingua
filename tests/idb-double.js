@@ -20,7 +20,7 @@ export function idbDouble(){
     function req(fn){const r={};if(aborted||finished)throw Error('Transaction inactive');pending++;const execute=()=>setImmediate(()=>{if(aborted||finished)return;try{r.result=fn();r.onsuccess?.();}catch(e){r.error=e;tx.error=e;r.onerror?.();tx.abort();}finally{pending--;idle();}});if(active)execute();else queued.push(execute);return r;}
     const previous=db.queue;db.queue=new Promise(r=>release=r);previous.then(()=>{active=true;staged=new Map(names.map(k=>[k,structuredClone(db.stores.get(k))]));if(aborted)finish(false);else{queued.forEach(fn=>fn());idle()}});return tx;
    }};
-   if(fresh)r.onupgradeneeded?.();r.onsuccess?.();
+   if(fresh){let aborted=false;r.transaction={abort(){aborted=true;}};r.onupgradeneeded?.();if(aborted){databases.delete(name);r.error=Error('Upgrade annulé');r.onerror?.();return;}}r.onsuccess?.();
   });return r;
  }};return api;
 }

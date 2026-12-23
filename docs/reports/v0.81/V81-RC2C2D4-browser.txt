@@ -1,0 +1,39 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.19 test:browser
+> node node_modules/@playwright/test/cli.js test --grep develop récupération externe --workers=3
+
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 3 workers
+
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 [compact] › tests/browser/external-recovery.spec.js:93:1 › develop récupération externe : fichier réel, confirmation, archives et reprise (3.1s)
+  ✓  2 [mobile] › tests/browser/external-recovery.spec.js:93:1 › develop récupération externe : fichier réel, confirmation, archives et reprise (3.2s)
+  ✓  1 [desktop] › tests/browser/external-recovery.spec.js:93:1 › develop récupération externe : fichier réel, confirmation, archives et reprise (3.2s)
+  ✓  4 [compact] › tests/browser/external-recovery.spec.js:161:1 › develop récupération externe : examen suspendu restauré et verrou conservé (2.6s)
+  ✓  5 [mobile] › tests/browser/external-recovery.spec.js:161:1 › develop récupération externe : examen suspendu restauré et verrou conservé (2.7s)
+  ✓  6 [desktop] › tests/browser/external-recovery.spec.js:161:1 › develop récupération externe : examen suspendu restauré et verrou conservé (3.0s)
+  ✓  7 [compact] › tests/browser/external-recovery.spec.js:192:1 › develop récupération externe : base non vide jamais remplacée (1.2s)
+  ✓  8 [mobile] › tests/browser/external-recovery.spec.js:192:1 › develop récupération externe : base non vide jamais remplacée (1.5s)
+  ✓  9 [desktop] › tests/browser/external-recovery.spec.js:192:1 › develop récupération externe : base non vide jamais remplacée (1.3s)
+
+  9 passed (10.1s)
+
+To open last HTML report run:
+
+  npx playwright show-report
+
+EXIT=0

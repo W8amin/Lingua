@@ -51,5 +51,30 @@ export function storageFailure(container,storage,error){
       }catch(e){status.textContent=e.message;}finally{diagnostic.disabled=false;}
     };
   }
+  // Le fichier doit être sélectionné et confirmé explicitement ; le service refuse toute base non vide.
+  if(storage.indexed&&storage.lockSupported&&storage.previewExternalRecovery&&/IndexedDB disparue|sans marqueur/.test(error?.message||'')){
+    const section=document.createElement('section'), heading=document.createElement('h3');
+    heading.textContent='Récupérer une sauvegarde externe';section.append(heading);
+    const help=document.createElement('p');help.textContent='Uniquement si la base IndexedDB est vide. Choisis un export JSON Lingua valide. Les données plus récentes que ce fichier ne pourront pas être récupérées.';section.append(help);
+    const picker=document.createElement('input');picker.type='file';picker.accept='.json,application/json';picker.setAttribute('aria-label','Sauvegarde externe JSON');section.append(picker);
+    const previewButton=document.createElement('button');previewButton.type='button';previewButton.textContent='Vérifier la sauvegarde externe';section.append(previewButton);
+    const result=document.createElement('p');result.setAttribute('role','status');section.append(result);
+    const accept=document.createElement('button');accept.type='button';accept.textContent='Restaurer la sauvegarde externe';accept.disabled=true;section.append(accept);
+    picker.onchange=()=>{accept.disabled=true;result.textContent='';};
+    previewButton.onclick=async()=>{
+      accept.disabled=true;picker.disabled=true;previewButton.disabled=true;
+      try{
+        const file=picker.files?.[0];if(!file||file.size>64*1024*1024)throw Error('Fichier absent ou trop volumineux (64 Mio maximum)');
+        const preview=await storage.previewExternalRecovery(JSON.parse(await file.text()));
+        result.textContent=preview.keys+' clés valides · '+preview.historicalKeys+' clés historiques conservées'+(preview.activeExam?' · examen à reprendre':'');accept.disabled=false;
+      }catch(e){result.textContent=e.message;}finally{picker.disabled=false;previewButton.disabled=false;}
+    };
+    accept.onclick=async()=>{
+      if(!window.confirm('Restaurer ce fichier dans la base vide ? La progression postérieure à cet export ne sera pas récupérable.'))return;
+      picker.disabled=true;previewButton.disabled=true;accept.disabled=true;
+      try{await storage.recoverExternal();result.textContent='Sauvegarde externe enregistrée. Recharge Língua pour reprendre.';}
+      catch(e){result.textContent=e.message;picker.disabled=false;previewButton.disabled=false;}
+    };container.append(section);
+  }
   const retry=document.createElement('button');retry.type='button';retry.textContent='Recharger';retry.onclick=()=>location.reload();container.append(retry);
 }
