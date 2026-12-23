@@ -1,0 +1,4 @@
+# Contre-audit RC10
+56 commandes Node réussies ; 32 cas indépendants réussis ; 4 bilans de référence à 100.
+Corrections : variantes ciblées, chiffres japonais, doublon dîner, remplacement de 出身 et 注文します, quatre nouvelles situations grammaticales combinées, références aux modules pour 240 questions, verrouillage des tentatives notées et remise à zéro explicite, recommandations de révision de secours.
+Limites : traçabilité thématique et non preuve exhaustive des prérequis ; explications grammaticales encore inégales ; diversité des contextes partiellement renforcée ; variantes non exhaustives. Les tentatives réutilisent les mêmes questions ; historique conservé, corrections détaillées visibles immédiatement après notation mais pas reconstituées après navigation. Pas de validation native indépendante ni de note UX/pédagogique certifiée. Playwright non exécuté (unknown command test), syntaxe vérifiée. GO recette develop, pas de fusion main.

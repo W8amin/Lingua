@@ -1,0 +1,222 @@
+[
+  {
+    "id": "en-A1-1",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 36,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 6,
+    "score": null
+  },
+  {
+    "id": "en-A1-2",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 18,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 6,
+    "score": null
+  },
+  {
+    "id": "en-A1-3",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 36,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 10,
+    "score": null
+  },
+  {
+    "id": "en-A1-4",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 36,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 7,
+    "score": null
+  },
+  {
+    "id": "en-A1-5",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 36,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 5,
+    "score": null
+  },
+  {
+    "id": "es-A1-1",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 42,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 6,
+    "score": null
+  },
+  {
+    "id": "es-A1-2",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 21,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 9,
+    "score": null
+  },
+  {
+    "id": "es-A1-3",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 63,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 9,
+    "score": null
+  },
+  {
+    "id": "es-A1-4",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 49,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 7,
+    "score": null
+  },
+  {
+    "id": "es-A1-5",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 42,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 8,
+    "score": null
+  },
+  {
+    "id": "ja-A1-1",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 12,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 10,
+    "score": null
+  },
+  {
+    "id": "ja-A1-2",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 12,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 5,
+    "score": null
+  },
+  {
+    "id": "ja-A1-3",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 24,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 9,
+    "score": null
+  },
+  {
+    "id": "ja-A1-4",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 24,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 8,
+    "score": null
+  },
+  {
+    "id": "ja-A1-5",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 24,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 6,
+    "score": null
+  },
+  {
+    "id": "pt-BR-A1-1",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 54,
+    "readingSources": 2,
+    "openPractice": 10,
+    "shortCorrections": 8,
+    "score": null
+  },
+  {
+    "id": "pt-BR-A1-2",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 24,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 9,
+    "score": null
+  },
+  {
+    "id": "pt-BR-A1-3",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 42,
+    "readingSources": 2,
+    "openPractice": 2,
+    "shortCorrections": 8,
+    "score": null
+  },
+  {
+    "id": "pt-BR-A1-4",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 36,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 7,
+    "score": null
+  },
+  {
+    "id": "pt-BR-A1-5",
+    "lessons": 7,
+    "vocab": 48,
+    "exam": 42,
+    "lab": 36,
+    "readingSources": 2,
+    "openPractice": 0,
+    "shortCorrections": 5,
+    "score": null
+  }
+]

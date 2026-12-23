@@ -1,0 +1,1199 @@
+[
+  {
+    "module": "en-A1-1",
+    "id": "en-audit-v1-fr",
+    "prompt": "Traduis en français : Tomorrow",
+    "reference": "demain",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "en-audit-v2-fr",
+    "prompt": "Traduis en français : Now",
+    "reference": "maintenant",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "en-audit-v3-fr",
+    "prompt": "Traduis en français : Water",
+    "reference": "eau",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "en-audit-v4-fr",
+    "prompt": "Traduis en français : Book",
+    "reference": "livre",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "en-audit-v5-fr",
+    "prompt": "Traduis en français : Country",
+    "reference": "pays",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "exam-v6",
+    "prompt": "Traduis en anglais : de rien",
+    "reference": "You're welcome",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "exam-v7",
+    "prompt": "Traduis en anglais : bonne nuit",
+    "reference": "Good night",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "exam-v8",
+    "prompt": "Traduis en anglais : emploi",
+    "reference": "Job",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "exam-v9",
+    "prompt": "Traduis en anglais : ville",
+    "reference": "City",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-1",
+    "id": "exam-v10",
+    "prompt": "Traduis en anglais : à plus tard",
+    "reference": "See you later",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "v80-ev0",
+    "prompt": "Traduis en français : a nephew",
+    "reference": "un neveu",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "v80-ev1",
+    "prompt": "Traduis en français : a niece",
+    "reference": "une nièce",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "v80-ev3",
+    "prompt": "Traduis en français : a wife",
+    "reference": "une épouse",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "v80-ev4",
+    "prompt": "Traduis en français : a husband",
+    "reference": "un mari",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "en-audit-m2-v7-target",
+    "prompt": "Traduis en anglais : sympathique",
+    "reference": "friendly",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "en-audit-m2-v8-target",
+    "prompt": "Traduis en anglais : ensemble",
+    "reference": "together",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-2",
+    "id": "en-audit-m2-v9-target",
+    "prompt": "Traduis en anglais : célibataire",
+    "reference": "single",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-1",
+    "prompt": "Traduis en anglais : se réveiller",
+    "reference": "wake up",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-2",
+    "prompt": "Traduis en anglais : dîner",
+    "reference": "have dinner",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-3",
+    "prompt": "Traduis en anglais : étudier",
+    "reference": "study",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-4",
+    "prompt": "Traduis en anglais : terminer",
+    "reference": "finish",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-5",
+    "prompt": "Traduis en anglais : jamais",
+    "reference": "never",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-6",
+    "prompt": "Traduis en français : get dressed",
+    "reference": "s’habiller",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-7",
+    "prompt": "Traduis en français : go home",
+    "reference": "rentrer chez soi",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : walk",
+    "reference": "marcher",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : afternoon",
+    "reference": "après-midi",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-3",
+    "id": "ex-vocabulary-10",
+    "prompt": "Traduis en français : sometimes",
+    "reference": "parfois",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-1",
+    "prompt": "Traduis en anglais : pomme",
+    "reference": "apple",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-2",
+    "prompt": "Traduis en anglais : pain",
+    "reference": "bread",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-3",
+    "prompt": "Traduis en anglais : thé",
+    "reference": "tea",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-4",
+    "prompt": "Traduis en anglais : menu",
+    "reference": "menu",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-6",
+    "prompt": "Traduis en français : rice",
+    "reference": "riz",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-7",
+    "prompt": "Traduis en français : soup",
+    "reference": "soupe",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : bottle",
+    "reference": "bouteille",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-4",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : cash",
+    "reference": "espèces",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-5",
+    "id": "ex-vocabulary-1",
+    "prompt": "Traduis en anglais : arrêt de bus",
+    "reference": "bus stop",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-5",
+    "id": "ex-vocabulary-2",
+    "prompt": "Traduis en anglais : pharmacie",
+    "reference": "pharmacy",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-5",
+    "id": "ex-vocabulary-6",
+    "prompt": "Traduis en français : bridge",
+    "reference": "pont",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-5",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : queue",
+    "reference": "file d'attente",
+    "decision": "enrichie"
+  },
+  {
+    "module": "en-A1-5",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : straight ahead",
+    "reference": "tout droit",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "en-A1-5",
+    "id": "ex-vocabulary-10",
+    "prompt": "Traduis en français : on foot",
+    "reference": "à pied",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v1",
+    "prompt": "Traduis en espagnol : au revoir",
+    "reference": "Adiós",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v2-stab",
+    "prompt": "Traduis en français : Mañana",
+    "reference": "demain",
+    "decision": "enrichie"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v3-stab",
+    "prompt": "Traduis en français : El país",
+    "reference": "le pays",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v4-stab",
+    "prompt": "Traduis en français : El libro",
+    "reference": "le livre",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v5",
+    "prompt": "Traduis en espagnol : de rien",
+    "reference": "De nada",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v7-stab",
+    "prompt": "Traduis en français : El trabajo",
+    "reference": "le travail",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v9",
+    "prompt": "Traduis en espagnol : la ville",
+    "reference": "La ciudad",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-1",
+    "id": "exam-v10",
+    "prompt": "Traduis en espagnol : pardon",
+    "reference": "Perdón",
+    "decision": "enrichie"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev0-reverse",
+    "prompt": "Traduis en espagnol : l’oncle",
+    "reference": "el tío",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev1-reverse",
+    "prompt": "Traduis en espagnol : la tante",
+    "reference": "la tía",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev2-reverse",
+    "prompt": "Traduis en espagnol : le cousin",
+    "reference": "el primo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev3-reverse",
+    "prompt": "Traduis en espagnol : la cousine",
+    "reference": "la prima",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev4-reverse",
+    "prompt": "Traduis en espagnol : le petit-fils",
+    "reference": "el nieto",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev5",
+    "prompt": "Traduis en français : la nieta",
+    "reference": "la petite-fille",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev6",
+    "prompt": "Traduis en français : el marido",
+    "reference": "le mari",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev7",
+    "prompt": "Traduis en français : la esposa",
+    "reference": "l’épouse",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-2",
+    "id": "v80-ev9",
+    "prompt": "Traduis en français : el esposo",
+    "reference": "l’époux",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-1",
+    "prompt": "Traduis en espagnol : se réveiller",
+    "reference": "despertarse",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-2",
+    "prompt": "Traduis en espagnol : dîner",
+    "reference": "cenar",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-3",
+    "prompt": "Traduis en espagnol : tôt",
+    "reference": "temprano",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-4",
+    "prompt": "Traduis en espagnol : l’après-midi",
+    "reference": "la tarde",
+    "decision": "enrichie"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-5",
+    "prompt": "Traduis en espagnol : parfois",
+    "reference": "a veces",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-6",
+    "prompt": "Traduis en français : estudiar",
+    "reference": "étudier",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-7",
+    "prompt": "Traduis en français : dormir",
+    "reference": "dormir",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : después",
+    "reference": "ensuite",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : el sábado",
+    "reference": "le samedi",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-3",
+    "id": "ex-vocabulary-10",
+    "prompt": "Traduis en français : el parque",
+    "reference": "le parc",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-3",
+    "prompt": "Traduis en espagnol : le menu",
+    "reference": "el menú",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-4",
+    "prompt": "Traduis en espagnol : l’addition",
+    "reference": "la cuenta",
+    "decision": "enrichie"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-5",
+    "prompt": "Traduis en espagnol : en espèces",
+    "reference": "en efectivo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-6",
+    "prompt": "Traduis en français : el pollo",
+    "reference": "le poulet",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-7",
+    "prompt": "Traduis en français : las verduras",
+    "reference": "les légumes",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : la salsa",
+    "reference": "la sauce",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : la botella",
+    "reference": "la bouteille",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-4",
+    "id": "ex-vocabulary-10",
+    "prompt": "Traduis en français : la propina",
+    "reference": "le pourboire",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-1",
+    "prompt": "Traduis en espagnol : le coin de rue",
+    "reference": "la esquina",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-2",
+    "prompt": "Traduis en espagnol : le centre",
+    "reference": "el centro",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-3",
+    "prompt": "Traduis en espagnol : la banque",
+    "reference": "el banco",
+    "decision": "enrichie"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-4",
+    "prompt": "Traduis en espagnol : la pharmacie",
+    "reference": "la farmacia",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-5",
+    "prompt": "Traduis en espagnol : le musée",
+    "reference": "el museo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-7",
+    "prompt": "Traduis en français : la ida",
+    "reference": "l’aller",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : la vuelta",
+    "reference": "le retour",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : el andén",
+    "reference": "le quai",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "es-A1-5",
+    "id": "ex-vocabulary-10",
+    "prompt": "Traduis en français : la línea",
+    "reference": "la ligne",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v1",
+    "prompt": "Traduis en japonais : eau",
+    "reference": "水",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v2",
+    "prompt": "Traduis en japonais : livre",
+    "reference": "本",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v3",
+    "prompt": "Traduis en japonais : université",
+    "reference": "大学",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v4",
+    "prompt": "Traduis en japonais : Japon",
+    "reference": "日本",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v5",
+    "prompt": "Traduis en japonais : ami",
+    "reference": "友達",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v6",
+    "prompt": "Traduis en français : 仕事",
+    "reference": "Travail",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v7",
+    "prompt": "Traduis en français : 猫",
+    "reference": "Chat",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v8",
+    "prompt": "Traduis en français : 明日",
+    "reference": "Demain",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v9",
+    "prompt": "Traduis en français : 英語",
+    "reference": "Anglais",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-1",
+    "id": "exam-v10",
+    "prompt": "Traduis en français : 名前",
+    "reference": "Nom",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev3-fr",
+    "prompt": "Traduis en français : 写真",
+    "reference": "une photo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev4-fr",
+    "prompt": "Traduis en français : 同僚",
+    "reference": "un collègue",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev5-fr",
+    "prompt": "Traduis en français : 一緒に",
+    "reference": "ensemble",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev6",
+    "prompt": "Traduis en japonais : mon mari",
+    "reference": "夫",
+    "decision": "enrichie"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev7",
+    "prompt": "Traduis en japonais : ma femme",
+    "reference": "妻",
+    "decision": "enrichie"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev8",
+    "prompt": "Traduis en français : 猫",
+    "reference": "un chat",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-2",
+    "id": "ja80-ev9",
+    "prompt": "Traduis en français : 会社",
+    "reference": "une entreprise",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e1",
+    "prompt": "Traduis en japonais : se coucher",
+    "reference": "寝ます",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e2",
+    "prompt": "Traduis en japonais : rentrer",
+    "reference": "帰ります",
+    "decision": "enrichie"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e3",
+    "prompt": "Traduis en japonais : le déjeuner",
+    "reference": "昼ご飯",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e4",
+    "prompt": "Traduis en japonais : chaque soir",
+    "reference": "毎晩",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e5",
+    "prompt": "Traduis en japonais : le parc",
+    "reference": "公園",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e6",
+    "prompt": "Traduis en français : 月曜日",
+    "reference": "lundi",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e7",
+    "prompt": "Traduis en français : 土曜日",
+    "reference": "samedi",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e8",
+    "prompt": "Traduis en français : よく",
+    "reference": "souvent",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e9",
+    "prompt": "Traduis en français : 音楽",
+    "reference": "la musique",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-3",
+    "id": "ja3-e10",
+    "prompt": "Traduis en français : 新聞",
+    "reference": "le journal",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e1",
+    "prompt": "Traduis en japonais : poisson",
+    "reference": "魚",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e2",
+    "prompt": "Traduis en japonais : œuf",
+    "reference": "卵",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e3",
+    "prompt": "Traduis en japonais : lait",
+    "reference": "牛乳",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e4",
+    "prompt": "Traduis en japonais : menu",
+    "reference": "メニュー",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e5",
+    "prompt": "Traduis en japonais : espèces",
+    "reference": "現金",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e6",
+    "prompt": "Traduis en français : カレー",
+    "reference": "curry",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e7",
+    "prompt": "Traduis en français : そば",
+    "reference": "nouilles soba",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-4",
+    "id": "ja4-e10",
+    "prompt": "Traduis en français : 持ち帰り",
+    "reference": "à emporter",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e1",
+    "prompt": "Traduis en japonais : métro",
+    "reference": "地下鉄",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e2",
+    "prompt": "Traduis en japonais : banque",
+    "reference": "銀行",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e3",
+    "prompt": "Traduis en japonais : droite",
+    "reference": "右",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e4",
+    "prompt": "Traduis en japonais : billet",
+    "reference": "切符",
+    "decision": "enrichie"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e5",
+    "prompt": "Traduis en japonais : entrée",
+    "reference": "入口",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e6",
+    "prompt": "Traduis en français : 自転車",
+    "reference": "vélo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e8",
+    "prompt": "Traduis en français : 隣",
+    "reference": "à côté",
+    "decision": "enrichie"
+  },
+  {
+    "module": "ja-A1-5",
+    "id": "ja5-e10",
+    "prompt": "Traduis en français : 次",
+    "reference": "suivant",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v1",
+    "prompt": "Traduis en portugais : eau",
+    "reference": "Água",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v2",
+    "prompt": "Traduis en portugais : demain",
+    "reference": "Amanhã",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v3",
+    "prompt": "Traduis en portugais : ville",
+    "reference": "Cidade",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v4",
+    "prompt": "Traduis en portugais : argent",
+    "reference": "Dinheiro",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v5",
+    "prompt": "Traduis en portugais : s’il vous plaît",
+    "reference": "Por favor",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v6",
+    "prompt": "Traduis en français : pessoa",
+    "reference": "Personne",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v7",
+    "prompt": "Traduis en français : pouco",
+    "reference": "Peu",
+    "decision": "enrichie"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v8",
+    "prompt": "Traduis en français : agora",
+    "reference": "Maintenant",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-1",
+    "id": "exam-v9",
+    "prompt": "Traduis en français : comida",
+    "reference": "Nourriture",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev0-reverse",
+    "prompt": "Traduis en portugais : le petit-fils",
+    "reference": "o neto",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev1-reverse",
+    "prompt": "Traduis en portugais : la tante",
+    "reference": "a tia",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev2-reverse",
+    "prompt": "Traduis en portugais : le couple",
+    "reference": "o casal",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev3-reverse",
+    "prompt": "Traduis en portugais : la voisine",
+    "reference": "a vizinha",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev4",
+    "prompt": "Traduis en français : a esposa",
+    "reference": "l’épouse",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev5",
+    "prompt": "Traduis en français : sete",
+    "reference": "sept",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev6",
+    "prompt": "Traduis en français : sem",
+    "reference": "sans",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev7",
+    "prompt": "Traduis en français : a foto",
+    "reference": "la photo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev8",
+    "prompt": "Traduis en français : solteiro",
+    "reference": "célibataire",
+    "decision": "enrichie"
+  },
+  {
+    "module": "pt-BR-A1-2",
+    "id": "v80-ev9-reverse",
+    "prompt": "Traduis en portugais : le cousin",
+    "reference": "o primo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-2",
+    "prompt": "Traduis en portugais : tôt",
+    "reference": "cedo",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-3",
+    "prompt": "Traduis en portugais : tard",
+    "reference": "tarde",
+    "decision": "enrichie"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-4",
+    "prompt": "Traduis en portugais : toujours",
+    "reference": "sempre",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-5",
+    "prompt": "Traduis en portugais : généralement",
+    "reference": "geralmente",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-6",
+    "prompt": "Traduis en français : às vezes",
+    "reference": "parfois",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-7",
+    "prompt": "Traduis en français : nunca",
+    "reference": "jamais",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-8",
+    "prompt": "Traduis en français : todos os dias",
+    "reference": "tous les jours",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-9",
+    "prompt": "Traduis en français : a hora",
+    "reference": "l’heure",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-3",
+    "id": "ex-vocabulary-10",
+    "prompt": "Traduis en français : o minuto",
+    "reference": "la minute",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-1",
+    "prompt": "Traduis en portugais : le pain",
+    "reference": "o pão",
+    "decision": "enrichie"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-2",
+    "prompt": "Traduis en portugais : le riz",
+    "reference": "o arroz",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-3",
+    "prompt": "Traduis en portugais : le poulet",
+    "reference": "o frango",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-6",
+    "prompt": "Traduis en français : o peixe",
+    "reference": "le poisson",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-7",
+    "prompt": "Traduis en français : a sopa",
+    "reference": "la soupe",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-8",
+    "prompt": "Traduis en français : a sobremesa",
+    "reference": "le dessert",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-9",
+    "prompt": "Traduis en français : a xícara",
+    "reference": "la tasse",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-4",
+    "id": "exam-vocabulary-10",
+    "prompt": "Traduis en français : o preço",
+    "reference": "le prix",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-1",
+    "prompt": "Traduis en portugais : l’avenue",
+    "reference": "a avenida",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-2",
+    "prompt": "Traduis en portugais : le coin de rue",
+    "reference": "a esquina",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-3",
+    "prompt": "Traduis en portugais : la pharmacie",
+    "reference": "a farmácia",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-6",
+    "prompt": "Traduis en français : a ponte",
+    "reference": "le pont",
+    "decision": "traduction courte conservée"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-8",
+    "prompt": "Traduis en français : o metrô",
+    "reference": "le métro",
+    "decision": "enrichie"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-9",
+    "prompt": "Traduis en français : a saída",
+    "reference": "la sortie",
+    "decision": "enrichie"
+  },
+  {
+    "module": "pt-BR-A1-5",
+    "id": "exam-vocabulary-10",
+    "prompt": "Traduis en français : atrás de",
+    "reference": "derrière",
+    "decision": "traduction courte conservée"
+  }
+]

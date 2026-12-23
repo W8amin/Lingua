@@ -1,0 +1,2 @@
+# Design system
+Fond blanc, Urbanist, police japonaise locale, navigation Apprendre / Pratiquer / Examen. Palettes de styles/pilot.css : PT #16734B / #FFDF00 / #002776 ; ES #B33B2B / #FFC400 ; EN #3156A3 / #C8102E / blanc ; JA #BC3656 / blanc ; FR #25478C / blanc / #ED2939 ; IT #28734D / blanc / #CE2B37. Feedback indépendant vert/orange/rouge. Contraste primaire >= 4,5:1. Recette 1440×900, 390×844, 320×568.

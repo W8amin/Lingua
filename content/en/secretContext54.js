@@ -1,1 +1,0 @@
-export default ["Subway : métro aux États-Unis ; elevator : ascenseur, lift au Royaume-Uni.", "Has been snowing : neige commencée dans le passé et encore en cours ; since indique le départ.", "Would like : demande polie ; takeaway coffee : café à emporter, courant en Australie."];

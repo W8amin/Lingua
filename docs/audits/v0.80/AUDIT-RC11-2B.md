@@ -1,0 +1,2 @@
+# RC11.2 — deuxième passage
+200 corrections grammaticales des examens individuels réécrites, dont 162 auparavant de 30 caractères ou moins. 307 corrections courtes restantes : 191 vocabulaire, 63 oral, 33 écoute, 11 rédaction, 9 lecture. Consignes de lecture PT2, ES2, EN2 clarifiées ; les textes restent des regroupements de passages. Aucun changement de réponses ou identifiants. 57 suites Node réussies. Pas de recette navigateur. Laboratoires, dialogues et relecture exhaustive restent ouverts.

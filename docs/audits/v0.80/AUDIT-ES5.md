@@ -1,0 +1,5 @@
+# ES5 — Audit individuel intermédiaire
+7 leçons, 48 entrées dont 4 reprises exactes, 3 dialogues, 6 tableaux, 42 conjugaisons (7 groupes par verbe), 24 exercices grammaticaux, 10 écoute, 8 oral, 2 rédaction, examen 42 questions.
+Tests : 461 réponses déclarées, 6 variantes et 6 contresens ciblés, examen 100/100, progression et notation partielle. 46 suites Node réussies ; zéro avertissement du détecteur de standard.
+Spécifique : ES05-01 P2 variantes spontanées non exhaustives ; ES05-02 P2 impératifs affirmatifs limités à des expressions utiles ; ES05-03 P2 quedar, ser et tener que réutilisés sans tableau nouveau ; ES05-04 P2 phonétique succincte. Les variantes régionales de bus et billet sont contextualisées dans les leçons, mais les activités lexicales ne distinguent pas toujours les régions.
+Commun : COM-10/11 différés, TEC-10 navigateur non exécuté (CLI inconnue), COM-01 variantes à étendre lors de l'audit transversal. Les tests de variantes sont des cas ciblés déjà déclarés, pas une expertise native indépendante. Aucun score pédagogique ou UX certifié. GO pour audit transversal, pas pour déploiement.
