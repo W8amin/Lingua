@@ -1,0 +1,54 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.18 test:browser
+> node node_modules/@playwright/test/cli.js test storage-resilience.spec.js --workers=3
+
+[WebServer] (node:355) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 21 tests using 3 workers
+
+(node:367) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:368) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:373) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:367) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:368) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:373) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [compact] › tests/browser/storage-resilience.spec.js:15:1 › develop résilience : base disparue et historique préservé (1.6s)
+  ✓   2 [desktop] › tests/browser/storage-resilience.spec.js:15:1 › develop résilience : base disparue et historique préservé (1.6s)
+  ✓   3 [mobile] › tests/browser/storage-resilience.spec.js:15:1 › develop résilience : base disparue et historique préservé (1.9s)
+  ✓   4 [compact] › tests/browser/storage-resilience.spec.js:37:1 › develop résilience : marqueur manquant, diagnostic brut exportable (1.2s)
+  ✓   5 [desktop] › tests/browser/storage-resilience.spec.js:37:1 › develop résilience : marqueur manquant, diagnostic brut exportable (1.4s)
+  ✓   6 [mobile] › tests/browser/storage-resilience.spec.js:37:1 › develop résilience : marqueur manquant, diagnostic brut exportable (1.3s)
+  ✓   7 [compact] › tests/browser/storage-resilience.spec.js:76:1 › develop résilience : LocalStorage inaccessible, écran de protection (569ms)
+  ✓   8 [desktop] › tests/browser/storage-resilience.spec.js:76:1 › develop résilience : LocalStorage inaccessible, écran de protection (507ms)
+  ✓   9 [mobile] › tests/browser/storage-resilience.spec.js:76:1 › develop résilience : LocalStorage inaccessible, écran de protection (524ms)
+  ✓  10 [compact] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture (1.4s)
+  ✓  11 [desktop] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture (1.6s)
+  ✓  12 [mobile] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture (1.6s)
+  ✓  13 [compact] › tests/browser/storage-resilience.spec.js:136:1 › develop résilience : shell versionné disponible hors ligne (1.3s)
+  ✓  14 [desktop] › tests/browser/storage-resilience.spec.js:136:1 › develop résilience : shell versionné disponible hors ligne (1.5s)
+  ✓  16 [compact] › tests/browser/storage-resilience.spec.js:156:1 › develop résilience : connexion invalidée par changement de version (612ms)
+  ✓  15 [mobile] › tests/browser/storage-resilience.spec.js:136:1 › develop résilience : shell versionné disponible hors ligne (1.7s)
+  ✓  17 [desktop] › tests/browser/storage-resilience.spec.js:156:1 › develop résilience : connexion invalidée par changement de version (646ms)
+[résilience] crash Chromium confirmé
+  ✓  19 [mobile] › tests/browser/storage-resilience.spec.js:156:1 › develop résilience : connexion invalidée par changement de version (834ms)
+[résilience] crash Chromium confirmé
+  ✓  18 [compact] › tests/browser/storage-resilience.spec.js:177:1 › develop résilience : reprise après interruption Chromium après commit (1.6s)
+[résilience] crash Chromium confirmé
+  ✓  20 [desktop] › tests/browser/storage-resilience.spec.js:177:1 › develop résilience : reprise après interruption Chromium après commit (1.8s)
+  ✓  21 [mobile] › tests/browser/storage-resilience.spec.js:177:1 › develop résilience : reprise après interruption Chromium après commit (1.6s)
+
+  21 passed (11.0s)
+
+To open last HTML report run:
+
+  npx playwright show-report
+
+EXIT=0
