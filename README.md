@@ -147,3 +147,7 @@ Recette : `npm test`, `npm run test:runtime-exams`, `npm run test:volume`, puis 
 ## V0.81.0-rc.2.15 — correctif de recette navigateur
 
 À partir de la RC2.14 : protège les champs et boutons d'examen pendant les transactions et attend le commit avant leur réactivation ; le stockage historique suit aussi les écritures en attente. Le laboratoire japonais affiche le statut d'enregistrement des XP. Les tests de navigation attendent l'étape exacte et les tests de persistance contrôlent les identifiants des réponses et les valeurs sauvegardées. Aucun test désactivé et aucun changement aux contenus ou aux règles de notation. Voir `docs/audits/v0.81/AUDIT-RC2C2D1-HOTFIX.md`. Develop uniquement ; pas de fusion main avant la recette.
+
+## V0.81.0-rc.2.17 — réconciliation explicite develop
+
+Lorsqu'un ancien client modifie LocalStorage, l'écran « Sauvegarde à protéger » propose une comparaison, puis un choix explicite : conserver IndexedDB ou utiliser la source historique (si elle est valide et sans examen actif dans IndexedDB). La révision et la copie historique sont vérifiées à nouveau avant le commit. Les deux sources sont archivées dans IndexedDB, sans écrasement de LocalStorage et sans fusion. Fermer les anciennes pages, exporter les deux sources, confirmer puis recharger. Les dernières archives sont exportables séparément dans Mon compte. Les précédentes restent en base sous leur révision. La production reste sur le stockage historique. Voir `docs/audits/v0.81/AUDIT-RC2C2D2-RECONCILIATION.md`.

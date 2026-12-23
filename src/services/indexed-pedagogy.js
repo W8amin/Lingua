@@ -102,7 +102,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   // La base intégrée est distincte du prototype D.1, qui n’est jamais une source utilisateur.
   const prefix=namespace(path), name=(allKeys?'lingua-active-':'lingua-pedagogy-')+(prefix?'dev':'prod');
   const allowedKey=k=>allKeys?allowed(k):criticalKeys.includes(k),encode=data=>encodePedagogy(data,{allKeys});
-  let baseline;
+  let baseline,baselineEpoch;
   let opening, dbConnection;
   function open(){
     if(opening)return opening;
@@ -128,13 +128,13 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const meta=tx.objectStore('meta'), old=await request(meta.get('state'));
       if(old){
         if(!Number.isSafeInteger(old.revision)||old.revision<1)throw Error('Marqueur invalide');
-        const original=await request(tx.objectStore('backups').get('before-migration'));
+        const original=await request(tx.objectStore('backups').get(old.reconciliationRevision?'reconcile-'+old.reconciliationRevision+'-historical':'before-migration'));
         if(!original||!sameLegacy(original.data,readLegacy(raw,prefix,allKeys)))throw Error('Source historique modifiée : migration à réconcilier');
-        baseline=original.data;
+        baseline=original.data;baselineEpoch=old.reconciliationRevision||0;
         return {revision:old.revision,migrated:false};
       }
       const original=readLegacy(raw,prefix,allKeys), originalData=normalize(original), records=encode(originalData);
-      baseline=original;
+      baseline=original;baselineEpoch=0;
       const store=tx.objectStore('records');
       if(await request(store.count()))throw Error('Données IndexedDB sans marqueur : récupération nécessaire');
       writeDiff(store,new Map(),records);
@@ -145,9 +145,9 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     });
   }
   // Détecte les écritures d'une ancienne version sans jamais fusionner les deux sources.
-  function assertLegacyUnchanged(){if(!baseline||!sameLegacy(baseline,readLegacy(raw,prefix,allKeys)))throw Error('Source historique modifiée : exporte les deux copies et ferme les anciens onglets.');}
+  function assertLegacyUnchanged(meta){if(meta&&baselineEpoch!==(meta.reconciliationRevision||0))throw Error('Réconciliation effectuée dans un autre onglet : recharge Língua.');if(!baseline||!sameLegacy(baseline,readLegacy(raw,prefix,allKeys)))throw Error('Source historique modifiée : exporte les deux copies et ferme les anciens onglets.');}
   function legacySnapshot(){return readLegacy(raw,prefix,allKeys);}
-  async function revision(){return run(['meta'],'readonly',async tx=>(await check(tx)).revision);}
+  async function revision(){return run(['meta'],'readonly',async tx=>{const meta=await check(tx);if(baselineEpoch!==undefined&&baselineEpoch!==(meta.reconciliationRevision||0))throw Error('Réconciliation effectuée dans un autre onglet : recharge Língua.');return meta.revision;});}
   async function snapshot(){return run(['records','meta'],'readonly',async tx=>{const meta=await check(tx);return {revision:meta.revision,data:decodePedagogy(await allRecords(tx.objectStore('records')))};});}
   // Lecture ciblée : aucun historique d’un autre module n’est chargé.
   async function readModule(module,{includeHistory=true}={}){
@@ -164,7 +164,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const meta=await check(tx);
       if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'), before=await allRecords(store), data=decodePedagogy(before);
-      if(checkLegacy)assertLegacyUnchanged();
+      if(checkLegacy)assertLegacyUnchanged(meta);
       if(practice&&activeExam(data))throw Error('Examen actif');
       let live=true;
       const guard=()=>{if(!live)throw Error('Contexte révoqué');};
@@ -173,7 +173,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       try{result=operation(context);if(result&&typeof result.then==='function'){result.catch(()=>{});throw Error('Le callback doit être synchrone');}}finally{live=false;}
       if(result===false)return {result,revision:meta.revision,...(returnData?{data:decodePedagogy(before)}:{})};
       const after=encode(data);
-      if(checkLegacy)assertLegacyUnchanged();
+      if(checkLegacy)assertLegacyUnchanged(meta);
       const changed=before.size!==after.size||[...after].some(([k,v])=>!before.has(k)||!same(before.get(k),v));
       if(changed){writeDiff(store,before,after);meta.revision++;tx.objectStore('meta').put(meta,'state');}
       return {result,revision:meta.revision,...(returnData?{data}: {})};
@@ -187,7 +187,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'), key=recordId('answers',module);
       const [global,entries,pilot]=await Promise.all([request(store.get(recordId('answers','global'))),request(store.get(key)),request(store.get(recordId('pilot','meta')))]);
-      if(checkLegacy)assertLegacyUnchanged();
+      if(checkLegacy)assertLegacyUnchanged(meta);
       if(global?.some(([k,v])=>k===recordId('global','exam-session','active')&&v))throw Error('Examen actif');
       if(entries&&!pilot)throw Error('Registre pédagogique incomplet');
       if(!pilot)store.put({metadata:{schema:1,earned:[]},hasProofs:false},recordId('pilot','meta'));
@@ -205,7 +205,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const meta=await check(tx);if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'),key=recordId('answers',module);
       const [global,entries,pilot]=await Promise.all([request(store.get(recordId('answers','global'))),request(store.get(key)),request(store.get(recordId('pilot','meta')))]);
-      if(checkLegacy)assertLegacyUnchanged();
+      if(checkLegacy)assertLegacyUnchanged(meta);
       const row=new Map(entries||[]),session=new Map(global||[]);
       if(!pilot||session.get(recordId('global','exam-session','active'))!==module||row.get(recordId(module,'exam-session','status'))==='paused'||row.get(recordId(module,'exam-state','finished'))==='1'||(row.get(recordId(module,'exam-state','generation'))||'0')!==generation)throw Error('Tentative modifiée, suspendue ou terminée');
       if(row.get(answer)===value)return meta.revision;row.set(answer,value);store.put([...row],key);meta.revision++;tx.objectStore('meta').put(meta,'state');return meta.revision;
@@ -218,7 +218,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const meta=await check(tx);if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'),key=recordId('reviews',module),metaKey=recordId('review','meta');
       const [global,entries,reviewMeta]=await Promise.all([request(store.get(recordId('answers','global'))),request(store.get(key)),request(store.get(metaKey))]);
-      if(checkLegacy)assertLegacyUnchanged();if(global?.some(([k,v])=>k===recordId('global','exam-session','active')&&v))throw Error('Examen actif');
+      if(checkLegacy)assertLegacyUnchanged(meta);if(global?.some(([k,v])=>k===recordId('global','exam-session','active')&&v))throw Error('Examen actif');
       if((entries&&!reviewMeta)||(reviewMeta&&reviewMeta.schema!==1))throw Error('Registre de révisions incomplet');
       const original=JSON.stringify({...reviewMeta,schema:1,items:fromEntries(entries||[])});if(!valid(reviewKey,original))throw Error('Révisions invalides');
       let serialized=original;
@@ -234,7 +234,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     return run(['records','meta'],'readwrite',async tx=>{
       const meta=await check(tx);if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'),key=recordId('legacy',k),previous=await request(store.get(key));
-      if(checkLegacy)assertLegacyUnchanged();
+      if(checkLegacy)assertLegacyUnchanged(meta);
       if(criticalKeys.includes(k)){const global=await request(store.get(recordId('answers','global')));if(global?.some(([id,v])=>id===recordId('global','exam-session','active')&&v))throw Error('Examen actif');}
       if(expectedValue!==undefined&&(previous??null)!==expectedValue)throw Error('Données modifiées dans un autre onglet : actualise avant de sauvegarder.');
       if(previous===v)return meta.revision;store.put(v,key);meta.revision++;tx.objectStore('meta').put(meta,'state');return meta.revision;
@@ -244,7 +244,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   async function checkpoint(key='manual',{checkLegacy=false}={}){
     if(!['manual','latest'].includes(key))throw Error('Nom de sauvegarde non autorisé');
     return run(['records','meta','backups'],'readwrite',async tx=>{
-      const meta=await check(tx),data=decodePedagogy(await allRecords(tx.objectStore('records')));if(checkLegacy)assertLegacyUnchanged();encode(data);
+      const meta=await check(tx),data=decodePedagogy(await allRecords(tx.objectStore('records')));if(checkLegacy)assertLegacyUnchanged(meta);encode(data);
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data,revision:meta.revision},key);return meta.revision;
     });
   }
@@ -254,7 +254,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const meta=await check(tx);
       if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'), before=await allRecords(store), previous=decodePedagogy(before);
-      if(checkLegacy)assertLegacyUnchanged();
+      if(checkLegacy)assertLegacyUnchanged(meta);
       if(activeExam(previous))throw Error('Examen actif');
       const after=encode(normalize(data));
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:previous,revision:meta.revision},'before-restore');
@@ -262,7 +262,60 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       return meta.revision;
     });
   }
+  // Examine un conflit sans modifier les sources. La réconciliation est limitée au runtime develop.
+  function requireReconciliation(){if(!allKeys||prefix!=='lingua-dev:')throw Error('Réconciliation réservée à develop');}
+  async function previewReconciliation(){
+    requireReconciliation();
+    return run(['records','meta','backups'],'readonly',async tx=>{
+      const meta=await check(tx),backups=tx.objectStore('backups');
+      const original=await request(backups.get(meta.reconciliationRevision?'reconcile-'+meta.reconciliationRevision+'-historical':'before-migration'));
+      if(!original)throw Error('Source de référence indisponible');
+      const historical=legacySnapshot(),indexed=decodePedagogy(await allRecords(tx.objectStore('records')));
+      if(sameLegacy(original.data,historical))throw Error('Aucune divergence historique à réconcilier');
+      encode(indexed);let historicalProblem=null;
+      try{encode(normalize(historical));}catch(e){historicalProblem=e.message;}
+      return {revision:meta.revision,historical,indexed,historicalProblem,indexedExam:activeExam(indexed)};
+    });
+  }
+  // Archive les deux versions et accepte uniquement le choix explicite sur une révision encore identique.
+  // LocalStorage n'est jamais réécrit ; l'empreinte de référence est mise à jour dans la même transaction.
+  async function reconcile(choice,preview){
+    requireReconciliation();
+    if(!['indexed','historical'].includes(choice)||!preview||!Number.isSafeInteger(preview.revision)||!preview.historical)throw Error('Choix de récupération invalide');
+    const result=await run(['records','meta','backups'],'readwrite',async tx=>{
+      const meta=await check(tx),backups=tx.objectStore('backups'),store=tx.objectStore('records');
+      if(meta.revision!==preview.revision)throw Error('Révision obsolète : actualise le diagnostic');
+      const original=await request(backups.get(meta.reconciliationRevision?'reconcile-'+meta.reconciliationRevision+'-historical':'before-migration'));
+      const historical=legacySnapshot();
+      if(!original||sameLegacy(original.data,historical))throw Error('Aucune divergence historique à réconcilier');
+      if(!sameLegacy(preview.historical,historical))throw Error('Source historique modifiée : actualise le diagnostic');
+      const before=await allRecords(store),indexed=decodePedagogy(before);encode(indexed);
+      if(choice==='historical'&&activeExam(indexed))throw Error('Examen IndexedDB actif : conserve IndexedDB pour reprendre l’examen');
+      const after=choice==='historical'?encode(normalize(historical)):before;
+      if(!sameLegacy(historical,legacySnapshot()))throw Error('Source historique modifiée : actualise le diagnostic');
+      const next=meta.revision+1,at=new Date().toISOString();
+      if(!Number.isSafeInteger(next))throw Error('Révision invalide');
+      for(const [kind,data] of [['indexed',indexed],['historical',historical]])backups.put({schema,at,data,revision:meta.revision,choice},'reconcile-'+next+'-'+kind);
+      if(choice==='historical')writeDiff(store,before,after);
+      meta.revision=next;meta.reconciliationRevision=next;tx.objectStore('meta').put(meta,'state');
+      return {revision:next,historical};
+    });
+    baseline=result.historical;baselineEpoch=result.revision;
+    // Un ancien client peut encore écrire hors Web Locks : la prochaine ouverture reste bloquée si la source bouge.
+    try{assertLegacyUnchanged();}catch{throw Error('Réconciliation archivée, mais la source historique a encore changé : actualise le diagnostic.');}return result.revision;
+  }
+  // Relit la paire archivée la plus récente, même après rechargement et sans toucher aux données.
+  async function lastReconciliation(){
+    requireReconciliation();
+    return run(['meta','backups'],'readonly',async tx=>{
+      const meta=await check(tx);if(!meta.reconciliationRevision)return null;
+      const backups=tx.objectStore('backups'),rev=meta.reconciliationRevision;
+      const [indexed,historical]=await Promise.all(['indexed','historical'].map(k=>request(backups.get('reconcile-'+rev+'-'+k))));
+      if(!indexed||!historical)throw Error('Archives de réconciliation incomplètes');
+      return {revision:rev,indexed,historical};
+    });
+  }
   async function readBackup(key){return run(['backups'],'readonly',tx=>request(tx.objectStore('backups').get(key)));}
   function close(){dbConnection?.close();dbConnection=undefined;opening=undefined;}
-  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,assertLegacyUnchanged,legacySnapshot,close};
+  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
 }

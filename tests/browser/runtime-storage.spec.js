@@ -25,3 +25,22 @@ test('develop IndexedDB : divergence historique bloquée et deux exports préser
  await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
  await page.evaluate(()=>localStorage.setItem('lingua-dev:lingua23completed','3'));await page.reload();await expect(page.getByRole('heading',{name:'Sauvegarde à protéger'})).toBeVisible();await expect(page.getByRole('button',{name:'Exporter la source historique'})).toBeVisible();await expect(page.getByRole('button',{name:'Exporter la source IndexedDB'})).toBeVisible();
 });
+
+// Chaque choix repart d'un contexte vierge et vérifie les archives, le commit et la réouverture.
+for(const choice of ['indexed','historical'])test('develop IndexedDB : réconciliation explicite '+choice,async({page})=>{
+ await page.addInitScript(()=>{Math.random=()=>0.999999;});
+ await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();await page.getByRole('button',{name:'Vocabulaire',exact:true}).click();
+ const first=page.locator('main input[data-practice-id]').first(),qid=await first.getAttribute('data-practice-id');await first.fill('donnée IndexedDB');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+ await page.evaluate(()=>localStorage.setItem('lingua-dev:lingua23completed','3'));await page.reload();
+ await page.getByRole('button',{name:'Comparer et réconcilier les sauvegardes'}).click();
+ const select=page.getByRole('button',{name:choice==='indexed'?'Conserver IndexedDB':'Utiliser la source historique',exact:true});await expect(select).toBeEnabled();
+ // Le choix doit rester sans effet tant que l'utilisateur n'a pas confirmé.
+ page.once('dialog',d=>d.dismiss());await select.click();await expect(select).toBeEnabled();
+ page.once('dialog',d=>d.accept());await select.click();await expect(page.getByText('Réconciliation enregistrée. Recharge Língua pour reprendre.',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Recharger',exact:true}).click();await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ const data=await page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return {active:(await db.snapshot()).data,archive:await db.lastReconciliation(),raw:localStorage.getItem('lingua-dev:lingua23completed')};}finally{db.close();}});
+ expect(data.raw).toBe('3');expect(data.archive.historical.data.lingua23completed).toBe('3');expect(JSON.parse(data.archive.indexed.data['lingua-pilot-v1']).answers[JSON.stringify(['pt-BR-A1-1','practice',qid])]).toBe('donnée IndexedDB');
+ if(choice==='indexed')expect(JSON.parse(data.active['lingua-pilot-v1']).answers[JSON.stringify(['pt-BR-A1-1','practice',qid])]).toBe('donnée IndexedDB');
+ else{expect(data.active.lingua23completed).toBe('3');expect(data.active['lingua-pilot-v1']).toBeUndefined();}
+});
