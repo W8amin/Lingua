@@ -131,5 +131,5 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function close(){channel?.close();backend.close();listeners.clear();}
   return {indexed:true,lockSupported:lock.supported,initialize,keys,getItem,readPilot,get revision(){return revision},get blocked(){return blocked},
     setItem(){throw Error('Utilise une sauvegarde asynchrone')},removeItem(){throw Error('Suppression directe interdite')},setItemAsync,savePractice,saveExamDraft,recordReview,withPilotWrite,refresh,subscribe,snapshotCached,snapshotFresh,checkpoint,read,restore,reset:options=>restore({},options),
-    pending:()=>writePending,emergencyCopies,previewReconciliation,reconcile,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};
+    pending:()=>writePending,emergencyCopies,rawDiagnostic:()=>backend.rawDiagnostic(),previewReconciliation,reconcile,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};
 }

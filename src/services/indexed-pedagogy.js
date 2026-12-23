@@ -45,7 +45,8 @@ export function encodePedagogy(data,{allKeys=false}={}) {
 export function decodePedagogy(records) {
   const data = {}, answers = [], proofEntries = [], items = [];
   for (const [id,value] of [...records].sort(([a],[b])=>a<b?-1:a>b?1:0)) {
-    const [kind,key] = JSON.parse(id);
+    const parsed=JSON.parse(id);if(!Array.isArray(parsed)||parsed.length!==2||!['answers','history','proof','reviews','pilot','review','legacy'].includes(parsed[0]))throw Error('Registre IndexedDB inconnu');
+    const [kind,key] = parsed;
     if (kind === 'answers' || kind === 'history') answers.push(...value);
     if (kind === 'proof') proofEntries.push([key,value]);
     if (kind === 'reviews') items.push(...value);
@@ -103,16 +104,25 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   const prefix=namespace(path), name=(allKeys?'lingua-active-':'lingua-pedagogy-')+(prefix?'dev':'prod');
   const allowedKey=k=>allKeys?allowed(k):criticalKeys.includes(k),encode=data=>encodePedagogy(data,{allKeys});
   let baseline,baselineEpoch;
+  // Témoin séparé des données historiques : empêche une migration silencieuse après éviction de la base.
+  const protectedRuntime=allKeys&&prefix==='lingua-dev:', witness=prefix+'indexed-runtime-established';
+  let invalidated=false;
   let opening, dbConnection;
   function open(){
+    if(invalidated)return Promise.reject(Error("Connexion IndexedDB invalidée : recharge Língua."));
     if(opening)return opening;
     opening=new Promise((resolve,reject)=>{
       if(!idb)return reject(Error('IndexedDB indisponible'));
       const r=idb.open(name,1);let failed=false;
-      r.onupgradeneeded=()=>{for(const n of ['records','meta','backups'])r.result.createObjectStore(n);};
+      r.onupgradeneeded=()=>{if(failed){r.transaction?.abort();return;}if(protectedRuntime){
+        try{if(raw.getItem(witness)!==null){failed=true;r.transaction?.abort();reject(Error('IndexedDB disparue : migration historique interdite.'));return;}}catch(e){failed=true;r.transaction?.abort();reject(e);return;}
+      }for(const n of ['records','meta','backups'])r.result.createObjectStore(n);};
       r.onblocked=()=>{failed=true;reject(Error('IndexedDB bloquée : ferme les autres onglets'));};
       r.onerror=()=>reject(r.error || Error('Ouverture IndexedDB impossible'));
-      r.onsuccess=()=>{if(failed){r.result.close();return;}dbConnection=r.result;dbConnection.onversionchange=()=>{dbConnection.close();dbConnection=undefined;opening=undefined;};resolve(dbConnection);};
+      r.onsuccess=()=>{if(failed){r.result.close();return;}dbConnection=r.result;const connection=dbConnection;
+      // Une page ayant perdu sa connexion ne doit jamais rouvrir implicitement une nouvelle base.
+      const lost=()=>{if(dbConnection!==connection)return;invalidated=protectedRuntime;connection.close();dbConnection=undefined;opening=undefined;};
+      connection.onversionchange=lost;connection.onclose=lost;resolve(dbConnection);};
     }).catch(e=>{opening=undefined;throw e;});
     return opening;
   }
@@ -124,7 +134,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   // Copie et valide une seule fois ; le marqueur et le contenu sont écrits ensemble.
   async function initialize(){
-    return run(['records','meta','backups'],'readwrite',async tx=>{
+    const result=await run(['records','meta','backups'],'readwrite',async tx=>{
       const meta=tx.objectStore('meta'), old=await request(meta.get('state'));
       if(old){
         if(!Number.isSafeInteger(old.revision)||old.revision<1)throw Error('Marqueur invalide');
@@ -136,13 +146,15 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const original=readLegacy(raw,prefix,allKeys), originalData=normalize(original), records=encode(originalData);
       baseline=original;baselineEpoch=0;
       const store=tx.objectStore('records');
-      if(await request(store.count()))throw Error('Données IndexedDB sans marqueur : récupération nécessaire');
+      if(await request(store.count())||await request(tx.objectStore('backups').count())||(protectedRuntime&&raw.getItem(witness)!==null))throw Error('Données IndexedDB sans marqueur : récupération nécessaire');
       writeDiff(store,new Map(),records);
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:original},'before-migration');
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:originalData},'initial');
       meta.put({revision:1,migratedAt:new Date().toISOString()},'state');
       return {revision:1,migrated:true};
     });
+    if(protectedRuntime)raw.setItem(witness,'1');
+    return result;
   }
   // Détecte les écritures d'une ancienne version sans jamais fusionner les deux sources.
   function assertLegacyUnchanged(meta){if(meta&&baselineEpoch!==(meta.reconciliationRevision||0))throw Error('Réconciliation effectuée dans un autre onglet : recharge Língua.');if(!baseline||!sameLegacy(baseline,readLegacy(raw,prefix,allKeys)))throw Error('Source historique modifiée : exporte les deux copies et ferme les anciens onglets.');}
@@ -315,7 +327,15 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       return {revision:rev,indexed,historical};
     });
   }
+  // Export de diagnostic indépendant du marqueur et du décodage, jamais importé comme progression.
+  async function rawDiagnostic(){
+    requireReconciliation();
+    return run(['records','meta','backups'],'readonly',async tx=>{
+      const stores={};for(const k of ['records','meta','backups'])stores[k]=[...await allRecords(tx.objectStore(k))];
+      return {format:'lingua-indexed-diagnostic-v1',database:name,stores};
+    });
+  }
   async function readBackup(key){return run(['backups'],'readonly',tx=>request(tx.objectStore('backups').get(key)));}
   function close(){dbConnection?.close();dbConnection=undefined;opening=undefined;}
-  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
+  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,rawDiagnostic,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
 }

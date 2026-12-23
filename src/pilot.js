@@ -7,6 +7,7 @@ import {registry,moduleUrl} from './services/module-registry.js';
 import {completionKey,completed,accessible} from './services/pilot-progression.js';
 import {routeCorrection} from './services/correction-router.js';
 import {namespace,valid} from './services/storage.js';
+import {browserStorage} from './services/page-storage.js';
 import {createRuntimeStorage} from './services/runtime-storage.js';
 import {storageFailure,downloadStorageCopy} from './services/storage-recovery-ui.js';
 import {profiles,professionalActivities} from "./services/professional.js";
@@ -20,7 +21,8 @@ const root=document.querySelector('#pilot'),select=document.querySelector('#lang
 const notice=document.querySelector("#save-status");
 // Conserve les saisies non enregistrées jusqu’à une nouvelle tentative d’écriture.
 const pendingAnswers=new Map(),pendingPractice=new Map();let localExamCommands=0;
-const shared=createRuntimeStorage(window.localStorage,window.indexedDB,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
+const {raw,idb}=browserStorage();
+const shared=createRuntimeStorage(raw,idb,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
 const prefix=namespace(location.pathname);
 const adapter={getItem:k=>shared.getItem(k.slice(prefix.length)),setItem(){throw Error('Écriture hors transaction interdite');}};
 if(!shared.lockSupported)notice.textContent='Mode lecture seule : les sauvegardes pédagogiques nécessitent Web Locks.';

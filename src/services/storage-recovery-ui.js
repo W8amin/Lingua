@@ -12,6 +12,15 @@ export function storageFailure(container,storage,error){
   for(const [kind,label] of [['historical','Exporter la source historique'],['indexed','Exporter la source IndexedDB']]){
     const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=async()=>{b.disabled=true;try{const copies=await storage.emergencyCopies();if(!copies[kind])throw Error(copies[kind+'Error']||'Copie indisponible');downloadStorageCopy(copies[kind],kind);status.textContent='Export préparé.';}catch(e){status.textContent=e.message;}finally{b.disabled=false;}};container.append(b);
   }
+  if(storage.rawDiagnostic){
+    const b=document.createElement('button');b.type='button';b.textContent='Exporter le diagnostic IndexedDB brut';
+    b.onclick=async()=>{b.disabled=true;try{
+      const data=await storage.rawDiagnostic();
+      const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');
+      a.href=url;a.download='lingua-indexed-diagnostic.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+      status.textContent='Diagnostic préparé. Ce fichier technique ne peut pas être importé comme progression.';
+    }catch(e){status.textContent=e.message;}finally{b.disabled=false;}};container.append(b);
+  }
   // Un diagnostic explicite fige la révision et la copie historique avant tout choix.
   if(storage.indexed&&storage.lockSupported&&storage.previewReconciliation){
     const choices=document.createElement('section'),diagnostic=document.createElement('button');

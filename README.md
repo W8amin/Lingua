@@ -151,3 +151,10 @@ Recette : `npm test`, `npm run test:runtime-exams`, `npm run test:volume`, puis 
 ## V0.81.0-rc.2.17 — réconciliation explicite develop
 
 Lorsqu'un ancien client modifie LocalStorage, l'écran « Sauvegarde à protéger » propose une comparaison, puis un choix explicite : conserver IndexedDB ou utiliser la source historique (si elle est valide et sans examen actif dans IndexedDB). La révision et la copie historique sont vérifiées à nouveau avant le commit. Les deux sources sont archivées dans IndexedDB, sans écrasement de LocalStorage et sans fusion. Fermer les anciennes pages, exporter les deux sources, confirmer puis recharger. Les dernières archives sont exportables séparément dans Mon compte. Les précédentes restent en base sous leur révision. La production reste sur le stockage historique. Voir `docs/audits/v0.81/AUDIT-RC2C2D2-RECONCILIATION.md`.
+
+## V0.81.0-rc.2.18 — résilience develop
+- Témoin local séparé de la progression : une base disparue après activation ne peut plus être remplacée silencieusement par l'historique.
+- Export de diagnostic brut des magasins records/meta/backups si la base reste accessible ; format technique non importable.
+- Connexions invalidées à la fermeture anormale ou au changement de version : rechargement requis.
+- Cache du shell develop limité à sa version, sans activation forcée ; fermer les onglets pour laisser le nouveau Service Worker prendre le contrôle.
+- Procédure de repli et limites : voir `docs/audits/v0.81/AUDIT-RC2C2D3-RESILIENCE.md`. Aucune bascule production.
