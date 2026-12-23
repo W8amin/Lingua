@@ -1,0 +1,2416 @@
+{
+  "schemaVersion": 2,
+  "id": "es-A1-4",
+  "language": "es",
+  "level": "A1",
+  "title": "Alimentation et restaurants",
+  "objectives": [
+    "Commander un repas et demander l’addition",
+    "Exprimer ses goûts et préférences",
+    "Comprendre les quantités et prix décimaux"
+  ],
+  "lessons": [
+    {
+      "title": "Les aliments et les repas",
+      "text": "Les noms ont un genre : el pan, la sopa. Agua est féminin mais prend el au singulier devant le a tonique : el agua fría, las aguas. Pour une quantité non précisée, on omet souvent l’article : como arroz, bebo agua. Pour une portion, un café, una sopa. Desayunar, almorzar et cenar désignent les repas ; au Mexique, comer peut aussi désigner le repas de midi. Le j de jugo se prononce avec un souffle ou un frottement au fond de la bouche, selon la région. Zumo est courant en Espagne, jugo en Amérique latine.\nPrononciation : le h écrit est muet dans hablar et hoy. En grande partie de l’Espagne, z et c devant e ou i se distinguent de s ; en Amérique latine et dans certaines régions espagnoles, ils se prononcent comme s. Ces variantes sont correctes.",
+      "audioExamples": [
+        "Como arroz.",
+        "Bebo agua fría.",
+        "Desayuno en casa."
+      ],
+      "audioTranslations": [
+        "Je mange du riz.",
+        "Je bois de l’eau froide.",
+        "Je prends mon petit-déjeuner chez moi."
+      ]
+    },
+    {
+      "title": "Exprimer ses goûts",
+      "text": "Gustar fonctionne autrement que aimer : la chose aimée est le sujet. Me gusta el queso (singulier), me gustan las frutas (pluriel), me gusta cocinar (infinitif). Me, te, le, nos, os, les indiquent la personne qui éprouve le goût. A mí me gusta renforce le contraste ; a mí seul ne suffit pas. Preferir signifie préférer et prend un complément direct : prefiero el pescado. Le e devient ie sauf avec nosotros, vosotros et vos au présent. Con et sin indiquent avec et sans. Attention : yo et tú deviennent a mí et a ti dans la construction emphatique ; vos donne a vos. Les pronoms indirects restent obligatoires.\n\nPoint de consolidation : Dans quiero, ie forme une diphtongue. Quiero un café exprime une demande ; me gusta el café exprime un goût.",
+      "audioExamples": [
+        "Me gustan las verduras.",
+        "A ella le gusta cocinar.",
+        "Prefiero el té sin azúcar."
+      ],
+      "audioTranslations": [
+        "J’aime les légumes.",
+        "Elle aime cuisiner.",
+        "Je préfère le thé sans sucre."
+      ]
+    },
+    {
+      "title": "Commander poliment",
+      "text": "Querer signifie vouloir : quiero, quieres, quiere ; le changement e → ie ne touche pas nosotros, vosotros ni vos. Pedir signifie demander ou commander : pido, pides, pide ; e → i sauf nosotros, vosotros et vos. Poder signifie pouvoir : puedo, puedes, puede ; o → ue sauf nosotros, vosotros et vos. Pour une demande polie, utilise ¿Me trae…?, Quisiera… ou ¿Podría…? comme expressions fixes. En Argentine, vos querés, pedís, podés ; en Espagne, vosotros queréis, pedís, podéis. Ustedes est courant au pluriel en Amérique latine.\nCostar indique le prix : cuesta pour un article, cuestan pour plusieurs. Llevar peut indiquer les ingrédients : ¿Qué lleva la sopa? Ces formes utiles ne constituent pas encore un paradigme complet. Au Mexique, le peso est le MXN ; en Argentine, le peso est le ARS.",
+      "audioExamples": [
+        "Quisiera una sopa, por favor.",
+        "¿Me trae la carta?",
+        "¿Podemos pedir?"
+      ],
+      "audioTranslations": [
+        "Je voudrais une soupe, s’il vous plaît.",
+        "Vous m’apportez la carte ?",
+        "Pouvons-nous commander ?"
+      ]
+    },
+    {
+      "title": "Quantités et prix",
+      "text": "Un kilo de tomates, medio kilo de queso, una botella de agua, un vaso de leche. Après une unité, de relie le contenu. Cuánto/cuánta/cuántos/cuántas s’accorde avec le nom : ¿Cuánto cuesta? ¿Cuántas botellas? Costar : cuesta au singulier, cuestan au pluriel. En Espagne, 12,50 € se lit doce euros con cincuenta céntimos ; au Mexique, doce pesos con cincuenta centavos. Le symbole $ ne désigne pas toujours des dollars. Les prix de ces exercices sont fictifs. Le r de arroz est roulé : la pointe de la langue vibre près des alvéoles.",
+      "audioExamples": [
+        "Cuesta doce euros con cincuenta céntimos.",
+        "Son treinta pesos con veinte centavos.",
+        "Quiero medio kilo de queso."
+      ],
+      "audioTranslations": [
+        "Cela coûte douze euros et cinquante centimes.",
+        "Cela fait trente pesos et vingt centavos.",
+        "Je veux un demi-kilo de fromage."
+      ]
+    },
+    {
+      "title": "Dialogue au café",
+      "text": "Client : Buenos días. Quisiera un café con leche y una tostada. Serveur : ¿Con azúcar? Client : No, sin azúcar, gracias. Serveur : Son cuatro euros con veinte céntimos. Client : Aquí tiene. Café con leche désigne un café au lait ; tostada est une tranche de pain grillé dans ce contexte espagnol, mais peut désigner une tortilla croustillante au Mexique. Aquí tiene accompagne ce que l’on tend.",
+      "audioExamples": [
+        "Quisiera un café con leche y una tostada.",
+        "¿Con azúcar?",
+        "Son cuatro euros con veinte céntimos."
+      ],
+      "audioTranslations": [
+        "Je voudrais un café au lait et une tartine grillée.",
+        "Avec du sucre ?",
+        "Cela fait quatre euros et vingt centimes."
+      ]
+    },
+    {
+      "title": "Dialogue au restaurant",
+      "text": "Serveuse : ¿Qué van a tomar? Client : Para mí, el pescado. ¿Lleva leche la salsa? Serveuse : No, lleva tomate. Client : Perfecto. Para beber, agua sin gas. Llevar indique ici les ingrédients, et non le transport. ¿Qué lleva? permet de demander la composition. Si une allergie est en jeu, précise Soy alérgico/alérgica a… et demande confirmation au personnel ; ne suppose pas qu’un plat est sûr.",
+      "audioExamples": [
+        "¿Qué van a tomar?",
+        "¿Lleva leche la salsa?",
+        "Agua sin gas, por favor."
+      ],
+      "audioTranslations": [
+        "Qu’allez-vous prendre ?",
+        "La sauce contient-elle du lait ?",
+        "De l’eau plate, s’il vous plaît."
+      ]
+    },
+    {
+      "title": "Dialogue au moment de payer",
+      "text": "Client : La cuenta, por favor. Serveur : Son dieciocho euros con noventa céntimos. Client : ¿Puedo pagar con tarjeta? Serveur : Sí, claro. Client : Gracias. Pagar signifie payer ; pagar con tarjeta ou en efectivo. La propina est le pourboire ; les usages varient selon le pays et le service. Carta désigne la liste des plats, menú peut désigner une formule. Camarero est courant en Espagne, mesero au Mexique.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
+      "audioExamples": [
+        "La cuenta, por favor.",
+        "Son dieciocho euros con noventa céntimos.",
+        "¿Puedo pagar con tarjeta?"
+      ],
+      "audioTranslations": [
+        "L’addition, s’il vous plaît.",
+        "Cela fait dix-huit euros et quatre-vingt-dix centimes.",
+        "Puis-je payer par carte ?"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "el pan",
+      "fr": "le pain",
+      "targetVariants": [
+        "pan"
+      ],
+      "frVariants": [
+        "pain"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "el arroz",
+      "fr": "le riz",
+      "targetVariants": [
+        "arroz"
+      ],
+      "frVariants": [
+        "riz"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "la sopa",
+      "fr": "la soupe",
+      "targetVariants": [
+        "sopa"
+      ],
+      "frVariants": [
+        "soupe"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "el pescado",
+      "fr": "le poisson",
+      "targetVariants": [
+        "pescado"
+      ],
+      "frVariants": [
+        "poisson"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "la carne",
+      "fr": "la viande",
+      "targetVariants": [
+        "carne"
+      ],
+      "frVariants": [
+        "viande"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "el pollo",
+      "fr": "le poulet",
+      "targetVariants": [
+        "pollo"
+      ],
+      "frVariants": [
+        "poulet"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "el queso",
+      "fr": "le fromage",
+      "targetVariants": [
+        "queso"
+      ],
+      "frVariants": [
+        "fromage"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "la leche",
+      "fr": "le lait",
+      "targetVariants": [
+        "leche"
+      ],
+      "frVariants": [
+        "lait"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "el agua",
+      "fr": "l’eau",
+      "targetVariants": [
+        "agua"
+      ],
+      "frVariants": [
+        "eau"
+      ],
+      "reviewOf": "es-A1-1"
+    },
+    {
+      "id": "v10",
+      "target": "el café",
+      "fr": "le café",
+      "targetVariants": [
+        "café"
+      ],
+      "frVariants": [
+        "café"
+      ],
+      "reviewOf": "es-A1-1"
+    },
+    {
+      "id": "v11",
+      "target": "el té",
+      "fr": "le thé",
+      "targetVariants": [
+        "té"
+      ],
+      "frVariants": [
+        "thé"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "el jugo",
+      "fr": "le jus",
+      "targetVariants": [
+        "jugo",
+        "el zumo",
+        "zumo"
+      ],
+      "frVariants": [
+        "jus",
+        "jus"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "la fruta",
+      "fr": "le fruit",
+      "targetVariants": [
+        "fruta"
+      ],
+      "frVariants": [
+        "fruit"
+      ]
+    },
+    {
+      "id": "v14",
+      "target": "las verduras",
+      "fr": "les légumes",
+      "targetVariants": [
+        "verduras"
+      ],
+      "frVariants": [
+        "légumes"
+      ]
+    },
+    {
+      "id": "v15",
+      "target": "el tomate",
+      "fr": "la tomate",
+      "targetVariants": [
+        "tomate"
+      ],
+      "frVariants": [
+        "tomate"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "la ensalada",
+      "fr": "la salade",
+      "targetVariants": [
+        "ensalada"
+      ],
+      "frVariants": [
+        "salade"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "el huevo",
+      "fr": "l’œuf",
+      "targetVariants": [
+        "huevo"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v18",
+      "target": "la sal",
+      "fr": "le sel",
+      "targetVariants": [
+        "sal"
+      ],
+      "frVariants": [
+        "sel"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "el azúcar",
+      "fr": "le sucre",
+      "targetVariants": [
+        "azúcar"
+      ],
+      "frVariants": [
+        "sucre"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "la salsa",
+      "fr": "la sauce",
+      "targetVariants": [
+        "salsa"
+      ],
+      "frVariants": [
+        "sauce"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "la tostada",
+      "fr": "la tartine grillée",
+      "targetVariants": [
+        "tostada"
+      ],
+      "frVariants": [
+        "tartine grillée"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "el postre",
+      "fr": "le dessert",
+      "targetVariants": [
+        "postre"
+      ],
+      "frVariants": [
+        "dessert"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "el desayuno",
+      "fr": "le petit-déjeuner",
+      "targetVariants": [
+        "desayuno"
+      ],
+      "frVariants": [
+        "petit-déjeuner"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "el almuerzo",
+      "fr": "le déjeuner",
+      "targetVariants": [
+        "almuerzo"
+      ],
+      "frVariants": [
+        "déjeuner"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "la cena",
+      "fr": "le dîner",
+      "targetVariants": [
+        "cena"
+      ],
+      "frVariants": [
+        "dîner"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "la carta",
+      "fr": "la carte des plats",
+      "targetVariants": [
+        "carta"
+      ],
+      "frVariants": [
+        "carte des plats"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "el menú",
+      "fr": "le menu",
+      "targetVariants": [
+        "menú"
+      ],
+      "frVariants": [
+        "menu"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "la cuenta",
+      "fr": "l’addition",
+      "targetVariants": [
+        "cuenta"
+      ],
+      "frVariants": [
+        "addition",
+        "la note",
+        "note"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "el camarero",
+      "fr": "le serveur",
+      "targetVariants": [
+        "camarero",
+        "el mesero",
+        "mesero"
+      ],
+      "frVariants": [
+        "serveur"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "la mesa",
+      "fr": "la table",
+      "targetVariants": [
+        "mesa"
+      ],
+      "frVariants": [
+        "table"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "la botella",
+      "fr": "la bouteille",
+      "targetVariants": [
+        "botella"
+      ],
+      "frVariants": [
+        "bouteille"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "el vaso",
+      "fr": "le verre",
+      "targetVariants": [
+        "vaso"
+      ],
+      "frVariants": [
+        "verre"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "el kilo",
+      "fr": "le kilo",
+      "targetVariants": [
+        "kilo"
+      ],
+      "frVariants": [
+        "kilo"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "medio",
+      "fr": "demi",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v35",
+      "target": "con",
+      "fr": "avec",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v36",
+      "target": "sin",
+      "fr": "sans",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v37",
+      "target": "frío",
+      "fr": "froid",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v38",
+      "target": "caliente",
+      "fr": "chaud",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v39",
+      "target": "gustar",
+      "fr": "plaire",
+      "targetVariants": [],
+      "frVariants": [
+        "aimer (construction indirecte)"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "preferir",
+      "fr": "préférer",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v41",
+      "target": "querer",
+      "fr": "vouloir",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v42",
+      "target": "pedir",
+      "fr": "demander",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v43",
+      "target": "poder",
+      "fr": "pouvoir",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v44",
+      "target": "pagar",
+      "fr": "payer",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v45",
+      "target": "la tarjeta",
+      "fr": "la carte bancaire",
+      "targetVariants": [
+        "tarjeta"
+      ],
+      "frVariants": [
+        "carte bancaire"
+      ]
+    },
+    {
+      "id": "v46",
+      "target": "en efectivo",
+      "fr": "en espèces",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v47",
+      "target": "el céntimo",
+      "fr": "le centime",
+      "targetVariants": [
+        "céntimo"
+      ],
+      "frVariants": [
+        "centime"
+      ]
+    },
+    {
+      "id": "v48",
+      "target": "la propina",
+      "fr": "le pourboire",
+      "targetVariants": [
+        "propina"
+      ],
+      "frVariants": [
+        "pourboire"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Preferir — préférer",
+      "forms": [
+        {
+          "target": "Yo prefiero",
+          "fr": "Je préfère"
+        },
+        {
+          "target": "Tú prefieres",
+          "fr": "Tu préfères"
+        },
+        {
+          "target": "Vos preferís",
+          "fr": "Tu préfères"
+        },
+        {
+          "target": "Él / ella / usted prefiere",
+          "fr": "Il / Elle préfère / Vous préférez"
+        },
+        {
+          "target": "Nosotros / nosotras preferimos",
+          "fr": "Nous préférons"
+        },
+        {
+          "target": "Vosotros / vosotras preferís",
+          "fr": "Vous préférez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes prefieren",
+          "fr": "Ils / Elles préfèrent / Vous préférez"
+        }
+      ]
+    },
+    {
+      "title": "Querer — vouloir",
+      "forms": [
+        {
+          "target": "Yo quiero",
+          "fr": "Je veux"
+        },
+        {
+          "target": "Tú quieres",
+          "fr": "Tu veux"
+        },
+        {
+          "target": "Vos querés",
+          "fr": "Tu veux"
+        },
+        {
+          "target": "Él / ella / usted quiere",
+          "fr": "Il / Elle veut / Vous voulez"
+        },
+        {
+          "target": "Nosotros / nosotras queremos",
+          "fr": "Nous voulons"
+        },
+        {
+          "target": "Vosotros / vosotras queréis",
+          "fr": "Vous voulez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes quieren",
+          "fr": "Ils / Elles veulent / Vous voulez"
+        }
+      ]
+    },
+    {
+      "title": "Pedir — demander",
+      "forms": [
+        {
+          "target": "Yo pido",
+          "fr": "Je demande"
+        },
+        {
+          "target": "Tú pides",
+          "fr": "Tu demandes"
+        },
+        {
+          "target": "Vos pedís",
+          "fr": "Tu demandes"
+        },
+        {
+          "target": "Él / ella / usted pide",
+          "fr": "Il / Elle demande / Vous demandez"
+        },
+        {
+          "target": "Nosotros / nosotras pedimos",
+          "fr": "Nous demandons"
+        },
+        {
+          "target": "Vosotros / vosotras pedís",
+          "fr": "Vous demandez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes piden",
+          "fr": "Ils / Elles demandent / Vous demandez"
+        }
+      ]
+    },
+    {
+      "title": "Poder — pouvoir",
+      "forms": [
+        {
+          "target": "Yo puedo",
+          "fr": "Je peux"
+        },
+        {
+          "target": "Tú puedes",
+          "fr": "Tu peux"
+        },
+        {
+          "target": "Vos podés",
+          "fr": "Tu peux"
+        },
+        {
+          "target": "Él / ella / usted puede",
+          "fr": "Il / Elle peut / Vous pouvez"
+        },
+        {
+          "target": "Nosotros / nosotras podemos",
+          "fr": "Nous pouvons"
+        },
+        {
+          "target": "Vosotros / vosotras podéis",
+          "fr": "Vous pouvez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes pueden",
+          "fr": "Ils / Elles peuvent / Vous pouvez"
+        }
+      ]
+    },
+    {
+      "title": "Pagar — payer",
+      "forms": [
+        {
+          "target": "Yo pago",
+          "fr": "Je paie"
+        },
+        {
+          "target": "Tú pagas",
+          "fr": "Tu paies"
+        },
+        {
+          "target": "Vos pagás",
+          "fr": "Tu paies"
+        },
+        {
+          "target": "Él / ella / usted paga",
+          "fr": "Il / Elle paie / Vous payez"
+        },
+        {
+          "target": "Nosotros / nosotras pagamos",
+          "fr": "Nous payons"
+        },
+        {
+          "target": "Vosotros / vosotras pagáis",
+          "fr": "Vous payez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes pagan",
+          "fr": "Ils / Elles paient / Vous payez"
+        }
+      ]
+    },
+    {
+      "title": "Gustar — plaire (construction indirecte)",
+      "forms": [
+        {
+          "target": "A mí me gusta el pan",
+          "fr": "J’aime le pain"
+        },
+        {
+          "target": "A ti te gusta el pan",
+          "fr": "Tu aimes le pain"
+        },
+        {
+          "target": "A vos te gusta el pan",
+          "fr": "Tu aimes le pain"
+        },
+        {
+          "target": "A él / ella / usted le gusta el pan",
+          "fr": "Il / Elle aime le pain / Vous aimez le pain"
+        },
+        {
+          "target": "A nosotros / nosotras nos gusta el pan",
+          "fr": "Nous aimons le pain"
+        },
+        {
+          "target": "A vosotros / vosotras os gusta el pan",
+          "fr": "Vous aimez le pain"
+        },
+        {
+          "target": "A ellos / ellas / ustedes les gusta el pan",
+          "fr": "Ils / Elles aiment le pain / Vous aimez le pain"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "tr-conjugation-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec yo (écris le verbe).",
+      "answers": [
+        "prefiero",
+        "yo prefiero"
+      ],
+      "explanation": "yo : prefiero, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefiero."
+    },
+    {
+      "id": "tr-conjugation-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec tú (écris le verbe).",
+      "answers": [
+        "prefieres",
+        "tú prefieres"
+      ],
+      "explanation": "tú : prefieres, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefieres."
+    },
+    {
+      "id": "tr-conjugation-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec vos (écris le verbe).",
+      "answers": [
+        "preferís",
+        "vos preferís"
+      ],
+      "explanation": "vos : preferís, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : preferís."
+    },
+    {
+      "id": "tr-conjugation-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "prefiere",
+        "él prefiere",
+        "ella prefiere",
+        "usted prefiere"
+      ],
+      "explanation": "él / ella / usted : prefiere, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefiere."
+    },
+    {
+      "id": "tr-conjugation-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "preferimos",
+        "nosotros preferimos",
+        "nosotras preferimos"
+      ],
+      "explanation": "nosotros / nosotras : preferimos, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : preferimos."
+    },
+    {
+      "id": "tr-conjugation-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "preferís",
+        "vosotros preferís",
+        "vosotras preferís"
+      ],
+      "explanation": "vosotros / vosotras : preferís, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : preferís."
+    },
+    {
+      "id": "tr-conjugation-7",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue preferir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "prefieren",
+        "ellos prefieren",
+        "ellas prefieren",
+        "ustedes prefieren"
+      ],
+      "explanation": "ellos / ellas / ustedes : prefieren, présent de preferir. Preferir alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : prefieren."
+    },
+    {
+      "id": "tr-conjugation-8",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec yo (écris le verbe).",
+      "answers": [
+        "quiero",
+        "yo quiero"
+      ],
+      "explanation": "yo : quiero, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quiero."
+    },
+    {
+      "id": "tr-conjugation-9",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec tú (écris le verbe).",
+      "answers": [
+        "quieres",
+        "tú quieres"
+      ],
+      "explanation": "tú : quieres, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quieres."
+    },
+    {
+      "id": "tr-conjugation-10",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec vos (écris le verbe).",
+      "answers": [
+        "querés",
+        "vos querés"
+      ],
+      "explanation": "vos : querés, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : querés."
+    },
+    {
+      "id": "tr-conjugation-11",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "quiere",
+        "él quiere",
+        "ella quiere",
+        "usted quiere"
+      ],
+      "explanation": "él / ella / usted : quiere, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quiere."
+    },
+    {
+      "id": "tr-conjugation-12",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "queremos",
+        "nosotros queremos",
+        "nosotras queremos"
+      ],
+      "explanation": "nosotros / nosotras : queremos, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : queremos."
+    },
+    {
+      "id": "tr-conjugation-13",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "queréis",
+        "vosotros queréis",
+        "vosotras queréis"
+      ],
+      "explanation": "vosotros / vosotras : queréis, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : queréis."
+    },
+    {
+      "id": "tr-conjugation-14",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue querer au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "quieren",
+        "ellos quieren",
+        "ellas quieren",
+        "ustedes quieren"
+      ],
+      "explanation": "ellos / ellas / ustedes : quieren, présent de querer. Querer alterne e/ie sauf avec nosotros, vosotros et vos. Réponse attendue : quieren."
+    },
+    {
+      "id": "tr-conjugation-15",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec yo (écris le verbe).",
+      "answers": [
+        "pido",
+        "yo pido"
+      ],
+      "explanation": "yo : pido, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pido."
+    },
+    {
+      "id": "tr-conjugation-16",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec tú (écris le verbe).",
+      "answers": [
+        "pides",
+        "tú pides"
+      ],
+      "explanation": "tú : pides, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pides."
+    },
+    {
+      "id": "tr-conjugation-17",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec vos (écris le verbe).",
+      "answers": [
+        "pedís",
+        "vos pedís"
+      ],
+      "explanation": "vos : pedís, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pedís."
+    },
+    {
+      "id": "tr-conjugation-18",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "pide",
+        "él pide",
+        "ella pide",
+        "usted pide"
+      ],
+      "explanation": "él / ella / usted : pide, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pide."
+    },
+    {
+      "id": "tr-conjugation-19",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "pedimos",
+        "nosotros pedimos",
+        "nosotras pedimos"
+      ],
+      "explanation": "nosotros / nosotras : pedimos, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pedimos."
+    },
+    {
+      "id": "tr-conjugation-20",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "pedís",
+        "vosotros pedís",
+        "vosotras pedís"
+      ],
+      "explanation": "vosotros / vosotras : pedís, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : pedís."
+    },
+    {
+      "id": "tr-conjugation-21",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pedir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "piden",
+        "ellos piden",
+        "ellas piden",
+        "ustedes piden"
+      ],
+      "explanation": "ellos / ellas / ustedes : piden, présent de pedir. Pedir alterne e/i sauf avec nosotros, vosotros et vos. Réponse attendue : piden."
+    },
+    {
+      "id": "tr-conjugation-22",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec yo (écris le verbe).",
+      "answers": [
+        "puedo",
+        "yo puedo"
+      ],
+      "explanation": "yo : puedo, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : puedo."
+    },
+    {
+      "id": "tr-conjugation-23",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec tú (écris le verbe).",
+      "answers": [
+        "puedes",
+        "tú puedes"
+      ],
+      "explanation": "tú : puedes, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : puedes."
+    },
+    {
+      "id": "tr-conjugation-24",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec vos (écris le verbe).",
+      "answers": [
+        "podés",
+        "vos podés"
+      ],
+      "explanation": "vos : podés, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : podés."
+    },
+    {
+      "id": "tr-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "puede",
+        "él puede",
+        "ella puede",
+        "usted puede"
+      ],
+      "explanation": "él / ella / usted : puede, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : puede."
+    },
+    {
+      "id": "tr-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "podemos",
+        "nosotros podemos",
+        "nosotras podemos"
+      ],
+      "explanation": "nosotros / nosotras : podemos, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : podemos."
+    },
+    {
+      "id": "tr-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "podéis",
+        "vosotros podéis",
+        "vosotras podéis"
+      ],
+      "explanation": "vosotros / vosotras : podéis, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : podéis."
+    },
+    {
+      "id": "tr-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "pueden",
+        "ellos pueden",
+        "ellas pueden",
+        "ustedes pueden"
+      ],
+      "explanation": "ellos / ellas / ustedes : pueden, présent de poder. Poder alterne o/ue sauf avec nosotros, vosotros et vos. Réponse attendue : pueden."
+    },
+    {
+      "id": "tr-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec yo (écris le verbe).",
+      "answers": [
+        "pago",
+        "yo pago"
+      ],
+      "explanation": "yo : pago, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pago."
+    },
+    {
+      "id": "tr-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec tú (écris le verbe).",
+      "answers": [
+        "pagas",
+        "tú pagas"
+      ],
+      "explanation": "tú : pagas, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagas."
+    },
+    {
+      "id": "tr-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec vos (écris le verbe).",
+      "answers": [
+        "pagás",
+        "vos pagás"
+      ],
+      "explanation": "vos : pagás, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagás."
+    },
+    {
+      "id": "tr-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "paga",
+        "él paga",
+        "ella paga",
+        "usted paga"
+      ],
+      "explanation": "él / ella / usted : paga, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : paga."
+    },
+    {
+      "id": "tr-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "pagamos",
+        "nosotros pagamos",
+        "nosotras pagamos"
+      ],
+      "explanation": "nosotros / nosotras : pagamos, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagamos."
+    },
+    {
+      "id": "tr-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "pagáis",
+        "vosotros pagáis",
+        "vosotras pagáis"
+      ],
+      "explanation": "vosotros / vosotras : pagáis, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagáis."
+    },
+    {
+      "id": "tr-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "pagan",
+        "ellos pagan",
+        "ellas pagan",
+        "ustedes pagan"
+      ],
+      "explanation": "ellos / ellas / ustedes : pagan, présent de pagar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : pagan."
+    },
+    {
+      "id": "tr-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour yo : ___ el pan.",
+      "answers": [
+        "me gusta"
+      ],
+      "explanation": "me indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : me gusta."
+    },
+    {
+      "id": "tr-conjugation-37",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour yo : ___ las frutas.",
+      "answers": [
+        "me gustan"
+      ],
+      "explanation": "me indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : me gustan."
+    },
+    {
+      "id": "tr-conjugation-38",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour tú : ___ el pan.",
+      "answers": [
+        "te gusta"
+      ],
+      "explanation": "te indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gusta."
+    },
+    {
+      "id": "tr-conjugation-39",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour tú : ___ las frutas.",
+      "answers": [
+        "te gustan"
+      ],
+      "explanation": "te indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gustan."
+    },
+    {
+      "id": "tr-conjugation-40",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour vos : ___ el pan.",
+      "answers": [
+        "te gusta"
+      ],
+      "explanation": "te indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gusta."
+    },
+    {
+      "id": "tr-conjugation-41",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour vos : ___ las frutas.",
+      "answers": [
+        "te gustan"
+      ],
+      "explanation": "te indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : te gustan."
+    },
+    {
+      "id": "tr-conjugation-42",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour él / ella / usted : ___ el pan.",
+      "answers": [
+        "le gusta"
+      ],
+      "explanation": "le indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : le gusta."
+    },
+    {
+      "id": "tr-conjugation-43",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour él / ella / usted : ___ las frutas.",
+      "answers": [
+        "le gustan"
+      ],
+      "explanation": "le indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : le gustan."
+    },
+    {
+      "id": "tr-conjugation-44",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour nosotros / nosotras : ___ el pan.",
+      "answers": [
+        "nos gusta"
+      ],
+      "explanation": "nos indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : nos gusta."
+    },
+    {
+      "id": "tr-conjugation-45",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour nosotros / nosotras : ___ las frutas.",
+      "answers": [
+        "nos gustan"
+      ],
+      "explanation": "nos indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : nos gustan."
+    },
+    {
+      "id": "tr-conjugation-46",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour vosotros / vosotras : ___ el pan.",
+      "answers": [
+        "os gusta"
+      ],
+      "explanation": "os indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : os gusta."
+    },
+    {
+      "id": "tr-conjugation-47",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour vosotros / vosotras : ___ las frutas.",
+      "answers": [
+        "os gustan"
+      ],
+      "explanation": "os indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : os gustan."
+    },
+    {
+      "id": "tr-conjugation-48",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour ellos / ellas / ustedes : ___ el pan.",
+      "answers": [
+        "les gusta"
+      ],
+      "explanation": "les indique la personne ; el pan impose gusta. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : les gusta."
+    },
+    {
+      "id": "tr-conjugation-49",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Gustar : complète avec le pronom indirect et le verbe pour ellos / ellas / ustedes : ___ las frutas.",
+      "answers": [
+        "les gustan"
+      ],
+      "explanation": "les indique la personne ; las frutas impose gustan. Le pronom indirect indique qui éprouve le goût ; gusta s’accorde avec un nom singulier, gustan avec un pluriel. Réponse attendue : les gustan."
+    },
+    {
+      "id": "tr-grammar-50",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : J’aime le fromage.",
+      "answers": [
+        "Me gusta el queso.",
+        "A mí me gusta el queso."
+      ],
+      "explanation": "Le fromage est singulier : gusta."
+    },
+    {
+      "id": "tr-grammar-51",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : J’aime les fruits.",
+      "answers": [
+        "Me gustan las frutas.",
+        "Me gusta la fruta."
+      ],
+      "explanation": "Gustan avec frutas ; gusta avec fruta au singulier collectif."
+    },
+    {
+      "id": "tr-grammar-52",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle aime le thé.",
+      "answers": [
+        "Le gusta el té.",
+        "A ella le gusta el té."
+      ],
+      "explanation": "Le désigne la personne, gusta s’accorde avec té."
+    },
+    {
+      "id": "tr-grammar-53",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous aimons cuisiner.",
+      "answers": [
+        "Nos gusta cocinar.",
+        "A nosotros nos gusta cocinar.",
+        "A nosotras nos gusta cocinar."
+      ],
+      "explanation": "Infinitif : gusta au singulier."
+    },
+    {
+      "id": "tr-grammar-54",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je préfère le poisson.",
+      "answers": [
+        "Prefiero el pescado.",
+        "Yo prefiero el pescado."
+      ],
+      "explanation": "Preferir prend un complément direct."
+    },
+    {
+      "id": "tr-grammar-55",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu préfères le poulet (tú).",
+      "answers": [
+        "Prefieres el pollo.",
+        "Tú prefieres el pollo."
+      ],
+      "explanation": "Tú prefieres : e devient ie."
+    },
+    {
+      "id": "tr-grammar-56",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je commande une soupe.",
+      "answers": [
+        "Pido una sopa.",
+        "Yo pido una sopa."
+      ],
+      "explanation": "Pedir : pido."
+    },
+    {
+      "id": "tr-grammar-57",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous commandons du riz.",
+      "answers": [
+        "Pedimos arroz.",
+        "Nosotros pedimos arroz.",
+        "Nosotras pedimos arroz."
+      ],
+      "explanation": "Nosotros : pas de changement de radical."
+    },
+    {
+      "id": "tr-grammar-58",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je veux un café.",
+      "answers": [
+        "Quiero un café.",
+        "Yo quiero un café."
+      ],
+      "explanation": "Querer : quiero."
+    },
+    {
+      "id": "tr-grammar-59",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Vous voulez du thé (vosotros).",
+      "answers": [
+        "Queréis té.",
+        "Vosotros queréis té.",
+        "Vosotras queréis té."
+      ],
+      "explanation": "Vosotros : queréis."
+    },
+    {
+      "id": "tr-grammar-60",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je peux payer.",
+      "answers": [
+        "Puedo pagar.",
+        "Yo puedo pagar."
+      ],
+      "explanation": "Poder + infinitif."
+    },
+    {
+      "id": "tr-grammar-61",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu peux commander (vos).",
+      "answers": [
+        "Podés pedir.",
+        "Vos podés pedir."
+      ],
+      "explanation": "Vos : podés."
+    },
+    {
+      "id": "tr-grammar-62",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous payons par carte.",
+      "answers": [
+        "Pagamos con tarjeta.",
+        "Nosotros pagamos con tarjeta.",
+        "Nosotras pagamos con tarjeta."
+      ],
+      "explanation": "Pagar con tarjeta."
+    },
+    {
+      "id": "tr-grammar-63",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Sans sel.",
+      "answers": [
+        "Sin sal."
+      ],
+      "explanation": "Sin indique l’absence."
+    },
+    {
+      "id": "tr-grammar-64",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Avec du lait.",
+      "answers": [
+        "Con leche."
+      ],
+      "explanation": "Con indique la présence."
+    },
+    {
+      "id": "tr-grammar-65",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Une bouteille d’eau.",
+      "answers": [
+        "Una botella de agua."
+      ],
+      "explanation": "De relie le contenant au contenu."
+    },
+    {
+      "id": "tr-grammar-66",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Un verre de lait.",
+      "answers": [
+        "Un vaso de leche."
+      ],
+      "explanation": "Vaso de leche."
+    },
+    {
+      "id": "tr-grammar-67",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Un demi-kilo de tomates.",
+      "answers": [
+        "Medio kilo de tomates.",
+        "Un medio kilo de tomates."
+      ],
+      "explanation": "Medio précède kilo."
+    },
+    {
+      "id": "tr-grammar-68",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : L’eau froide (avec article défini).",
+      "answers": [
+        "El agua fría."
+      ],
+      "explanation": "Agua est féminin malgré el."
+    },
+    {
+      "id": "tr-grammar-69",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Combien cela coûte-t-il ?",
+      "answers": [
+        "¿Cuánto cuesta?",
+        "¿Cuánto vale?"
+      ],
+      "explanation": "Cuánto interroge le prix."
+    },
+    {
+      "id": "tr-grammar-70",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Combien de bouteilles ?",
+      "answers": [
+        "¿Cuántas botellas?"
+      ],
+      "explanation": "Cuántas s’accorde avec botellas."
+    },
+    {
+      "id": "tr-grammar-71",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : La sauce contient du lait.",
+      "answers": [
+        "La salsa lleva leche.",
+        "La salsa contiene leche."
+      ],
+      "explanation": "Llevar indique les ingrédients."
+    },
+    {
+      "id": "tr-grammar-72",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je voudrais un thé.",
+      "answers": [
+        "Quisiera un té.",
+        "Me gustaría un té.",
+        "Querría un té."
+      ],
+      "explanation": "Formules polies."
+    },
+    {
+      "id": "tr-grammar-73",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : L’addition, s’il vous plaît.",
+      "answers": [
+        "La cuenta, por favor."
+      ],
+      "explanation": "Cuenta désigne l’addition."
+    },
+    {
+      "id": "tr-listening-74",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel aliment commande la personne ?",
+      "answers": [
+        "Du poulet",
+        "Le poulet",
+        "Il commande du poulet.",
+        "Elle commande du poulet."
+      ],
+      "explanation": "Pollo = poulet.",
+      "audio": "Para mí, el pollo."
+    },
+    {
+      "id": "tr-listening-75",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Avec ou sans sucre ?",
+      "answers": [
+        "Sans sucre"
+      ],
+      "explanation": "Sin indique sans.",
+      "audio": "Un café sin azúcar."
+    },
+    {
+      "id": "tr-listening-76",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en euros ?",
+      "answers": [
+        "6,40 €",
+        "6.40 euros",
+        "6,40 euros",
+        "6 euros et 40 centimes",
+        "Six euros et quarante centimes"
+      ],
+      "explanation": "Seis euros con cuarenta céntimos.",
+      "audio": "Son seis euros con cuarenta céntimos."
+    },
+    {
+      "id": "tr-listening-77",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en pesos ?",
+      "answers": [
+        "25,50 pesos",
+        "25.50 pesos",
+        "25 pesos et 50 centavos",
+        "Vingt-cinq pesos et cinquante centavos"
+      ],
+      "explanation": "Veinticinco pesos con cincuenta centavos.",
+      "audio": "Cuesta veinticinco pesos con cincuenta centavos."
+    },
+    {
+      "id": "tr-listening-78",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel moyen de paiement ?",
+      "answers": [
+        "Par carte",
+        "Avec une carte bancaire",
+        "Carte bancaire"
+      ],
+      "explanation": "Con tarjeta.",
+      "audio": "Pago con tarjeta."
+    },
+    {
+      "id": "tr-listening-79",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle boisson ?",
+      "answers": [
+        "Du thé",
+        "Le thé",
+        "Un thé"
+      ],
+      "explanation": "Té = thé.",
+      "audio": "Quisiera un té."
+    },
+    {
+      "id": "tr-listening-80",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel ingrédient est absent ?",
+      "answers": [
+        "Le lait",
+        "Du lait",
+        "Lait"
+      ],
+      "explanation": "No lleva leche.",
+      "audio": "La salsa no lleva leche."
+    },
+    {
+      "id": "tr-listening-81",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle quantité de fromage ?",
+      "answers": [
+        "Un demi-kilo",
+        "500 g",
+        "500 grammes"
+      ],
+      "explanation": "Medio kilo = 500 g.",
+      "audio": "Medio kilo de queso, por favor."
+    },
+    {
+      "id": "tr-listening-82",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : De quel repas s’agit-il ?",
+      "answers": [
+        "Le petit-déjeuner",
+        "Son petit-déjeuner",
+        "Elle prend son petit-déjeuner."
+      ],
+      "explanation": "Desayuna.",
+      "audio": "Desayuna a las ocho."
+    },
+    {
+      "id": "tr-listening-83",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Qu’aime la personne ?",
+      "answers": [
+        "Les légumes",
+        "Il aime les légumes.",
+        "Elle aime les légumes."
+      ],
+      "explanation": "Me gustan las verduras.",
+      "audio": "Me gustan las verduras."
+    },
+    {
+      "id": "tr-speaking-84",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je préfère le poisson.",
+      "answers": [
+        "Prefiero el pescado.",
+        "Yo prefiero el pescado."
+      ],
+      "explanation": "Preferir sans de."
+    },
+    {
+      "id": "tr-speaking-85",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : L’addition, s’il vous plaît.",
+      "answers": [
+        "La cuenta, por favor."
+      ],
+      "explanation": "Formule usuelle."
+    },
+    {
+      "id": "tr-speaking-86",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Une soupe sans sel, s’il vous plaît.",
+      "answers": [
+        "Una sopa sin sal, por favor."
+      ],
+      "explanation": "Sin sal."
+    },
+    {
+      "id": "tr-speaking-87",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Puis-je payer en espèces ?",
+      "answers": [
+        "¿Puedo pagar en efectivo?",
+        "¿Se puede pagar en efectivo?"
+      ],
+      "explanation": "Poder + infinitif."
+    },
+    {
+      "id": "tr-speaking-88",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : J’aime les œufs.",
+      "answers": [
+        "Me gustan los huevos.",
+        "A mí me gustan los huevos."
+      ],
+      "explanation": "Gustan au pluriel."
+    },
+    {
+      "id": "tr-speaking-89",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Vous pouvez apporter la carte ? (usted)",
+      "answers": [
+        "¿Puede traer la carta?",
+        "¿Me puede traer la carta?",
+        "¿Podría traer la carta?"
+      ],
+      "explanation": "Demande polie."
+    },
+    {
+      "id": "tr-speaking-90",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous voulons deux cafés.",
+      "answers": [
+        "Queremos dos cafés.",
+        "Nosotros queremos dos cafés.",
+        "Nosotras queremos dos cafés."
+      ],
+      "explanation": "Queremos sans changement de radical."
+    },
+    {
+      "id": "tr-speaking-91",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je voudrais une bouteille d’eau plate.",
+      "answers": [
+        "Quisiera una botella de agua sin gas.",
+        "Me gustaría una botella de agua sin gas."
+      ],
+      "explanation": "Agua sin gas."
+    },
+    {
+      "id": "tr-writing-92",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Je voudrais une soupe. Je paie par carte.",
+      "answers": [
+        "Quisiera una sopa. Pago con tarjeta."
+      ],
+      "explanation": "Deux phrases : commande puis paiement.",
+      "units": [
+        [
+          "Quisiera una sopa",
+          "Me gustaría una sopa",
+          "Querría una sopa"
+        ],
+        [
+          "Pago con tarjeta",
+          "Yo pago con tarjeta"
+        ]
+      ]
+    },
+    {
+      "id": "tr-writing-93",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : J’aime le riz. Je préfère le thé.",
+      "answers": [
+        "Me gusta el arroz. Prefiero el té."
+      ],
+      "explanation": "Gusta au singulier ; preferir direct.",
+      "units": [
+        [
+          "Me gusta el arroz",
+          "A mí me gusta el arroz"
+        ],
+        [
+          "Prefiero el té",
+          "Yo prefiero el té"
+        ]
+      ]
+    }
+  ],
+  "exam": [
+    {
+      "id": "ex-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : le poisson",
+      "answers": [
+        "el pescado",
+        "pescado"
+      ],
+      "explanation": "el pescado = le poisson — Pescado désigne notamment le poisson destiné à être mangé ; pez désigne le poisson vivant."
+    },
+    {
+      "id": "ex-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : le jus",
+      "answers": [
+        "el jugo",
+        "jugo",
+        "el zumo",
+        "zumo"
+      ],
+      "explanation": "el jugo = le jus — Jugo est courant en Amérique latine ; zumo en Espagne."
+    },
+    {
+      "id": "ex-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : le menu",
+      "answers": [
+        "el menú",
+        "menú"
+      ],
+      "explanation": "el menú = le menu"
+    },
+    {
+      "id": "ex-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : l’addition",
+      "answers": [
+        "la cuenta",
+        "cuenta"
+      ],
+      "explanation": "Au restaurant, la cuenta désigne l’addition."
+    },
+    {
+      "id": "ex-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : en espèces",
+      "answers": [
+        "en efectivo"
+      ],
+      "explanation": "en efectivo = en espèces"
+    },
+    {
+      "id": "ex-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : el pollo",
+      "answers": [
+        "le poulet",
+        "poulet"
+      ],
+      "explanation": "el pollo = le poulet"
+    },
+    {
+      "id": "ex-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : las verduras",
+      "answers": [
+        "les légumes",
+        "légumes"
+      ],
+      "explanation": "las verduras = les légumes"
+    },
+    {
+      "id": "ex-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : la salsa",
+      "answers": [
+        "la sauce",
+        "sauce"
+      ],
+      "explanation": "la salsa = la sauce"
+    },
+    {
+      "id": "ex-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : la botella",
+      "answers": [
+        "la bouteille",
+        "bouteille"
+      ],
+      "explanation": "la botella = la bouteille"
+    },
+    {
+      "id": "ex-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : la propina",
+      "answers": [
+        "le pourboire",
+        "pourboire"
+      ],
+      "explanation": "la propina = le pourboire"
+    },
+    {
+      "id": "ex-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous aimons les desserts.",
+      "answers": [
+        "Nos gustan los postres.",
+        "A nosotros nos gustan los postres.",
+        "A nosotras nos gustan los postres."
+      ],
+      "explanation": "Gustar s’accorde avec ce qui plaît : postres est pluriel, donc gustan. Réponse de référence : Nos gustan los postres.."
+    },
+    {
+      "id": "ex-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu préfères le riz (vos).",
+      "answers": [
+        "Preferís el arroz.",
+        "Vos preferís el arroz."
+      ],
+      "explanation": "Avec vos, preferir donne preferís, sans diphtongue du radical. Réponse de référence : Preferís el arroz.."
+    },
+    {
+      "id": "ex-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle commande une salade.",
+      "answers": [
+        "Pide una ensalada.",
+        "Ella pide una ensalada."
+      ],
+      "explanation": "Pedir devient pide à la troisième personne du singulier : e devient i. Réponse de référence : Pide una ensalada.."
+    },
+    {
+      "id": "ex-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Ils veulent du café.",
+      "answers": [
+        "Quieren café.",
+        "Ellos quieren café."
+      ],
+      "explanation": "Querer devient quieren au pluriel de troisième personne : e devient ie. Réponse de référence : Quieren café.."
+    },
+    {
+      "id": "ex-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Vous pouvez payer (usted).",
+      "answers": [
+        "Puede pagar.",
+        "Usted puede pagar."
+      ],
+      "explanation": "Usted prend la troisième personne du singulier puede. Réponse de référence : Puede pagar.."
+    },
+    {
+      "id": "ex-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous payons en espèces.",
+      "answers": [
+        "Pagamos en efectivo.",
+        "Nosotros pagamos en efectivo.",
+        "Nosotras pagamos en efectivo."
+      ],
+      "explanation": "En efectivo signifie en espèces, sans article dans cette expression. Réponse de référence : Pagamos en efectivo.."
+    },
+    {
+      "id": "ex-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Deux verres d’eau.",
+      "answers": [
+        "Dos vasos de agua."
+      ],
+      "explanation": "De relie le contenant à son contenu. Réponse de référence : Dos vasos de agua.."
+    },
+    {
+      "id": "ex-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Le thé chaud.",
+      "answers": [
+        "El té caliente."
+      ],
+      "explanation": "Caliente se termine en e et ne varie pas en genre. Réponse de référence : El té caliente.."
+    },
+    {
+      "id": "ex-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Combien de verres ?",
+      "answers": [
+        "¿Cuántos vasos?"
+      ],
+      "explanation": "Cuántos s’accorde au masculin pluriel avec le nom compté. Réponse de référence : ¿Cuántos vasos?."
+    },
+    {
+      "id": "ex-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : La soupe ne contient pas de lait.",
+      "answers": [
+        "La sopa no lleva leche.",
+        "La sopa no contiene leche."
+      ],
+      "explanation": "No précède le verbe conjugué pour nier la proposition. Réponse de référence : La sopa no lleva leche.."
+    },
+    {
+      "id": "ex-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lucía almuerza con su hermano a la una. Pide una ensalada sin sal y un vaso de agua. Su hermano prefiere el pescado. Pagan con tarjeta.\nRéponds en français : Avec qui Lucía déjeune-t-elle ?",
+      "answers": [
+        "Avec son frère",
+        "Son frère",
+        "Elle déjeune avec son frère"
+      ],
+      "explanation": "« con su hermano » : Avec son frère."
+    },
+    {
+      "id": "ex-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lucía almuerza con su hermano a la una. Pide una ensalada sin sal y un vaso de agua. Su hermano prefiere el pescado. Pagan con tarjeta.\nRéponds en français : À quelle heure déjeunent-ils ?",
+      "answers": [
+        "À treize heures",
+        "13 h",
+        "À 13 h",
+        "À une heure",
+        "À 1 h",
+        "À une heure de l’après-midi"
+      ],
+      "explanation": "« a la una » : À treize heures."
+    },
+    {
+      "id": "ex-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lucía almuerza con su hermano a la una. Pide una ensalada sin sal y un vaso de agua. Su hermano prefiere el pescado. Pagan con tarjeta.\nRéponds en français : Quel plat commande Lucía ?",
+      "answers": [
+        "Une salade sans sel",
+        "Elle commande une salade sans sel",
+        "Une salade",
+        "Elle commande une salade"
+      ],
+      "explanation": "« una ensalada sin sal » : Une salade sans sel."
+    },
+    {
+      "id": "ex-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lucía almuerza con su hermano a la una. Pide una ensalada sin sal y un vaso de agua. Su hermano prefiere el pescado. Pagan con tarjeta.\nRéponds en français : Que préfère son frère ?",
+      "answers": [
+        "Le poisson",
+        "Du poisson",
+        "Il préfère le poisson"
+      ],
+      "explanation": "« prefiere el pescado » : Le poisson."
+    },
+    {
+      "id": "ex-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lucía almuerza con su hermano a la una. Pide una ensalada sin sal y un vaso de agua. Su hermano prefiere el pescado. Pagan con tarjeta.\nRéponds en français : Comment paient-ils ?",
+      "answers": [
+        "Par carte",
+        "Avec une carte bancaire",
+        "Ils paient par carte",
+        "Ils règlent par carte"
+      ],
+      "explanation": "« Pagan con tarjeta » : Par carte."
+    },
+    {
+      "id": "ex-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "En Madrid, Diego desayuna en un café. Toma una tostada y un té con leche. El desayuno cuesta cinco euros con setenta céntimos. Paga en efectivo y vuelve a casa.\nRéponds en français : Dans quelle ville est Diego ?",
+      "answers": [
+        "Madrid",
+        "À Madrid",
+        "Il est à Madrid"
+      ],
+      "explanation": "« En Madrid » : Madrid. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "En Madrid, Diego desayuna en un café. Toma una tostada y un té con leche. El desayuno cuesta cinco euros con setenta céntimos. Paga en efectivo y vuelve a casa.\nRéponds en français : Où prend-il son petit-déjeuner ?",
+      "answers": [
+        "Dans un café",
+        "Au café",
+        "Il prend son petit-déjeuner dans un café"
+      ],
+      "explanation": "« en un café » : Dans un café. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "En Madrid, Diego desayuna en un café. Toma una tostada y un té con leche. El desayuno cuesta cinco euros con setenta céntimos. Paga en efectivo y vuelve a casa.\nRéponds en français : Quelle boisson prend-il ?",
+      "answers": [
+        "Un thé au lait",
+        "Du thé au lait",
+        "Il prend un thé au lait"
+      ],
+      "explanation": "« un té con leche » : Un thé au lait."
+    },
+    {
+      "id": "ex-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "En Madrid, Diego desayuna en un café. Toma una tostada y un té con leche. El desayuno cuesta cinco euros con setenta céntimos. Paga en efectivo y vuelve a casa.\nRéponds en français : Quel est le prix en euros ?",
+      "answers": [
+        "5,70 €",
+        "5.70 euros",
+        "5,70 euros",
+        "5 euros et 70 centimes",
+        "Cinq euros et soixante-dix centimes",
+        "5,70€",
+        "5.70 €",
+        "5 euros 70",
+        "5 € 70",
+        "5.70€"
+      ],
+      "explanation": "« cinco euros con setenta céntimos » : 5,70 €."
+    },
+    {
+      "id": "ex-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "En Madrid, Diego desayuna en un café. Toma una tostada y un té con leche. El desayuno cuesta cinco euros con setenta céntimos. Paga en efectivo y vuelve a casa.\nRéponds en français : Où retourne-t-il ?",
+      "answers": [
+        "Chez lui",
+        "À la maison",
+        "Il rentre chez lui",
+        "Il retourne chez lui"
+      ],
+      "explanation": "« vuelve a casa » : Chez lui. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Je préfère le poulet. Je voudrais un verre d’eau.",
+      "answers": [
+        "Prefiero el pollo. Quisiera un vaso de agua."
+      ],
+      "explanation": "Réponse de référence : Prefiero el pollo. Quisiera un vaso de agua. Gustar s’accorde avec ce qui plaît ; quisiera permet une demande polie. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "Prefiero el pollo",
+          "Yo prefiero el pollo"
+        ],
+        [
+          "Quisiera un vaso de agua",
+          "Me gustaría un vaso de agua",
+          "Querría un vaso de agua"
+        ]
+      ]
+    },
+    {
+      "id": "ex-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Nous commandons une salade. Nous payons en espèces.",
+      "answers": [
+        "Pedimos una ensalada. Pagamos en efectivo."
+      ],
+      "explanation": "Réponse de référence : Pedimos una ensalada. Pagamos en efectivo. Gustar s’accorde avec ce qui plaît ; quisiera permet une demande polie. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "Pedimos una ensalada",
+          "Nosotros pedimos una ensalada",
+          "Nosotras pedimos una ensalada"
+        ],
+        [
+          "Pagamos en efectivo",
+          "Nosotros pagamos en efectivo",
+          "Nosotras pagamos en efectivo"
+        ]
+      ]
+    },
+    {
+      "id": "ex-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en euros ?",
+      "answers": [
+        "9,80 €",
+        "9.80 euros",
+        "9,80 euros",
+        "9 euros et 80 centimes",
+        "Neuf euros et quatre-vingts centimes",
+        "9,80€",
+        "9.80 €",
+        "9 euros 80",
+        "9 € 80"
+      ],
+      "explanation": "Nueve euros con ochenta céntimos.",
+      "audio": "Son nueve euros con ochenta céntimos."
+    },
+    {
+      "id": "ex-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en pesos ?",
+      "answers": [
+        "42,30 pesos",
+        "42.30 pesos",
+        "42 pesos et 30 centavos",
+        "Quarante-deux pesos et trente centavos",
+        "42,30 MXN",
+        "42.30 MXN",
+        "42 pesos 30"
+      ],
+      "explanation": "Cuarenta y dos pesos con treinta centavos.",
+      "audio": "En México, cuesta cuarenta y dos pesos con treinta centavos."
+    },
+    {
+      "id": "ex-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle boisson commande la personne ?",
+      "answers": [
+        "De l’eau plate",
+        "Une eau plate",
+        "De l’eau sans gaz",
+        "Une bouteille d’eau plate",
+        "Une bouteille d’eau sans gaz"
+      ],
+      "explanation": "Dans l’extrait « Una botella de agua sin gas, por favor. », repère l’information demandée. Réponse : De l’eau plate.",
+      "audio": "Una botella de agua sin gas, por favor."
+    },
+    {
+      "id": "ex-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel ingrédient contient le dessert ?",
+      "answers": [
+        "Du lait",
+        "Le lait",
+        "Lait"
+      ],
+      "explanation": "Dans l’extrait « El postre lleva leche. », repère l’information demandée. Réponse : Du lait.",
+      "audio": "El postre lleva leche."
+    },
+    {
+      "id": "ex-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Que demande la personne ?",
+      "answers": [
+        "L’addition",
+        "La note",
+        "Elle demande l’addition."
+      ],
+      "explanation": "Dans l’extrait « ¿Me trae la cuenta, por favor? », repère l’information demandée. Réponse : L’addition.",
+      "audio": "¿Me trae la cuenta, por favor?"
+    },
+    {
+      "id": "ex-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je voudrais un café sans lait.",
+      "answers": [
+        "Quisiera un café sin leche.",
+        "Me gustaría un café sin leche.",
+        "Querría un café sin leche."
+      ],
+      "explanation": "Quisiera adoucit la demande ; sin indique l’absence. Réponse de référence : Quisiera un café sin leche."
+    },
+    {
+      "id": "ex-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : J’aime les tomates.",
+      "answers": [
+        "Me gustan los tomates.",
+        "A mí me gustan los tomates."
+      ],
+      "explanation": "Gustan s’accorde avec tomates au pluriel. Réponse de référence : Me gustan los tomates."
+    },
+    {
+      "id": "ex-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Puis-je payer par carte ?",
+      "answers": [
+        "¿Puedo pagar con tarjeta?",
+        "¿Se puede pagar con tarjeta?",
+        "¿Yo puedo pagar con tarjeta?"
+      ],
+      "explanation": "Puedo est suivi de l’infinitif pagar. Réponse de référence : ¿Puedo pagar con tarjeta?"
+    },
+    {
+      "id": "ex-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous préférons le fromage.",
+      "answers": [
+        "Preferimos el queso.",
+        "Nosotros preferimos el queso.",
+        "Nosotras preferimos el queso."
+      ],
+      "explanation": "Preferimos ne diphtongue pas le radical. Réponse de référence : Preferimos el queso."
+    },
+    {
+      "id": "ex-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Une bouteille de lait, s’il vous plaît.",
+      "answers": [
+        "Una botella de leche, por favor."
+      ],
+      "explanation": "De relie botella à son contenu. Réponse de référence : Una botella de leche, por favor."
+    }
+  ]
+}

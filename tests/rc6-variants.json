@@ -1,0 +1,92 @@
+[
+  [
+    1,
+    "exam-r3",
+    "Elle habite à Recife",
+    "Elle habite à Paris"
+  ],
+  [
+    1,
+    "exam-r8",
+    "Il est étudiant",
+    "Il est médecin"
+  ],
+  [
+    1,
+    "exam-r9",
+    "Son ami est français",
+    "Son ami est italien"
+  ],
+  [
+    2,
+    "v80-er0",
+    "Elle habite à Belém",
+    "Elle habite à Recife"
+  ],
+  [
+    2,
+    "v80-er8",
+    "Avec sa femme",
+    "Avec son frère"
+  ],
+  [
+    2,
+    "v80-er1",
+    "Il a trois enfants",
+    "Il a deux enfants"
+  ],
+  [
+    3,
+    "ex-reading-22",
+    "Elle mange du pain",
+    "Elle mange du riz"
+  ],
+  [
+    3,
+    "ex-reading-25",
+    "Elle ne travaille jamais le dimanche",
+    "Elle travaille le dimanche"
+  ],
+  [
+    3,
+    "ex-reading-27",
+    "Il va au parc avec sa sœur",
+    "Il va au parc avec son frère"
+  ],
+  [
+    4,
+    "exam-grammar-14",
+    "Nós gostamos do chá",
+    "Nós gostamos do café"
+  ],
+  [
+    4,
+    "exam-speaking-39",
+    "Poderia trazer a conta?",
+    "Poderia trazer o cardápio?"
+  ],
+  [
+    4,
+    "exam-listening-37",
+    "R$ 50",
+    "R$ 51"
+  ],
+  [
+    5,
+    "exam-grammar-12",
+    "Eu vou pro aeroporto",
+    "Eu vou de aeroporto"
+  ],
+  [
+    5,
+    "exam-reading-30",
+    "R$ 7,50",
+    "R$ 7,05"
+  ],
+  [
+    5,
+    "rc6-exam-speaking-41",
+    "Nós vamos para a estação de metrô",
+    "Nós vamos de ônibus para a estação"
+  ]
+]

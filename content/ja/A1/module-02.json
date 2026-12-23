@@ -1,0 +1,2150 @@
+{
+  "schemaVersion": 2,
+  "id": "ja-A1-2",
+  "language": "ja",
+  "level": "A1",
+  "title": "La famille",
+  "objectives": [
+    "Présenter sa famille et celle de son interlocuteur.",
+    "Employer の, が, は, に et と dans des phrases simples.",
+    "Compter les personnes et utiliser います / いません.",
+    "Reconnaître les quinze hiragana des séries た・な・は."
+  ],
+  "lessons": [
+    {
+      "title": "Parler de sa famille",
+      "text": "Quand on présente sa propre famille à une personne extérieure, on emploie souvent 母 (はは), 父 (ちち), 兄 (あに), 姉 (あね), 弟 (おとうと), 妹 (いもうと). Pour parler de la famille de son interlocuteur, お母さん et お父さん sont des formes respectueuses. À la maison, on peut appeler ses propres parents お母さん et お父さん. Ce contraste dépend donc de la situation, pas simplement de la personne désignée. 兄 et 弟 distinguent les frères aînés et cadets ; le français ne fait pas toujours cette distinction.\n\nExemples :\n母です。 — C’est ma mère.\nお母さんは先生ですか。 — Votre mère est-elle enseignante ?\n\n父（ちち） et 母（はは） désignent généralement ses propres parents devant un interlocuteur extérieur ; お父さん（おとうさん） et お母さん（おかあさん） servent notamment pour les parents d’autrui ou pour s’adresser aux siens.",
+      "audioExamples": [
+        "母です。",
+        "お母さんは先生ですか。"
+      ],
+      "audioReadings": [
+        "ははです。",
+        "おかあさんはせんせいですか。"
+      ],
+      "audioTranslations": [
+        "C’est ma mère.",
+        "Votre mère est-elle enseignante ?"
+      ]
+    },
+    {
+      "title": "Relier deux noms avec の",
+      "text": "La particule の se place entre le possesseur et le nom possédé : 私の母, littéralement moi-de-mère. Elle sert aussi à préciser une relation : 家族の写真, une photo de famille. Elle ne varie ni en genre ni en nombre. Le possesseur peut être omis quand le contexte est clair. Ne confonds pas の avec は, qui introduit le thème, ni avec が, qui marque notamment le sujet de います.\n\nExemples :\n私の弟です。 — C’est mon frère cadet.\n家族の写真です。 — C’est une photo de famille.\n\nPoint de consolidation : お父さん se lit おとうさん : la voyelle longue compte deux mores. 父（ちち）est employé notamment pour parler de son père à une personne extérieure.",
+      "audioExamples": [
+        "私の弟です。",
+        "家族の写真です。"
+      ],
+      "audioReadings": [
+        "わたしのおとうとです。",
+        "かぞくのしゃしんです。"
+      ],
+      "audioTranslations": [
+        "C’est mon frère cadet.",
+        "C’est une photo de famille."
+      ]
+    },
+    {
+      "title": "Présence et absence : います",
+      "text": "います exprime la présence ou l’existence d’un être animé, humain ou animal. Avec が, on peut annoncer la présence d’un membre de sa famille : 妹がいます. La négation polie est いません. は peut remplacer が pour introduire un thème ou un contraste, notamment dans 子供はいません. Pour situer une personne, on emploie に : 母は家にいます. Pour les objets inanimés, on utilise généralement あります, étudié plus tard.\n\nExemples :\n妹がいます。 — J’ai une sœur cadette.\n母は家にいます。 — Ma mère est à la maison.\n犬はいません。 — Je n’ai pas de chien.",
+      "audioExamples": [
+        "妹がいます。",
+        "母は家にいます。",
+        "犬はいません。"
+      ],
+      "audioReadings": [
+        "いもうとがいます。",
+        "はははいえにいます。",
+        "いぬはいません。"
+      ],
+      "audioTranslations": [
+        "J’ai une sœur cadette.",
+        "Ma mère est à la maison.",
+        "Il n’y a pas de chien."
+      ]
+    },
+    {
+      "title": "Compter les personnes et poser des questions",
+      "text": "Le compteur 人 se lit にん après la plupart des nombres, mais 一人 se lit ひとり, 二人 ふたり et 四人 よにん. Dans 兄が二人います, le nombre se place après が et avant います. 何人 (なんにん) demande combien de personnes. 誰 (だれ) demande qui ; la particule finale か transforme une phrase polie en question. 家族は四人です signifie que la famille compte quatre personnes, généralement locuteur compris.\n\nExemples :\n兄が二人います。 — J’ai deux frères aînés.\n家族は何人ですか。 — Combien êtes-vous dans votre famille ?\nDe un à dix : 一人（ひとり）、二人（ふたり）、三人（さんにん）、四人（よにん）、五人（ごにん）、六人（ろくにん）、七人（しちにん）、八人（はちにん）、九人（きゅうにん）、十人（じゅうにん）。 Les chiffres arabes sont également usuels : 2人, 3人. Une consigne demandant les hiragana exige toutefois cette écriture.\n\n一人 ひとり、二人 ふたり、三人 さんにん、四人 よにん、五人 ごにん、六人 ろくにん. 四人 ne se lit pas しにん.",
+      "audioExamples": [
+        "兄が二人います。",
+        "家族は何人ですか。"
+      ],
+      "audioReadings": [
+        "あにがふたりいます。",
+        "かぞくはなんにんですか。"
+      ],
+      "audioTranslations": [
+        "J’ai deux frères aînés.",
+        "Combien de personnes compte votre famille ?"
+      ]
+    },
+    {
+      "title": "Dialogue 1 — Faire connaissance",
+      "text": "A : ご家族は何人ですか。 — Combien êtes-vous dans votre famille ?\nB : 四人です。父と母と妹がいます。 — Quatre. J’ai un père, une mère et une sœur cadette.\nA : 妹さんは学生ですか。 — Votre sœur est-elle étudiante ?\nB : はい、学生です。 — Oui.\nÀ retenir : と relie ici des noms dans une liste. B omet 私 car le contexte est clair.\n\nExemples :\nご家族は何人ですか。 — Combien êtes-vous ?\n父と母と妹がいます。 — J’ai un père, une mère et une sœur cadette.",
+      "audioExamples": [
+        "ご家族は何人ですか。",
+        "父と母と妹がいます。"
+      ],
+      "audioReadings": [
+        "ごかぞくはなんにんですか。",
+        "ちちとははといもうとがいます。"
+      ],
+      "audioTranslations": [
+        "Combien de personnes compte votre famille ?",
+        "Il y a mon père, ma mère et ma sœur cadette."
+      ]
+    },
+    {
+      "title": "Dialogue 2 — Une photo",
+      "text": "A : これは誰ですか。 — Qui est-ce ?\nB : 私の姉です。 — C’est ma sœur aînée.\nA : お姉さんはどこに住んでいますか。 — Où habite-t-elle ?\nB : 東京に住んでいます。 — Elle habite à Tokyo.\n住んでいます exprime ici une situation durable. に indique le lieu de résidence. これ désigne quelque chose près du locuteur.\n\nExemples :\nこれは誰ですか。 — Qui est-ce ?\n東京に住んでいます。 — Elle habite à Tokyo.\n住む signifie habiter ; 住んでいます est sa forme polie exprimant un état durable. Apprends cette expression comme un bloc pour le moment. これ désigne ce qui est près de moi, それ ce qui est près de toi, あれ ce qui est éloigné de nous deux. Exemple : それは誰の写真ですか。 — À qui est cette photo ?",
+      "audioExamples": [
+        "これは誰ですか。",
+        "東京に住んでいます。"
+      ],
+      "audioReadings": [
+        "これはだれですか。",
+        "とうきょうにすんでいます。"
+      ],
+      "audioTranslations": [
+        "Qui est-ce ?",
+        "J’habite à Tokyo (sujet selon le contexte)."
+      ]
+    },
+    {
+      "title": "Dialogue 3 — Au travail",
+      "text": "A : ご両親はフランスに住んでいますか。 — Vos parents habitent-ils en France ?\nB : はい、フランスに住んでいます。 — Oui.\nA : 兄弟はいますか。 — Avez-vous des frères et sœurs ?\nB : いいえ、いません。 — Non.\nRepère culturel : les questions familiales peuvent être personnelles ; dans un cadre professionnel, ne les pose que si la conversation s’y prête. Les réponses courtes polies sont naturelles. Écriture : après les séries あ・か・さ du module 1, apprends les séries た・な・は. ち se lit chi, つ tsu, ふ fu ; は se lit wa comme particule de thème.\n\nExemples :\nご両親はフランスに住んでいますか。 — Vos parents habitent-ils en France ?\nいいえ、いません。 — Non.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
+      "audioExamples": [
+        "ご両親はフランスに住んでいますか。",
+        "いいえ、いません。"
+      ],
+      "audioReadings": [
+        "ごりょうしんはフランスにすんでいますか。",
+        "いいえ、いません。"
+      ],
+      "audioTranslations": [
+        "Vos parents vivent-ils en France ?",
+        "Non, ils n’y sont pas."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "家族",
+      "fr": "la famille",
+      "reading": "かぞく",
+      "targetVariants": [
+        "かぞく"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "母",
+      "fr": "la mère",
+      "reading": "はは",
+      "targetVariants": [
+        "はは"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "父",
+      "fr": "le père",
+      "reading": "ちち",
+      "targetVariants": [
+        "ちち"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "兄",
+      "fr": "le frère aîné",
+      "reading": "あに",
+      "targetVariants": [
+        "あに"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "姉",
+      "fr": "la sœur aînée",
+      "reading": "あね",
+      "targetVariants": [
+        "あね"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "両親",
+      "fr": "les parents",
+      "reading": "りょうしん",
+      "targetVariants": [
+        "りょうしん"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "息子",
+      "fr": "le fils",
+      "reading": "むすこ",
+      "targetVariants": [
+        "むすこ"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "娘",
+      "fr": "la fille",
+      "reading": "むすめ",
+      "targetVariants": [
+        "むすめ"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "祖父",
+      "fr": "le grand-père",
+      "reading": "そふ",
+      "targetVariants": [
+        "そふ"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "祖母",
+      "fr": "la grand-mère",
+      "reading": "そぼ",
+      "targetVariants": [
+        "そぼ"
+      ]
+    },
+    {
+      "id": "v11",
+      "target": "赤ちゃん",
+      "fr": "le bébé",
+      "reading": "あかちゃん",
+      "targetVariants": [
+        "あかちゃん"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "家",
+      "fr": "la maison",
+      "reading": "いえ",
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v13",
+      "target": "友達",
+      "fr": "un ami",
+      "reading": "ともだち",
+      "targetVariants": [
+        "ともだち",
+        "友だち"
+      ],
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v14",
+      "target": "子供",
+      "fr": "un enfant",
+      "reading": "こども",
+      "targetVariants": [
+        "こども"
+      ]
+    },
+    {
+      "id": "v15",
+      "target": "二",
+      "fr": "deux",
+      "reading": "に",
+      "targetVariants": [
+        "に"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "三",
+      "fr": "trois",
+      "reading": "さん",
+      "targetVariants": [
+        "さん"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "四",
+      "fr": "quatre",
+      "reading": "よん",
+      "targetVariants": [
+        "よん"
+      ]
+    },
+    {
+      "id": "v18",
+      "target": "五",
+      "fr": "cinq",
+      "reading": "ご",
+      "targetVariants": [
+        "ご"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "大きい",
+      "fr": "grand",
+      "reading": "おおきい",
+      "targetVariants": [
+        "おおきい"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "小さい",
+      "fr": "petit",
+      "reading": "ちいさい",
+      "targetVariants": [
+        "ちいさい"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "弟",
+      "reading": "おとうと",
+      "fr": "mon frère cadet",
+      "targetVariants": [
+        "おとうと",
+        "私の弟",
+        "わたしのおとうと"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "妹",
+      "reading": "いもうと",
+      "fr": "ma sœur cadette",
+      "targetVariants": [
+        "いもうと",
+        "私の妹",
+        "わたしのいもうと"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "兄弟",
+      "reading": "きょうだい",
+      "fr": "les frères et sœurs",
+      "targetVariants": [
+        "きょうだい"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "お母さん",
+      "reading": "おかあさん",
+      "fr": "la mère de quelqu’un",
+      "targetVariants": [
+        "おかあさん"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "お父さん",
+      "reading": "おとうさん",
+      "fr": "le père de quelqu’un",
+      "targetVariants": [
+        "おとうさん"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "お兄さん",
+      "reading": "おにいさん",
+      "fr": "le frère aîné de quelqu’un",
+      "targetVariants": [
+        "おにいさん"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "お姉さん",
+      "reading": "おねえさん",
+      "fr": "la sœur aînée de quelqu’un",
+      "targetVariants": [
+        "おねえさん"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "弟さん",
+      "reading": "おとうとさん",
+      "fr": "le frère cadet de quelqu’un",
+      "targetVariants": [
+        "おとうとさん"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "妹さん",
+      "reading": "いもうとさん",
+      "fr": "la sœur cadette de quelqu’un",
+      "targetVariants": [
+        "いもうとさん"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "ご両親",
+      "reading": "ごりょうしん",
+      "fr": "les parents de quelqu’un",
+      "targetVariants": [
+        "ごりょうしん"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "夫",
+      "reading": "おっと",
+      "fr": "mon mari",
+      "targetVariants": [
+        "おっと",
+        "私の夫",
+        "わたしのおっと"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "妻",
+      "reading": "つま",
+      "fr": "ma femme",
+      "targetVariants": [
+        "つま",
+        "私の妻",
+        "わたしのつま"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "一人",
+      "reading": "ひとり",
+      "fr": "une personne",
+      "targetVariants": [
+        "ひとり"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "二人",
+      "reading": "ふたり",
+      "fr": "deux personnes",
+      "targetVariants": [
+        "ふたり"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "三人",
+      "reading": "さんにん",
+      "fr": "trois personnes",
+      "targetVariants": [
+        "さんにん"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "四人",
+      "reading": "よにん",
+      "fr": "quatre personnes",
+      "targetVariants": [
+        "よにん"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "五人",
+      "reading": "ごにん",
+      "fr": "cinq personnes",
+      "targetVariants": [
+        "ごにん"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "何人",
+      "reading": "なんにん",
+      "fr": "combien de personnes",
+      "targetVariants": [
+        "なんにん"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "写真",
+      "reading": "しゃしん",
+      "fr": "une photo",
+      "targetVariants": [
+        "しゃしん"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "犬",
+      "reading": "いぬ",
+      "fr": "un chien",
+      "targetVariants": [
+        "いぬ"
+      ],
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v41",
+      "target": "猫",
+      "reading": "ねこ",
+      "fr": "un chat",
+      "targetVariants": [
+        "ねこ"
+      ],
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v42",
+      "target": "会社",
+      "reading": "かいしゃ",
+      "fr": "une entreprise",
+      "targetVariants": [
+        "かいしゃ"
+      ],
+      "reviewOf": "ja-A1-1"
+    },
+    {
+      "id": "v43",
+      "target": "同僚",
+      "reading": "どうりょう",
+      "fr": "un collègue",
+      "targetVariants": [
+        "どうりょう"
+      ]
+    },
+    {
+      "id": "v44",
+      "target": "一緒に",
+      "reading": "いっしょに",
+      "fr": "ensemble",
+      "targetVariants": [
+        "いっしょに"
+      ]
+    },
+    {
+      "id": "v45",
+      "target": "住んでいます",
+      "reading": "すんでいます",
+      "fr": "habiter (forme polie)",
+      "targetVariants": [
+        "すんでいます"
+      ]
+    },
+    {
+      "id": "v46",
+      "target": "います",
+      "reading": "います",
+      "fr": "être présent (être animé)",
+      "targetVariants": []
+    },
+    {
+      "id": "v47",
+      "target": "いません",
+      "reading": "いません",
+      "fr": "ne pas être présent (être animé)",
+      "targetVariants": []
+    },
+    {
+      "id": "v48",
+      "target": "誰",
+      "reading": "だれ",
+      "fr": "qui",
+      "targetVariants": [
+        "だれ"
+      ],
+      "reviewOf": "ja-A1-1"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "の — relation",
+      "forms": [
+        {
+          "target": "私の母",
+          "fr": "ma mère"
+        },
+        {
+          "target": "家族の写真",
+          "fr": "photo de famille"
+        }
+      ]
+    },
+    {
+      "title": "います — présence",
+      "forms": [
+        {
+          "target": "妹がいます。",
+          "fr": "J’ai une sœur cadette."
+        },
+        {
+          "target": "妹はいません。",
+          "fr": "Je n’ai pas de sœur cadette."
+        },
+        {
+          "target": "母は家にいます。",
+          "fr": "Ma mère est à la maison."
+        }
+      ]
+    },
+    {
+      "title": "Compteurs",
+      "forms": [
+        {
+          "target": "一人",
+          "fr": "une personne"
+        },
+        {
+          "target": "二人",
+          "fr": "deux personnes"
+        },
+        {
+          "target": "三人",
+          "fr": "trois personnes"
+        },
+        {
+          "target": "四人",
+          "fr": "quatre personnes"
+        },
+        {
+          "target": "五人",
+          "fr": "cinq personnes"
+        }
+      ]
+    },
+    {
+      "title": "Questions",
+      "forms": [
+        {
+          "target": "誰ですか。",
+          "fr": "Qui est-ce ?"
+        },
+        {
+          "target": "何人ですか。",
+          "fr": "Combien de personnes ?"
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "symbol": "た",
+      "reading": "ta",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ち",
+      "reading": "chi",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "つ",
+      "reading": "tsu",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "て",
+      "reading": "te",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "と",
+      "reading": "to",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "な",
+      "reading": "na",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "に",
+      "reading": "ni",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ぬ",
+      "reading": "nu",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ね",
+      "reading": "ne",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "の",
+      "reading": "no",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "は",
+      "reading": "ha",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ひ",
+      "reading": "hi",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ふ",
+      "reading": "fu",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "へ",
+      "reading": "he",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ほ",
+      "reading": "ho",
+      "type": "hiragana"
+    }
+  ],
+  "activities": [
+    {
+      "id": "g0",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai deux frères aînés.",
+      "answers": [
+        "兄が二人います。",
+        "兄が2人います。",
+        "兄が２人います。",
+        "兄がふたりいます。",
+        "あにが二人います。",
+        "あにが2人います。",
+        "あにが２人います。",
+        "あにがふたりいます。"
+      ],
+      "explanation": "兄が二人います。 — J’ai deux frères aînés."
+    },
+    {
+      "id": "g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : J’ai une sœur aînée.",
+      "answers": [
+        "姉が一人います。",
+        "姉が1人います。",
+        "姉が１人います。",
+        "姉がひとりいます。",
+        "あねが一人います。",
+        "あねが1人います。",
+        "あねが１人います。",
+        "あねがひとりいます。"
+      ],
+      "explanation": "姉が一人います。 — J’ai une sœur aînée."
+    },
+    {
+      "id": "g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Ma mère habite ici.",
+      "answers": [
+        "母はここに住んでいます。",
+        "母はここにすんでいます。",
+        "はははここに住んでいます。",
+        "はははここにすんでいます。"
+      ],
+      "explanation": "母はここに住んでいます。 — Ma mère habite ici."
+    },
+    {
+      "id": "g3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Mon père travaille.",
+      "answers": [
+        "父は働いています。",
+        "ちちは働いています。"
+      ],
+      "explanation": "父は働いています。 — Mon père travaille."
+    },
+    {
+      "id": "g4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Nous sommes quatre à la maison.",
+      "answers": [
+        "家族は四人です。",
+        "家族は4人です。",
+        "家族は４人です。",
+        "家族はよにんです。"
+      ],
+      "explanation": "家族は四人です。 — Nous sommes quatre à la maison."
+    },
+    {
+      "id": "g5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : Je n’ai pas d’enfants.",
+      "answers": [
+        "子供はいません。"
+      ],
+      "explanation": "子供はいません。 — Je n’ai pas d’enfants."
+    },
+    {
+      "id": "g6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : As-tu des frères ou sœurs ?",
+      "answers": [
+        "兄弟はいますか。"
+      ],
+      "explanation": "兄弟はいますか。 — As-tu des frères ou sœurs ?"
+    },
+    {
+      "id": "ja80-g0",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "私___母です。 (possession)",
+      "answers": [
+        "の"
+      ],
+      "explanation": "の relie le possesseur au nom."
+    },
+    {
+      "id": "ja80-g1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "弟___います。 (existence)",
+      "answers": [
+        "が"
+      ],
+      "explanation": "が introduit la personne présente."
+    },
+    {
+      "id": "ja80-g2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "母は家___います。",
+      "answers": [
+        "に"
+      ],
+      "explanation": "に marque le lieu de présence."
+    },
+    {
+      "id": "ja80-g3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "父___母 (et)",
+      "answers": [
+        "と"
+      ],
+      "explanation": "と relie les noms."
+    },
+    {
+      "id": "ja80-g4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "家族は何人です___。",
+      "answers": [
+        "か"
+      ],
+      "explanation": "か marque la question."
+    },
+    {
+      "id": "ja80-g5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Une personne : écris en hiragana.",
+      "answers": [
+        "ひとり"
+      ],
+      "explanation": "一人 a une lecture irrégulière.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-g6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Deux personnes : écris en hiragana.",
+      "answers": [
+        "ふたり"
+      ],
+      "explanation": "二人 a une lecture irrégulière.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-g7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Quatre personnes : écris en hiragana.",
+      "answers": [
+        "よにん"
+      ],
+      "explanation": "四人 se lit よにん.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-g8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Trois personnes : écris en hiragana.",
+      "answers": [
+        "さんにん"
+      ],
+      "explanation": "三人 suit la règle générale.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-g9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "猫は___。 (absence polie)",
+      "answers": [
+        "いません"
+      ],
+      "explanation": "いません est la négation de います."
+    },
+    {
+      "id": "ja80-g10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "妹が___。 (présence polie)",
+      "answers": [
+        "います"
+      ],
+      "explanation": "います indique la présence."
+    },
+    {
+      "id": "ja80-g11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "___ですか。 (Qui ? en hiragana)",
+      "answers": [
+        "だれ"
+      ],
+      "explanation": "誰 se lit だれ.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-g12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "家族___四人です。 (thème)",
+      "answers": [
+        "は"
+      ],
+      "explanation": "は introduit le thème."
+    },
+    {
+      "id": "ja80-g13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis : la photo de famille.",
+      "answers": [
+        "家族の写真",
+        "かぞくのしゃしん"
+      ],
+      "explanation": "の relie les deux noms."
+    },
+    {
+      "id": "ja80-g14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Ma mère (en parlant à un collègue) : 母 ou お母さん ?",
+      "answers": [
+        "母",
+        "はは"
+      ],
+      "explanation": "母 est la forme usuelle pour sa mère devant un tiers."
+    },
+    {
+      "id": "ja80-g15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "La mère de votre interlocuteur : 母 ou お母さん ?",
+      "answers": [
+        "お母さん",
+        "おかあさん"
+      ],
+      "explanation": "お母さん convient pour la mère de son interlocuteur."
+    },
+    {
+      "id": "ja80-g16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "東京___住んでいます。",
+      "answers": [
+        "に"
+      ],
+      "explanation": "に indique le lieu de résidence."
+    },
+    {
+      "id": "ja80-l0",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de frères aînés ? Réponds en français.",
+      "answers": [
+        "trois",
+        "3",
+        "３"
+      ],
+      "explanation": "兄が三人います。 — trois",
+      "audio": "兄が三人います。"
+    },
+    {
+      "id": "ja80-l1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où habite la mère ? Réponds en français.",
+      "answers": [
+        "Tokyo"
+      ],
+      "explanation": "母は東京に住んでいます。 — Tokyo",
+      "audio": "母は東京に住んでいます。"
+    },
+    {
+      "id": "ja80-l2",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le statut de la sœur cadette ? Réponds en français.",
+      "answers": [
+        "étudiante",
+        "une étudiante"
+      ],
+      "explanation": "妹は学生です。 — étudiante",
+      "audio": "妹は学生です。"
+    },
+    {
+      "id": "ja80-l3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de personnes dans la famille ? Réponds en français.",
+      "answers": [
+        "cinq",
+        "5",
+        "５"
+      ],
+      "explanation": "家族は五人です。 — cinq",
+      "audio": "家族は五人です。"
+    },
+    {
+      "id": "ja80-l4",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où est le père ? Réponds en français.",
+      "answers": [
+        "à la maison",
+        "chez lui"
+      ],
+      "explanation": "父は家にいます。 — à la maison",
+      "audio": "父は家にいます。"
+    },
+    {
+      "id": "ja80-l5",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "La personne a-t-elle un chat ? Réponds en français.",
+      "answers": [
+        "non"
+      ],
+      "explanation": "猫はいません。 — non",
+      "audio": "猫はいません。"
+    },
+    {
+      "id": "ja80-l6",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de frères cadets ? Réponds en français.",
+      "answers": [
+        "un",
+        "1",
+        "１"
+      ],
+      "explanation": "弟が一人います。 — un",
+      "audio": "弟が一人います。"
+    },
+    {
+      "id": "ja80-l7",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le métier de la sœur aînée ? Réponds en français.",
+      "answers": [
+        "enseignante",
+        "professeure",
+        "professeur"
+      ],
+      "explanation": "姉は先生です。 — enseignante",
+      "audio": "姉は先生です。"
+    },
+    {
+      "id": "ja80-l8",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Dans quel pays vivent les parents ? Réponds en français.",
+      "answers": [
+        "France",
+        "en France"
+      ],
+      "explanation": "両親はフランスに住んでいます。 — France",
+      "audio": "両親はフランスに住んでいます。"
+    },
+    {
+      "id": "ja80-l9",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Que montre la photo ? Réponds en français.",
+      "answers": [
+        "la famille",
+        "une famille"
+      ],
+      "explanation": "これは家族の写真です。 — la famille",
+      "audio": "これは家族の写真です。"
+    },
+    {
+      "id": "ja80-s0",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : J’ai un frère cadet.",
+      "answers": [
+        "弟が一人います。",
+        "おとうとがひとりいます。",
+        "弟が1人います。",
+        "弟が１人います。",
+        "弟がひとりいます。",
+        "おとうとが一人います。",
+        "おとうとが1人います。",
+        "おとうとが１人います。"
+      ],
+      "explanation": "Réponse : 弟が一人います。"
+    },
+    {
+      "id": "ja80-s1",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Je n’ai pas de sœur aînée.",
+      "answers": [
+        "姉はいません。",
+        "あねはいません。"
+      ],
+      "explanation": "Réponse : 姉はいません。"
+    },
+    {
+      "id": "ja80-s2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : C’est ma mère.",
+      "answers": [
+        "私の母です。",
+        "わたしのははです。",
+        "私のははです。"
+      ],
+      "explanation": "Réponse : 私の母です。"
+    },
+    {
+      "id": "ja80-s3",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Ma famille compte trois personnes.",
+      "answers": [
+        "家族は三人です。",
+        "かぞくはさんにんです。",
+        "家族は3人です。",
+        "家族は３人です。",
+        "家族はさんにんです。"
+      ],
+      "explanation": "Réponse : 家族は三人です。"
+    },
+    {
+      "id": "ja80-s4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Qui est-ce ?",
+      "answers": [
+        "誰ですか。",
+        "だれですか。"
+      ],
+      "explanation": "Réponse : 誰ですか。"
+    },
+    {
+      "id": "ja80-s5",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Ma sœur cadette est étudiante.",
+      "answers": [
+        "妹は学生です。",
+        "いもうとはがくせいです。",
+        "妹はがくせいです。",
+        "いもうとは学生です。"
+      ],
+      "explanation": "Réponse : 妹は学生です。"
+    },
+    {
+      "id": "ja80-s6",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Mon père habite à Tokyo.",
+      "answers": [
+        "父は東京に住んでいます。",
+        "ちちはとうきょうにすんでいます。",
+        "父は東京にすんでいます。",
+        "父はとうきょうに住んでいます。",
+        "父はとうきょうにすんでいます。",
+        "ちちは東京に住んでいます。",
+        "ちちは東京にすんでいます。",
+        "ちちはとうきょうに住んでいます。"
+      ],
+      "explanation": "Réponse : 父は東京に住んでいます。"
+    },
+    {
+      "id": "ja80-s7",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Avez-vous des frères et sœurs ?",
+      "answers": [
+        "兄弟はいますか。",
+        "きょうだいはいますか。",
+        "兄弟がいますか。"
+      ],
+      "explanation": "Réponse : 兄弟はいますか。"
+    },
+    {
+      "id": "ja80-k0",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : た",
+      "answers": [
+        "ta"
+      ],
+      "explanation": "Réponse : ta",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k1",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ち",
+      "answers": [
+        "chi"
+      ],
+      "explanation": "Réponse : chi",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k2",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : つ",
+      "answers": [
+        "tsu"
+      ],
+      "explanation": "Réponse : tsu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k3",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : て",
+      "answers": [
+        "te"
+      ],
+      "explanation": "Réponse : te",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k4",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : と",
+      "answers": [
+        "to"
+      ],
+      "explanation": "Réponse : to",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k5",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : な",
+      "answers": [
+        "na"
+      ],
+      "explanation": "Réponse : na",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k6",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : に",
+      "answers": [
+        "ni"
+      ],
+      "explanation": "Réponse : ni",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k7",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ぬ",
+      "answers": [
+        "nu"
+      ],
+      "explanation": "Réponse : nu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k8",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ね",
+      "answers": [
+        "ne"
+      ],
+      "explanation": "Réponse : ne",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k9",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : の",
+      "answers": [
+        "no"
+      ],
+      "explanation": "Réponse : no",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k10",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : は",
+      "answers": [
+        "ha"
+      ],
+      "explanation": "Réponse : ha",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k11",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ひ",
+      "answers": [
+        "hi"
+      ],
+      "explanation": "Réponse : hi",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k12",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ふ",
+      "answers": [
+        "fu"
+      ],
+      "explanation": "Réponse : fu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k13",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : へ",
+      "answers": [
+        "he"
+      ],
+      "explanation": "Réponse : he",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-k14",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ほ",
+      "answers": [
+        "ho"
+      ],
+      "explanation": "Réponse : ho",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-w0",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Présente deux membres de ta famille en deux phrases.",
+      "reference": "母は先生です。弟が一人います。"
+    },
+    {
+      "id": "ja80-w1",
+      "section": "writing",
+      "kind": "open",
+      "prompt": "Imagine une photo et présente deux personnes.",
+      "reference": "私の姉です。姉は東京に住んでいます。"
+    },
+    {
+      "id": "ja-A1-2-lab-01",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "弟 : exprime la présence avec います en japonais.",
+      "answers": [
+        "弟がいます",
+        "おとうとがいます"
+      ],
+      "explanation": "弟 désigne son frère cadet ; が introduit la personne présente et います exprime son existence. Pour un être animé, が + います exprime la présence. Réponse attendue : 弟がいます."
+    },
+    {
+      "id": "ja-A1-2-lab-02",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "弟 : exprime l’absence avec います en japonais.",
+      "answers": [
+        "弟はいません",
+        "おとうとはいません"
+      ],
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, は + いません exprime ici l’absence. Réponse attendue : 弟はいません."
+    },
+    {
+      "id": "ja-A1-2-lab-03",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "妹 : exprime la présence avec います en japonais.",
+      "answers": [
+        "妹がいます",
+        "いもうとがいます"
+      ],
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, が + います exprime la présence. Réponse attendue : 妹がいます."
+    },
+    {
+      "id": "ja-A1-2-lab-04",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "妹 : exprime l’absence avec います en japonais.",
+      "answers": [
+        "妹はいません",
+        "いもうとはいません"
+      ],
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, は + いません exprime ici l’absence. Réponse attendue : 妹はいません."
+    },
+    {
+      "id": "ja-A1-2-lab-05",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "犬 : exprime la présence avec います en japonais.",
+      "answers": [
+        "犬がいます",
+        "いぬがいます"
+      ],
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, が + います exprime la présence. Réponse attendue : 犬がいます."
+    },
+    {
+      "id": "ja-A1-2-lab-06",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "犬 : exprime l’absence avec います en japonais.",
+      "answers": [
+        "犬はいません",
+        "いぬはいません"
+      ],
+      "explanation": "います pour un être animé ; は marque ici le contraste négatif. Pour un être animé, は + いません exprime ici l’absence. Réponse attendue : 犬はいません."
+    },
+    {
+      "id": "ja-A1-2-lab-07",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris la lecture en hiragana de 一人.",
+      "answers": [
+        "ひとり"
+      ],
+      "explanation": "Lecture du compteur 人 : ひとり. Lecture imposée en hiragana : ひとり ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ひとり."
+    },
+    {
+      "id": "ja-A1-2-lab-08",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris la lecture en hiragana de 二人.",
+      "answers": [
+        "ふたり"
+      ],
+      "explanation": "Lecture du compteur 人 : ふたり. Lecture imposée en hiragana : ふたり ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ふたり."
+    },
+    {
+      "id": "ja-A1-2-lab-09",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris la lecture en hiragana de 三人.",
+      "answers": [
+        "さんにん"
+      ],
+      "explanation": "Lecture du compteur 人 : さんにん. Lecture imposée en hiragana : さんにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : さんにん."
+    },
+    {
+      "id": "ja-A1-2-lab-10",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris la lecture en hiragana de 四人.",
+      "answers": [
+        "よにん"
+      ],
+      "explanation": "Lecture du compteur 人 : よにん. Lecture imposée en hiragana : よにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : よにん."
+    },
+    {
+      "id": "ja-A1-2-lab-11",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris la lecture en hiragana de 五人.",
+      "answers": [
+        "ごにん"
+      ],
+      "explanation": "Lecture du compteur 人 : ごにん. Lecture imposée en hiragana : ごにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ごにん."
+    },
+    {
+      "id": "ja-A1-2-lab-12",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "Écris la lecture en hiragana de 六人.",
+      "answers": [
+        "ろくにん"
+      ],
+      "explanation": "Lecture du compteur 人 : ろくにん. Lecture imposée en hiragana : ろくにん ; ne remplace pas les kana par des chiffres ou des kanji. Réponse attendue : ろくにん."
+    }
+  ],
+  "exam": [
+    {
+      "id": "ja80-ev0",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : mon frère cadet",
+      "answers": [
+        "弟",
+        "おとうと",
+        "私の弟",
+        "わたしのおとうと"
+      ],
+      "explanation": "Réponse : 弟 — 弟 désigne son propre frère cadet ; 弟さん peut désigner celui de son interlocuteur."
+    },
+    {
+      "id": "ja80-ev1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : ma sœur cadette",
+      "answers": [
+        "妹",
+        "いもうと",
+        "私の妹",
+        "わたしのいもうと"
+      ],
+      "explanation": "Réponse : 妹 — 妹 désigne sa propre sœur cadette ; 妹さん peut désigner celle de son interlocuteur."
+    },
+    {
+      "id": "ja80-ev2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : les parents de quelqu’un",
+      "answers": [
+        "ご両親",
+        "ごりょうしん"
+      ],
+      "explanation": "Réponse : ご両親 — Forme respectueuse pour parler des parents de quelqu’un."
+    },
+    {
+      "id": "ja80-ev3-fr",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 写真",
+      "answers": [
+        "une photo",
+        "photo",
+        "la photo"
+      ],
+      "explanation": "写真 — une photo"
+    },
+    {
+      "id": "ja80-ev4-fr",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 同僚",
+      "answers": [
+        "un collègue",
+        "une collègue",
+        "collègue"
+      ],
+      "explanation": "同僚 — un collègue"
+    },
+    {
+      "id": "ja80-ev5-fr",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 一緒に",
+      "answers": [
+        "ensemble"
+      ],
+      "explanation": "一緒に — ensemble"
+    },
+    {
+      "id": "ja80-ev6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : mon mari",
+      "answers": [
+        "夫",
+        "おっと",
+        "私の夫",
+        "わたしのおっと"
+      ],
+      "explanation": "夫 (おっと) désigne son propre mari ; ご主人 désigne souvent celui d’autrui."
+    },
+    {
+      "id": "ja80-ev7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : ma femme",
+      "answers": [
+        "妻",
+        "つま",
+        "私の妻",
+        "わたしのつま"
+      ],
+      "explanation": "妻 (つま) désigne sa propre épouse ; 奥さん désigne souvent celle d’autrui."
+    },
+    {
+      "id": "ja80-ev8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 猫",
+      "answers": [
+        "un chat",
+        "chat",
+        "le chat"
+      ],
+      "explanation": "Réponse : un chat"
+    },
+    {
+      "id": "ja80-ev9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 会社",
+      "answers": [
+        "une entreprise",
+        "entreprise",
+        "la société"
+      ],
+      "explanation": "Réponse : une entreprise"
+    },
+    {
+      "id": "ja80-eg0",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "田中さん___お父さん (relation)",
+      "answers": [
+        "の"
+      ],
+      "explanation": "の relie le nom de la personne au membre de sa famille. Réponse de référence : の."
+    },
+    {
+      "id": "ja80-eg1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "犬___います。 (sujet)",
+      "answers": [
+        "が"
+      ],
+      "explanation": "が marque ici l’être dont on indique la présence ; います convient aux êtres animés. Réponse de référence : が."
+    },
+    {
+      "id": "ja80-eg2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "姉は大阪___住んでいます。",
+      "answers": [
+        "に"
+      ],
+      "explanation": "に indique le lieu de résidence avec 住んでいます. Réponse de référence : に."
+    },
+    {
+      "id": "ja80-eg3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "母___弟 (et)",
+      "answers": [
+        "と"
+      ],
+      "explanation": "と relie des noms ou indique la personne qui accompagne. Réponse de référence : と."
+    },
+    {
+      "id": "ja80-eg4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "ご家族は五人です___。",
+      "answers": [
+        "か"
+      ],
+      "explanation": "か marque une interrogation en fin de phrase polie. Réponse de référence : か."
+    },
+    {
+      "id": "ja80-eg5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "一人 : lecture hiragana",
+      "answers": [
+        "ひとり"
+      ],
+      "explanation": "一人 se lit ひとり : lecture irrégulière du compteur de personnes. Réponse de référence : ひとり.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-eg6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "二人 : lecture hiragana",
+      "answers": [
+        "ふたり"
+      ],
+      "explanation": "二人 se lit ふたり : lecture irrégulière du compteur de personnes. Réponse de référence : ふたり.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-eg7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "四人 : lecture hiragana",
+      "answers": [
+        "よにん"
+      ],
+      "explanation": "四人 se lit よにん, et non しにん. Réponse de référence : よにん.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja80-eg8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "父は会社に___。 (présence)",
+      "answers": [
+        "います"
+      ],
+      "explanation": "います indique la présence d’un être animé. Réponse de référence : います."
+    },
+    {
+      "id": "ja80-eg9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "兄は___。 (absence)",
+      "answers": [
+        "いません"
+      ],
+      "explanation": "いません est la négation polie de います. Réponse de référence : いません."
+    },
+    {
+      "id": "ja80-er0",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "私はマリです。姉が二人います。父は大阪に住んでいます。母は東京に住んでいます。家族は六人です。弟は学生です。姉の一人は先生です。犬がいます。猫はいません。\nCombien de sœurs aînées ? Réponds en français.",
+      "answers": [
+        "deux",
+        "2",
+        "Deux sœurs aînées",
+        "２"
+      ],
+      "explanation": "Indice : 私はマリです。姉が二人います。 — Réponse : deux. Réponse : deux"
+    },
+    {
+      "id": "ja80-er1",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "私はマリです。姉が二人います。父は大阪に住んでいます。母は東京に住んでいます。家族は六人です。弟は学生です。姉の一人は先生です。犬がいます。猫はいません。\nOù habite le père ? Réponds en français.",
+      "answers": [
+        "Osaka",
+        "à Osaka"
+      ],
+      "explanation": "Indice : 父は大阪に住んでいます。母は東京に住んでいます。 — Réponse : Osaka. Réponse : Osaka"
+    },
+    {
+      "id": "ja80-er2",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "私はマリです。姉が二人います。父は大阪に住んでいます。母は東京に住んでいます。家族は六人です。弟は学生です。姉の一人は先生です。犬がいます。猫はいません。\nCombien de personnes ? Réponds en français.",
+      "answers": [
+        "six",
+        "6",
+        "６"
+      ],
+      "explanation": "Indice : 家族は六人です。 — Réponse : six. Réponse : six"
+    },
+    {
+      "id": "ja80-er3",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "私はマリです。姉が二人います。父は大阪に住んでいます。母は東京に住んでいます。家族は六人です。弟は学生です。姉の一人は先生です。犬がいます。猫はいません。\nQui est étudiant ? Réponds en français.",
+      "answers": [
+        "le frère cadet",
+        "son frère cadet",
+        "Le petit frère"
+      ],
+      "explanation": "Indice : 弟は学生です。姉は先生です。 — Réponse : le frère cadet. Réponse : le frère cadet"
+    },
+    {
+      "id": "ja80-er4",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "私はマリです。姉が二人います。父は大阪に住んでいます。母は東京に住んでいます。家族は六人です。弟は学生です。姉の一人は先生です。犬がいます。猫はいません。\nQuel animal est présent ? Réponds en français.",
+      "answers": [
+        "chien",
+        "un chien",
+        "le chien"
+      ],
+      "explanation": "Indice : 犬がいます。猫はいません。 — Réponse : chien. Réponse : chien"
+    },
+    {
+      "id": "ja80-er5-context",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "これは田中さんの写真です。田中さんの母と父はフランスにいます。妹が三人います。兄は会社員です。祖母は家にいます。\nQuel nom est associé à la photo ? Réponds en français.",
+      "answers": [
+        "Tanaka",
+        "à Tanaka"
+      ],
+      "explanation": "Indice : これは田中さんの写真です。 — Réponse : Tanaka. 田中さんの写真 associe la photo à Tanaka ; le contexte ne précise pas s’il en est propriétaire ou s’il y figure."
+    },
+    {
+      "id": "ja80-er6",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "これは田中さんの写真です。田中さんの母と父はフランスにいます。妹が三人います。兄は会社員です。祖母は家にいます。\nDans quel pays sont les parents ? Réponds en français.",
+      "answers": [
+        "France",
+        "en France"
+      ],
+      "explanation": "Indice : 母と父はフランスにいます。 — Réponse : France. Réponse : France"
+    },
+    {
+      "id": "ja80-er7",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "これは田中さんの写真です。田中さんの母と父はフランスにいます。妹が三人います。兄は会社員です。祖母は家にいます。\nCombien de sœurs cadettes ? Réponds en français.",
+      "answers": [
+        "trois",
+        "3",
+        "３",
+        "Trois sœurs cadettes"
+      ],
+      "explanation": "Indice : 妹が三人います。 — Réponse : trois. Réponse : trois"
+    },
+    {
+      "id": "ja80-er8",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "これは田中さんの写真です。田中さんの母と父はフランスにいます。妹が三人います。兄は会社員です。祖母は家にいます。\nQuel est le statut du frère aîné ? Réponds en français.",
+      "answers": [
+        "salarié",
+        "employé",
+        "un salarié",
+        "un employé"
+      ],
+      "explanation": "Indice : 兄は会社員です。 — Réponse : salarié. Réponse : salarié"
+    },
+    {
+      "id": "ja80-er9",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "これは田中さんの写真です。田中さんの母と父はフランスにいます。妹が三人います。兄は会社員です。祖母は家にいます。\nOù est la grand-mère ? Réponds en français.",
+      "answers": [
+        "à la maison",
+        "chez elle"
+      ],
+      "explanation": "Indice : 祖母は家にいます。 — Réponse : à la maison. Réponse : à la maison"
+    },
+    {
+      "id": "ja80-ew0",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris : J’ai deux sœurs cadettes. Ma mère est enseignante.",
+      "answers": [
+        "妹が二人います。母は先生です。",
+        "妹が二人います。母はせんせいです。",
+        "妹が二人います。ははは先生です。",
+        "妹が二人います。はははせんせいです。",
+        "妹が2人います。母は先生です。",
+        "妹が2人います。母はせんせいです。",
+        "妹が2人います。ははは先生です。",
+        "妹が2人います。はははせんせいです。",
+        "妹が２人います。母は先生です。",
+        "妹が２人います。母はせんせいです。",
+        "妹が２人います。ははは先生です。",
+        "妹が２人います。はははせんせいです。",
+        "妹がふたりいます。母は先生です。",
+        "妹がふたりいます。母はせんせいです。",
+        "妹がふたりいます。ははは先生です。",
+        "妹がふたりいます。はははせんせいです。",
+        "いもうとが二人います。母は先生です。",
+        "いもうとが二人います。母はせんせいです。",
+        "いもうとが二人います。ははは先生です。",
+        "いもうとが二人います。はははせんせいです。",
+        "いもうとが2人います。母は先生です。",
+        "いもうとが2人います。母はせんせいです。",
+        "いもうとが2人います。ははは先生です。",
+        "いもうとが2人います。はははせんせいです。",
+        "いもうとが２人います。母は先生です。",
+        "いもうとが２人います。母はせんせいです。",
+        "いもうとが２人います。ははは先生です。",
+        "いもうとが２人います。はははせんせいです。",
+        "いもうとがふたりいます。母は先生です。",
+        "いもうとがふたりいます。母はせんせいです。",
+        "いもうとがふたりいます。ははは先生です。",
+        "いもうとがふたりいます。はははせんせいです。"
+      ],
+      "explanation": "Réponse de référence : 妹が二人います。母は先生です。 の relie deux noms ; います indique la présence d’un être animé. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "妹が二人います",
+          "いもうとがふたりいます",
+          "妹が2人います",
+          "妹が２人います",
+          "妹がふたりいます",
+          "いもうとが二人います",
+          "いもうとが2人います",
+          "いもうとが２人います"
+        ],
+        [
+          "母は先生です",
+          "はははせんせいです",
+          "母はせんせいです",
+          "ははは先生です",
+          "私の母は先生です"
+        ]
+      ]
+    },
+    {
+      "id": "ja80-ew1",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris : Mon frère aîné est étudiant. Il habite à Osaka.",
+      "answers": [
+        "兄は学生です。大阪に住んでいます。",
+        "兄は学生です。大阪にすんでいます。",
+        "兄は学生です。おおさかに住んでいます。",
+        "兄は学生です。おおさかにすんでいます。",
+        "兄はがくせいです。大阪に住んでいます。",
+        "兄はがくせいです。大阪にすんでいます。",
+        "兄はがくせいです。おおさかに住んでいます。",
+        "兄はがくせいです。おおさかにすんでいます。",
+        "あには学生です。大阪に住んでいます。",
+        "あには学生です。大阪にすんでいます。",
+        "あには学生です。おおさかに住んでいます。",
+        "あには学生です。おおさかにすんでいます。",
+        "あにはがくせいです。大阪に住んでいます。",
+        "あにはがくせいです。大阪にすんでいます。",
+        "あにはがくせいです。おおさかに住んでいます。",
+        "あにはがくせいです。おおさかにすんでいます。"
+      ],
+      "explanation": "Réponse de référence : 兄は学生です。大阪に住んでいます。 の relie deux noms ; います indique la présence d’un être animé. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "兄は学生です",
+          "あにはがくせいです",
+          "兄はがくせいです",
+          "あには学生です"
+        ],
+        [
+          "大阪に住んでいます",
+          "おおさかにすんでいます",
+          "大阪にすんでいます",
+          "おおさかに住んでいます"
+        ]
+      ]
+    },
+    {
+      "id": "ja80-el0",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de frères cadets ? Réponds en français.",
+      "answers": [
+        "deux",
+        "2",
+        "２",
+        "Deux frères cadets"
+      ],
+      "explanation": "Dans l’extrait « 弟が二人います。 », repère l’information demandée. Réponse : deux.",
+      "audio": "弟が二人います。"
+    },
+    {
+      "id": "ja80-el1",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Où habite la sœur aînée ? Réponds en français.",
+      "answers": [
+        "Osaka",
+        "à Osaka"
+      ],
+      "explanation": "Dans l’extrait « 姉は大阪に住んでいます。 », repère l’information demandée. Réponse : Osaka.",
+      "audio": "姉は大阪に住んでいます。"
+    },
+    {
+      "id": "ja80-el2",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le métier du père ? Réponds en français.",
+      "answers": [
+        "enseignant",
+        "professeur"
+      ],
+      "explanation": "Dans l’extrait « 父は先生です。 », repère l’information demandée. Réponse : enseignant.",
+      "audio": "父は先生です。"
+    },
+    {
+      "id": "ja80-el3",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de personnes ? Réponds en français.",
+      "answers": [
+        "trois",
+        "3",
+        "３"
+      ],
+      "explanation": "Dans l’extrait « 家族は三人です。 », repère l’information demandée. Réponse : trois.",
+      "audio": "家族は三人です。"
+    },
+    {
+      "id": "ja80-el4",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "La personne a-t-elle un chien ? Réponds en français.",
+      "answers": [
+        "non",
+        "Non, elle n’a pas de chien"
+      ],
+      "explanation": "Dans l’extrait « 犬はいません。 », repère l’information demandée. Réponse : non.",
+      "audio": "犬はいません。"
+    },
+    {
+      "id": "ja80-es0",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : J’ai trois frères cadets.",
+      "answers": [
+        "弟が三人います。",
+        "おとうとがさんにんいます。",
+        "弟が3人います。",
+        "弟が３人います。",
+        "弟がさんにんいます。",
+        "おとうとが三人います。",
+        "おとうとが3人います。",
+        "おとうとが３人います。"
+      ],
+      "explanation": "三人 se lit さんにん ; います indique la présence. Réponse de référence : 弟が三人います。"
+    },
+    {
+      "id": "ja80-es1",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Ma mère habite à Osaka.",
+      "answers": [
+        "母は大阪に住んでいます。",
+        "はははおおさかにすんでいます。",
+        "母は大阪にすんでいます。",
+        "母はおおさかに住んでいます。",
+        "母はおおさかにすんでいます。",
+        "ははは大阪に住んでいます。",
+        "ははは大阪にすんでいます。",
+        "はははおおさかに住んでいます。",
+        "私の母は大阪に住んでいます。",
+        "わたしのはははおおさかにすんでいます。"
+      ],
+      "explanation": "に indique le lieu de résidence avec 住んでいます. Réponse de référence : 母は大阪に住んでいます。"
+    },
+    {
+      "id": "ja80-es2",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : C’est une photo de famille.",
+      "answers": [
+        "家族の写真です。",
+        "かぞくのしゃしんです。"
+      ],
+      "explanation": "の relie 家族 à 写真. Réponse de référence : 家族の写真です。"
+    },
+    {
+      "id": "ja80-es3",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Je n’ai pas de frère aîné.",
+      "answers": [
+        "兄はいません。",
+        "あにはいません。",
+        "兄がいません。",
+        "あにがいません。"
+      ],
+      "explanation": "いません est la négation de います. Réponse de référence : 兄はいません。"
+    },
+    {
+      "id": "ja80-es4",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris : Votre père est-il étudiant ?",
+      "answers": [
+        "お父さんは学生ですか。",
+        "おとうさんはがくせいですか。",
+        "お父さんはがくせいですか。",
+        "おとうさんは学生ですか。"
+      ],
+      "explanation": "お父さん désigne ici le père de l’interlocuteur ; か marque la question. Réponse de référence : お父さんは学生ですか。"
+    }
+  ]
+}

@@ -1,0 +1,2301 @@
+{
+  "schemaVersion": 2,
+  "id": "es-A1-5",
+  "language": "es",
+  "level": "A1",
+  "title": "La ville et les transports",
+  "objectives": [
+    "Localiser un lieu et demander son chemin",
+    "Comprendre les transports et les horaires",
+    "Acheter un billet"
+  ],
+  "lessons": [
+    {
+      "title": "Les lieux de la ville",
+      "text": "Hay indique l’existence : hay una farmacia. Il reste invariable au présent, même au pluriel : hay dos farmacias. Estar situe un lieu identifié : la farmacia está aquí. Ser identifie : es una farmacia ; il situe aussi un événement : la fiesta es en la plaza. Quedar peut signifier se trouver : ¿Dónde queda el banco? Cette tournure est fréquente en Amérique latine.\nPrononciation : le h écrit est muet dans hablar et hoy. En grande partie de l’Espagne, z et c devant e ou i se distinguent de s ; en Amérique latine et dans certaines régions espagnoles, ils se prononcent comme s. Ces variantes sont correctes.",
+      "audioExamples": [
+        "Hay una farmacia.",
+        "La farmacia está cerca.",
+        "¿Dónde queda el banco?"
+      ],
+      "audioTranslations": [
+        "Il y a une pharmacie.",
+        "La pharmacie est proche.",
+        "Où se trouve la banque ?"
+      ]
+    },
+    {
+      "title": "Se repérer",
+      "text": "Cerca de et lejos de indiquent la distance ; al lado de, enfrente de, detrás de et entre situent les lieux. A + el devient al ; de + el devient del, mais pas devant la : a la estación, de la plaza. Aquí indique la proximité, allí un lieu plus éloigné. Dans señal, ñ correspond à un son palatal : le milieu de la langue se rapproche du palais. Esquina contient un n ordinaire.\n\nPoint de consolidation : Dans estación, l’accent écrit indique la dernière syllabe tonique. Gira a la derecha indique une direction, a la derecha de indique une position relative.",
+      "audioExamples": [
+        "El banco está al lado del hotel.",
+        "La parada está enfrente de la plaza.",
+        "El museo está entre dos calles."
+      ],
+      "audioTranslations": [
+        "La banque est à côté de l’hôtel.",
+        "L’arrêt est en face de la place.",
+        "Le musée est entre deux rues."
+      ]
+    },
+    {
+      "title": "Les déplacements",
+      "text": "Ir est irrégulier : voy, vas, va, vamos, vais, van ; avec vos : vas. Ir a indique la destination, ir en le moyen de transport, ir a pie est une expression fixe. Tomar signifie prendre un transport ; coger est courant en Espagne mais peut être vulgaire dans plusieurs pays américains. Autobús est largement compris ; camión au Mexique peut désigner un bus, colectivo en Argentine. Salir de indique le départ, llegar a l’arrivée.",
+      "audioExamples": [
+        "Voy al centro en metro.",
+        "Vamos a pie.",
+        "El tren sale de la estación."
+      ],
+      "audioTranslations": [
+        "Je vais au centre en métro.",
+        "Nous allons à pied.",
+        "Le train part de la gare."
+      ]
+    },
+    {
+      "title": "Demander son chemin",
+      "text": "¿Cómo llego a…? et ¿Dónde está…? permettent de demander une direction. Sigue, gira, cruza sont des consignes avec tú ; siga, gire, cruce avec usted ; seguí, girá, cruzá avec vos. Apprends ces formes affirmatives comme expressions utiles, sans généraliser aux impératifs négatifs. Todo recto et derecho signifient tout droit selon la région ; a la derecha signifie à droite.\nPour une consigne affirmative : tú gira, usted gire, vos girá. Usted est une forme de politesse ; vos est courant notamment en Argentine. Ne transpose pas ces formes aux ordres négatifs, qui seront étudiés plus tard. Quedar peut localiser un lieu (¿Dónde queda?), ser identifie ou situe un événement, tener que + infinitif exprime une obligation (Tengo que bajar).",
+      "audioExamples": [
+        "Siga todo recto.",
+        "Gire a la izquierda.",
+        "Cruza la calle."
+      ],
+      "audioTranslations": [
+        "Continuez tout droit.",
+        "Tournez à gauche.",
+        "Traverse la rue."
+      ]
+    },
+    {
+      "title": "Dialogue dans la rue",
+      "text": "Voyageuse : Perdón, ¿cómo llego al museo? Passant : Siga todo recto y gire a la derecha en la esquina. El museo está enfrente del parque. Voyageuse : ¿Está lejos? Passant : No, está a cinco minutos a pie. Perdón est une formule pour attirer poliment l’attention ; à cinq minutes se dit a cinco minutos.",
+      "audioExamples": [
+        "¿Cómo llego al museo?",
+        "Gire a la derecha en la esquina.",
+        "Está a cinco minutos a pie."
+      ],
+      "audioTranslations": [
+        "Comment puis-je aller au musée ?",
+        "Tournez à droite au coin de la rue.",
+        "C’est à cinq minutes à pied."
+      ]
+    },
+    {
+      "title": "Dialogue dans les transports",
+      "text": "Voyageur : ¿Este autobús va al centro? Conductrice : Sí. Baje en la segunda parada. Voyageur : ¿Tengo que cambiar? Conductrice : No, es directo. Bajar en indique l’arrêt où descendre ; subir al bus signifie monter dans le bus. Tener que + infinitif exprime une obligation.",
+      "audioExamples": [
+        "¿Este autobús va al centro?",
+        "Baje en la segunda parada.",
+        "No tiene que cambiar."
+      ],
+      "audioTranslations": [
+        "Ce bus va-t-il au centre ?",
+        "Descendez au deuxième arrêt.",
+        "Vous n’avez pas besoin de changer."
+      ]
+    },
+    {
+      "title": "Dialogue au guichet",
+      "text": "Client : Quisiera un billete de ida y vuelta a Toledo. Employée : Son quince euros con cuarenta céntimos. Client : ¿A qué hora sale el tren? Employée : A las nueve y cuarto. Billete est courant en Espagne, boleto au Mexique, pasaje dans plusieurs pays sud-américains. Les prix et horaires ici sont fictifs. A la una mais a las dos ; y cuarto indique quinze minutes.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
+      "audioExamples": [
+        "Un billete de ida y vuelta, por favor.",
+        "Son quince euros con cuarenta céntimos.",
+        "Sale a las nueve y cuarto."
+      ],
+      "audioTranslations": [
+        "Un billet aller-retour, s’il vous plaît.",
+        "Cela fait quinze euros et quarante centimes.",
+        "Il part à neuf heures et quart."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "la ciudad",
+      "fr": "la ville",
+      "targetVariants": [
+        "ciudad"
+      ],
+      "frVariants": [
+        "ville"
+      ],
+      "reviewOf": "es-A1-1"
+    },
+    {
+      "id": "v2",
+      "target": "la calle",
+      "fr": "la rue",
+      "targetVariants": [
+        "calle"
+      ],
+      "frVariants": [
+        "rue"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "la avenida",
+      "fr": "l’avenue",
+      "targetVariants": [
+        "avenida"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v4",
+      "target": "la plaza",
+      "fr": "la place",
+      "targetVariants": [
+        "plaza"
+      ],
+      "frVariants": [
+        "place"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "la esquina",
+      "fr": "le coin de rue",
+      "targetVariants": [
+        "esquina"
+      ],
+      "frVariants": [
+        "coin de rue"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "el centro",
+      "fr": "le centre",
+      "targetVariants": [
+        "centro"
+      ],
+      "frVariants": [
+        "centre"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "el banco",
+      "fr": "la banque",
+      "targetVariants": [
+        "banco"
+      ],
+      "frVariants": [
+        "banque"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "la farmacia",
+      "fr": "la pharmacie",
+      "targetVariants": [
+        "farmacia"
+      ],
+      "frVariants": [
+        "pharmacie"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "el museo",
+      "fr": "le musée",
+      "targetVariants": [
+        "museo"
+      ],
+      "frVariants": [
+        "musée"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "el parque",
+      "fr": "le parc",
+      "targetVariants": [
+        "parque"
+      ],
+      "frVariants": [
+        "parc"
+      ],
+      "reviewOf": "es-A1-3"
+    },
+    {
+      "id": "v11",
+      "target": "el hotel",
+      "fr": "l’hôtel",
+      "targetVariants": [
+        "hotel"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v12",
+      "target": "el hospital",
+      "fr": "l’hôpital",
+      "targetVariants": [
+        "hospital"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v13",
+      "target": "la estación",
+      "fr": "la gare",
+      "targetVariants": [
+        "estación"
+      ],
+      "frVariants": [
+        "gare"
+      ]
+    },
+    {
+      "id": "v14",
+      "target": "la parada",
+      "fr": "l’arrêt",
+      "targetVariants": [
+        "parada"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v15",
+      "target": "el aeropuerto",
+      "fr": "l’aéroport",
+      "targetVariants": [
+        "aeropuerto"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v16",
+      "target": "el puente",
+      "fr": "le pont",
+      "targetVariants": [
+        "puente"
+      ],
+      "frVariants": [
+        "pont"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "el semáforo",
+      "fr": "le feu de circulation",
+      "targetVariants": [
+        "semáforo"
+      ],
+      "frVariants": [
+        "feu de circulation"
+      ]
+    },
+    {
+      "id": "v18",
+      "target": "la señal",
+      "fr": "le panneau",
+      "targetVariants": [
+        "señal"
+      ],
+      "frVariants": [
+        "panneau"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "el mapa",
+      "fr": "le plan",
+      "targetVariants": [
+        "mapa"
+      ],
+      "frVariants": [
+        "plan"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "el autobús",
+      "fr": "le bus",
+      "targetVariants": [
+        "el colectivo",
+        "el camión",
+        "autobús"
+      ],
+      "frVariants": [
+        "bus"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "el metro",
+      "fr": "le métro",
+      "targetVariants": [
+        "metro"
+      ],
+      "frVariants": [
+        "métro"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "el tren",
+      "fr": "le train",
+      "targetVariants": [
+        "tren"
+      ],
+      "frVariants": [
+        "train"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "el taxi",
+      "fr": "le taxi",
+      "targetVariants": [
+        "taxi"
+      ],
+      "frVariants": [
+        "taxi"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "la bicicleta",
+      "fr": "le vélo",
+      "targetVariants": [
+        "bicicleta"
+      ],
+      "frVariants": [
+        "vélo"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "el coche",
+      "fr": "la voiture",
+      "targetVariants": [
+        "el carro",
+        "el auto",
+        "coche"
+      ],
+      "frVariants": [
+        "voiture"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "el billete",
+      "fr": "le billet",
+      "targetVariants": [
+        "el boleto",
+        "el pasaje",
+        "billete"
+      ],
+      "frVariants": [
+        "billet"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "la ida",
+      "fr": "l’aller",
+      "targetVariants": [
+        "ida"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v28",
+      "target": "la vuelta",
+      "fr": "le retour",
+      "targetVariants": [
+        "vuelta"
+      ],
+      "frVariants": [
+        "retour"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "el andén",
+      "fr": "le quai",
+      "targetVariants": [
+        "andén"
+      ],
+      "frVariants": [
+        "quai"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "la línea",
+      "fr": "la ligne",
+      "targetVariants": [
+        "línea"
+      ],
+      "frVariants": [
+        "ligne"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "el horario",
+      "fr": "l’horaire",
+      "targetVariants": [
+        "horario"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v32",
+      "target": "la salida",
+      "fr": "le départ",
+      "targetVariants": [
+        "salida"
+      ],
+      "frVariants": [
+        "départ"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "la llegada",
+      "fr": "l’arrivée",
+      "targetVariants": [
+        "llegada"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v34",
+      "target": "cerca de",
+      "fr": "près de",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v35",
+      "target": "lejos de",
+      "fr": "loin de",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v36",
+      "target": "al lado de",
+      "fr": "à côté de",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v37",
+      "target": "enfrente de",
+      "fr": "en face de",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v38",
+      "target": "detrás de",
+      "fr": "derrière",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v39",
+      "target": "entre",
+      "fr": "entre",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v40",
+      "target": "a la derecha",
+      "fr": "à droite",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v41",
+      "target": "a la izquierda",
+      "fr": "à gauche",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v42",
+      "target": "todo recto",
+      "fr": "tout droit",
+      "targetVariants": [
+        "derecho"
+      ],
+      "frVariants": []
+    },
+    {
+      "id": "v43",
+      "target": "a pie",
+      "fr": "à pied",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v44",
+      "target": "ir",
+      "fr": "aller",
+      "targetVariants": [],
+      "frVariants": [],
+      "reviewOf": "es-A1-3"
+    },
+    {
+      "id": "v45",
+      "target": "tomar",
+      "fr": "prendre",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v46",
+      "target": "salir",
+      "fr": "partir",
+      "targetVariants": [],
+      "frVariants": [],
+      "reviewOf": "es-A1-3"
+    },
+    {
+      "id": "v47",
+      "target": "llegar",
+      "fr": "arriver",
+      "targetVariants": [],
+      "frVariants": []
+    },
+    {
+      "id": "v48",
+      "target": "bajar",
+      "fr": "descendre",
+      "targetVariants": [],
+      "frVariants": []
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Estar — être (localisation)",
+      "forms": [
+        {
+          "target": "Yo estoy",
+          "fr": "Je suis"
+        },
+        {
+          "target": "Tú estás",
+          "fr": "Tu es"
+        },
+        {
+          "target": "Vos estás",
+          "fr": "Tu es"
+        },
+        {
+          "target": "Él / ella / usted está",
+          "fr": "Il / Elle est / Vous êtes"
+        },
+        {
+          "target": "Nosotros / nosotras estamos",
+          "fr": "Nous sommes"
+        },
+        {
+          "target": "Vosotros / vosotras estáis",
+          "fr": "Vous êtes"
+        },
+        {
+          "target": "Ellos / ellas / ustedes están",
+          "fr": "Ils / Elles sont / Vous êtes"
+        }
+      ]
+    },
+    {
+      "title": "Ir — aller",
+      "forms": [
+        {
+          "target": "Yo voy",
+          "fr": "Je vais"
+        },
+        {
+          "target": "Tú vas",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "Vos vas",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "Él / ella / usted va",
+          "fr": "Il / Elle va / Vous allez"
+        },
+        {
+          "target": "Nosotros / nosotras vamos",
+          "fr": "Nous allons"
+        },
+        {
+          "target": "Vosotros / vosotras vais",
+          "fr": "Vous allez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes van",
+          "fr": "Ils / Elles vont / Vous allez"
+        }
+      ]
+    },
+    {
+      "title": "Tomar — prendre",
+      "forms": [
+        {
+          "target": "Yo tomo",
+          "fr": "Je prends"
+        },
+        {
+          "target": "Tú tomas",
+          "fr": "Tu prends"
+        },
+        {
+          "target": "Vos tomás",
+          "fr": "Tu prends"
+        },
+        {
+          "target": "Él / ella / usted toma",
+          "fr": "Il / Elle prend / Vous prenez"
+        },
+        {
+          "target": "Nosotros / nosotras tomamos",
+          "fr": "Nous prenons"
+        },
+        {
+          "target": "Vosotros / vosotras tomáis",
+          "fr": "Vous prenez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes toman",
+          "fr": "Ils / Elles prennent / Vous prenez"
+        }
+      ]
+    },
+    {
+      "title": "Salir — partir",
+      "forms": [
+        {
+          "target": "Yo salgo",
+          "fr": "Je pars"
+        },
+        {
+          "target": "Tú sales",
+          "fr": "Tu pars"
+        },
+        {
+          "target": "Vos salís",
+          "fr": "Tu pars"
+        },
+        {
+          "target": "Él / ella / usted sale",
+          "fr": "Il / Elle part / Vous partez"
+        },
+        {
+          "target": "Nosotros / nosotras salimos",
+          "fr": "Nous partons"
+        },
+        {
+          "target": "Vosotros / vosotras salís",
+          "fr": "Vous partez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes salen",
+          "fr": "Ils / Elles partent / Vous partez"
+        }
+      ]
+    },
+    {
+      "title": "Llegar — arriver",
+      "forms": [
+        {
+          "target": "Yo llego",
+          "fr": "J’arrive"
+        },
+        {
+          "target": "Tú llegas",
+          "fr": "Tu arrives"
+        },
+        {
+          "target": "Vos llegás",
+          "fr": "Tu arrives"
+        },
+        {
+          "target": "Él / ella / usted llega",
+          "fr": "Il / Elle arrive / Vous arrivez"
+        },
+        {
+          "target": "Nosotros / nosotras llegamos",
+          "fr": "Nous arrivons"
+        },
+        {
+          "target": "Vosotros / vosotras llegáis",
+          "fr": "Vous arrivez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes llegan",
+          "fr": "Ils / Elles arrivent / Vous arrivez"
+        }
+      ]
+    },
+    {
+      "title": "Bajar — descendre",
+      "forms": [
+        {
+          "target": "Yo bajo",
+          "fr": "Je descends"
+        },
+        {
+          "target": "Tú bajas",
+          "fr": "Tu descends"
+        },
+        {
+          "target": "Vos bajás",
+          "fr": "Tu descends"
+        },
+        {
+          "target": "Él / ella / usted baja",
+          "fr": "Il / Elle descend / Vous descendez"
+        },
+        {
+          "target": "Nosotros / nosotras bajamos",
+          "fr": "Nous descendons"
+        },
+        {
+          "target": "Vosotros / vosotras bajáis",
+          "fr": "Vous descendez"
+        },
+        {
+          "target": "Ellos / ellas / ustedes bajan",
+          "fr": "Ils / Elles descendent / Vous descendez"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "tr-conjugation-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec yo (écris le verbe).",
+      "answers": [
+        "estoy",
+        "yo estoy"
+      ],
+      "explanation": "yo : estoy, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estoy."
+    },
+    {
+      "id": "tr-conjugation-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec tú (écris le verbe).",
+      "answers": [
+        "estás",
+        "tú estás"
+      ],
+      "explanation": "tú : estás, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estás."
+    },
+    {
+      "id": "tr-conjugation-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec vos (écris le verbe).",
+      "answers": [
+        "estás",
+        "vos estás"
+      ],
+      "explanation": "vos : estás, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estás."
+    },
+    {
+      "id": "tr-conjugation-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "está",
+        "él está",
+        "ella está",
+        "usted está"
+      ],
+      "explanation": "él / ella / usted : está, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : está."
+    },
+    {
+      "id": "tr-conjugation-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "estamos",
+        "nosotros estamos",
+        "nosotras estamos"
+      ],
+      "explanation": "nosotros / nosotras : estamos, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estamos."
+    },
+    {
+      "id": "tr-conjugation-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "estáis",
+        "vosotros estáis",
+        "vosotras estáis"
+      ],
+      "explanation": "vosotros / vosotras : estáis, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : estáis."
+    },
+    {
+      "id": "tr-conjugation-7",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue estar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "están",
+        "ellos están",
+        "ellas están",
+        "ustedes están"
+      ],
+      "explanation": "ellos / ellas / ustedes : están, présent de estar. Estar est irrégulier ; attention aux accents de estás, está, están. Réponse attendue : están."
+    },
+    {
+      "id": "tr-conjugation-8",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec yo (écris le verbe).",
+      "answers": [
+        "voy",
+        "yo voy"
+      ],
+      "explanation": "yo : voy, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : voy."
+    },
+    {
+      "id": "tr-conjugation-9",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec tú (écris le verbe).",
+      "answers": [
+        "vas",
+        "tú vas"
+      ],
+      "explanation": "tú : vas, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vas."
+    },
+    {
+      "id": "tr-conjugation-10",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec vos (écris le verbe).",
+      "answers": [
+        "vas",
+        "vos vas"
+      ],
+      "explanation": "vos : vas, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vas."
+    },
+    {
+      "id": "tr-conjugation-11",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "va",
+        "él va",
+        "ella va",
+        "usted va"
+      ],
+      "explanation": "él / ella / usted : va, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : va."
+    },
+    {
+      "id": "tr-conjugation-12",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "vamos",
+        "nosotros vamos",
+        "nosotras vamos"
+      ],
+      "explanation": "nosotros / nosotras : vamos, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vamos."
+    },
+    {
+      "id": "tr-conjugation-13",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "vais",
+        "vosotros vais",
+        "vosotras vais"
+      ],
+      "explanation": "vosotros / vosotras : vais, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : vais."
+    },
+    {
+      "id": "tr-conjugation-14",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue ir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "van",
+        "ellos van",
+        "ellas van",
+        "ustedes van"
+      ],
+      "explanation": "ellos / ellas / ustedes : van, présent de ir. Ir est irrégulier : voy, vas, va, vamos, vais, van. Réponse attendue : van."
+    },
+    {
+      "id": "tr-conjugation-15",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec yo (écris le verbe).",
+      "answers": [
+        "tomo",
+        "yo tomo"
+      ],
+      "explanation": "yo : tomo, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomo."
+    },
+    {
+      "id": "tr-conjugation-16",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec tú (écris le verbe).",
+      "answers": [
+        "tomas",
+        "tú tomas"
+      ],
+      "explanation": "tú : tomas, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomas."
+    },
+    {
+      "id": "tr-conjugation-17",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec vos (écris le verbe).",
+      "answers": [
+        "tomás",
+        "vos tomás"
+      ],
+      "explanation": "vos : tomás, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomás."
+    },
+    {
+      "id": "tr-conjugation-18",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "toma",
+        "él toma",
+        "ella toma",
+        "usted toma"
+      ],
+      "explanation": "él / ella / usted : toma, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : toma."
+    },
+    {
+      "id": "tr-conjugation-19",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "tomamos",
+        "nosotros tomamos",
+        "nosotras tomamos"
+      ],
+      "explanation": "nosotros / nosotras : tomamos, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomamos."
+    },
+    {
+      "id": "tr-conjugation-20",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "tomáis",
+        "vosotros tomáis",
+        "vosotras tomáis"
+      ],
+      "explanation": "vosotros / vosotras : tomáis, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : tomáis."
+    },
+    {
+      "id": "tr-conjugation-21",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue tomar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "toman",
+        "ellos toman",
+        "ellas toman",
+        "ustedes toman"
+      ],
+      "explanation": "ellos / ellas / ustedes : toman, présent de tomar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : toman."
+    },
+    {
+      "id": "tr-conjugation-22",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec yo (écris le verbe).",
+      "answers": [
+        "salgo",
+        "yo salgo"
+      ],
+      "explanation": "yo : salgo, présent de salir. Salir donne salgo avec yo. Réponse attendue : salgo."
+    },
+    {
+      "id": "tr-conjugation-23",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec tú (écris le verbe).",
+      "answers": [
+        "sales",
+        "tú sales"
+      ],
+      "explanation": "tú : sales, présent de salir. Salir donne salgo avec yo. Réponse attendue : sales."
+    },
+    {
+      "id": "tr-conjugation-24",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec vos (écris le verbe).",
+      "answers": [
+        "salís",
+        "vos salís"
+      ],
+      "explanation": "vos : salís, présent de salir. Salir donne salgo avec yo. Réponse attendue : salís."
+    },
+    {
+      "id": "tr-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "sale",
+        "él sale",
+        "ella sale",
+        "usted sale"
+      ],
+      "explanation": "él / ella / usted : sale, présent de salir. Salir donne salgo avec yo. Réponse attendue : sale."
+    },
+    {
+      "id": "tr-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "salimos",
+        "nosotros salimos",
+        "nosotras salimos"
+      ],
+      "explanation": "nosotros / nosotras : salimos, présent de salir. Salir donne salgo avec yo. Réponse attendue : salimos."
+    },
+    {
+      "id": "tr-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "salís",
+        "vosotros salís",
+        "vosotras salís"
+      ],
+      "explanation": "vosotros / vosotras : salís, présent de salir. Salir donne salgo avec yo. Réponse attendue : salís."
+    },
+    {
+      "id": "tr-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue salir au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "salen",
+        "ellos salen",
+        "ellas salen",
+        "ustedes salen"
+      ],
+      "explanation": "ellos / ellas / ustedes : salen, présent de salir. Salir donne salgo avec yo. Réponse attendue : salen."
+    },
+    {
+      "id": "tr-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec yo (écris le verbe).",
+      "answers": [
+        "llego",
+        "yo llego"
+      ],
+      "explanation": "yo : llego, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llego."
+    },
+    {
+      "id": "tr-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec tú (écris le verbe).",
+      "answers": [
+        "llegas",
+        "tú llegas"
+      ],
+      "explanation": "tú : llegas, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegas."
+    },
+    {
+      "id": "tr-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec vos (écris le verbe).",
+      "answers": [
+        "llegás",
+        "vos llegás"
+      ],
+      "explanation": "vos : llegás, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegás."
+    },
+    {
+      "id": "tr-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "llega",
+        "él llega",
+        "ella llega",
+        "usted llega"
+      ],
+      "explanation": "él / ella / usted : llega, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llega."
+    },
+    {
+      "id": "tr-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "llegamos",
+        "nosotros llegamos",
+        "nosotras llegamos"
+      ],
+      "explanation": "nosotros / nosotras : llegamos, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegamos."
+    },
+    {
+      "id": "tr-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "llegáis",
+        "vosotros llegáis",
+        "vosotras llegáis"
+      ],
+      "explanation": "vosotros / vosotras : llegáis, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegáis."
+    },
+    {
+      "id": "tr-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue llegar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "llegan",
+        "ellos llegan",
+        "ellas llegan",
+        "ustedes llegan"
+      ],
+      "explanation": "ellos / ellas / ustedes : llegan, présent de llegar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : llegan."
+    },
+    {
+      "id": "tr-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec yo (écris le verbe).",
+      "answers": [
+        "bajo",
+        "yo bajo"
+      ],
+      "explanation": "yo : bajo, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajo."
+    },
+    {
+      "id": "tr-conjugation-37",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec tú (écris le verbe).",
+      "answers": [
+        "bajas",
+        "tú bajas"
+      ],
+      "explanation": "tú : bajas, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajas."
+    },
+    {
+      "id": "tr-conjugation-38",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec vos (écris le verbe).",
+      "answers": [
+        "bajás",
+        "vos bajás"
+      ],
+      "explanation": "vos : bajás, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajás."
+    },
+    {
+      "id": "tr-conjugation-39",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec él / ella / usted (écris le verbe).",
+      "answers": [
+        "baja",
+        "él baja",
+        "ella baja",
+        "usted baja"
+      ],
+      "explanation": "él / ella / usted : baja, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : baja."
+    },
+    {
+      "id": "tr-conjugation-40",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec nosotros / nosotras (écris le verbe).",
+      "answers": [
+        "bajamos",
+        "nosotros bajamos",
+        "nosotras bajamos"
+      ],
+      "explanation": "nosotros / nosotras : bajamos, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajamos."
+    },
+    {
+      "id": "tr-conjugation-41",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec vosotros / vosotras (écris le verbe).",
+      "answers": [
+        "bajáis",
+        "vosotros bajáis",
+        "vosotras bajáis"
+      ],
+      "explanation": "vosotros / vosotras : bajáis, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajáis."
+    },
+    {
+      "id": "tr-conjugation-42",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue bajar au présent avec ellos / ellas / ustedes (écris le verbe).",
+      "answers": [
+        "bajan",
+        "ellos bajan",
+        "ellas bajan",
+        "ustedes bajan"
+      ],
+      "explanation": "ellos / ellas / ustedes : bajan, présent de bajar. Verbe régulier en -ar : adapte la terminaison au sujet indiqué ; vos et vosotros ont leurs propres formes. Réponse attendue : bajan."
+    },
+    {
+      "id": "tr-grammar-43",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Il y a une banque.",
+      "answers": [
+        "Hay un banco."
+      ],
+      "explanation": "Hay indique l’existence."
+    },
+    {
+      "id": "tr-grammar-44",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Il y a deux musées.",
+      "answers": [
+        "Hay dos museos."
+      ],
+      "explanation": "Hay reste invariable."
+    },
+    {
+      "id": "tr-grammar-45",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : La gare est ici.",
+      "answers": [
+        "La estación está aquí."
+      ],
+      "explanation": "Estar localise un lieu identifié."
+    },
+    {
+      "id": "tr-grammar-46",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : C’est un hôtel.",
+      "answers": [
+        "Es un hotel."
+      ],
+      "explanation": "Ser identifie."
+    },
+    {
+      "id": "tr-grammar-47",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : La fête est sur la place.",
+      "answers": [
+        "La fiesta es en la plaza."
+      ],
+      "explanation": "Ser situe un événement."
+    },
+    {
+      "id": "tr-grammar-48",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Près du parc.",
+      "answers": [
+        "Cerca del parque."
+      ],
+      "explanation": "De + el = del."
+    },
+    {
+      "id": "tr-grammar-49",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : À côté de la pharmacie.",
+      "answers": [
+        "Al lado de la farmacia."
+      ],
+      "explanation": "Pas de contraction devant la."
+    },
+    {
+      "id": "tr-grammar-50",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Loin du centre.",
+      "answers": [
+        "Lejos del centro."
+      ],
+      "explanation": "De + el = del."
+    },
+    {
+      "id": "tr-grammar-51",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : En face de la banque.",
+      "answers": [
+        "Enfrente del banco.",
+        "Frente al banco."
+      ],
+      "explanation": "Enfrente de ou frente a."
+    },
+    {
+      "id": "tr-grammar-52",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Derrière le musée.",
+      "answers": [
+        "Detrás del museo."
+      ],
+      "explanation": "Detrás de."
+    },
+    {
+      "id": "tr-grammar-53",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Entre deux rues.",
+      "answers": [
+        "Entre dos calles."
+      ],
+      "explanation": "Entre sans de."
+    },
+    {
+      "id": "tr-grammar-54",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je vais au parc.",
+      "answers": [
+        "Voy al parque.",
+        "Yo voy al parque."
+      ],
+      "explanation": "A + el = al."
+    },
+    {
+      "id": "tr-grammar-55",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous allons à la gare.",
+      "answers": [
+        "Vamos a la estación.",
+        "Nosotros vamos a la estación.",
+        "Nosotras vamos a la estación."
+      ],
+      "explanation": "A la sans contraction."
+    },
+    {
+      "id": "tr-grammar-56",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je vais en train.",
+      "answers": [
+        "Voy en tren.",
+        "Yo voy en tren."
+      ],
+      "explanation": "En indique le moyen."
+    },
+    {
+      "id": "tr-grammar-57",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous allons à pied.",
+      "answers": [
+        "Vamos a pie.",
+        "Nosotros vamos a pie.",
+        "Nosotras vamos a pie."
+      ],
+      "explanation": "A pie est fixe."
+    },
+    {
+      "id": "tr-grammar-58",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu prends le métro (vos).",
+      "answers": [
+        "Vos tomás el metro.",
+        "Tomás el metro."
+      ],
+      "explanation": "Vos tomás."
+    },
+    {
+      "id": "tr-grammar-59",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Le train part de Madrid.",
+      "answers": [
+        "El tren sale de Madrid."
+      ],
+      "explanation": "Salir de."
+    },
+    {
+      "id": "tr-grammar-60",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : J’arrive à huit heures.",
+      "answers": [
+        "Llego a las ocho.",
+        "Yo llego a las ocho."
+      ],
+      "explanation": "Llegar a."
+    },
+    {
+      "id": "tr-grammar-61",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Descendez ici (usted).",
+      "answers": [
+        "Baje aquí.",
+        "Baje usted aquí."
+      ],
+      "explanation": "Baje est une consigne formelle."
+    },
+    {
+      "id": "tr-grammar-62",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tourne à gauche (tú).",
+      "answers": [
+        "Gira a la izquierda."
+      ],
+      "explanation": "Gira avec tú."
+    },
+    {
+      "id": "tr-grammar-63",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Traverse la rue (vos).",
+      "answers": [
+        "Cruzá la calle."
+      ],
+      "explanation": "Cruzá avec vos."
+    },
+    {
+      "id": "tr-grammar-64",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Où est le musée ?",
+      "answers": [
+        "¿Dónde está el museo?",
+        "¿Dónde queda el museo?"
+      ],
+      "explanation": "Estar ou quedar localisent."
+    },
+    {
+      "id": "tr-grammar-65",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Je dois changer.",
+      "answers": [
+        "Tengo que cambiar.",
+        "Yo tengo que cambiar."
+      ],
+      "explanation": "Tener que + infinitif."
+    },
+    {
+      "id": "tr-grammar-66",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : À une heure.",
+      "answers": [
+        "A la una."
+      ],
+      "explanation": "Singulier avec una."
+    },
+    {
+      "id": "tr-listening-67",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où est la banque ?",
+      "answers": [
+        "À côté du parc",
+        "La banque est à côté du parc"
+      ],
+      "explanation": "Al lado del parque.",
+      "audio": "El banco está al lado del parque."
+    },
+    {
+      "id": "tr-listening-68",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel moyen de transport ?",
+      "answers": [
+        "En train",
+        "Le train"
+      ],
+      "explanation": "En tren.",
+      "audio": "Voy a Sevilla en tren."
+    },
+    {
+      "id": "tr-listening-69",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle direction ?",
+      "answers": [
+        "À gauche",
+        "Tourner à gauche"
+      ],
+      "explanation": "A la izquierda.",
+      "audio": "Gire a la izquierda."
+    },
+    {
+      "id": "tr-listening-70",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quel arrêt descendre ?",
+      "answers": [
+        "Au troisième arrêt",
+        "Le troisième arrêt"
+      ],
+      "explanation": "Tercera parada.",
+      "audio": "Baje en la tercera parada."
+    },
+    {
+      "id": "tr-listening-71",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel prix en euros ?",
+      "answers": [
+        "8,60 €",
+        "8.60 euros",
+        "8,60 euros",
+        "8 euros et 60 centimes"
+      ],
+      "explanation": "Ocho euros con sesenta céntimos.",
+      "audio": "Son ocho euros con sesenta céntimos."
+    },
+    {
+      "id": "tr-listening-72",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure part le bus ?",
+      "answers": [
+        "À 10 h 15",
+        "10 h 15",
+        "10h15",
+        "À dix heures et quart"
+      ],
+      "explanation": "Diez y cuarto.",
+      "audio": "El autobús sale a las diez y cuarto de la mañana."
+    },
+    {
+      "id": "tr-listening-73",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel type de billet ?",
+      "answers": [
+        "Aller simple",
+        "Un aller simple"
+      ],
+      "explanation": "Solo ida.",
+      "audio": "Un boleto de solo ida, por favor."
+    },
+    {
+      "id": "tr-listening-74",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où se trouve le taxi ?",
+      "answers": [
+        "Devant l’hôtel",
+        "Le taxi est devant l’hôtel"
+      ],
+      "explanation": "Delante del hotel.",
+      "audio": "El taxi está delante del hotel."
+    },
+    {
+      "id": "tr-listening-75",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Faut-il changer ?",
+      "answers": [
+        "Non",
+        "Non, c’est direct"
+      ],
+      "explanation": "Es directo.",
+      "audio": "No tiene que cambiar, es directo."
+    },
+    {
+      "id": "tr-listening-76",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Combien de minutes à pied ?",
+      "answers": [
+        "Sept minutes",
+        "7 minutes",
+        "7"
+      ],
+      "explanation": "Siete minutos.",
+      "audio": "Está a siete minutos a pie."
+    },
+    {
+      "id": "tr-speaking-77",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je vais au parc.",
+      "answers": [
+        "Voy al parque.",
+        "Yo voy al parque."
+      ],
+      "explanation": "A + el."
+    },
+    {
+      "id": "tr-speaking-78",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Où est le musée ?",
+      "answers": [
+        "¿Dónde está el museo?",
+        "¿Dónde queda el museo?"
+      ],
+      "explanation": "Localisation."
+    },
+    {
+      "id": "tr-speaking-79",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je voudrais un billet aller-retour.",
+      "answers": [
+        "Quisiera un billete de ida y vuelta.",
+        "Quisiera un boleto de ida y vuelta.",
+        "Quisiera un pasaje de ida y vuelta."
+      ],
+      "explanation": "Demande polie."
+    },
+    {
+      "id": "tr-speaking-80",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Ce train va-t-il à Tolède ?",
+      "answers": [
+        "¿Este tren va a Toledo?"
+      ],
+      "explanation": "Destination avec a."
+    },
+    {
+      "id": "tr-speaking-81",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Puis-je payer par carte ?",
+      "answers": [
+        "¿Puedo pagar con tarjeta?",
+        "¿Se puede pagar con tarjeta?"
+      ],
+      "explanation": "Révision M4."
+    },
+    {
+      "id": "tr-speaking-82",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : La pharmacie est en face de la place.",
+      "answers": [
+        "La farmacia está enfrente de la plaza.",
+        "La farmacia está frente a la plaza."
+      ],
+      "explanation": "Enfrente de."
+    },
+    {
+      "id": "tr-speaking-83",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous arrivons à neuf heures.",
+      "answers": [
+        "Llegamos a las nueve.",
+        "Nosotros llegamos a las nueve.",
+        "Nosotras llegamos a las nueve."
+      ],
+      "explanation": "Horaire."
+    },
+    {
+      "id": "tr-speaking-84",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Le bus est direct.",
+      "answers": [
+        "El autobús es directo.",
+        "El colectivo es directo.",
+        "El camión es directo."
+      ],
+      "explanation": "Ser décrit le trajet."
+    },
+    {
+      "id": "tr-writing-85",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Je vais au centre. Je prends le métro.",
+      "answers": [
+        "Voy al centro. Tomo el metro."
+      ],
+      "explanation": "Destination puis transport.",
+      "units": [
+        [
+          "Voy al centro",
+          "Yo voy al centro"
+        ],
+        [
+          "Tomo el metro",
+          "Yo tomo el metro"
+        ]
+      ]
+    },
+    {
+      "id": "tr-writing-86",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : La gare est près du parc. Nous allons à pied.",
+      "answers": [
+        "La estación está cerca del parque. Vamos a pie."
+      ],
+      "explanation": "Localisation puis déplacement.",
+      "units": [
+        [
+          "La estación está cerca del parque"
+        ],
+        [
+          "Vamos a pie",
+          "Nosotros vamos a pie",
+          "Nosotras vamos a pie"
+        ]
+      ]
+    }
+  ],
+  "exam": [
+    {
+      "id": "ex-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : le coin de rue",
+      "answers": [
+        "la esquina",
+        "esquina"
+      ],
+      "explanation": "la esquina = le coin de rue"
+    },
+    {
+      "id": "ex-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : le centre",
+      "answers": [
+        "el centro",
+        "centro"
+      ],
+      "explanation": "el centro = le centre"
+    },
+    {
+      "id": "ex-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : la banque",
+      "answers": [
+        "el banco",
+        "banco"
+      ],
+      "explanation": "El banco désigne ici la banque ; il peut aussi désigner un banc."
+    },
+    {
+      "id": "ex-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : la pharmacie",
+      "answers": [
+        "la farmacia",
+        "farmacia"
+      ],
+      "explanation": "la farmacia = la pharmacie"
+    },
+    {
+      "id": "ex-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : le musée",
+      "answers": [
+        "el museo",
+        "museo"
+      ],
+      "explanation": "el museo = le musée"
+    },
+    {
+      "id": "ex-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : el billete",
+      "answers": [
+        "le billet",
+        "billet"
+      ],
+      "explanation": "el billete = le billet — Billete désigne un billet ; boleto est courant dans plusieurs pays latino-américains."
+    },
+    {
+      "id": "ex-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : la ida",
+      "answers": [
+        "l’aller",
+        "aller"
+      ],
+      "explanation": "la ida = l’aller"
+    },
+    {
+      "id": "ex-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : la vuelta",
+      "answers": [
+        "le retour",
+        "retour"
+      ],
+      "explanation": "la vuelta = le retour"
+    },
+    {
+      "id": "ex-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : el andén",
+      "answers": [
+        "le quai",
+        "quai"
+      ],
+      "explanation": "el andén = le quai"
+    },
+    {
+      "id": "ex-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : la línea",
+      "answers": [
+        "la ligne",
+        "ligne"
+      ],
+      "explanation": "la línea = la ligne"
+    },
+    {
+      "id": "ex-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Il y a trois hôtels.",
+      "answers": [
+        "Hay tres hoteles."
+      ],
+      "explanation": "Hay est invariable : il introduit une existence même au pluriel. Réponse de référence : Hay tres hoteles.."
+    },
+    {
+      "id": "ex-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Le parc est là-bas.",
+      "answers": [
+        "El parque está allí.",
+        "El parque está allá."
+      ],
+      "explanation": "Estar localise un lieu identifié, contrairement à hay qui introduit son existence. Réponse de référence : El parque está allí.."
+    },
+    {
+      "id": "ex-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : À côté du musée.",
+      "answers": [
+        "Al lado del museo."
+      ],
+      "explanation": "De + el se contracte en del. Réponse de référence : Al lado del museo.."
+    },
+    {
+      "id": "ex-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Elle va à la pharmacie.",
+      "answers": [
+        "Va a la farmacia.",
+        "Ella va a la farmacia."
+      ],
+      "explanation": "A la reste en deux mots devant un nom féminin. Réponse de référence : Va a la farmacia.."
+    },
+    {
+      "id": "ex-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Vous allez en bus (ustedes).",
+      "answers": [
+        "Van en autobús.",
+        "Ustedes van en autobús.",
+        "Van en colectivo.",
+        "Ustedes van en colectivo.",
+        "Van en camión.",
+        "Ustedes van en camión."
+      ],
+      "explanation": "Ustedes prend la troisième personne du pluriel : van. Réponse de référence : Van en autobús.."
+    },
+    {
+      "id": "ex-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tu prends un taxi (vos).",
+      "answers": [
+        "Vos tomás un taxi.",
+        "Tomás un taxi."
+      ],
+      "explanation": "Tomás est la forme du présent avec vos. Réponse de référence : Vos tomás un taxi.."
+    },
+    {
+      "id": "ex-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Le bus part de la gare.",
+      "answers": [
+        "El autobús sale de la estación.",
+        "El colectivo sale de la estación.",
+        "El camión sale de la estación."
+      ],
+      "explanation": "Salir de indique le lieu que l’on quitte. Réponse de référence : El autobús sale de la estación.."
+    },
+    {
+      "id": "ex-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Tournez à droite (usted).",
+      "answers": [
+        "Gire a la derecha.",
+        "Gire usted a la derecha."
+      ],
+      "explanation": "Gire est la forme de demande ou instruction adressée à usted. Réponse de référence : Gire a la derecha.."
+    },
+    {
+      "id": "ex-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : Nous devons changer.",
+      "answers": [
+        "Tenemos que cambiar.",
+        "Nosotros tenemos que cambiar.",
+        "Nosotras tenemos que cambiar."
+      ],
+      "explanation": "Tener que suivi de l’infinitif exprime une obligation. Réponse de référence : Tenemos que cambiar.."
+    },
+    {
+      "id": "ex-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en espagnol : À deux heures.",
+      "answers": [
+        "A las dos."
+      ],
+      "explanation": "A las introduit une heure plurielle ; a la una au singulier. Réponse de référence : A las dos.."
+    },
+    {
+      "id": "ex-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Ana está en Valencia. Va al museo en bicicleta. El museo está enfrente del hotel. Llega a las diez de la mañana y después come con su amiga.\nRéponds en français : Dans quelle ville est Ana ?",
+      "answers": [
+        "Valence",
+        "À Valence",
+        "Valencia",
+        "Elle est à Valence"
+      ],
+      "explanation": "« en Valencia » : Valence. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Ana está en Valencia. Va al museo en bicicleta. El museo está enfrente del hotel. Llega a las diez de la mañana y después come con su amiga.\nRéponds en français : Où va-t-elle ?",
+      "answers": [
+        "Au musée",
+        "Elle va au musée"
+      ],
+      "explanation": "« al museo » : Au musée. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Ana está en Valencia. Va al museo en bicicleta. El museo está enfrente del hotel. Llega a las diez de la mañana y después come con su amiga.\nRéponds en français : Comment se déplace-t-elle ?",
+      "answers": [
+        "À vélo",
+        "En vélo",
+        "Elle va à vélo"
+      ],
+      "explanation": "« en bicicleta » : À vélo. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Ana está en Valencia. Va al museo en bicicleta. El museo está enfrente del hotel. Llega a las diez de la mañana y después come con su amiga.\nRéponds en français : Où est le musée ?",
+      "answers": [
+        "En face de l’hôtel",
+        "Le musée est en face de l’hôtel"
+      ],
+      "explanation": "« enfrente del hotel » : En face de l’hôtel."
+    },
+    {
+      "id": "ex-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Ana está en Valencia. Va al museo en bicicleta. El museo está enfrente del hotel. Llega a las diez de la mañana y después come con su amiga.\nRéponds en français : Avec qui mange-t-elle ?",
+      "answers": [
+        "Avec son amie",
+        "Son amie",
+        "Elle mange avec son amie"
+      ],
+      "explanation": "« con su amiga » : Avec son amie."
+    },
+    {
+      "id": "ex-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Luis compra un boleto de ida a Puebla. Cuesta treinta pesos con cincuenta centavos. El autobús sale a las ocho de la mañana del andén dos. Luis llega a la estación a las siete y media.\nRéponds en français : Quelle destination ?",
+      "answers": [
+        "Puebla",
+        "À Puebla"
+      ],
+      "explanation": "« a Puebla » : Puebla. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Luis compra un boleto de ida a Puebla. Cuesta treinta pesos con cincuenta centavos. El autobús sale a las ocho de la mañana del andén dos. Luis llega a la estación a las siete y media.\nRéponds en français : Quel type de billet ?",
+      "answers": [
+        "Aller simple",
+        "Un aller simple"
+      ],
+      "explanation": "« de ida » : Aller simple. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Luis compra un boleto de ida a Puebla. Cuesta treinta pesos con cincuenta centavos. El autobús sale a las ocho de la mañana del andén dos. Luis llega a la estación a las siete y media.\nRéponds en français : Quel prix en pesos ?",
+      "answers": [
+        "30,50 pesos",
+        "30.50 pesos",
+        "30 pesos et 50 centavos",
+        "30,50 MXN"
+      ],
+      "explanation": "« treinta pesos con cincuenta centavos » : 30,50 pesos."
+    },
+    {
+      "id": "ex-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Luis compra un boleto de ida a Puebla. Cuesta treinta pesos con cincuenta centavos. El autobús sale a las ocho de la mañana del andén dos. Luis llega a la estación a las siete y media.\nRéponds en français : De quel quai part le bus ?",
+      "answers": [
+        "Quai 2",
+        "Du quai 2",
+        "Quai deux",
+        "2",
+        "Du quai numéro deux"
+      ],
+      "explanation": "« andén dos » : Quai 2. Ce passage fournit directement l’information demandée."
+    },
+    {
+      "id": "ex-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Luis compra un boleto de ida a Puebla. Cuesta treinta pesos con cincuenta centavos. El autobús sale a las ocho de la mañana del andén dos. Luis llega a la estación a las siete y media.\nRéponds en français : À quelle heure Luis arrive-t-il à la gare ?",
+      "answers": [
+        "7 h 30",
+        "7h30",
+        "À 7 h 30",
+        "À sept heures et demie"
+      ],
+      "explanation": "« a las siete y media » : 7 h 30."
+    },
+    {
+      "id": "ex-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Je vais à la gare. Je prends un taxi.",
+      "answers": [
+        "Voy a la estación. Tomo un taxi."
+      ],
+      "explanation": "Réponse de référence : Voy a la estación. Tomo un taxi. Estar situe un lieu identifié ; a indique la destination et de la provenance. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "Voy a la estación",
+          "Yo voy a la estación"
+        ],
+        [
+          "Tomo un taxi",
+          "Yo tomo un taxi"
+        ]
+      ]
+    },
+    {
+      "id": "ex-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en espagnol : Le musée est près du centre. Nous allons en bus.",
+      "answers": [
+        "El museo está cerca del centro. Vamos en autobús."
+      ],
+      "explanation": "Réponse de référence : El museo está cerca del centro. Vamos en autobús. Estar situe un lieu identifié ; a indique la destination et de la provenance. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "El museo está cerca del centro"
+        ],
+        [
+          "Vamos en autobús",
+          "Vamos en colectivo",
+          "Vamos en camión",
+          "Nosotros vamos en autobús",
+          "Nosotras vamos en autobús"
+        ]
+      ]
+    },
+    {
+      "id": "ex-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en euros ?",
+      "answers": [
+        "14,90 €",
+        "14.90 euros",
+        "14,90 euros",
+        "14 euros et 90 centimes"
+      ],
+      "explanation": "Catorce euros con noventa céntimos.",
+      "audio": "Son catorce euros con noventa céntimos."
+    },
+    {
+      "id": "ex-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure part le train ?",
+      "answers": [
+        "18 h 15",
+        "18h15",
+        "À 18 h 15",
+        "Six heures et quart du soir",
+        "À six heures et quart du soir"
+      ],
+      "explanation": "Dans l’extrait « El tren sale a las seis y cuarto de la tarde. », repère l’information demandée. Réponse : 18 h 15.",
+      "audio": "El tren sale a las seis y cuarto de la tarde."
+    },
+    {
+      "id": "ex-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle direction ?",
+      "answers": [
+        "Tout droit",
+        "Continuer tout droit"
+      ],
+      "explanation": "Dans l’extrait « Siga todo recto. », repère l’information demandée. Réponse : Tout droit.",
+      "audio": "Siga todo recto."
+    },
+    {
+      "id": "ex-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel arrêt ?",
+      "answers": [
+        "Le quatrième arrêt",
+        "Au quatrième arrêt"
+      ],
+      "explanation": "Dans l’extrait « Baje en la cuarta parada. », repère l’information demandée. Réponse : Le quatrième arrêt.",
+      "audio": "Baje en la cuarta parada."
+    },
+    {
+      "id": "ex-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel moyen de transport ?",
+      "answers": [
+        "En métro",
+        "Le métro"
+      ],
+      "explanation": "Dans l’extrait « Vamos al aeropuerto en metro. », repère l’information demandée. Réponse : En métro.",
+      "audio": "Vamos al aeropuerto en metro."
+    },
+    {
+      "id": "ex-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Où se trouve la banque ?",
+      "answers": [
+        "¿Dónde está el banco?",
+        "¿Dónde queda el banco?"
+      ],
+      "explanation": "Dónde porte un accent interrogatif ; está localise. Réponse de référence : ¿Dónde está el banco?"
+    },
+    {
+      "id": "ex-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Je voudrais un billet pour Madrid.",
+      "answers": [
+        "Quisiera un billete a Madrid.",
+        "Quisiera un boleto a Madrid.",
+        "Quisiera un pasaje a Madrid.",
+        "Quisiera un billete para Madrid.",
+        "Me gustaría un billete para Madrid.",
+        "Quisiera un boleto para Madrid.",
+        "Quisiera un pasaje para Madrid."
+      ],
+      "explanation": "Quisiera est une demande polie ; a indique la destination. Réponse de référence : Quisiera un billete a Madrid."
+    },
+    {
+      "id": "ex-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Nous partons à midi.",
+      "answers": [
+        "Salimos a mediodía.",
+        "Nosotros salimos a mediodía.",
+        "Nosotras salimos a mediodía.",
+        "Salimos al mediodía.",
+        "Nosotros salimos al mediodía.",
+        "Nosotras salimos al mediodía."
+      ],
+      "explanation": "Salimos correspond à nosotros ; a mediodía indique midi. Réponse de référence : Salimos a mediodía."
+    },
+    {
+      "id": "ex-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : Le taxi est près de l’hôtel.",
+      "answers": [
+        "El taxi está cerca del hotel."
+      ],
+      "explanation": "Cerca de exprime la proximité ; de + el donne del. Réponse de référence : El taxi está cerca del hotel."
+    },
+    {
+      "id": "ex-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en espagnol : À quelle heure arrive le train ?",
+      "answers": [
+        "¿A qué hora llega el tren?"
+      ],
+      "explanation": "A qué hora interroge sur l’heure ; llega est au singulier. Réponse de référence : ¿A qué hora llega el tren?"
+    }
+  ]
+}

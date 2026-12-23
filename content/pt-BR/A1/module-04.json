@@ -1,0 +1,2112 @@
+{
+  "schemaVersion": 2,
+  "id": "pt-BR-A1-4",
+  "language": "pt-BR",
+  "level": "A1",
+  "title": "Alimentation et restaurants",
+  "objectives": [
+    "Commander poliment un repas et une boisson",
+    "Exprimer ses goûts et ses restrictions",
+    "Comprendre un menu, les quantités et les prix",
+    "Demander et vérifier l’addition"
+  ],
+  "lessons": [
+    {
+      "title": "Les repas et les aliments",
+      "text": "Au Brésil, café da manhã désigne le petit-déjeuner, almoço le déjeuner et jantar le dîner. Almoçar et jantar sont aussi des verbes. Pour parler d’une habitude, utilise le présent du module 3. Les noms ont un genre : o arroz, a salada. Les articles définis désignent une chose identifiée ; um/uma introduisent une unité. Pour une quantité non précisée, le portugais emploie souvent le nom sans article : como arroz, bebo água. Le français utilise alors du, de la ou de l’.",
+      "audioExamples": [
+        "Como arroz no almoço.",
+        "Bebo água de manhã.",
+        "Quero uma salada."
+      ],
+      "audioTranslations": [
+        "Je mange du riz au déjeuner.",
+        "Je bois de l’eau le matin.",
+        "Je veux une salade."
+      ]
+    },
+    {
+      "title": "Exprimer ses goûts",
+      "text": "Gostar exige de devant ce qui plaît : gosto de café. Avec un article défini, de + o = do, de + a = da, de + os = dos, de + as = das. Gosto do café daqui signifie que j’aime le café de cet endroit. Preferir se construit directement : prefiro chá. Au présent, eu prefiro mais você prefere. Pour refuser, não précède le verbe. Sem signifie sans ; com signifie avec. Não como carne indique une habitude, tandis que sem carne décrit un plat.\n\nGosto de chá exprime un goût général. Gosto do chá (de + o) peut désigner un thé précis, par exemple celui servi ici. En français « le thé » peut être générique ou spécifique ; le contexte décide.\n\nPoint de consolidation : Dans pão, ão est une diphtongue nasale ; évite de prononcer un n final séparé.",
+      "audioExamples": [
+        "Gosto de frutas.",
+        "Prefiro chá sem açúcar.",
+        "Não como carne."
+      ],
+      "audioTranslations": [
+        "J’aime les fruits.",
+        "Je préfère le thé sans sucre.",
+        "Je ne mange pas de viande."
+      ]
+    },
+    {
+      "title": "Commander poliment",
+      "text": "Querer est irrégulier : eu quero, tu queres, você quer, nós queremos, vocês querem. Queria (imparfait employé comme formule de politesse) et gostaria de sont des expressions à mémoriser ici, sans apprendre encore leurs temps complets. Pode trazer...? signifie Pouvez-vous apporter… ? Pedir signifie demander ou commander : eu peço, você pede. Por favor adoucit une demande. Para mim signifie pour moi ; ne dis pas para eu devant un nom. Poder : eu posso, tu podes, você pode, nós podemos, vocês podem. Pagar est régulier au présent.",
+      "audioExamples": [
+        "Queria um café, por favor.",
+        "Pode trazer o cardápio?",
+        "Peço uma sopa."
+      ],
+      "audioTranslations": [
+        "Je voudrais un café, s’il vous plaît.",
+        "Pouvez-vous apporter le menu ?",
+        "Je commande une soupe."
+      ]
+    },
+    {
+      "title": "Quantités, prix et prononciation",
+      "text": "Um copo de água, uma xícara de café, dois pratos : le nombre s’accorde pour um/uma et dois/duas. Quanto custa? pour un article ; quanto custam? pour plusieurs. Le real a pour pluriel reais ; R$ 12,50 se lit doze reais e cinquenta centavos. Repères : dez, vinte, trinta, quarenta, cinquenta, sessenta, setenta, oitenta, noventa, cem ; vingt-deux = vinte e dois. Dans pão, ão est une diphtongue nasale : ne prononce pas un n final séparé. Dans queijo, qu devant e représente /k/. Dans de nombreux accents brésiliens, le d de dia se rapproche de dj, mais cette réalisation varie. Água sem gás signifie eau plate ; água com gás, eau gazeuse. O restaurante abre às sete da noite : le restaurant ouvre à 19 h. Les heures du soir peuvent être exprimées au format 24 heures.",
+      "audioExamples": [
+        "Quanto custa o suco?",
+        "São vinte e dois reais.",
+        "Duas xícaras de café, por favor."
+      ],
+      "audioTranslations": [
+        "Combien coûte le jus ?",
+        "Cela fait vingt-deux reais.",
+        "Deux tasses de café, s’il vous plaît."
+      ]
+    },
+    {
+      "title": "Dialogue : au café",
+      "text": "A : Bom dia! O que você quer? B : Queria um pão de queijo e um café, por favor. A : Com açúcar? B : Sem açúcar, obrigado. Le pão de queijo est une spécialité à base de fromage et de fécule de manioc. Obrigado/obrigada s’accorde traditionnellement avec la personne qui remercie.",
+      "audioExamples": [
+        "O que você quer?",
+        "Queria um pão de queijo e um café, por favor.",
+        "Sem açúcar, obrigado."
+      ],
+      "audioTranslations": [
+        "Que voulez-vous ?",
+        "Je voudrais un pain au fromage et un café, s’il vous plaît.",
+        "Sans sucre, merci."
+      ]
+    },
+    {
+      "title": "Dialogue : au restaurant",
+      "text": "A : Boa tarde! Aqui está o cardápio. B : O prato tem carne? A : Não, tem arroz, feijão e legumes. B : Então quero esse prato. Tem est employé couramment au Brésil pour indiquer ce qu’il y a. Esse prato désigne ici le plat dont on parle. Dans un restaurant por quilo, le prix dépend du poids du contenu de l’assiette ; vérifie le prix au kilo.",
+      "audioExamples": [
+        "O prato tem carne?",
+        "Tem arroz, feijão e legumes.",
+        "Então quero esse prato."
+      ],
+      "audioTranslations": [
+        "Le plat contient-il de la viande ?",
+        "Il y a du riz, des haricots et des légumes.",
+        "Alors je veux ce plat."
+      ]
+    },
+    {
+      "title": "Dialogue : payer et vérifier",
+      "text": "A : A conta, por favor. B : São quarenta reais. A : Posso pagar com cartão? B : Pode, sim. Posso est la forme eu de poder ; pode est la forme você. Au Brésil, la carte peut être de débito ou de crédito. Le service peut apparaître séparément sur l’addition ; vérifie le montant avant de payer. Pour une allergie, indique clairement Tenho alergia a… et demande confirmation des ingrédients ; une phrase seule ne garantit pas l’absence de traces. Pagar em dinheiro signifie payer en espèces.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
+      "audioExamples": [
+        "A conta, por favor.",
+        "São quarenta reais.",
+        "Posso pagar com cartão?"
+      ],
+      "audioTranslations": [
+        "L’addition, s’il vous plaît.",
+        "Cela fait quarante reais.",
+        "Puis-je payer par carte ?"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "o café da manhã",
+      "fr": "le petit-déjeuner",
+      "targetVariants": [
+        "café da manhã"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "o almoço",
+      "fr": "le déjeuner",
+      "targetVariants": [
+        "almoço"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "o jantar",
+      "fr": "le dîner",
+      "targetVariants": [
+        "jantar"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "o pão",
+      "fr": "le pain",
+      "targetVariants": [
+        "pão"
+      ],
+      "reviewOf": "pt-BR-A1-3"
+    },
+    {
+      "id": "v5",
+      "target": "o pão de queijo",
+      "fr": "le pain au fromage",
+      "targetVariants": [
+        "pão de queijo"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "o arroz",
+      "fr": "le riz",
+      "targetVariants": [
+        "arroz"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "o feijão",
+      "fr": "les haricots",
+      "targetVariants": [
+        "feijão"
+      ],
+      "frVariants": [
+        "le haricot"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "a carne",
+      "fr": "la viande",
+      "targetVariants": [
+        "carne"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "o frango",
+      "fr": "le poulet",
+      "targetVariants": [
+        "frango"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "o peixe",
+      "fr": "le poisson",
+      "targetVariants": [
+        "peixe"
+      ]
+    },
+    {
+      "id": "v11",
+      "target": "o ovo",
+      "fr": "l’œuf",
+      "targetVariants": [
+        "ovo"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "o queijo",
+      "fr": "le fromage",
+      "targetVariants": [
+        "queijo"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "a salada",
+      "fr": "la salade",
+      "targetVariants": [
+        "salada"
+      ]
+    },
+    {
+      "id": "v14",
+      "target": "os legumes",
+      "fr": "les légumes",
+      "targetVariants": [
+        "legumes"
+      ]
+    },
+    {
+      "id": "v15",
+      "target": "a fruta",
+      "fr": "le fruit",
+      "targetVariants": [
+        "fruta"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "a banana",
+      "fr": "la banane",
+      "targetVariants": [
+        "banana"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "a maçã",
+      "fr": "la pomme",
+      "targetVariants": [
+        "maçã"
+      ]
+    },
+    {
+      "id": "v18",
+      "target": "a sopa",
+      "fr": "la soupe",
+      "targetVariants": [
+        "sopa"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "a sobremesa",
+      "fr": "le dessert",
+      "targetVariants": [
+        "sobremesa"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "o bolo",
+      "fr": "le gâteau",
+      "targetVariants": [
+        "bolo"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "o açúcar",
+      "fr": "le sucre",
+      "targetVariants": [
+        "açúcar"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "o sal",
+      "fr": "le sel",
+      "targetVariants": [
+        "sal"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "a água",
+      "fr": "l’eau",
+      "targetVariants": [
+        "água"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "o suco",
+      "fr": "le jus",
+      "targetVariants": [
+        "suco"
+      ],
+      "frVariants": [
+        "le jus de fruits"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "o café",
+      "fr": "le café",
+      "targetVariants": [
+        "café"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "o chá",
+      "fr": "le thé",
+      "targetVariants": [
+        "chá"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "o leite",
+      "fr": "le lait",
+      "targetVariants": [
+        "leite"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "o copo",
+      "fr": "le verre",
+      "targetVariants": [
+        "copo"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "a xícara",
+      "fr": "la tasse",
+      "targetVariants": [
+        "xícara"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "a garrafa",
+      "fr": "la bouteille",
+      "targetVariants": [
+        "garrafa"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "o prato",
+      "fr": "le plat",
+      "targetVariants": [
+        "prato"
+      ],
+      "frVariants": [
+        "l’assiette"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "o cardápio",
+      "fr": "le menu",
+      "targetVariants": [
+        "cardápio"
+      ],
+      "frVariants": [
+        "la carte du restaurant",
+        "la carte"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "a conta",
+      "fr": "l’addition",
+      "targetVariants": [
+        "conta"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "o restaurante",
+      "fr": "le restaurant",
+      "targetVariants": [
+        "restaurante"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "o garçom",
+      "fr": "le serveur",
+      "targetVariants": [
+        "garçom"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "a garçonete",
+      "fr": "la serveuse",
+      "targetVariants": [
+        "garçonete"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "o preço",
+      "fr": "le prix",
+      "targetVariants": [
+        "preço"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "o real",
+      "fr": "le réal",
+      "targetVariants": [
+        "real"
+      ],
+      "frVariants": [
+        "le real"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "o centavo",
+      "fr": "le centavo",
+      "targetVariants": [
+        "centavo"
+      ],
+      "frVariants": [
+        "le centime"
+      ]
+    },
+    {
+      "id": "v40",
+      "target": "o cartão",
+      "fr": "la carte bancaire",
+      "targetVariants": [
+        "cartão"
+      ],
+      "frVariants": [
+        "la carte de paiement"
+      ]
+    },
+    {
+      "id": "v41",
+      "target": "o dinheiro",
+      "fr": "l’argent",
+      "targetVariants": [
+        "dinheiro"
+      ]
+    },
+    {
+      "id": "v42",
+      "target": "pedir",
+      "fr": "commander",
+      "frVariants": [
+        "demander"
+      ]
+    },
+    {
+      "id": "v43",
+      "target": "querer",
+      "fr": "vouloir",
+      "reviewOf": "pt-BR-A1-1"
+    },
+    {
+      "id": "v44",
+      "target": "preferir",
+      "fr": "préférer"
+    },
+    {
+      "id": "v45",
+      "target": "gostar de",
+      "fr": "aimer",
+      "frVariants": [
+        "apprécier"
+      ],
+      "reviewOf": "pt-BR-A1-1"
+    },
+    {
+      "id": "v46",
+      "target": "pagar",
+      "fr": "payer"
+    },
+    {
+      "id": "v47",
+      "target": "custar",
+      "fr": "coûter"
+    },
+    {
+      "id": "v48",
+      "target": "sem",
+      "fr": "sans",
+      "reviewOf": "pt-BR-A1-2"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Querer — vouloir",
+      "forms": [
+        {
+          "target": "Eu quero",
+          "fr": "Je veux"
+        },
+        {
+          "target": "Tu queres",
+          "fr": "Tu veux"
+        },
+        {
+          "target": "Você / Ele / Ela quer",
+          "fr": "Tu veux / Il ou elle veut"
+        },
+        {
+          "target": "Nós queremos",
+          "fr": "Nous voulons"
+        },
+        {
+          "target": "Vocês / Eles / Elas querem",
+          "fr": "Vous voulez / Ils ou elles veulent"
+        },
+        {
+          "target": "A gente quer",
+          "fr": "Nous voulons"
+        }
+      ]
+    },
+    {
+      "title": "Pedir — commander",
+      "forms": [
+        {
+          "target": "Eu peço",
+          "fr": "Je commande"
+        },
+        {
+          "target": "Tu pedes",
+          "fr": "Tu commandes"
+        },
+        {
+          "target": "Você / Ele / Ela pede",
+          "fr": "Tu commandes / Il ou elle commande"
+        },
+        {
+          "target": "Nós pedimos",
+          "fr": "Nous commandons"
+        },
+        {
+          "target": "Vocês / Eles / Elas pedem",
+          "fr": "Vous commandez / Ils ou elles commandent"
+        },
+        {
+          "target": "A gente pede",
+          "fr": "Nous commandons"
+        }
+      ]
+    },
+    {
+      "title": "Preferir — préférer",
+      "forms": [
+        {
+          "target": "Eu prefiro",
+          "fr": "Je préfère"
+        },
+        {
+          "target": "Tu preferes",
+          "fr": "Tu préfères"
+        },
+        {
+          "target": "Você / Ele / Ela prefere",
+          "fr": "Tu préfères / Il ou elle préfère"
+        },
+        {
+          "target": "Nós preferimos",
+          "fr": "Nous préférons"
+        },
+        {
+          "target": "Vocês / Eles / Elas preferem",
+          "fr": "Vous préférez / Ils ou elles préfèrent"
+        },
+        {
+          "target": "A gente prefere",
+          "fr": "Nous préférons"
+        }
+      ]
+    },
+    {
+      "title": "Gostar — aimer",
+      "forms": [
+        {
+          "target": "Eu gosto",
+          "fr": "J’aime"
+        },
+        {
+          "target": "Tu gostas",
+          "fr": "Tu aimes"
+        },
+        {
+          "target": "Você / Ele / Ela gosta",
+          "fr": "Tu aimes / Il ou elle aime"
+        },
+        {
+          "target": "Nós gostamos",
+          "fr": "Nous aimons"
+        },
+        {
+          "target": "Vocês / Eles / Elas gostam",
+          "fr": "Vous aimez / Ils ou elles aiment"
+        },
+        {
+          "target": "A gente gosta",
+          "fr": "Nous aimons"
+        }
+      ]
+    },
+    {
+      "title": "Poder — pouvoir",
+      "forms": [
+        {
+          "target": "Eu posso",
+          "fr": "Je peux"
+        },
+        {
+          "target": "Tu podes",
+          "fr": "Tu peux"
+        },
+        {
+          "target": "Você / Ele / Ela pode",
+          "fr": "Tu peux / Il ou elle peut"
+        },
+        {
+          "target": "Nós podemos",
+          "fr": "Nous pouvons"
+        },
+        {
+          "target": "Vocês / Eles / Elas podem",
+          "fr": "Vous pouvez / Ils ou elles peuvent"
+        },
+        {
+          "target": "A gente pode",
+          "fr": "Nous pouvons"
+        }
+      ]
+    },
+    {
+      "title": "Pagar — payer",
+      "forms": [
+        {
+          "target": "Eu pago",
+          "fr": "Je paie"
+        },
+        {
+          "target": "Tu pagas",
+          "fr": "Tu paies"
+        },
+        {
+          "target": "Você / Ele / Ela paga",
+          "fr": "Tu paies / Il ou elle paie"
+        },
+        {
+          "target": "Nós pagamos",
+          "fr": "Nous payons"
+        },
+        {
+          "target": "Vocês / Eles / Elas pagam",
+          "fr": "Vous payez / Ils ou elles paient"
+        },
+        {
+          "target": "A gente paga",
+          "fr": "Nous payons"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "activities-grammar-1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je veux un café.",
+      "answers": [
+        "Quero um café.",
+        "Eu quero um café."
+      ],
+      "explanation": "Quero est la forme eu de querer."
+    },
+    {
+      "id": "activities-grammar-2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tu aimes le thé (tu).",
+      "answers": [
+        "Tu gostas de chá.",
+        "Gostas de chá."
+      ],
+      "explanation": "Gostar exige de ; tu gostas."
+    },
+    {
+      "id": "activities-grammar-3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle préfère le poisson.",
+      "answers": [
+        "Ela prefere peixe.",
+        "Ela prefere o peixe."
+      ],
+      "explanation": "Prefere est la troisième personne."
+    },
+    {
+      "id": "activities-grammar-4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous commandons une salade.",
+      "answers": [
+        "Nós pedimos uma salada.",
+        "Pedimos uma salada.",
+        "A gente pede uma salada."
+      ],
+      "explanation": "Nós pedimos ; a gente pede."
+    },
+    {
+      "id": "activities-grammar-5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Vous payez par carte (vocês).",
+      "answers": [
+        "Vocês pagam com cartão."
+      ],
+      "explanation": "Vocês prend pagam."
+    },
+    {
+      "id": "activities-grammar-6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous voulons du riz (a gente).",
+      "answers": [
+        "A gente quer arroz."
+      ],
+      "explanation": "A gente prend le singulier."
+    },
+    {
+      "id": "activities-grammar-7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je ne mange pas de viande.",
+      "answers": [
+        "Não como carne.",
+        "Eu não como carne."
+      ],
+      "explanation": "Não précède como."
+    },
+    {
+      "id": "activities-grammar-8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Un verre d’eau.",
+      "answers": [
+        "Um copo de água."
+      ],
+      "explanation": "De relie le contenant au contenu."
+    },
+    {
+      "id": "activities-grammar-9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Deux tasses de café.",
+      "answers": [
+        "Duas xícaras de café."
+      ],
+      "explanation": "Duas s’accorde avec xícaras."
+    },
+    {
+      "id": "activities-grammar-10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Sans sucre.",
+      "answers": [
+        "Sem açúcar."
+      ],
+      "explanation": "Sem indique l’absence."
+    },
+    {
+      "id": "activities-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Avec du lait.",
+      "answers": [
+        "Com leite."
+      ],
+      "explanation": "Com indique l’accompagnement."
+    },
+    {
+      "id": "activities-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je voudrais une soupe.",
+      "answers": [
+        "Queria uma sopa.",
+        "Eu queria uma sopa.",
+        "Gostaria de uma sopa.",
+        "Eu gostaria de uma sopa."
+      ],
+      "explanation": "Queria et gostaria de sont des demandes polies."
+    },
+    {
+      "id": "activities-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Pouvez-vous apporter le menu ?",
+      "answers": [
+        "Pode trazer o cardápio?",
+        "Você pode trazer o cardápio?"
+      ],
+      "explanation": "Pode + infinitif."
+    },
+    {
+      "id": "activities-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Puis-je payer par carte ?",
+      "answers": [
+        "Posso pagar com cartão?",
+        "Eu posso pagar com cartão?"
+      ],
+      "explanation": "Posso est la forme eu."
+    },
+    {
+      "id": "activities-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Combien coûte le jus ?",
+      "answers": [
+        "Quanto custa o suco?",
+        "Quanto o suco custa?"
+      ],
+      "explanation": "Custa au singulier."
+    },
+    {
+      "id": "activities-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Combien coûtent les plats ?",
+      "answers": [
+        "Quanto custam os pratos?",
+        "Quanto os pratos custam?"
+      ],
+      "explanation": "Custam au pluriel."
+    },
+    {
+      "id": "activities-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je préfère le thé sans sucre.",
+      "answers": [
+        "Prefiro chá sem açúcar.",
+        "Eu prefiro chá sem açúcar.",
+        "Prefiro o chá sem açúcar."
+      ],
+      "explanation": "Preferir sans de."
+    },
+    {
+      "id": "activities-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle aime les fruits.",
+      "answers": [
+        "Ela gosta de frutas.",
+        "Ela gosta das frutas."
+      ],
+      "explanation": "Gostar de ; das si fruits identifiés."
+    },
+    {
+      "id": "activities-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le plat contient-il du fromage ?",
+      "answers": [
+        "O prato tem queijo?",
+        "Tem queijo no prato?"
+      ],
+      "explanation": "Tem indique la présence."
+    },
+    {
+      "id": "activities-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : L’addition, s’il vous plaît.",
+      "answers": [
+        "A conta, por favor.",
+        "A conta por favor."
+      ],
+      "explanation": "Conta désigne ici l’addition."
+    },
+    {
+      "id": "activities-grammar-21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je commande du poulet.",
+      "answers": [
+        "Peço frango.",
+        "Eu peço frango."
+      ],
+      "explanation": "Pedir : eu peço."
+    },
+    {
+      "id": "activities-grammar-22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous déjeunons à midi.",
+      "answers": [
+        "Almoçamos ao meio-dia.",
+        "Nós almoçamos ao meio-dia.",
+        "A gente almoça ao meio-dia."
+      ],
+      "explanation": "Réemploi des horaires du M3."
+    },
+    {
+      "id": "activities-grammar-23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je bois du lait le matin.",
+      "answers": [
+        "Bebo leite de manhã.",
+        "Eu bebo leite de manhã.",
+        "Bebo leite pela manhã."
+      ],
+      "explanation": "De manhã indique le matin."
+    },
+    {
+      "id": "activities-grammar-24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Cela fait trente reais.",
+      "answers": [
+        "São trinta reais.",
+        "Dá trinta reais.",
+        "Fica trinta reais."
+      ],
+      "explanation": "São trinta reais indique le total."
+    },
+    {
+      "id": "activities-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Eu ___ (querer).",
+      "answers": [
+        "quero"
+      ],
+      "explanation": "Eu quero : forme du présent. Querer est irrégulier : quero, quer, querem. Réponse attendue : quero."
+    },
+    {
+      "id": "activities-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Tu ___ (querer).",
+      "answers": [
+        "queres"
+      ],
+      "explanation": "Tu queres : forme du présent. Querer est irrégulier : quero, quer, querem. Réponse attendue : queres."
+    },
+    {
+      "id": "activities-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Ela ___ (querer).",
+      "answers": [
+        "quer"
+      ],
+      "explanation": "Ela quer : forme du présent. Querer est irrégulier : quero, quer, querem. Réponse attendue : quer."
+    },
+    {
+      "id": "activities-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Nós ___ (querer).",
+      "answers": [
+        "queremos"
+      ],
+      "explanation": "Nós queremos : forme du présent. Querer est irrégulier : quero, quer, querem. Réponse attendue : queremos."
+    },
+    {
+      "id": "activities-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Vocês ___ (querer).",
+      "answers": [
+        "querem"
+      ],
+      "explanation": "Vocês querem : forme du présent. Querer est irrégulier : quero, quer, querem. Réponse attendue : querem."
+    },
+    {
+      "id": "activities-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : A gente ___ (querer).",
+      "answers": [
+        "quer"
+      ],
+      "explanation": "A gente quer : forme du présent. Querer est irrégulier : quero, quer, querem. Réponse attendue : quer."
+    },
+    {
+      "id": "activities-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Eu ___ (pedir).",
+      "answers": [
+        "peço"
+      ],
+      "explanation": "Eu peço : forme du présent. Pedir change de radical à la première personne : peço. Réponse attendue : peço."
+    },
+    {
+      "id": "activities-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Tu ___ (pedir).",
+      "answers": [
+        "pedes"
+      ],
+      "explanation": "Tu pedes : forme du présent. Pedir change de radical à la première personne : peço. Réponse attendue : pedes."
+    },
+    {
+      "id": "activities-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Ela ___ (pedir).",
+      "answers": [
+        "pede"
+      ],
+      "explanation": "Ela pede : forme du présent. Pedir change de radical à la première personne : peço. Réponse attendue : pede."
+    },
+    {
+      "id": "activities-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Nós ___ (pedir).",
+      "answers": [
+        "pedimos"
+      ],
+      "explanation": "Nós pedimos : forme du présent. Pedir change de radical à la première personne : peço. Réponse attendue : pedimos."
+    },
+    {
+      "id": "activities-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Vocês ___ (pedir).",
+      "answers": [
+        "pedem"
+      ],
+      "explanation": "Vocês pedem : forme du présent. Pedir change de radical à la première personne : peço. Réponse attendue : pedem."
+    },
+    {
+      "id": "activities-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : A gente ___ (pedir).",
+      "answers": [
+        "pede"
+      ],
+      "explanation": "A gente pede : forme du présent. Pedir change de radical à la première personne : peço. Réponse attendue : pede."
+    },
+    {
+      "id": "activities-conjugation-37",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Eu ___ (preferir).",
+      "answers": [
+        "prefiro"
+      ],
+      "explanation": "Eu prefiro : forme du présent. Preferir change de radical à la première personne : prefiro. Réponse attendue : prefiro."
+    },
+    {
+      "id": "activities-conjugation-38",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Tu ___ (preferir).",
+      "answers": [
+        "preferes"
+      ],
+      "explanation": "Tu preferes : forme du présent. Preferir change de radical à la première personne : prefiro. Réponse attendue : preferes."
+    },
+    {
+      "id": "activities-conjugation-39",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Ela ___ (preferir).",
+      "answers": [
+        "prefere"
+      ],
+      "explanation": "Ela prefere : forme du présent. Preferir change de radical à la première personne : prefiro. Réponse attendue : prefere."
+    },
+    {
+      "id": "activities-conjugation-40",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Nós ___ (preferir).",
+      "answers": [
+        "preferimos"
+      ],
+      "explanation": "Nós preferimos : forme du présent. Preferir change de radical à la première personne : prefiro. Réponse attendue : preferimos."
+    },
+    {
+      "id": "activities-conjugation-41",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : Vocês ___ (preferir).",
+      "answers": [
+        "preferem"
+      ],
+      "explanation": "Vocês preferem : forme du présent. Preferir change de radical à la première personne : prefiro. Réponse attendue : preferem."
+    },
+    {
+      "id": "activities-conjugation-42",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Complète au présent : A gente ___ (preferir).",
+      "answers": [
+        "prefere"
+      ],
+      "explanation": "A gente prefere : forme du présent. Preferir change de radical à la première personne : prefiro. Réponse attendue : prefere."
+    },
+    {
+      "id": "activities-listening-43",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel plat est commandé ? Réponds en français.",
+      "answers": [
+        "Une soupe",
+        "La soupe",
+        "Il veut une soupe",
+        "Elle veut une soupe"
+      ],
+      "explanation": "Uma sopa = une soupe.",
+      "audio": "Quero uma sopa."
+    },
+    {
+      "id": "rc6-activities-listening-44",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le prix du café ? Réponds en français.",
+      "answers": [
+        "12,50 reais",
+        "12.50 reais",
+        "R$ 12,50",
+        "12,50 R$"
+      ],
+      "explanation": "O café custa doze reais e cinquenta centavos. — 12,50 reais. Les centavos sont les centièmes du real.",
+      "audio": "O café custa doze reais e cinquenta centavos."
+    },
+    {
+      "id": "activities-listening-45",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quelle eau préfère la personne ? Réponds en français.",
+      "answers": [
+        "De l’eau plate",
+        "Eau plate",
+        "De l’eau sans gaz"
+      ],
+      "explanation": "Sem gás = sans gaz.",
+      "audio": "Prefiro água sem gás."
+    },
+    {
+      "id": "activities-listening-46",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel aliment la personne ne mange-t-elle pas ? Réponds en français.",
+      "answers": [
+        "Le poisson",
+        "Du poisson",
+        "Poisson"
+      ],
+      "explanation": "Não como peixe = je ne mange pas de poisson.",
+      "audio": "Não como peixe."
+    },
+    {
+      "id": "activities-listening-47",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Combien de bouteilles ? Réponds en français.",
+      "answers": [
+        "Deux",
+        "2",
+        "Deux bouteilles",
+        "2 bouteilles"
+      ],
+      "explanation": "Duas = deux au féminin.",
+      "audio": "Duas garrafas de água, por favor."
+    },
+    {
+      "id": "activities-listening-48",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "À quelle heure est le déjeuner ? Réponds en français.",
+      "answers": [
+        "Midi",
+        "À midi",
+        "12 h",
+        "À 12 h"
+      ],
+      "explanation": "Meio-dia = midi.",
+      "audio": "O almoço é ao meio-dia."
+    },
+    {
+      "id": "activities-listening-49",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel moyen de paiement est possible ? Réponds en français.",
+      "answers": [
+        "La carte",
+        "Par carte",
+        "Carte bancaire",
+        "Par carte bancaire"
+      ],
+      "explanation": "Com cartão = par carte.",
+      "audio": "Pode pagar com cartão."
+    },
+    {
+      "id": "activities-listening-50",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quels sont les deux aliments ? Réponds en français.",
+      "answers": [
+        "Poulet et riz",
+        "Du poulet et du riz",
+        "Le poulet et le riz",
+        "Riz et poulet"
+      ],
+      "explanation": "Frango et arroz sont les deux aliments.",
+      "audio": "O prato tem frango e arroz."
+    },
+    {
+      "id": "activities-listening-51",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Que veut la personne ? Réponds en français.",
+      "answers": [
+        "Un thé sans sucre",
+        "Du thé sans sucre"
+      ],
+      "explanation": "Chá sem açúcar = thé sans sucre.",
+      "audio": "Queria um chá sem açúcar."
+    },
+    {
+      "id": "rc6-activities-listening-52",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le prix du dessert ? Réponds en français.",
+      "answers": [
+        "37,90 reais",
+        "37.90 reais",
+        "R$ 37,90",
+        "37,90 R$"
+      ],
+      "explanation": "A sobremesa custa trinta e sete reais e noventa centavos. — 37,90 reais. Les centavos sont les centièmes du real.",
+      "audio": "A sobremesa custa trinta e sete reais e noventa centavos."
+    },
+    {
+      "id": "activities-speaking-53",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je veux un café.",
+      "answers": [
+        "Quero um café.",
+        "Eu quero um café."
+      ],
+      "explanation": "Quero : je veux."
+    },
+    {
+      "id": "activities-speaking-54",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : L’addition, s’il vous plaît.",
+      "answers": [
+        "A conta, por favor."
+      ],
+      "explanation": "Conta : addition."
+    },
+    {
+      "id": "activities-speaking-55",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je voudrais deux verres d’eau.",
+      "answers": [
+        "Queria dois copos de água.",
+        "Gostaria de dois copos de água.",
+        "Eu queria dois copos de água."
+      ],
+      "explanation": "Dois avec copos."
+    },
+    {
+      "id": "activities-speaking-56",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle commande une soupe.",
+      "answers": [
+        "Ela pede uma sopa."
+      ],
+      "explanation": "Pede : troisième personne."
+    },
+    {
+      "id": "activities-speaking-57",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous préférons le jus.",
+      "answers": [
+        "Preferimos suco.",
+        "Nós preferimos suco.",
+        "Preferimos o suco.",
+        "A gente prefere suco."
+      ],
+      "explanation": "Preferimos ou a gente prefere."
+    },
+    {
+      "id": "activities-speaking-58",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le café contient-il du lait ?",
+      "answers": [
+        "O café tem leite?",
+        "Tem leite no café?"
+      ],
+      "explanation": "Tem : présence."
+    },
+    {
+      "id": "activities-speaking-59",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je paie en espèces.",
+      "answers": [
+        "Pago em dinheiro.",
+        "Eu pago em dinheiro."
+      ],
+      "explanation": "Em dinheiro : en espèces."
+    },
+    {
+      "id": "activities-speaking-60",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Pouvez-vous apporter deux assiettes ?",
+      "answers": [
+        "Pode trazer dois pratos?",
+        "Você pode trazer dois pratos?"
+      ],
+      "explanation": "Dois pratos : deux assiettes."
+    },
+    {
+      "id": "activities-writing-61",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Je veux une soupe. Je bois de l’eau.",
+      "answers": [
+        "Quero uma sopa. Bebo água."
+      ],
+      "explanation": "Quero pour vouloir ; bebo pour boire.",
+      "units": [
+        [
+          "Quero uma sopa",
+          "Eu quero uma sopa"
+        ],
+        [
+          "Bebo água",
+          "Eu bebo água"
+        ]
+      ]
+    },
+    {
+      "id": "activities-writing-62",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Elle aime le café. Elle ne mange pas de poisson.",
+      "answers": [
+        "Ela gosta de café. Ela não come peixe."
+      ],
+      "explanation": "Gostar de ; não avant come.",
+      "units": [
+        [
+          "Ela gosta de café"
+        ],
+        [
+          "Ela não come peixe",
+          "Não come peixe"
+        ]
+      ]
+    },
+    {
+      "id": "rc6-conj-3-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "gosto"
+      ],
+      "explanation": "Eu gosto — J’aime. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gosto."
+    },
+    {
+      "id": "rc6-conj-3-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "gostas"
+      ],
+      "explanation": "Tu gostas — Tu aimes. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gostas."
+    },
+    {
+      "id": "rc6-conj-3-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "gosta"
+      ],
+      "explanation": "Você / Ele / Ela gosta — Tu aimes / Il ou elle aime. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gosta."
+    },
+    {
+      "id": "rc6-conj-3-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "gostamos"
+      ],
+      "explanation": "Nós gostamos — Nous aimons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gostamos."
+    },
+    {
+      "id": "rc6-conj-3-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "gostam"
+      ],
+      "explanation": "Vocês / Eles / Elas gostam — Vous aimez / Ils ou elles aiment. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gostam."
+    },
+    {
+      "id": "rc6-conj-3-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue gostar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "gosta"
+      ],
+      "explanation": "A gente gosta — Nous aimons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : gosta."
+    },
+    {
+      "id": "rc6-conj-4-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "posso"
+      ],
+      "explanation": "Eu posso — Je peux. Poder change de radical à la première personne : posso. Réponse attendue : posso."
+    },
+    {
+      "id": "rc6-conj-4-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "podes"
+      ],
+      "explanation": "Tu podes — Tu peux. Poder change de radical à la première personne : posso. Réponse attendue : podes."
+    },
+    {
+      "id": "rc6-conj-4-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec Você (forme verbale seule).",
+      "answers": [
+        "pode"
+      ],
+      "explanation": "Você / Ele / Ela pode — Tu peux / Il ou elle peut. Poder change de radical à la première personne : posso. Réponse attendue : pode."
+    },
+    {
+      "id": "rc6-conj-4-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "podemos"
+      ],
+      "explanation": "Nós podemos — Nous pouvons. Poder change de radical à la première personne : posso. Réponse attendue : podemos."
+    },
+    {
+      "id": "rc6-conj-4-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "podem"
+      ],
+      "explanation": "Vocês / Eles / Elas podem — Vous pouvez / Ils ou elles peuvent. Poder change de radical à la première personne : posso. Réponse attendue : podem."
+    },
+    {
+      "id": "rc6-conj-4-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue poder au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "pode"
+      ],
+      "explanation": "A gente pode — Nous pouvons. Poder change de radical à la première personne : posso. Réponse attendue : pode."
+    },
+    {
+      "id": "rc6-conj-5-0",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec Eu (forme verbale seule).",
+      "answers": [
+        "pago"
+      ],
+      "explanation": "Eu pago — Je paie. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pago."
+    },
+    {
+      "id": "rc6-conj-5-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec Tu (forme verbale seule).",
+      "answers": [
+        "pagas"
+      ],
+      "explanation": "Tu pagas — Tu paies. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pagas."
+    },
+    {
+      "id": "rc6-conj-5-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec Você (forme verbale seule).",
+      "answers": [
+        "paga"
+      ],
+      "explanation": "Você / Ele / Ela paga — Tu paies / Il ou elle paie. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : paga."
+    },
+    {
+      "id": "rc6-conj-5-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec Nós (forme verbale seule).",
+      "answers": [
+        "pagamos"
+      ],
+      "explanation": "Nós pagamos — Nous payons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pagamos."
+    },
+    {
+      "id": "rc6-conj-5-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec Vocês (forme verbale seule).",
+      "answers": [
+        "pagam"
+      ],
+      "explanation": "Vocês / Eles / Elas pagam — Vous payez / Ils ou elles paient. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : pagam."
+    },
+    {
+      "id": "rc6-conj-5-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue pagar au présent avec A gente (forme verbale seule).",
+      "answers": [
+        "paga"
+      ],
+      "explanation": "A gente paga — Nous payons. Verbe régulier au présent en -ar. Você et a gente prennent la troisième personne du singulier ; vocês la troisième personne du pluriel. Réponse attendue : paga."
+    }
+  ],
+  "exam": [
+    {
+      "id": "exam-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le pain",
+      "answers": [
+        "o pão",
+        "pão"
+      ],
+      "explanation": "Pão signifie pain ; son pluriel est pães."
+    },
+    {
+      "id": "exam-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le riz",
+      "answers": [
+        "o arroz",
+        "arroz"
+      ],
+      "explanation": "o arroz = le riz"
+    },
+    {
+      "id": "exam-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le poulet",
+      "answers": [
+        "o frango",
+        "frango"
+      ],
+      "explanation": "o frango = le poulet"
+    },
+    {
+      "id": "exam-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le verre",
+      "answers": [
+        "o copo",
+        "copo"
+      ],
+      "explanation": "o copo = le verre — Copo désigne un verre à boire ; xícara une tasse."
+    },
+    {
+      "id": "exam-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en portugais : le menu",
+      "answers": [
+        "o cardápio",
+        "cardápio"
+      ],
+      "explanation": "O cardápio = le menu ou la carte du restaurant."
+    },
+    {
+      "id": "exam-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : o peixe",
+      "answers": [
+        "le poisson",
+        "poisson"
+      ],
+      "explanation": "o peixe = le poisson"
+    },
+    {
+      "id": "exam-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : a sopa",
+      "answers": [
+        "la soupe",
+        "soupe"
+      ],
+      "explanation": "a sopa = la soupe"
+    },
+    {
+      "id": "exam-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : a sobremesa",
+      "answers": [
+        "le dessert",
+        "dessert"
+      ],
+      "explanation": "a sobremesa = le dessert"
+    },
+    {
+      "id": "exam-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : a xícara",
+      "answers": [
+        "la tasse",
+        "tasse"
+      ],
+      "explanation": "a xícara = la tasse"
+    },
+    {
+      "id": "exam-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : o preço",
+      "answers": [
+        "le prix",
+        "prix"
+      ],
+      "explanation": "o preço = le prix"
+    },
+    {
+      "id": "exam-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je préfère le poisson.",
+      "answers": [
+        "Prefiro peixe.",
+        "Eu prefiro peixe.",
+        "Prefiro o peixe.",
+        "Eu prefiro o peixe."
+      ],
+      "explanation": "Preferir prend directement son complément, sans de. Réponse de référence : Prefiro peixe.."
+    },
+    {
+      "id": "exam-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Tu commandes du riz (tu).",
+      "answers": [
+        "Tu pedes arroz.",
+        "Pedes arroz."
+      ],
+      "explanation": "Pedir donne pedes avec tu au présent. Réponse de référence : Tu pedes arroz.."
+    },
+    {
+      "id": "exam-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Elle veut une salade.",
+      "answers": [
+        "Ela quer uma salada."
+      ],
+      "explanation": "Querer devient quer à la troisième personne du singulier. Réponse de référence : Ela quer uma salada.."
+    },
+    {
+      "id": "exam-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous aimons le thé.",
+      "answers": [
+        "Gostamos de chá.",
+        "Nós gostamos de chá.",
+        "A gente gosta de chá.",
+        "Nós gostamos do chá",
+        "Gostamos do chá.",
+        "A gente gosta do chá."
+      ],
+      "explanation": "Gostar exige de ; a gente prend le verbe au singulier. Réponse de référence : Gostamos de chá.."
+    },
+    {
+      "id": "exam-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Vous voulez du café (vocês).",
+      "answers": [
+        "Vocês querem café."
+      ],
+      "explanation": "Querer devient querem à la troisième personne du pluriel. Réponse de référence : Vocês querem café.."
+    },
+    {
+      "id": "exam-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous payons en espèces (a gente).",
+      "answers": [
+        "A gente paga em dinheiro."
+      ],
+      "explanation": "A gente désigne nous mais exige paga au singulier. Réponse de référence : A gente paga em dinheiro.."
+    },
+    {
+      "id": "exam-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je ne veux pas de sucre.",
+      "answers": [
+        "Não quero açúcar.",
+        "Eu não quero açúcar."
+      ],
+      "explanation": "Não précède quero pour nier le souhait. Réponse de référence : Não quero açúcar.."
+    },
+    {
+      "id": "exam-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Trois bouteilles d’eau.",
+      "answers": [
+        "Três garrafas de água."
+      ],
+      "explanation": "Três ne varie pas selon le genre du nom. Réponse de référence : Três garrafas de água.."
+    },
+    {
+      "id": "exam-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Combien coûte le dessert ?",
+      "answers": [
+        "Quanto custa a sobremesa?",
+        "Quanto a sobremesa custa?"
+      ],
+      "explanation": "Custa s’accorde avec le sujet singulier dont on demande le prix. Réponse de référence : Quanto custa a sobremesa?."
+    },
+    {
+      "id": "exam-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Puis-je commander une soupe ?",
+      "answers": [
+        "Posso pedir uma sopa?",
+        "Eu posso pedir uma sopa?"
+      ],
+      "explanation": "Posso est suivi de l’infinitif pour exprimer une possibilité ou demander la permission. Réponse de référence : Posso pedir uma sopa?."
+    },
+    {
+      "id": "exam-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lúcia almoça às doze horas. Ela pede peixe e arroz. Bebe água sem gás. O almoço custa vinte reais. Ela paga com cartão.\nÀ quelle heure déjeune Lúcia ? Réponds en français.",
+      "answers": [
+        "Midi",
+        "À midi",
+        "12 h",
+        "À 12 h",
+        "Douze heures",
+        "À douze heures",
+        "Elle déjeune à midi"
+      ],
+      "explanation": "Indice : « almoça às doze horas ». Midi est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lúcia almoça às doze horas. Ela pede peixe e arroz. Bebe água sem gás. O almoço custa vinte reais. Ela paga com cartão.\nQuels aliments commande-t-elle ? Réponds en français.",
+      "answers": [
+        "Poisson et riz",
+        "Du poisson et du riz",
+        "Le poisson et le riz",
+        "Riz et poisson",
+        "Elle commande du poisson et du riz"
+      ],
+      "explanation": "Indice : « pede peixe e arroz ». Poisson et riz est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lúcia almoça às doze horas. Ela pede peixe e arroz. Bebe água sem gás. O almoço custa vinte reais. Ela paga com cartão.\nQuelle boisson prend-elle ? Réponds en français.",
+      "answers": [
+        "De l’eau plate",
+        "Eau plate",
+        "De l’eau sans gaz",
+        "Elle boit de l’eau plate"
+      ],
+      "explanation": "Indice : « água sem gás ». De l’eau plate est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lúcia almoça às doze horas. Ela pede peixe e arroz. Bebe água sem gás. O almoço custa vinte reais. Ela paga com cartão.\nCombien coûte le déjeuner ? Réponds en français.",
+      "answers": [
+        "20 reais",
+        "Vingt reais",
+        "20 réais",
+        "Vingt réais",
+        "Le déjeuner coûte vingt reais"
+      ],
+      "explanation": "Indice : « custa vinte reais ». 20 reais est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Lúcia almoça às doze horas. Ela pede peixe e arroz. Bebe água sem gás. O almoço custa vinte reais. Ela paga com cartão.\nComment paie-t-elle ? Réponds en français.",
+      "answers": [
+        "Par carte",
+        "Avec une carte",
+        "Par carte bancaire",
+        "Avec une carte bancaire",
+        "Elle paie par carte"
+      ],
+      "explanation": "Indice : « paga com cartão ». Par carte est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Paulo vai ao café com a irmã de manhã. Ele quer pão de queijo. A irmã prefere bolo. Paulo não gosta de café e pede chá. Os dois pagam em dinheiro.\nAvec qui Paulo va-t-il au café ? Réponds en français.",
+      "answers": [
+        "Avec sa sœur",
+        "Sa sœur",
+        "Avec sa soeur",
+        "Sa soeur",
+        "Il va au café avec sa sœur"
+      ],
+      "explanation": "Indice : « com a irmã ». Avec sa sœur est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Paulo vai ao café com a irmã de manhã. Ele quer pão de queijo. A irmã prefere bolo. Paulo não gosta de café e pede chá. Os dois pagam em dinheiro.\nQuand vont-ils au café ? Réponds en français.",
+      "answers": [
+        "Le matin",
+        "Matin",
+        "Dans la matinée",
+        "Ils vont au café le matin"
+      ],
+      "explanation": "Indice : « de manhã ». Le matin est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Paulo vai ao café com a irmã de manhã. Ele quer pão de queijo. A irmã prefere bolo. Paulo não gosta de café e pede chá. Os dois pagam em dinheiro.\nQue préfère sa sœur ? Réponds en français.",
+      "answers": [
+        "Le gâteau",
+        "Du gâteau",
+        "Gâteau",
+        "Elle préfère le gâteau"
+      ],
+      "explanation": "Indice : « prefere bolo ». Le gâteau est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Paulo vai ao café com a irmã de manhã. Ele quer pão de queijo. A irmã prefere bolo. Paulo não gosta de café e pede chá. Os dois pagam em dinheiro.\nQuelle boisson Paulo commande-t-il ? Réponds en français.",
+      "answers": [
+        "Du thé",
+        "Le thé",
+        "Un thé",
+        "Thé",
+        "Il commande du thé"
+      ],
+      "explanation": "Indice : « pede chá ». Du thé est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Paulo vai ao café com a irmã de manhã. Ele quer pão de queijo. A irmã prefere bolo. Paulo não gosta de café e pede chá. Os dois pagam em dinheiro.\nComment paient-ils ? Réponds en français.",
+      "answers": [
+        "En espèces",
+        "En liquide",
+        "Avec de l’argent liquide",
+        "Ils paient en espèces"
+      ],
+      "explanation": "Indice : « pagam em dinheiro ». En espèces est la réponse indiquée par ce passage."
+    },
+    {
+      "id": "exam-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Je commande du poisson. Je paie par carte.",
+      "answers": [
+        "Peço peixe. Pago com cartão."
+      ],
+      "explanation": "Peço : demander/commander ; pago : payer.",
+      "units": [
+        [
+          "Peço peixe",
+          "Eu peço peixe"
+        ],
+        [
+          "Pago com cartão",
+          "Eu pago com cartão"
+        ]
+      ]
+    },
+    {
+      "id": "exam-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en portugais : Elle préfère le thé. Elle ne veut pas de lait.",
+      "answers": [
+        "Ela prefere chá. Ela não quer leite."
+      ],
+      "explanation": "Prefere sans de ; não précède quer.",
+      "units": [
+        [
+          "Ela prefere chá",
+          "Ela prefere o chá"
+        ],
+        [
+          "Ela não quer leite",
+          "Não quer leite"
+        ]
+      ]
+    },
+    {
+      "id": "rc6-exam-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le prix du dîner ? Réponds en français.",
+      "answers": [
+        "42,75 reais",
+        "42.75 reais",
+        "R$ 42,75",
+        "42,75 R$"
+      ],
+      "explanation": "O jantar custa quarenta e dois reais e setenta e cinco centavos. — 42,75 reais. Les centavos sont les centièmes du real.",
+      "audio": "O jantar custa quarenta e dois reais e setenta e cinco centavos."
+    },
+    {
+      "id": "exam-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Que commande la personne ? Réponds en français.",
+      "answers": [
+        "Une bouteille d’eau",
+        "Une bouteille d'eau"
+      ],
+      "explanation": "Garrafa de água = bouteille d’eau.",
+      "audio": "Queria uma garrafa de água."
+    },
+    {
+      "id": "exam-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel ingrédient refuse la personne ? Réponds en français.",
+      "answers": [
+        "Le sel",
+        "Du sel",
+        "Sel"
+      ],
+      "explanation": "Não quero sal = je ne veux pas de sel.",
+      "audio": "Não quero sal na sopa."
+    },
+    {
+      "id": "exam-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "À quelle heure ouvre le restaurant ? Réponds en français.",
+      "answers": [
+        "À 19 h",
+        "19 h",
+        "À dix-neuf heures",
+        "Dix-neuf heures",
+        "À sept heures du soir",
+        "Sept heures du soir"
+      ],
+      "explanation": "Dans l’extrait « O restaurante abre às sete da noite. », repère l’information demandée. Réponse : À 19 h.",
+      "audio": "O restaurante abre às sete da noite."
+    },
+    {
+      "id": "exam-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Quel est le montant de l’addition ? Réponds en français.",
+      "answers": [
+        "50 reais",
+        "Cinquante reais",
+        "50 réais",
+        "Cinquante réais",
+        "R$ 50"
+      ],
+      "explanation": "Dans l’extrait « A conta é de cinquenta reais. », repère l’information demandée. Réponse : 50 reais.",
+      "audio": "A conta é de cinquenta reais."
+    },
+    {
+      "id": "exam-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je voudrais un thé, s’il vous plaît.",
+      "answers": [
+        "Queria um chá, por favor.",
+        "Gostaria de um chá, por favor.",
+        "Eu queria um chá, por favor.",
+        "Eu gostaria de um chá, por favor."
+      ],
+      "explanation": "Queria adoucit le souhait ; um chá désigne une portion. Réponse de référence : Queria um chá, por favor."
+    },
+    {
+      "id": "exam-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Pouvez-vous apporter l’addition ?",
+      "answers": [
+        "Pode trazer a conta?",
+        "Você pode trazer a conta?",
+        "Poderia trazer a conta?",
+        "Você poderia trazer a conta?"
+      ],
+      "explanation": "Pode est suivi de l’infinitif trazer. Réponse de référence : Pode trazer a conta?"
+    },
+    {
+      "id": "exam-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Je préfère le poulet sans sel.",
+      "answers": [
+        "Prefiro frango sem sal.",
+        "Eu prefiro frango sem sal.",
+        "Prefiro o frango sem sal.",
+        "Eu prefiro o frango sem sal."
+      ],
+      "explanation": "Preferir prend directement son complément ; sem indique l’absence. Réponse de référence : Prefiro frango sem sal."
+    },
+    {
+      "id": "exam-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Nous voulons deux cafés.",
+      "answers": [
+        "Queremos dois cafés.",
+        "Nós queremos dois cafés.",
+        "A gente quer dois cafés."
+      ],
+      "explanation": "Queremos correspond à nós ; dois s’accorde avec cafés. Réponse de référence : Queremos dois cafés."
+    },
+    {
+      "id": "exam-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Traduis en portugais : Le plat contient-il des œufs ?",
+      "answers": [
+        "O prato tem ovos?",
+        "Tem ovos no prato?"
+      ],
+      "explanation": "Tem exprime ici la présence d’un ingrédient. Réponse de référence : O prato tem ovos?"
+    }
+  ]
+}

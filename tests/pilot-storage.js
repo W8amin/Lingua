@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';
+import {pilotStorage,pilotKey} from '../src/services/pilot-storage.js';
+const map=new Map([['lingua39progress','historique']]);const raw={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};
+let s=pilotStorage(raw,'/Lingua/');s.set('pt','practice','a','olá');s.set('pt','exam','a','oi');s.set('es','practice','a','hola');assert(s.award('hiragana0visual'));assert(!s.award('hiragana0visual'));
+s=pilotStorage(raw,'/Lingua/');assert.equal(s.get('pt','practice','a'),'olá');assert.equal(s.get('pt','exam','a'),'oi');assert.equal(s.get('es','practice','a'),'hola');assert.equal(s.earned().size,1);assert(!s.award('hiragana0visual'));assert.equal(pilotStorage(raw,'/Lingua-dev/').get('pt','practice','a'),'');assert.equal(map.get('lingua39progress'),'historique');
+map.set(pilotKey('/Lingua/'),'broken');let errors=0;s=pilotStorage(raw,'/Lingua/',()=>errors++);assert(!s.set('pt','practice','a','x'));assert.equal(map.get(pilotKey('/Lingua/')),'broken');assert.equal(errors,1);s=pilotStorage({getItem:()=>null,setItem:()=>{throw Error('quota')}},'/Lingua/',()=>errors++);assert(!s.set('pt','practice','a','x'));assert.equal(errors,2);console.log('Pilot storage: persistence, isolation, duplicate XP, corruption and quota OK');

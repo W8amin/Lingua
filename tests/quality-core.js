@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {entries} from '../content/enriched-manifest.js';
+import {assess,normalize,validateModule} from '../src/services/pedagogy.js';
+import {gradeExam} from '../src/services/pilot-exam.js';
+const a={kind:'text',answers:['I am a student'],correctionPolicy:{objective:'spelling',equivalences:[['I am a student',"I'm a student"]]}};
+assert.equal(assess(a,"I'm a student").status,'correct');
+assert.equal(assess(a,'I am not a student').status,'incorrect');
+assert.equal(assess(a,"I'm a studant").status,'incorrect');
+assert.equal(assess({...a,correctionPolicy:{objective:'grammar'}},"I'm a student").status,'incorrect');
+const report=[];
+for(const {id} of entries){const [,lang,level,n]=id.match(/^(.*)-(A1|A2|B1|B2|C1)-(\d+)$/);const m=validateModule(JSON.parse(fs.readFileSync(`content/${lang}/${level}/module-${n.padStart(2,'0')}.json`)));const warnings=[];
+const vocab=m.exam.filter(a=>a.section==='vocabulary');const fr=vocab.filter(a=>/traduis en français/i.test(a.prompt)).length;const target=vocab.filter(a=>/traduis en (anglais|espagnol|portugais|japonais)/i.test(a.prompt)).length;
+if(fr>vocab.length*.7||target>vocab.length*.7)warnings.push('COM-05: déséquilibre des directions explicites');
+if(fr+target!==vocab.length)warnings.push('COM-05: direction non détectée pour '+(vocab.length-fr-target)+' questions');
+const signature=a=>normalize(a.prompt)+"|"+normalize(a.audio||"");const training=new Set(m.activities.map(signature));const repeated=m.exam.filter(a=>training.has(signature(a))).map(a=>a.id);if(repeated.length)warnings.push('COM-15: consignes identiques entraînement/examen: '+repeated.join(', '));
+for(const l of m.lessons)if(l.audioReadings&&l.audioReadings.length!==l.audioExamples?.length)warnings.push('COM-08: aides audio incohérentes: '+l.title);
+for(const x of m.exam.filter(a=>['reading','listening'].includes(a.section)))if(!/en français|en anglais|en espagnol|en portugais|en japonais/i.test(x.prompt))warnings.push('COM-12: langue de réponse à vérifier: '+x.id);
+for(const x of [...m.activities,...m.exam])if(x.kind!=='open')for(const v of x.answers)assert.equal(assess(x,v).status,'correct',id+' '+x.id);
+assert.equal(gradeExam(m.exam,Object.fromEntries(m.exam.map(a=>[a.id,a.answers[0]])),m).total,100);
+report.push({id,fr,target,vocabularyQuestions:vocab.length,repeated,warnings});}
+fs.writeFileSync('docs/reports/v0.80/QUALITY-REPORT.json',JSON.stringify(report,null,2)+'\n');console.log('Core 2: 4 orthography assertions, all declared activity/exam answers, '+report.length+' reference exams; '+report.reduce((s,m)=>s+m.warnings.length,0)+' review warnings');

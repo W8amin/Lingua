@@ -1,0 +1,1963 @@
+{
+  "schemaVersion": 2,
+  "id": "en-A1-5",
+  "language": "en",
+  "level": "A1",
+  "title": "La ville et les transports",
+  "objectives": [
+    "Se repérer en ville",
+    "Demander son chemin",
+    "Acheter un billet et comprendre les horaires"
+  ],
+  "lessons": [
+    {
+      "title": "Places in the city",
+      "text": "There is introduit un lieu singulier ou une quantité indénombrable ; there are introduit un pluriel. Is there a bank? et Are there any shops? inversent le verbe et there. There is not se contracte en there isn’t. The bank is near the hotel localise une banque déjà identifiée. Ne confonds pas there is (existence) et it is (identification).\nPrononciation : Dans right, le gh est muet ; dans left, prononce le groupe final /ft/.",
+      "audioExamples": [
+        "There is a bank near here.",
+        "There are two parks.",
+        "Is there a pharmacy?"
+      ],
+      "audioTranslations": [
+        "Il y a une banque près d’ici.",
+        "Il y a deux parcs.",
+        "Y a-t-il une pharmacie ?"
+      ]
+    },
+    {
+      "title": "Finding your way",
+      "text": "Next to signifie à côté de, opposite ou across from en face de, between entre deux éléments, behind derrière, in front of devant. Near ne prend pas obligatoirement to. At désigne un point, in un espace, on une surface ou une rue dans certains usages. On dit at the station mais in the city. Street et road ne sont pas toujours interchangeables.\n\nPoint de consolidation : Dans right, gh est muet. Dans une question indirecte, Where is the station? devient Could you tell me where the station is? sans inversion dans la proposition intégrée.",
+      "audioExamples": [
+        "The bank is next to the hotel.",
+        "The park is opposite the museum.",
+        "The shop is between the bank and the café."
+      ],
+      "audioTranslations": [
+        "La banque est à côté de l’hôtel.",
+        "Le parc est en face du musée.",
+        "Le magasin est entre la banque et le café."
+      ]
+    },
+    {
+      "title": "Getting around",
+      "text": "Go to indique une destination, sauf home : go home. By bus, by train et by car indiquent un moyen de transport sans article ; on foot est une exception. Take the bus signifie prendre le bus. Arrive at désigne un point précis, arrive in une ville ou un pays. Leave peut signifier quitter un lieu ou partir. Get to signifie arriver à ; get on/off s’emploie pour les bus et trains, get in/out of pour une voiture. Au présent simple, go devient goes avec he/she/it.\nGet to the station = arriver à la gare ; get on/off the bus = monter/descendre du bus ; get in the car / get out of the car = monter/sortir de la voiture. La particule change le sens.",
+      "audioExamples": [
+        "She goes to work by train.",
+        "We arrive at the station.",
+        "They get off at the next stop."
+      ],
+      "audioTranslations": [
+        "Elle va au travail en train.",
+        "Nous arrivons à la gare.",
+        "Ils descendent au prochain arrêt."
+      ]
+    },
+    {
+      "title": "Asking for directions",
+      "text": "L’impératif affirmatif utilise la base verbale sans sujet : Turn left. La négation utilise don’t + base : Don’t turn right. Excuse me introduit poliment une question. Could you tell me where the station is? utilise l’ordre sujet-verbe dans la question indirecte, contrairement à Where is the station? Le th de third est /θ/, langue légèrement entre les dents ; le r de right ne se roule pas comme en français.\nQuestion directe : Where is the station? Question indirecte : Could you tell me where the station is? Le sujet précède le verbe dans la proposition indirecte. Underground est courant à Londres, subway aux États-Unis ; au Royaume-Uni subway peut aussi désigner un passage souterrain.",
+      "audioExamples": [
+        "Excuse me, where is the station?",
+        "Go straight ahead.",
+        "Don't cross the road here."
+      ],
+      "audioTranslations": [
+        "Excusez-moi, où est la gare ?",
+        "Continuez tout droit.",
+        "Ne traversez pas la route ici."
+      ]
+    },
+    {
+      "title": "Dialogue — In the street",
+      "text": "Straight ahead signifie tout droit ; take the second left signifie prendre la deuxième rue à gauche. At the traffic lights indique un repère. Opposite est courant au Royaume-Uni, across from aux États-Unis. Pavement signifie trottoir au Royaume-Uni, sidewalk aux États-Unis.",
+      "audioExamples": [
+        "Excuse me, is there a museum near here?",
+        "Yes. Go straight ahead and turn right at the traffic lights.",
+        "Is it far?",
+        "No, it's next to the park."
+      ],
+      "audioTranslations": [
+        "Excusez-moi, y a-t-il un musée près d’ici ?",
+        "Oui. Continuez tout droit et tournez à droite au feu.",
+        "Est-ce loin ?",
+        "Non, c’est à côté du parc."
+      ]
+    },
+    {
+      "title": "Dialogue — Public transport",
+      "text": "Underground ou tube à Londres, subway aux États-Unis ; subway peut aussi désigner un passage souterrain au Royaume-Uni. Bus stop est un arrêt de bus, station une gare ou station. Change trains signifie changer de train. Platform désigne un quai. Les horaires utilisent souvent a.m. avant midi et p.m. après midi ; 12 a.m. est minuit et 12 p.m. midi.",
+      "audioExamples": [
+        "Does this bus go to the city centre?",
+        "Yes, get off at the third stop.",
+        "Do I need to change buses?",
+        "No, it's a direct bus."
+      ],
+      "audioTranslations": [
+        "Ce bus va-t-il au centre-ville ?",
+        "Oui, descendez au troisième arrêt.",
+        "Dois-je changer de bus ?",
+        "Non, c’est un bus direct."
+      ]
+    },
+    {
+      "title": "Dialogue — Buying a ticket",
+      "text": "Single ticket et return ticket sont britanniques ; one-way et round-trip ticket sont américains. À Londres, £12.50 se lit twelve pounds fifty. Aux États-Unis, $12.50 se lit twelve dollars and fifty cents. Le point décimal anglais devient une virgule en français. Quarter past six signifie six heures et quart ; précise a.m. ou p.m. si nécessaire.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
+      "audioExamples": [
+        "I'd like a return ticket to Oxford, please.",
+        "That's twelve pounds fifty.",
+        "What time does the train leave?",
+        "At a quarter past six in the evening, from platform two."
+      ],
+      "audioTranslations": [
+        "Je voudrais un aller-retour pour Oxford, s’il vous plaît.",
+        "Cela fait douze livres cinquante.",
+        "À quelle heure part le train ?",
+        "À six heures et quart du soir, du quai deux."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "city",
+      "fr": "ville",
+      "reviewOf": "en-A1-1"
+    },
+    {
+      "id": "v2",
+      "target": "street",
+      "fr": "rue"
+    },
+    {
+      "id": "v3",
+      "target": "road",
+      "fr": "route"
+    },
+    {
+      "id": "v4",
+      "target": "station",
+      "fr": "gare"
+    },
+    {
+      "id": "v5",
+      "target": "bus stop",
+      "fr": "arrêt de bus"
+    },
+    {
+      "id": "v6",
+      "target": "airport",
+      "fr": "aéroport"
+    },
+    {
+      "id": "v7",
+      "target": "hotel",
+      "fr": "hôtel"
+    },
+    {
+      "id": "v8",
+      "target": "bank",
+      "fr": "banque"
+    },
+    {
+      "id": "v9",
+      "target": "pharmacy",
+      "fr": "pharmacie",
+      "targetVariants": [
+        "chemist's",
+        "drugstore"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "museum",
+      "fr": "musée"
+    },
+    {
+      "id": "v11",
+      "target": "park",
+      "fr": "parc"
+    },
+    {
+      "id": "v12",
+      "target": "shop",
+      "fr": "magasin",
+      "targetVariants": [
+        "store"
+      ]
+    },
+    {
+      "id": "v13",
+      "target": "bridge",
+      "fr": "pont"
+    },
+    {
+      "id": "v14",
+      "target": "square",
+      "fr": "place"
+    },
+    {
+      "id": "v15",
+      "target": "traffic lights",
+      "fr": "feux de circulation",
+      "targetVariants": [
+        "traffic signals"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "pavement",
+      "fr": "trottoir",
+      "targetVariants": [
+        "sidewalk"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "city centre",
+      "fr": "centre-ville",
+      "targetVariants": [
+        "city center",
+        "downtown"
+      ]
+    },
+    {
+      "id": "v18",
+      "target": "car park",
+      "fr": "parking",
+      "targetVariants": [
+        "parking lot"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "bus",
+      "fr": "bus"
+    },
+    {
+      "id": "v20",
+      "target": "train",
+      "fr": "train"
+    },
+    {
+      "id": "v21",
+      "target": "underground",
+      "fr": "métro",
+      "targetVariants": [
+        "subway"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "taxi",
+      "fr": "taxi"
+    },
+    {
+      "id": "v23",
+      "target": "car",
+      "fr": "voiture"
+    },
+    {
+      "id": "v24",
+      "target": "bicycle",
+      "fr": "vélo",
+      "targetVariants": [
+        "bike"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "ticket",
+      "fr": "billet"
+    },
+    {
+      "id": "v26",
+      "target": "single ticket",
+      "fr": "billet aller simple",
+      "targetVariants": [
+        "one-way ticket"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "return ticket",
+      "fr": "billet aller-retour",
+      "targetVariants": [
+        "round-trip ticket"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "platform",
+      "fr": "quai"
+    },
+    {
+      "id": "v29",
+      "target": "timetable",
+      "fr": "horaire",
+      "targetVariants": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "queue",
+      "fr": "file d'attente",
+      "targetVariants": [
+        "line"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "petrol",
+      "fr": "essence",
+      "targetVariants": [
+        "gasoline",
+        "gas"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "left",
+      "fr": "gauche"
+    },
+    {
+      "id": "v33",
+      "target": "right",
+      "fr": "droite"
+    },
+    {
+      "id": "v34",
+      "target": "straight ahead",
+      "fr": "tout droit"
+    },
+    {
+      "id": "v35",
+      "target": "near",
+      "fr": "près de",
+      "targetVariants": [
+        "close to"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "far",
+      "fr": "loin"
+    },
+    {
+      "id": "v37",
+      "target": "next to",
+      "fr": "à côté de"
+    },
+    {
+      "id": "v38",
+      "target": "opposite",
+      "fr": "en face de",
+      "targetVariants": [
+        "across from"
+      ]
+    },
+    {
+      "id": "v39",
+      "target": "between",
+      "fr": "entre"
+    },
+    {
+      "id": "v40",
+      "target": "behind",
+      "fr": "derrière"
+    },
+    {
+      "id": "v41",
+      "target": "in front of",
+      "fr": "devant"
+    },
+    {
+      "id": "v42",
+      "target": "on foot",
+      "fr": "à pied"
+    },
+    {
+      "id": "v43",
+      "target": "go",
+      "fr": "aller",
+      "reviewOf": "en-A1-1"
+    },
+    {
+      "id": "v44",
+      "target": "take",
+      "fr": "prendre"
+    },
+    {
+      "id": "v45",
+      "target": "walk",
+      "fr": "marcher",
+      "reviewOf": "en-A1-3"
+    },
+    {
+      "id": "v46",
+      "target": "leave",
+      "fr": "partir"
+    },
+    {
+      "id": "v47",
+      "target": "arrive",
+      "fr": "arriver"
+    },
+    {
+      "id": "v48",
+      "target": "get off",
+      "fr": "descendre d'un transport"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Go — aller",
+      "forms": [
+        {
+          "target": "I go",
+          "fr": "Je vais"
+        },
+        {
+          "target": "You go",
+          "fr": "Tu vas"
+        },
+        {
+          "target": "He / She / It goes",
+          "fr": "Il / Elle va"
+        },
+        {
+          "target": "We go",
+          "fr": "Nous allons"
+        },
+        {
+          "target": "You (plural) go",
+          "fr": "Vous allez"
+        },
+        {
+          "target": "They go",
+          "fr": "Ils / Elles vont"
+        }
+      ]
+    },
+    {
+      "title": "Take — prendre",
+      "forms": [
+        {
+          "target": "I take",
+          "fr": "Je prends"
+        },
+        {
+          "target": "You take",
+          "fr": "Tu prends"
+        },
+        {
+          "target": "He / She / It takes",
+          "fr": "Il / Elle prend"
+        },
+        {
+          "target": "We take",
+          "fr": "Nous prenons"
+        },
+        {
+          "target": "You (plural) take",
+          "fr": "Vous prenez"
+        },
+        {
+          "target": "They take",
+          "fr": "Ils / Elles prennent"
+        }
+      ]
+    },
+    {
+      "title": "Walk — marcher",
+      "forms": [
+        {
+          "target": "I walk",
+          "fr": "Je marche"
+        },
+        {
+          "target": "You walk",
+          "fr": "Tu marches"
+        },
+        {
+          "target": "He / She / It walks",
+          "fr": "Il / Elle marche"
+        },
+        {
+          "target": "We walk",
+          "fr": "Nous marchons"
+        },
+        {
+          "target": "You (plural) walk",
+          "fr": "Vous marchez"
+        },
+        {
+          "target": "They walk",
+          "fr": "Ils / Elles marchent"
+        }
+      ]
+    },
+    {
+      "title": "Leave — partir",
+      "forms": [
+        {
+          "target": "I leave",
+          "fr": "Je pars"
+        },
+        {
+          "target": "You leave",
+          "fr": "Tu pars"
+        },
+        {
+          "target": "He / She / It leaves",
+          "fr": "Il / Elle part"
+        },
+        {
+          "target": "We leave",
+          "fr": "Nous partons"
+        },
+        {
+          "target": "You (plural) leave",
+          "fr": "Vous partez"
+        },
+        {
+          "target": "They leave",
+          "fr": "Ils / Elles partent"
+        }
+      ]
+    },
+    {
+      "title": "Arrive — arriver",
+      "forms": [
+        {
+          "target": "I arrive",
+          "fr": "J’arrive"
+        },
+        {
+          "target": "You arrive",
+          "fr": "Tu arrives"
+        },
+        {
+          "target": "He / She / It arrives",
+          "fr": "Il / Elle arrive"
+        },
+        {
+          "target": "We arrive",
+          "fr": "Nous arrivons"
+        },
+        {
+          "target": "You (plural) arrive",
+          "fr": "Vous arrivez"
+        },
+        {
+          "target": "They arrive",
+          "fr": "Ils / Elles arrivent"
+        }
+      ]
+    },
+    {
+      "title": "Get — obtenir",
+      "forms": [
+        {
+          "target": "I get",
+          "fr": "Je obtiens"
+        },
+        {
+          "target": "You get",
+          "fr": "Tu obtiens"
+        },
+        {
+          "target": "He / She / It gets",
+          "fr": "Il / Elle obtient"
+        },
+        {
+          "target": "We get",
+          "fr": "Nous obtenons"
+        },
+        {
+          "target": "You (plural) get",
+          "fr": "Vous obtenez"
+        },
+        {
+          "target": "They get",
+          "fr": "Ils / Elles obtiennent"
+        }
+      ]
+    }
+  ],
+  "scripts": [],
+  "activities": [
+    {
+      "id": "tr-conjugation-1",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go avec I (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "I go"
+      ],
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : I go."
+    },
+    {
+      "id": "tr-conjugation-2",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go avec you (singulier) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You go"
+      ],
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : You go."
+    },
+    {
+      "id": "tr-conjugation-3",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go avec he (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "He goes"
+      ],
+      "explanation": "He/she/it : goes. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : He goes."
+    },
+    {
+      "id": "tr-conjugation-4",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go avec we (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "We go"
+      ],
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : We go."
+    },
+    {
+      "id": "tr-conjugation-5",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go avec you (pluriel) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You go"
+      ],
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : You go."
+    },
+    {
+      "id": "tr-conjugation-6",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue go avec they (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "They go"
+      ],
+      "explanation": "Avec ce sujet, utilise la base go. Avec he/she/it, ajoute -es ; ailleurs conserve la base go. Réponse attendue : They go."
+    },
+    {
+      "id": "tr-conjugation-7",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue take avec I (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "I take"
+      ],
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : I take."
+    },
+    {
+      "id": "tr-conjugation-8",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue take avec you (singulier) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You take"
+      ],
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : You take."
+    },
+    {
+      "id": "tr-conjugation-9",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue take avec he (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "He takes"
+      ],
+      "explanation": "He/she/it : takes. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : He takes."
+    },
+    {
+      "id": "tr-conjugation-10",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue take avec we (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "We take"
+      ],
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : We take."
+    },
+    {
+      "id": "tr-conjugation-11",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue take avec you (pluriel) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You take"
+      ],
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : You take."
+    },
+    {
+      "id": "tr-conjugation-12",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue take avec they (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "They take"
+      ],
+      "explanation": "Avec ce sujet, utilise la base take. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base take. Réponse attendue : They take."
+    },
+    {
+      "id": "tr-conjugation-13",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue walk avec I (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "I walk"
+      ],
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : I walk."
+    },
+    {
+      "id": "tr-conjugation-14",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue walk avec you (singulier) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You walk"
+      ],
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : You walk."
+    },
+    {
+      "id": "tr-conjugation-15",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue walk avec he (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "He walks"
+      ],
+      "explanation": "He/she/it : walks. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : He walks."
+    },
+    {
+      "id": "tr-conjugation-16",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue walk avec we (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "We walk"
+      ],
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : We walk."
+    },
+    {
+      "id": "tr-conjugation-17",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue walk avec you (pluriel) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You walk"
+      ],
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : You walk."
+    },
+    {
+      "id": "tr-conjugation-18",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue walk avec they (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "They walk"
+      ],
+      "explanation": "Avec ce sujet, utilise la base walk. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base walk. Réponse attendue : They walk."
+    },
+    {
+      "id": "tr-conjugation-19",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue leave avec I (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "I leave"
+      ],
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : I leave."
+    },
+    {
+      "id": "tr-conjugation-20",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue leave avec you (singulier) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You leave"
+      ],
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : You leave."
+    },
+    {
+      "id": "tr-conjugation-21",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue leave avec he (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "He leaves"
+      ],
+      "explanation": "He/she/it : leaves. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : He leaves."
+    },
+    {
+      "id": "tr-conjugation-22",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue leave avec we (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "We leave"
+      ],
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : We leave."
+    },
+    {
+      "id": "tr-conjugation-23",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue leave avec you (pluriel) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You leave"
+      ],
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : You leave."
+    },
+    {
+      "id": "tr-conjugation-24",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue leave avec they (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "They leave"
+      ],
+      "explanation": "Avec ce sujet, utilise la base leave. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base leave. Réponse attendue : They leave."
+    },
+    {
+      "id": "tr-conjugation-25",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue arrive avec I (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "I arrive"
+      ],
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : I arrive."
+    },
+    {
+      "id": "tr-conjugation-26",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue arrive avec you (singulier) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You arrive"
+      ],
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : You arrive."
+    },
+    {
+      "id": "tr-conjugation-27",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue arrive avec he (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "He arrives"
+      ],
+      "explanation": "He/she/it : arrives. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : He arrives."
+    },
+    {
+      "id": "tr-conjugation-28",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue arrive avec we (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "We arrive"
+      ],
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : We arrive."
+    },
+    {
+      "id": "tr-conjugation-29",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue arrive avec you (pluriel) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You arrive"
+      ],
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : You arrive."
+    },
+    {
+      "id": "tr-conjugation-30",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue arrive avec they (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "They arrive"
+      ],
+      "explanation": "Avec ce sujet, utilise la base arrive. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base arrive. Réponse attendue : They arrive."
+    },
+    {
+      "id": "tr-conjugation-31",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue get avec I (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "I get"
+      ],
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : I get."
+    },
+    {
+      "id": "tr-conjugation-32",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue get avec you (singulier) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You get"
+      ],
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : You get."
+    },
+    {
+      "id": "tr-conjugation-33",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue get avec he (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "He gets"
+      ],
+      "explanation": "He/she/it : gets. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : He gets."
+    },
+    {
+      "id": "tr-conjugation-34",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue get avec we (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "We get"
+      ],
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : We get."
+    },
+    {
+      "id": "tr-conjugation-35",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue get avec you (pluriel) (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "You get"
+      ],
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : You get."
+    },
+    {
+      "id": "tr-conjugation-36",
+      "section": "conjugation",
+      "kind": "text",
+      "prompt": "Conjugue get avec they (verbe au présent simple, sujet + verbe).",
+      "answers": [
+        "They get"
+      ],
+      "explanation": "Avec ce sujet, utilise la base get. Au présent simple affirmatif, ajoute -s avec he/she/it ; ailleurs conserve la base get. Réponse attendue : They get."
+    },
+    {
+      "id": "tr-grammar-37",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il y a une banque.",
+      "answers": [
+        "There is a bank.",
+        "There's a bank."
+      ],
+      "explanation": "There is + singulier."
+    },
+    {
+      "id": "tr-grammar-38",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il y a deux hôtels.",
+      "answers": [
+        "There are two hotels."
+      ],
+      "explanation": "There are + pluriel."
+    },
+    {
+      "id": "tr-grammar-39",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Y a-t-il une gare ?",
+      "answers": [
+        "Is there a station?"
+      ],
+      "explanation": "Inverse is et there."
+    },
+    {
+      "id": "tr-grammar-40",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il n'y a pas de parc.",
+      "answers": [
+        "There is no park.",
+        "There isn't a park.",
+        "There is not a park."
+      ],
+      "explanation": "Négation de there is."
+    },
+    {
+      "id": "tr-grammar-41",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : La banque est près du musée.",
+      "answers": [
+        "The bank is near the museum.",
+        "The bank is close to the museum."
+      ],
+      "explanation": "Near ou close to."
+    },
+    {
+      "id": "tr-grammar-42",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Le café est derrière l'hôtel.",
+      "answers": [
+        "The café is behind the hotel.",
+        "The cafe is behind the hotel."
+      ],
+      "explanation": "Behind = derrière."
+    },
+    {
+      "id": "tr-grammar-43",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Le parc est en face de la gare.",
+      "answers": [
+        "The park is opposite the station.",
+        "The park is across from the station."
+      ],
+      "explanation": "Opposite ou across from."
+    },
+    {
+      "id": "tr-grammar-44",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Le magasin est entre deux banques.",
+      "answers": [
+        "The shop is between two banks.",
+        "The store is between two banks."
+      ],
+      "explanation": "Between = entre."
+    },
+    {
+      "id": "tr-grammar-45",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je vais au travail en bus.",
+      "answers": [
+        "I go to work by bus."
+      ],
+      "explanation": "By bus sans article."
+    },
+    {
+      "id": "tr-grammar-46",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle prend le train.",
+      "answers": [
+        "She takes the train."
+      ],
+      "explanation": "Takes avec she."
+    },
+    {
+      "id": "tr-grammar-47",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous allons à pied.",
+      "answers": [
+        "We go on foot.",
+        "We walk."
+      ],
+      "explanation": "On foot ou walk."
+    },
+    {
+      "id": "tr-grammar-48",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il arrive à Londres.",
+      "answers": [
+        "He arrives in London."
+      ],
+      "explanation": "In + ville."
+    },
+    {
+      "id": "tr-grammar-49",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous arrivons à la gare.",
+      "answers": [
+        "We arrive at the station."
+      ],
+      "explanation": "At + point précis."
+    },
+    {
+      "id": "tr-grammar-50",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ils partent à huit heures.",
+      "answers": [
+        "They leave at eight.",
+        "They leave at eight o'clock."
+      ],
+      "explanation": "At + heure."
+    },
+    {
+      "id": "tr-grammar-51",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je rentre chez moi.",
+      "answers": [
+        "I go home."
+      ],
+      "explanation": "Home sans to."
+    },
+    {
+      "id": "tr-grammar-52",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Descendez au prochain arrêt.",
+      "answers": [
+        "Get off at the next stop."
+      ],
+      "explanation": "Get off + arrêt."
+    },
+    {
+      "id": "tr-grammar-53",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Montez dans le bus.",
+      "answers": [
+        "Get on the bus."
+      ],
+      "explanation": "Get on + bus."
+    },
+    {
+      "id": "tr-grammar-54",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Tournez à gauche.",
+      "answers": [
+        "Turn left."
+      ],
+      "explanation": "Impératif sans sujet."
+    },
+    {
+      "id": "tr-grammar-55",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ne tournez pas à droite.",
+      "answers": [
+        "Don't turn right.",
+        "Do not turn right."
+      ],
+      "explanation": "Don't + base."
+    },
+    {
+      "id": "rc8-get-in",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Montez dans la voiture.",
+      "answers": [
+        "Get in the car.",
+        "Get into the car."
+      ],
+      "explanation": "Get in/into pour une voiture."
+    },
+    {
+      "id": "rc8-indirect",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Pourriez-vous me dire où est la pharmacie ?",
+      "answers": [
+        "Could you tell me where the pharmacy is?"
+      ],
+      "explanation": "Dans la question indirecte, sujet puis verbe."
+    },
+    {
+      "id": "tr-grammar-58",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ce bus va-t-il au centre-ville ?",
+      "answers": [
+        "Does this bus go to the city centre?",
+        "Does this bus go downtown?",
+        "Does this bus go to the city center?"
+      ],
+      "explanation": "Does + base go."
+    },
+    {
+      "id": "tr-grammar-59",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Je voudrais un aller simple.",
+      "answers": [
+        "I'd like a single ticket.",
+        "I would like a single ticket.",
+        "I'd like a one-way ticket.",
+        "I would like a one-way ticket."
+      ],
+      "explanation": "Single UK, one-way US."
+    },
+    {
+      "id": "tr-grammar-60",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : À quelle heure part le train ?",
+      "answers": [
+        "What time does the train leave?"
+      ],
+      "explanation": "Does + sujet + leave."
+    },
+    {
+      "id": "tr-speaking-61",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Tournez à gauche.",
+      "answers": [
+        "Turn left."
+      ],
+      "explanation": "Impératif."
+    },
+    {
+      "id": "tr-speaking-62",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Descendez au prochain arrêt.",
+      "answers": [
+        "Get off at the next stop."
+      ],
+      "explanation": "Get off."
+    },
+    {
+      "id": "tr-speaking-63",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Excusez-moi, où est le musée ?",
+      "answers": [
+        "Excuse me, where is the museum?",
+        "Excuse me, where's the museum?"
+      ],
+      "explanation": "Excuse me pour interpeller."
+    },
+    {
+      "id": "tr-speaking-64",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Est-ce loin ?",
+      "answers": [
+        "Is it far?"
+      ],
+      "explanation": "Is + sujet."
+    },
+    {
+      "id": "tr-speaking-65",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Puis-je acheter un aller-retour ?",
+      "answers": [
+        "Can I buy a return ticket?",
+        "Can I buy a round-trip ticket?"
+      ],
+      "explanation": "Return UK, round-trip US."
+    },
+    {
+      "id": "tr-speaking-66",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Dois-je changer de train ?",
+      "answers": [
+        "Do I need to change trains?"
+      ],
+      "explanation": "Change trains."
+    },
+    {
+      "id": "tr-speaking-67",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Continuez tout droit.",
+      "answers": [
+        "Go straight ahead.",
+        "Go straight on."
+      ],
+      "explanation": "Straight ahead ou straight on."
+    },
+    {
+      "id": "tr-speaking-68",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Le taxi est devant la banque.",
+      "answers": [
+        "The taxi is in front of the bank."
+      ],
+      "explanation": "In front of = devant."
+    },
+    {
+      "id": "tr-listening-69",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où est la banque par rapport à l'hôtel ?",
+      "answers": [
+        "Derrière l'hôtel",
+        "La banque est derrière l'hôtel"
+      ],
+      "explanation": "Behind = derrière.",
+      "audio": "The bank is behind the hotel."
+    },
+    {
+      "id": "tr-listening-70",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quelle rue faut-il prendre ?",
+      "answers": [
+        "La deuxième à droite",
+        "La deuxième rue à droite"
+      ],
+      "explanation": "Second right.",
+      "audio": "Take the second right."
+    },
+    {
+      "id": "tr-listening-71",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure part le bus ?",
+      "answers": [
+        "9 h",
+        "9h",
+        "Neuf heures du matin",
+        "9 heures du matin"
+      ],
+      "explanation": "Nine a.m.",
+      "audio": "The bus leaves at nine a.m."
+    },
+    {
+      "id": "tr-listening-72",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Combien y a-t-il de musées ?",
+      "answers": [
+        "Trois",
+        "3",
+        "Trois musées",
+        "3 musées"
+      ],
+      "explanation": "Three museums.",
+      "audio": "There are three museums."
+    },
+    {
+      "id": "tr-listening-73",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quel arrêt faut-il descendre ?",
+      "answers": [
+        "Au prochain arrêt",
+        "Le prochain arrêt"
+      ],
+      "explanation": "Next stop.",
+      "audio": "Get off at the next stop."
+    },
+    {
+      "id": "tr-listening-74",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Comment va-t-elle au travail ?",
+      "answers": [
+        "À pied",
+        "Elle va à pied"
+      ],
+      "explanation": "Walks.",
+      "audio": "She walks to work."
+    },
+    {
+      "id": "tr-listening-75",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : De quel quai part le train ?",
+      "answers": [
+        "Quai quatre",
+        "Quai 4",
+        "Du quai 4",
+        "Du quai quatre"
+      ],
+      "explanation": "Platform four.",
+      "audio": "The train leaves from platform four."
+    },
+    {
+      "id": "tr-listening-76",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en livres sterling ?",
+      "answers": [
+        "7,20 £",
+        "£7.20",
+        "7.20 GBP",
+        "7 livres 20",
+        "7,20 livres"
+      ],
+      "explanation": "Seven pounds twenty.",
+      "audio": "A single ticket costs seven pounds twenty, in London."
+    },
+    {
+      "id": "tr-listening-77",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où est le magasin ?",
+      "answers": [
+        "En face du parc",
+        "Le magasin est en face du parc"
+      ],
+      "explanation": "Opposite.",
+      "audio": "The shop is opposite the park."
+    },
+    {
+      "id": "tr-listening-78",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en dollars américains ?",
+      "answers": [
+        "15,50 $",
+        "$15.50",
+        "15.50 USD",
+        "15 dollars 50"
+      ],
+      "explanation": "Fifteen dollars and fifty cents.",
+      "audio": "In Boston, the taxi costs fifteen dollars and fifty cents."
+    },
+    {
+      "id": "tr-writing-79",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Je vais à la gare en bus. Je prends le train.",
+      "answers": [
+        "I go to the station by bus. I take the train."
+      ],
+      "explanation": "By bus ; take the train.",
+      "units": [
+        [
+          "I go to the station by bus"
+        ],
+        [
+          "I take the train"
+        ]
+      ]
+    },
+    {
+      "id": "tr-writing-80",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Il y a un musée. Il est près du parc.",
+      "answers": [
+        "There is a museum. It is near the park."
+      ],
+      "explanation": "There is pour existence ; it is pour localisation.",
+      "units": [
+        [
+          "There is a museum",
+          "There's a museum"
+        ],
+        [
+          "It is near the park",
+          "It's near the park"
+        ]
+      ]
+    }
+  ],
+  "exam": [
+    {
+      "id": "ex-vocabulary-1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : arrêt de bus",
+      "answers": [
+        "bus stop"
+      ],
+      "explanation": "bus stop = arrêt de bus"
+    },
+    {
+      "id": "ex-vocabulary-2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : pharmacie",
+      "answers": [
+        "pharmacy",
+        "chemist's",
+        "drugstore"
+      ],
+      "explanation": "pharmacy = pharmacie"
+    },
+    {
+      "id": "ex-vocabulary-3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : trottoir",
+      "answers": [
+        "pavement",
+        "sidewalk"
+      ],
+      "explanation": "pavement = trottoir — Pavement au Royaume-Uni ; sidewalk aux États-Unis."
+    },
+    {
+      "id": "ex-vocabulary-4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : billet aller simple",
+      "answers": [
+        "single ticket",
+        "one-way ticket"
+      ],
+      "explanation": "single ticket = billet aller simple"
+    },
+    {
+      "id": "ex-vocabulary-5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en anglais : billet aller-retour",
+      "answers": [
+        "return ticket",
+        "round-trip ticket"
+      ],
+      "explanation": "return ticket = billet aller-retour"
+    },
+    {
+      "id": "ex-vocabulary-6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : bridge",
+      "answers": [
+        "pont"
+      ],
+      "explanation": "bridge = pont"
+    },
+    {
+      "id": "ex-vocabulary-7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : platform",
+      "answers": [
+        "quai"
+      ],
+      "explanation": "platform = quai — Dans une gare, platform désigne le quai."
+    },
+    {
+      "id": "ex-vocabulary-8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : queue",
+      "answers": [
+        "file d'attente"
+      ],
+      "explanation": "Queue est courant en anglais britannique ; line est courant aux États-Unis."
+    },
+    {
+      "id": "ex-vocabulary-9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : straight ahead",
+      "answers": [
+        "tout droit"
+      ],
+      "explanation": "straight ahead = tout droit"
+    },
+    {
+      "id": "ex-vocabulary-10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : on foot",
+      "answers": [
+        "à pied"
+      ],
+      "explanation": "on foot = à pied"
+    },
+    {
+      "id": "ex-grammar-11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il y a trois banques.",
+      "answers": [
+        "There are three banks."
+      ],
+      "explanation": "There are introduit une existence au pluriel ; there is au singulier. Réponse de référence : There are three banks.."
+    },
+    {
+      "id": "ex-grammar-12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Y a-t-il un hôtel ?",
+      "answers": [
+        "Is there a hotel?"
+      ],
+      "explanation": "Pour interroger sur une existence singulière, inverse is et there. Réponse de référence : Is there a hotel?."
+    },
+    {
+      "id": "ex-grammar-13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : La gare est à côté du parc.",
+      "answers": [
+        "The station is next to the park.",
+        "The train station is next to the park."
+      ],
+      "explanation": "Next to exprime la proximité immédiate, contrairement à near qui est moins précis. Réponse de référence : The station is next to the park.."
+    },
+    {
+      "id": "ex-grammar-14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Elle va à l'aéroport en taxi.",
+      "answers": [
+        "She goes to the airport by taxi.",
+        "She takes a taxi to the airport."
+      ],
+      "explanation": "She exige goes ; by taxi indique le moyen de transport. Réponse de référence : She goes to the airport by taxi.."
+    },
+    {
+      "id": "ex-grammar-15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Il prend le bus.",
+      "answers": [
+        "He takes the bus."
+      ],
+      "explanation": "Take prend -s avec he au présent affirmatif. Réponse de référence : He takes the bus.."
+    },
+    {
+      "id": "ex-grammar-16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ils arrivent à New York.",
+      "answers": [
+        "They arrive in New York."
+      ],
+      "explanation": "In introduit la ville où se trouve une personne ou un lieu. Réponse de référence : They arrive in New York.."
+    },
+    {
+      "id": "ex-grammar-17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Nous quittons l'hôtel à midi.",
+      "answers": [
+        "We leave the hotel at noon.",
+        "We leave the hotel at midday."
+      ],
+      "explanation": "Leave peut prendre directement le lieu quitté ; at noon indique l’heure. Réponse de référence : We leave the hotel at noon.."
+    },
+    {
+      "id": "ex-grammar-18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Ne traversez pas la route.",
+      "answers": [
+        "Don't cross the road.",
+        "Do not cross the road."
+      ],
+      "explanation": "La défense se construit avec don’t suivi de la base verbale. Réponse de référence : Don't cross the road.."
+    },
+    {
+      "id": "ex-grammar-19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Montez dans le train.",
+      "answers": [
+        "Get on the train."
+      ],
+      "explanation": "Get on signifie monter dans un transport collectif comme le train. Réponse de référence : Get on the train.."
+    },
+    {
+      "id": "ex-grammar-20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en anglais : Où est la banque ?",
+      "answers": [
+        "Where is the bank?",
+        "Where's the bank?"
+      ],
+      "explanation": "Where demande un lieu ; dans une question directe avec be, inverse le sujet et le verbe. Réponse de référence : Where is the bank?."
+    },
+    {
+      "id": "ex-reading-21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma is in London. Her hotel is next to a park. She walks to the underground station and takes the underground to the museum. The museum opens at ten a.m. Her ticket costs six pounds forty.\nRéponds en français : Dans quelle ville est Emma ?",
+      "answers": [
+        "Londres",
+        "À Londres",
+        "Elle est à Londres"
+      ],
+      "explanation": "In London. Réponse attendue : Londres. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma is in London. Her hotel is next to a park. She walks to the underground station and takes the underground to the museum. The museum opens at ten a.m. Her ticket costs six pounds forty.\nRéponds en français : Où est son hôtel ?",
+      "answers": [
+        "À côté d'un parc",
+        "Son hôtel est à côté d'un parc"
+      ],
+      "explanation": "Next to a park. Réponse attendue : À côté d'un parc. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma is in London. Her hotel is next to a park. She walks to the underground station and takes the underground to the museum. The museum opens at ten a.m. Her ticket costs six pounds forty.\nRéponds en français : Comment rejoint-elle la station de métro ?",
+      "answers": [
+        "À pied",
+        "Elle y va à pied",
+        "En marchant",
+        "Elle marche jusqu’à la station de métro"
+      ],
+      "explanation": "She walks. Réponse attendue : À pied. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma is in London. Her hotel is next to a park. She walks to the underground station and takes the underground to the museum. The museum opens at ten a.m. Her ticket costs six pounds forty.\nRéponds en français : À quelle heure ouvre le musée ?",
+      "answers": [
+        "10 h",
+        "10h",
+        "Dix heures du matin",
+        "10 heures du matin",
+        "À dix heures du matin"
+      ],
+      "explanation": "Ten a.m. Réponse attendue : 10 h. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Emma is in London. Her hotel is next to a park. She walks to the underground station and takes the underground to the museum. The museum opens at ten a.m. Her ticket costs six pounds forty.\nRéponds en français : Quel est le prix du billet en livres sterling ?",
+      "answers": [
+        "6,40 £",
+        "£6.40",
+        "6.40 GBP",
+        "6 livres 40",
+        "6,40 livres",
+        "6,40 GBP"
+      ],
+      "explanation": "Six pounds forty. Réponse attendue : 6,40 £. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Jack is in Chicago. He buys a one-way train ticket to a nearby town. It costs eighteen dollars and twenty-five cents. His train leaves at three p.m. from platform five. He takes a taxi to the station.\nRéponds en français : Dans quelle ville est Jack ?",
+      "answers": [
+        "Chicago",
+        "À Chicago",
+        "Il est à Chicago"
+      ],
+      "explanation": "In Chicago. Réponse attendue : Chicago. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Jack is in Chicago. He buys a one-way train ticket to a nearby town. It costs eighteen dollars and twenty-five cents. His train leaves at three p.m. from platform five. He takes a taxi to the station.\nRéponds en français : Quel type de billet achète-t-il ?",
+      "answers": [
+        "Un aller simple",
+        "Un billet aller simple",
+        "Il achète un aller simple"
+      ],
+      "explanation": "One-way ticket. Réponse attendue : Un aller simple. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Jack is in Chicago. He buys a one-way train ticket to a nearby town. It costs eighteen dollars and twenty-five cents. His train leaves at three p.m. from platform five. He takes a taxi to the station.\nRéponds en français : Quel est le prix en dollars américains ?",
+      "answers": [
+        "18,25 $",
+        "$18.25",
+        "18.25 USD",
+        "18 dollars 25",
+        "18,25 USD"
+      ],
+      "explanation": "Eighteen dollars and twenty-five cents. Réponse attendue : 18,25 $. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Jack is in Chicago. He buys a one-way train ticket to a nearby town. It costs eighteen dollars and twenty-five cents. His train leaves at three p.m. from platform five. He takes a taxi to the station.\nRéponds en français : De quel quai part son train ?",
+      "answers": [
+        "Quai cinq",
+        "Quai 5",
+        "Du quai cinq",
+        "Du quai 5",
+        "Du quai numéro cinq"
+      ],
+      "explanation": "Platform five. Réponse attendue : Quai cinq. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-reading-30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "Jack is in Chicago. He buys a one-way train ticket to a nearby town. It costs eighteen dollars and twenty-five cents. His train leaves at three p.m. from platform five. He takes a taxi to the station.\nRéponds en français : Comment rejoint-il la gare ?",
+      "answers": [
+        "En taxi",
+        "Il prend un taxi",
+        "Il va en taxi"
+      ],
+      "explanation": "He takes a taxi. Réponse attendue : En taxi. Repère cet indice dans le texte."
+    },
+    {
+      "id": "ex-writing-31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Je vais au musée à pied. Il est derrière la banque.",
+      "answers": [
+        "I go to the museum on foot. It is behind the bank."
+      ],
+      "explanation": "Réponse de référence : I go to the museum on foot. It is behind the bank. To indique la destination ; at indique un point précis ; get off signifie descendre. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "I go to the museum on foot",
+          "I walk to the museum"
+        ],
+        [
+          "It is behind the bank",
+          "It's behind the bank"
+        ]
+      ]
+    },
+    {
+      "id": "ex-writing-32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en anglais : Elle prend le train. Elle arrive à la gare à midi.",
+      "answers": [
+        "She takes the train. She arrives at the station at noon."
+      ],
+      "explanation": "Réponse de référence : She takes the train. She arrives at the station at noon. To indique la destination ; at indique un point précis ; get off signifie descendre. Vérifie les deux phrases séparément.",
+      "units": [
+        [
+          "She takes the train"
+        ],
+        [
+          "She arrives at the station at noon",
+          "She arrives at the station at midday"
+        ]
+      ]
+    },
+    {
+      "id": "ex-listening-33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure part le train (format 24 h) ?",
+      "answers": [
+        "18 h 15",
+        "18h15",
+        "18:15",
+        "18 heures 15"
+      ],
+      "explanation": "Quarter past six in the evening = 18 h 15. Réponse attendue : 18 h 15. Repère cet indice dans la phrase entendue.",
+      "audio": "The train leaves at a quarter past six in the evening."
+    },
+    {
+      "id": "ex-listening-34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en livres sterling ?",
+      "answers": [
+        "14,90 £",
+        "£14.90",
+        "14.90 GBP",
+        "14 livres 90",
+        "14,90 GBP"
+      ],
+      "explanation": "Fourteen pounds ninety. Réponse attendue : 14,90 £. Repère cet indice dans la phrase entendue.",
+      "audio": "In London, a return ticket costs fourteen pounds ninety."
+    },
+    {
+      "id": "ex-listening-35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où est la pharmacie ?",
+      "answers": [
+        "En face de la banque",
+        "La pharmacie est en face de la banque",
+        "Elle est en face de la banque"
+      ],
+      "explanation": "Across from. Réponse attendue : En face de la banque. Repère cet indice dans la phrase entendue.",
+      "audio": "The pharmacy is across from the bank."
+    },
+    {
+      "id": "ex-listening-36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Que faut-il faire à la prochaine gare ?",
+      "answers": [
+        "Changer de train",
+        "Il faut changer de train"
+      ],
+      "explanation": "Change trains. Réponse attendue : Changer de train. Repère cet indice dans la phrase entendue.",
+      "audio": "Change trains at the next station."
+    },
+    {
+      "id": "ex-listening-37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel est le prix en dollars américains ?",
+      "answers": [
+        "3,25 $",
+        "$3.25",
+        "3.25 USD",
+        "3 dollars 25",
+        "3,25 USD"
+      ],
+      "explanation": "Three dollars and twenty-five cents. Réponse attendue : 3,25 $. Repère cet indice dans la phrase entendue.",
+      "audio": "In New York, the bus ticket costs three dollars and twenty-five cents."
+    },
+    {
+      "id": "ex-speaking-38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Pourriez-vous me dire où est la gare ?",
+      "answers": [
+        "Could you tell me where the station is?",
+        "Could you tell me where the train station is?"
+      ],
+      "explanation": "Question indirecte : sujet avant verbe."
+    },
+    {
+      "id": "ex-speaking-39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Prenez la deuxième rue à gauche.",
+      "answers": [
+        "Take the second left.",
+        "Take the second street on the left."
+      ],
+      "explanation": "Take the second left est une instruction à l’impératif. Réponse de référence : Take the second left."
+    },
+    {
+      "id": "ex-speaking-40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Je voudrais un billet aller-retour pour Oxford.",
+      "answers": [
+        "I'd like a return ticket to Oxford.",
+        "I would like a return ticket to Oxford.",
+        "I'd like a round-trip ticket to Oxford.",
+        "I would like a round-trip ticket to Oxford."
+      ],
+      "explanation": "Return ticket est britannique ; round-trip ticket est américain. Réponse de référence : I'd like a return ticket to Oxford."
+    },
+    {
+      "id": "ex-speaking-41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Est-ce que ce train va à Londres ?",
+      "answers": [
+        "Does this train go to London?"
+      ],
+      "explanation": "Does porte la marque du présent ; go reste à la base. Réponse de référence : Does this train go to London?"
+    },
+    {
+      "id": "ex-speaking-42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis puis transcris en anglais : Puis-je descendre ici ?",
+      "answers": [
+        "Can I get off here?",
+        "Could I get off here?"
+      ],
+      "explanation": "Get off signifie descendre d’un transport. Réponse de référence : Can I get off here?"
+    }
+  ]
+}

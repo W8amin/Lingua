@@ -1,0 +1,2673 @@
+{
+  "schemaVersion": 2,
+  "id": "ja-A1-3",
+  "language": "ja",
+  "level": "A1",
+  "title": "La vie quotidienne et les habitudes",
+  "objectives": [
+    "Décrire sa routine au présent poli.",
+    "Indiquer les heures et la fréquence.",
+    "Employer les particules を、に、で、へ.",
+    "Terminer les hiragana de base."
+  ],
+  "lessons": [
+    {
+      "title": "Le présent poli : ます et ません",
+      "text": "Le japonais ne conjugue pas selon la personne : 私は食べます et 母は食べます ont la même terminaison. Le sujet est souvent omis lorsqu’il est évident. La forme en ます exprime une habitude ou un événement futur selon le contexte ; elle ne décrit pas nécessairement une action en cours. Pour les verbes ichidan comme 食べる et 起きる, on retire る puis ajoute ます. Pour les godan, la dernière mora passe à la série i : 飲む → 飲みます, 行く → 行きます, 帰る → 帰ります (malgré る). する → します et 来る → 来ます (きます) sont irréguliers. Pour nier poliment, remplacer ます par ません. La question ajoute か sans inversion. 寝る signifie se coucher ou dormir ; 起きる signifie se lever ou se réveiller selon le contexte. シャワーを浴びます signifie prendre une douche (expression à reconnaître).\n\nPour les ichidan, retire る ; pour les godan, transforme la finale en rang i (飲む→飲み). する→し、来る→き. Ajoute ます ou ません.",
+      "audioExamples": [
+        "毎朝起きます。",
+        "夜は働きません。",
+        "何時に来ますか。"
+      ],
+      "audioReadings": [
+        "まいあさおきます。",
+        "よるははたらきません。",
+        "なんじにきますか。"
+      ],
+      "audioTranslations": [
+        "Je me lève chaque matin.",
+        "Je ne travaille pas le soir.",
+        "À quelle heure venez-vous ?"
+      ]
+    },
+    {
+      "title": "Les particules et les lieux",
+      "text": "を (prononcé o) marque l’objet direct : 本を読みます. で marque le lieu d’une action : 家で勉強します. に marque notamment la destination ou un horaire précis ; へ (prononcé e) indique la direction. 学校に行きます et 学校へ行きます sont possibles. は (prononcé wa) introduit le thème ; il peut marquer un contraste. Ne confondez pas 家で食べます (manger à la maison) et 家に帰ります (rentrer chez soi). パン (pain) est un emprunt écrit en katakana.\n\nPoint de consolidation : Dans 六時半, ろくじはん, conserve le rythme de chaque more.",
+      "audioExamples": [
+        "本を読みます。",
+        "家で勉強します。",
+        "学校へ行きます。"
+      ],
+      "audioReadings": [
+        "ほんをよみます。",
+        "いえでべんきょうします。",
+        "がっこうへいきます。"
+      ],
+      "audioTranslations": [
+        "Je lis un livre.",
+        "J’étudie à la maison.",
+        "Je vais à l’école."
+      ]
+    },
+    {
+      "title": "Heures et fréquence",
+      "text": "時 se lit じ pour les heures : 四時 よじ, 七時 しちじ, 九時 くじ. 半 はん signifie et demie. 分 se lit notamment ふん ou ぷん : 五分 ごふん, 十分 じゅっぷん (aussi じっぷん). 午前 = avant midi, 午後 = après midi. 七時に起きます : je me lève à sept heures. 毎日 et 今日 ne prennent normalement pas に. よく signifie souvent, ときどき parfois, あまり avec un verbe négatif signifie pas beaucoup / pas souvent. 全然 avec la négation signifie pas du tout. Pour les minutes, 分 peut aussi se lire ぷん selon le nombre. Les heures peuvent s’écrire en chiffres arabes (7時) ou en kanji (七時).\n\nMinutes : 一分 いっぷん、二分 にふん、三分 さんぷん、四分 よんぷん、五分 ごふん、六分 ろっぷん、七分 ななふん、八分 はっぷん、九分 きゅうふん、十分 じゅっぷん ou じっぷん. 今日も働きます : も signifie aussi ou encore selon le contexte.\n\nComplément de révision : 十二時（じゅうにじ） signifie douze heures ; 午後十二時 ou 正午（しょうご） désigne midi. 十二時に食べます : je mange à midi si le contexte est diurne.",
+      "audioExamples": [
+        "午前七時半に起きます。",
+        "毎日勉強します。",
+        "あまりテレビを見ません。"
+      ],
+      "audioReadings": [
+        "ごぜんしちじはんにおきます。",
+        "まいにちべんきょうします。",
+        "あまりてれびをみません。"
+      ],
+      "audioTranslations": [
+        "Je me lève à 7 h 30 du matin.",
+        "J’étudie chaque jour.",
+        "Je ne regarde pas beaucoup la télévision."
+      ]
+    },
+    {
+      "title": "Écritures et rythme",
+      "text": "Les 16 derniers hiragana de base sont まみむめも、やゆよ、らりるれろ、わをん. Le r japonais est généralement un bref battement de la langue, différent du r français. ん compte une mora, comme le petit っ qui marque une fermeture avant la consonne suivante. Dans がっこう, quatre moras : が・っ・こ・う ; la voyelle finale est longue. Le petit ゃゅょ combine avec la mora précédente (きょ). Le katakana sert notamment aux emprunts : テレビ. Les lectures en hiragana sont des aides, pas une obligation de remplacer les kanji.",
+      "audioExamples": [
+        "学校に行きます。",
+        "新聞を読みます。",
+        "今日も働きます。"
+      ],
+      "audioReadings": [
+        "がっこうにいきます。",
+        "しんぶんをよみます。",
+        "きょうもはたらきます。"
+      ],
+      "audioTranslations": [
+        "Je vais à l’école.",
+        "Je lis le journal.",
+        "Aujourd’hui aussi, je travaille."
+      ]
+    },
+    {
+      "title": "Dialogue 1 — Le matin",
+      "text": "A : 何時に起きますか。 B : 六時半に起きます。 A : 朝ご飯を食べますか。 B : はい、家で食べます。\nA demande à quelle heure B se lève, puis s’il prend son petit-déjeuner. B répond 6 h 30 et précise le lieu. Le japonais évite de répéter le sujet. 朝ご飯 est courant ; 朝食 est une autre expression.",
+      "audioExamples": [
+        "何時に起きますか。",
+        "六時半に起きます。",
+        "はい、家で食べます。"
+      ],
+      "audioReadings": [
+        "なんじにおきますか。",
+        "ろくじはんにおきます。",
+        "はい、いえでたべます。"
+      ],
+      "audioTranslations": [
+        "À quelle heure vous levez-vous ?",
+        "Je me lève à 6 h 30.",
+        "Oui, je mange à la maison."
+      ]
+    },
+    {
+      "title": "Dialogue 2 — Après le travail",
+      "text": "A : 何時に帰りますか。 B : 午後六時に帰ります。 A : 夜は何をしますか。 B : 音楽を聞きます。\nA demande l’heure du retour et l’activité du soir. B rentre à 18 h et écoute de la musique. 何を se lit なにを ; 何時 se lit なんじ. Le contexte permet de comprendre 帰ります comme rentrer chez soi.",
+      "audioExamples": [
+        "午後六時に帰ります。",
+        "夜は何をしますか。",
+        "音楽を聞きます。"
+      ],
+      "audioReadings": [
+        "ごごろくじにかえります。",
+        "よるはなにをしますか。",
+        "おんがくをききます。"
+      ],
+      "audioTranslations": [
+        "Je rentre à 18 h.",
+        "Que faites-vous le soir ?",
+        "J’écoute de la musique."
+      ]
+    },
+    {
+      "title": "Dialogue 3 — Le week-end",
+      "text": "A : 日曜日は働きますか。 B : いいえ、働きません。母と公園に行きます。 A : よく散歩しますか。 B : はい、よく散歩します。\nLe dimanche, B ne travaille pas et va au parc avec sa mère. と indique ici l’accompagnement. Au Japon, les habitudes de travail et de loisirs varient selon les personnes ; ne supposez pas que tout le monde suit les mêmes horaires. La forme polie convient aux échanges avec une personne peu connue.\n\nEntraînement en binôme : écoute les répliques ci-dessous, puis joue la scène en alternant les rôles. Cache les traductions lors du deuxième passage et reformule une réplique avec un mot déjà appris. Compare ensuite avec les modèles audio.",
+      "audioExamples": [
+        "日曜日は働きません。",
+        "母と公園に行きます。",
+        "よく散歩します。"
+      ],
+      "audioReadings": [
+        "にちようびははたらきません。",
+        "ははとこうえんにいきます。",
+        "よくさんぽします。"
+      ],
+      "audioTranslations": [
+        "Je ne travaille pas le dimanche.",
+        "Je vais au parc avec ma mère.",
+        "Je me promène souvent."
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v1",
+      "target": "起きます",
+      "reading": "おきます",
+      "fr": "se lever",
+      "targetVariants": [
+        "おきます"
+      ],
+      "frVariants": [
+        "se réveiller"
+      ]
+    },
+    {
+      "id": "v2",
+      "target": "寝ます",
+      "reading": "ねます",
+      "fr": "se coucher",
+      "targetVariants": [
+        "ねます"
+      ],
+      "frVariants": [
+        "dormir"
+      ]
+    },
+    {
+      "id": "v3",
+      "target": "食べます",
+      "reading": "たべます",
+      "fr": "manger",
+      "targetVariants": [
+        "たべます"
+      ]
+    },
+    {
+      "id": "v4",
+      "target": "飲みます",
+      "reading": "のみます",
+      "fr": "boire",
+      "targetVariants": [
+        "のみます"
+      ]
+    },
+    {
+      "id": "v5",
+      "target": "行きます",
+      "reading": "いきます",
+      "fr": "aller",
+      "targetVariants": [
+        "いきます"
+      ]
+    },
+    {
+      "id": "v6",
+      "target": "帰ります",
+      "reading": "かえります",
+      "fr": "rentrer",
+      "targetVariants": [
+        "かえります"
+      ]
+    },
+    {
+      "id": "v7",
+      "target": "働きます",
+      "reading": "はたらきます",
+      "fr": "travailler",
+      "targetVariants": [
+        "はたらきます"
+      ]
+    },
+    {
+      "id": "v8",
+      "target": "勉強します",
+      "reading": "べんきょうします",
+      "fr": "étudier",
+      "targetVariants": [
+        "べんきょうします"
+      ]
+    },
+    {
+      "id": "v9",
+      "target": "読みます",
+      "reading": "よみます",
+      "fr": "lire",
+      "targetVariants": [
+        "よみます"
+      ]
+    },
+    {
+      "id": "v10",
+      "target": "見ます",
+      "reading": "みます",
+      "fr": "regarder",
+      "targetVariants": [
+        "みます"
+      ],
+      "frVariants": [
+        "voir"
+      ]
+    },
+    {
+      "id": "v11",
+      "target": "聞きます",
+      "reading": "ききます",
+      "fr": "écouter",
+      "targetVariants": [
+        "ききます"
+      ],
+      "frVariants": [
+        "entendre"
+      ]
+    },
+    {
+      "id": "v12",
+      "target": "します",
+      "reading": "します",
+      "fr": "faire"
+    },
+    {
+      "id": "v13",
+      "target": "来ます",
+      "reading": "きます",
+      "fr": "venir",
+      "targetVariants": [
+        "きます"
+      ]
+    },
+    {
+      "id": "v14",
+      "target": "休みます",
+      "reading": "やすみます",
+      "fr": "se reposer",
+      "targetVariants": [
+        "やすみます"
+      ]
+    },
+    {
+      "id": "v15",
+      "target": "散歩します",
+      "reading": "さんぽします",
+      "fr": "se promener",
+      "targetVariants": [
+        "さんぽします"
+      ]
+    },
+    {
+      "id": "v16",
+      "target": "朝ご飯",
+      "reading": "あさごはん",
+      "fr": "le petit-déjeuner",
+      "targetVariants": [
+        "あさごはん"
+      ],
+      "frVariants": [
+        "petit déjeuner"
+      ]
+    },
+    {
+      "id": "v17",
+      "target": "昼ご飯",
+      "reading": "ひるごはん",
+      "fr": "le déjeuner",
+      "targetVariants": [
+        "ひるごはん"
+      ],
+      "frVariants": [
+        "déjeuner"
+      ]
+    },
+    {
+      "id": "v18",
+      "target": "晩ご飯",
+      "reading": "ばんごはん",
+      "fr": "le dîner",
+      "targetVariants": [
+        "ばんごはん"
+      ],
+      "frVariants": [
+        "dîner"
+      ]
+    },
+    {
+      "id": "v19",
+      "target": "昼",
+      "reading": "ひる",
+      "fr": "le midi",
+      "targetVariants": [
+        "ひる"
+      ],
+      "frVariants": [
+        "midi"
+      ]
+    },
+    {
+      "id": "v20",
+      "target": "夕方",
+      "reading": "ゆうがた",
+      "fr": "la fin d’après-midi",
+      "targetVariants": [
+        "ゆうがた"
+      ],
+      "frVariants": [
+        "le début de soirée"
+      ]
+    },
+    {
+      "id": "v21",
+      "target": "毎朝",
+      "reading": "まいあさ",
+      "fr": "chaque matin",
+      "targetVariants": [
+        "まいあさ"
+      ],
+      "frVariants": [
+        "tous les matins"
+      ]
+    },
+    {
+      "id": "v22",
+      "target": "毎日",
+      "reading": "まいにち",
+      "fr": "chaque jour",
+      "targetVariants": [
+        "まいにち"
+      ],
+      "frVariants": [
+        "tous les jours"
+      ]
+    },
+    {
+      "id": "v23",
+      "target": "毎晩",
+      "reading": "まいばん",
+      "fr": "chaque soir",
+      "targetVariants": [
+        "まいばん"
+      ],
+      "frVariants": [
+        "tous les soirs"
+      ]
+    },
+    {
+      "id": "v24",
+      "target": "午前",
+      "reading": "ごぜん",
+      "fr": "avant midi",
+      "targetVariants": [
+        "ごぜん"
+      ],
+      "frVariants": [
+        "le matin"
+      ]
+    },
+    {
+      "id": "v25",
+      "target": "午後",
+      "reading": "ごご",
+      "fr": "après midi",
+      "targetVariants": [
+        "ごご"
+      ],
+      "frVariants": [
+        "l’après-midi"
+      ]
+    },
+    {
+      "id": "v26",
+      "target": "時",
+      "reading": "じ",
+      "fr": "heure (suffixe)",
+      "targetVariants": [
+        "じ"
+      ]
+    },
+    {
+      "id": "v27",
+      "target": "分",
+      "reading": "ふん",
+      "fr": "minute (suffixe)",
+      "targetVariants": [
+        "ふん"
+      ]
+    },
+    {
+      "id": "v28",
+      "target": "半",
+      "reading": "はん",
+      "fr": "demi",
+      "targetVariants": [
+        "はん"
+      ],
+      "frVariants": [
+        "moitié"
+      ]
+    },
+    {
+      "id": "v29",
+      "target": "何時",
+      "reading": "なんじ",
+      "fr": "quelle heure",
+      "targetVariants": [
+        "なんじ"
+      ],
+      "frVariants": [
+        "à quelle heure"
+      ]
+    },
+    {
+      "id": "v30",
+      "target": "月曜日",
+      "reading": "げつようび",
+      "fr": "lundi",
+      "targetVariants": [
+        "げつようび"
+      ]
+    },
+    {
+      "id": "v31",
+      "target": "火曜日",
+      "reading": "かようび",
+      "fr": "mardi",
+      "targetVariants": [
+        "かようび"
+      ]
+    },
+    {
+      "id": "v32",
+      "target": "水曜日",
+      "reading": "すいようび",
+      "fr": "mercredi",
+      "targetVariants": [
+        "すいようび"
+      ]
+    },
+    {
+      "id": "v33",
+      "target": "木曜日",
+      "reading": "もくようび",
+      "fr": "jeudi",
+      "targetVariants": [
+        "もくようび"
+      ]
+    },
+    {
+      "id": "v34",
+      "target": "金曜日",
+      "reading": "きんようび",
+      "fr": "vendredi",
+      "targetVariants": [
+        "きんようび"
+      ]
+    },
+    {
+      "id": "v35",
+      "target": "土曜日",
+      "reading": "どようび",
+      "fr": "samedi",
+      "targetVariants": [
+        "どようび"
+      ]
+    },
+    {
+      "id": "v36",
+      "target": "日曜日",
+      "reading": "にちようび",
+      "fr": "dimanche",
+      "targetVariants": [
+        "にちようび"
+      ]
+    },
+    {
+      "id": "v37",
+      "target": "週末",
+      "reading": "しゅうまつ",
+      "fr": "le week-end",
+      "targetVariants": [
+        "しゅうまつ"
+      ],
+      "frVariants": [
+        "week-end"
+      ]
+    },
+    {
+      "id": "v38",
+      "target": "いつも",
+      "reading": "いつも",
+      "fr": "toujours"
+    },
+    {
+      "id": "v39",
+      "target": "よく",
+      "reading": "よく",
+      "fr": "souvent"
+    },
+    {
+      "id": "v40",
+      "target": "ときどき",
+      "reading": "ときどき",
+      "fr": "parfois",
+      "frVariants": [
+        "de temps en temps"
+      ]
+    },
+    {
+      "id": "v41",
+      "target": "あまり",
+      "reading": "あまり",
+      "fr": "pas beaucoup (avec négation)"
+    },
+    {
+      "id": "v42",
+      "target": "全然",
+      "reading": "ぜんぜん",
+      "fr": "pas du tout (avec négation)",
+      "targetVariants": [
+        "ぜんぜん"
+      ]
+    },
+    {
+      "id": "v43",
+      "target": "公園",
+      "reading": "こうえん",
+      "fr": "le parc",
+      "targetVariants": [
+        "こうえん"
+      ],
+      "frVariants": [
+        "parc"
+      ]
+    },
+    {
+      "id": "v44",
+      "target": "音楽",
+      "reading": "おんがく",
+      "fr": "la musique",
+      "targetVariants": [
+        "おんがく"
+      ],
+      "frVariants": [
+        "musique"
+      ]
+    },
+    {
+      "id": "v45",
+      "target": "テレビ",
+      "reading": "てれび",
+      "fr": "la télévision",
+      "frVariants": [
+        "télévision",
+        "la télé"
+      ]
+    },
+    {
+      "id": "v46",
+      "target": "新聞",
+      "reading": "しんぶん",
+      "fr": "le journal",
+      "targetVariants": [
+        "しんぶん"
+      ],
+      "frVariants": [
+        "journal"
+      ]
+    },
+    {
+      "id": "v47",
+      "target": "駅",
+      "reading": "えき",
+      "fr": "la gare",
+      "targetVariants": [
+        "えき"
+      ],
+      "frVariants": [
+        "gare"
+      ]
+    },
+    {
+      "id": "v48",
+      "target": "シャワー",
+      "reading": "しゃわー",
+      "fr": "la douche",
+      "frVariants": [
+        "douche"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Ichidan — 食べる / 起きる / 見る",
+      "forms": [
+        {
+          "target": "食べます",
+          "fr": "manger (poli)"
+        },
+        {
+          "target": "食べません",
+          "fr": "ne pas manger"
+        },
+        {
+          "target": "起きます",
+          "fr": "se lever"
+        },
+        {
+          "target": "起きません",
+          "fr": "ne pas se lever"
+        },
+        {
+          "target": "見ます",
+          "fr": "regarder"
+        },
+        {
+          "target": "見ません",
+          "fr": "ne pas regarder"
+        }
+      ]
+    },
+    {
+      "title": "Godan — 飲む / 行く / 帰る / 読む",
+      "forms": [
+        {
+          "target": "飲みます",
+          "fr": "boire"
+        },
+        {
+          "target": "飲みません",
+          "fr": "ne pas boire"
+        },
+        {
+          "target": "行きます",
+          "fr": "aller"
+        },
+        {
+          "target": "行きません",
+          "fr": "ne pas aller"
+        },
+        {
+          "target": "帰ります",
+          "fr": "rentrer"
+        },
+        {
+          "target": "帰りません",
+          "fr": "ne pas rentrer"
+        },
+        {
+          "target": "読みます",
+          "fr": "lire"
+        },
+        {
+          "target": "読みません",
+          "fr": "ne pas lire"
+        }
+      ]
+    },
+    {
+      "title": "Irréguliers — する / 来る",
+      "forms": [
+        {
+          "target": "します",
+          "fr": "faire"
+        },
+        {
+          "target": "しません",
+          "fr": "ne pas faire"
+        },
+        {
+          "target": "来ます",
+          "fr": "venir"
+        },
+        {
+          "target": "来ません",
+          "fr": "ne pas venir"
+        }
+      ]
+    },
+    {
+      "title": "Particules et horaires",
+      "forms": [
+        {
+          "target": "本を読みます",
+          "fr": "Je lis un livre"
+        },
+        {
+          "target": "家で勉強します",
+          "fr": "J’étudie à la maison"
+        },
+        {
+          "target": "学校へ行きます",
+          "fr": "Je vais à l’école"
+        },
+        {
+          "target": "七時に起きます",
+          "fr": "Je me lève à sept heures"
+        },
+        {
+          "target": "母と散歩します",
+          "fr": "Je me promène avec ma mère"
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "symbol": "ま",
+      "reading": "ma",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "み",
+      "reading": "mi",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "む",
+      "reading": "mu",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "め",
+      "reading": "me",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "も",
+      "reading": "mo",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "や",
+      "reading": "ya",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ゆ",
+      "reading": "yu",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "よ",
+      "reading": "yo",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ら",
+      "reading": "ra",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "り",
+      "reading": "ri",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "る",
+      "reading": "ru",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "れ",
+      "reading": "re",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ろ",
+      "reading": "ro",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "わ",
+      "reading": "wa",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "を",
+      "reading": "wo",
+      "type": "hiragana"
+    },
+    {
+      "symbol": "ん",
+      "reading": "n",
+      "type": "hiragana"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ja3-a1",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je mange du pain.",
+      "answers": [
+        "パンを食べます。",
+        "パンをたべます。",
+        "私はパンを食べます。",
+        "私はパンをたべます。",
+        "わたしはパンを食べます。",
+        "わたしはパンをたべます。"
+      ],
+      "explanation": "« パンを食べます。 » signifie : Je mange du pain. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a2",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je bois de l’eau.",
+      "answers": [
+        "水を飲みます。",
+        "みずをのみます。",
+        "水をのみます。",
+        "私は水を飲みます。",
+        "私はみずをのみます。",
+        "私は水をのみます。",
+        "わたしは水を飲みます。",
+        "わたしはみずをのみます。",
+        "わたしは水をのみます。"
+      ],
+      "explanation": "« 水を飲みます。 » signifie : Je bois de l’eau. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a3",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais à l’école.",
+      "answers": [
+        "学校に行きます。",
+        "学校へ行きます。",
+        "がっこうにいきます。",
+        "がっこうへいきます。",
+        "私は学校に行きます。",
+        "私は学校へ行きます。",
+        "私はがっこうにいきます。",
+        "私はがっこうへいきます。",
+        "わたしは学校に行きます。",
+        "わたしは学校へ行きます。",
+        "わたしはがっこうにいきます。",
+        "わたしはがっこうへいきます。"
+      ],
+      "explanation": "« 学校に行きます。 » signifie : Je vais à l’école. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a4",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je rentre à la maison.",
+      "answers": [
+        "家に帰ります。",
+        "いえにかえります。",
+        "家にかえります。",
+        "私は家に帰ります。",
+        "私はいえにかえります。",
+        "私は家にかえります。",
+        "わたしは家に帰ります。",
+        "わたしはいえにかえります。",
+        "わたしは家にかえります。"
+      ],
+      "explanation": "« 家に帰ります。 » signifie : Je rentre à la maison. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a5",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je lis un livre.",
+      "answers": [
+        "本を読みます。",
+        "ほんをよみます。",
+        "本をよみます。",
+        "私は本を読みます。",
+        "私はほんをよみます。",
+        "私は本をよみます。",
+        "わたしは本を読みます。",
+        "わたしはほんをよみます。",
+        "わたしは本をよみます。"
+      ],
+      "explanation": "« 本を読みます。 » signifie : Je lis un livre. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a6",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je regarde la télévision.",
+      "answers": [
+        "テレビを見ます。",
+        "テレビをみます。",
+        "私はテレビを見ます。",
+        "私はテレビをみます。",
+        "わたしはテレビを見ます。",
+        "わたしはテレビをみます。"
+      ],
+      "explanation": "« テレビを見ます。 » signifie : Je regarde la télévision. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a7",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne travaille pas.",
+      "answers": [
+        "働きません。",
+        "はたらきません。",
+        "私は働きません。",
+        "私ははたらきません。",
+        "わたしは働きません。",
+        "わたしははたらきません。"
+      ],
+      "explanation": "« 働きません。 » signifie : Je ne travaille pas. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a8",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne bois pas de café.",
+      "answers": [
+        "コーヒーを飲みません。",
+        "コーヒーをのみません。",
+        "私はコーヒーを飲みません。",
+        "私はコーヒーをのみません。",
+        "わたしはコーヒーを飲みません。",
+        "わたしはコーヒーをのみません。"
+      ],
+      "explanation": "« コーヒーを飲みません。 » signifie : Je ne bois pas de café. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a9",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne vais pas au parc.",
+      "answers": [
+        "公園に行きません。",
+        "こうえんにいきません。",
+        "公園へ行きません。",
+        "私は公園に行きません。",
+        "私はこうえんにいきません。",
+        "私は公園へ行きません。",
+        "わたしは公園に行きません。",
+        "わたしはこうえんにいきません。",
+        "わたしは公園へ行きません。"
+      ],
+      "explanation": "« 公園に行きません。 » signifie : Je ne vais pas au parc. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a10",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne lis pas le journal.",
+      "answers": [
+        "新聞を読みません。",
+        "しんぶんをよみません。",
+        "私は新聞を読みません。",
+        "私はしんぶんをよみません。",
+        "わたしは新聞を読みません。",
+        "わたしはしんぶんをよみません。"
+      ],
+      "explanation": "« 新聞を読みません。 » signifie : Je ne lis pas le journal. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne me couche pas à neuf heures.",
+      "answers": [
+        "九時に寝ません。",
+        "9時に寝ません。",
+        "くじにねません。",
+        "私は九時に寝ません。",
+        "私は9時に寝ません。",
+        "私はくじにねません。",
+        "わたしは九時に寝ません。",
+        "わたしは9時に寝ません。",
+        "わたしはくじにねません。",
+        "９時に寝ません。",
+        "私は９時に寝ません。",
+        "わたしは９時に寝ません。"
+      ],
+      "explanation": "« 九時に寝ません。 » signifie : Je ne me couche pas à neuf heures. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne regarde pas la télévision.",
+      "answers": [
+        "テレビを見ません。",
+        "テレビをみません。",
+        "私はテレビを見ません。",
+        "私はテレビをみません。",
+        "わたしはテレビを見ません。",
+        "わたしはテレビをみません。"
+      ],
+      "explanation": "« テレビを見ません。 » signifie : Je ne regarde pas la télévision. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : À quelle heure vous levez-vous ?",
+      "answers": [
+        "何時に起きますか。",
+        "なんじにおきますか。"
+      ],
+      "explanation": "« 何時に起きますか。 » signifie : À quelle heure vous levez-vous ? La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Vous travaillez le dimanche ?",
+      "answers": [
+        "日曜日は働きますか。",
+        "にちようびははたらきますか。",
+        "日曜日に働きますか。"
+      ],
+      "explanation": "« 日曜日は働きますか。 » signifie : Vous travaillez le dimanche ? La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Que faites-vous le soir ?",
+      "answers": [
+        "夜は何をしますか。",
+        "よるはなにをしますか。"
+      ],
+      "explanation": "« 夜は何をしますか。 » signifie : Que faites-vous le soir ? La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Vous venez demain ?",
+      "answers": [
+        "明日来ますか。",
+        "あしたきますか。",
+        "明日きますか。"
+      ],
+      "explanation": "« 明日来ますか。 » signifie : Vous venez demain ? La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : J’étudie à la maison.",
+      "answers": [
+        "家で勉強します。",
+        "いえでべんきょうします。",
+        "私は家で勉強します。",
+        "私はいえでべんきょうします。",
+        "わたしは家で勉強します。",
+        "わたしはいえでべんきょうします。"
+      ],
+      "explanation": "« 家で勉強します。 » signifie : J’étudie à la maison. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je me promène avec ma mère.",
+      "answers": [
+        "母と散歩します。",
+        "ははとさんぽします。",
+        "私は母と散歩します。",
+        "私はははとさんぽします。",
+        "わたしは母と散歩します。",
+        "わたしはははとさんぽします。"
+      ],
+      "explanation": "« 母と散歩します。 » signifie : Je me promène avec ma mère. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je me lève à sept heures.",
+      "answers": [
+        "七時に起きます。",
+        "7時に起きます。",
+        "しちじにおきます。",
+        "私は七時に起きます。",
+        "私は7時に起きます。",
+        "私はしちじにおきます。",
+        "わたしは七時に起きます。",
+        "わたしは7時に起きます。",
+        "わたしはしちじにおきます。",
+        "７時に起きます。",
+        "私は７時に起きます。",
+        "わたしは７時に起きます。"
+      ],
+      "explanation": "« 七時に起きます。 » signifie : Je me lève à sept heures. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je travaille chaque jour.",
+      "answers": [
+        "毎日働きます。",
+        "まいにちはたらきます。",
+        "私は毎日働きます。",
+        "私はまいにちはたらきます。",
+        "わたしは毎日働きます。",
+        "わたしはまいにちはたらきます。"
+      ],
+      "explanation": "« 毎日働きます。 » signifie : Je travaille chaque jour. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a21",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je lis souvent.",
+      "answers": [
+        "よく読みます。",
+        "よくよみます。",
+        "私はよく読みます。",
+        "私はよくよみます。",
+        "わたしはよく読みます。",
+        "わたしはよくよみます。"
+      ],
+      "explanation": "« よく読みます。 » signifie : Je lis souvent. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a22",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je me repose parfois.",
+      "answers": [
+        "ときどき休みます。",
+        "ときどきやすみます。",
+        "私はときどき休みます。",
+        "私はときどきやすみます。",
+        "わたしはときどき休みます。",
+        "わたしはときどきやすみます。"
+      ],
+      "explanation": "« ときどき休みます。 » signifie : Je me repose parfois. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a23",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne regarde pas beaucoup la télévision.",
+      "answers": [
+        "あまりテレビを見ません。",
+        "あまりテレビをみません。",
+        "私はあまりテレビを見ません。",
+        "私はあまりテレビをみません。",
+        "わたしはあまりテレビを見ません。",
+        "わたしはあまりテレビをみません。"
+      ],
+      "explanation": "« あまりテレビを見ません。 » signifie : Je ne regarde pas beaucoup la télévision. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a24",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne bois pas du tout de café.",
+      "answers": [
+        "全然コーヒーを飲みません。",
+        "ぜんぜんコーヒーをのみません。",
+        "私は全然コーヒーを飲みません。",
+        "私はぜんぜんコーヒーをのみません。",
+        "わたしは全然コーヒーを飲みません。",
+        "わたしはぜんぜんコーヒーをのみません。"
+      ],
+      "explanation": "« 全然コーヒーを飲みません。 » signifie : Je ne bois pas du tout de café. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a25",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ま",
+      "answers": [
+        "ma"
+      ],
+      "explanation": "Lecture : ma",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a26",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : み",
+      "answers": [
+        "mi"
+      ],
+      "explanation": "Lecture : mi",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a27",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : む",
+      "answers": [
+        "mu"
+      ],
+      "explanation": "Lecture : mu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a28",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : め",
+      "answers": [
+        "me"
+      ],
+      "explanation": "Lecture : me",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a29",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : も",
+      "answers": [
+        "mo"
+      ],
+      "explanation": "Lecture : mo",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a30",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : や",
+      "answers": [
+        "ya"
+      ],
+      "explanation": "Lecture : ya",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ゆ",
+      "answers": [
+        "yu"
+      ],
+      "explanation": "Lecture : yu",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : よ",
+      "answers": [
+        "yo"
+      ],
+      "explanation": "Lecture : yo",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a33",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ら",
+      "answers": [
+        "ra"
+      ],
+      "explanation": "Lecture : ra",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a34",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : り",
+      "answers": [
+        "ri"
+      ],
+      "explanation": "Lecture : ri",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a35",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : る",
+      "answers": [
+        "ru"
+      ],
+      "explanation": "Lecture : ru",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a36",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : れ",
+      "answers": [
+        "re"
+      ],
+      "explanation": "Lecture : re",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a37",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ろ",
+      "answers": [
+        "ro"
+      ],
+      "explanation": "Lecture : ro",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a38",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : わ",
+      "answers": [
+        "wa"
+      ],
+      "explanation": "Lecture : wa",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a39",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : を",
+      "answers": [
+        "wo",
+        "o"
+      ],
+      "explanation": "Lecture : wo ; la particule se prononce o.",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a40",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris la lecture en lettres latines : ん",
+      "answers": [
+        "n"
+      ],
+      "explanation": "Lecture : n",
+      "correctionPolicy": {
+        "objective": "script"
+      }
+    },
+    {
+      "id": "ja3-a41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je mange du pain.",
+      "answers": [
+        "パンを食べます。",
+        "パンをたべます。",
+        "私はパンを食べます。",
+        "私はパンをたべます。",
+        "わたしはパンを食べます。",
+        "わたしはパンをたべます。"
+      ],
+      "explanation": "« パンを食べます。 » signifie : Je mange du pain. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je bois de l’eau.",
+      "answers": [
+        "水を飲みます。",
+        "みずをのみます。",
+        "私は水を飲みます。",
+        "私はみずをのみます。",
+        "わたしは水を飲みます。",
+        "わたしはみずをのみます。"
+      ],
+      "explanation": "« 水を飲みます。 » signifie : Je bois de l’eau. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a43",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je me lève chaque matin.",
+      "answers": [
+        "毎朝起きます。",
+        "まいあさおきます。",
+        "私は毎朝起きます。",
+        "私はまいあさおきます。",
+        "わたしは毎朝起きます。",
+        "わたしはまいあさおきます。"
+      ],
+      "explanation": "« 毎朝起きます。 » signifie : Je me lève chaque matin. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a44",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je mange à la maison.",
+      "answers": [
+        "家で食べます。",
+        "いえでたべます。",
+        "私は家で食べます。",
+        "私はいえでたべます。",
+        "わたしは家で食べます。",
+        "わたしはいえでたべます。"
+      ],
+      "explanation": "« 家で食べます。 » signifie : Je mange à la maison. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a45",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je rentre à six heures du soir.",
+      "answers": [
+        "午後六時に帰ります。",
+        "午後6時に帰ります。",
+        "ごごろくじにかえります。",
+        "私は午後六時に帰ります。",
+        "私は午後6時に帰ります。",
+        "私はごごろくじにかえります。",
+        "わたしは午後六時に帰ります。",
+        "わたしは午後6時に帰ります。",
+        "わたしはごごろくじにかえります。",
+        "午後６時に帰ります。",
+        "私は午後６時に帰ります。",
+        "わたしは午後６時に帰ります。"
+      ],
+      "explanation": "« 午後六時に帰ります。 » signifie : Je rentre à six heures du soir. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a46",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je me promène le samedi.",
+      "answers": [
+        "土曜日は散歩します。",
+        "土曜日に散歩します。",
+        "どようびはさんぽします。",
+        "私は土曜日に散歩します。",
+        "わたしは土曜日に散歩します。"
+      ],
+      "explanation": "« 土曜日は散歩します。 » signifie : Je me promène le samedi. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a47",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je ne travaille pas demain.",
+      "answers": [
+        "明日働きません。",
+        "あしたはたらきません。",
+        "私は明日働きません。",
+        "私はあしたはたらきません。",
+        "わたしは明日働きません。",
+        "わたしはあしたはたらきません。"
+      ],
+      "explanation": "« 明日働きません。 » signifie : Je ne travaille pas demain. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a48",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : J’écoute de la musique le soir.",
+      "answers": [
+        "夜は音楽を聞きます。",
+        "よるはおんがくをききます。",
+        "夜に音楽を聞きます。",
+        "私は夜に音楽を聞きます。",
+        "わたしは夜に音楽を聞きます。"
+      ],
+      "explanation": "« 夜は音楽を聞きます。 » signifie : J’écoute de la musique le soir. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-a49",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure la personne se lève-t-elle ?",
+      "answers": [
+        "À six heures",
+        "6 h",
+        "À 6 h",
+        "６ h",
+        "À ６ h"
+      ],
+      "explanation": "« 毎朝六時に起きます。 » : À six heures.",
+      "audio": "毎朝六時に起きます。"
+    },
+    {
+      "id": "ja3-a50",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où prend-elle son petit-déjeuner ?",
+      "answers": [
+        "À la maison",
+        "Chez elle",
+        "Chez lui"
+      ],
+      "explanation": "« 家で朝ご飯を食べます。 » : À la maison.",
+      "audio": "家で朝ご飯を食べます。"
+    },
+    {
+      "id": "ja3-a51",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel jour se repose-t-elle ?",
+      "answers": [
+        "Dimanche",
+        "Le dimanche"
+      ],
+      "explanation": "« 日曜日は休みます。 » : Dimanche.",
+      "audio": "日曜日は休みます。"
+    },
+    {
+      "id": "ja3-a52",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure rentre-t-elle ?",
+      "answers": [
+        "À 17 h",
+        "À dix-sept heures",
+        "À cinq heures de l’après-midi",
+        "À １７ h"
+      ],
+      "explanation": "« 午後五時に帰ります。 » : À 17 h.",
+      "audio": "午後五時に帰ります。"
+    },
+    {
+      "id": "ja3-a53",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Avec qui se promène-t-elle ?",
+      "answers": [
+        "Avec sa mère",
+        "Sa mère"
+      ],
+      "explanation": "« 母と散歩します。 » : Avec sa mère.",
+      "audio": "母と散歩します。"
+    },
+    {
+      "id": "ja3-a54",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle fréquence lit-elle le journal ?",
+      "answers": [
+        "Souvent"
+      ],
+      "explanation": "« よく新聞を読みます。 » : Souvent.",
+      "audio": "よく新聞を読みます。"
+    },
+    {
+      "id": "ja3-a55",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Regarde-t-elle la télévision ?",
+      "answers": [
+        "Non",
+        "Non, elle ne regarde pas la télévision"
+      ],
+      "explanation": "« テレビを見ません。 » : Non.",
+      "audio": "テレビを見ません。"
+    },
+    {
+      "id": "ja3-a56",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure vient-elle ?",
+      "answers": [
+        "À 9 h",
+        "À neuf heures du matin",
+        "9 h",
+        "À ９ h",
+        "９ h"
+      ],
+      "explanation": "« 午前九時に来ます。 » : À 9 h.",
+      "audio": "午前九時に来ます。"
+    },
+    {
+      "id": "ja3-a57",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où va-t-elle parfois ?",
+      "answers": [
+        "Au parc",
+        "Dans un parc"
+      ],
+      "explanation": "« ときどき公園に行きます。 » : Au parc.",
+      "audio": "ときどき公園に行きます。"
+    },
+    {
+      "id": "ja3-a58",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Qu’écoute-t-elle le soir ?",
+      "answers": [
+        "De la musique",
+        "La musique"
+      ],
+      "explanation": "« 夜は音楽を聞きます。 » : De la musique.",
+      "audio": "夜は音楽を聞きます。"
+    },
+    {
+      "id": "ja3-a59",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je me lève à six heures. Je bois de l’eau.",
+      "answers": [
+        "六時に起きます。水を飲みます。",
+        "六時に起きます。みずをのみます。",
+        "六時に起きます。水をのみます。",
+        "6時に起きます。水を飲みます。",
+        "6時に起きます。みずをのみます。",
+        "6時に起きます。水をのみます。",
+        "ろくじにおきます。水を飲みます。",
+        "ろくじにおきます。みずをのみます。",
+        "ろくじにおきます。水をのみます。",
+        "６時に起きます。水を飲みます。",
+        "６時に起きます。みずをのみます。",
+        "６時に起きます。水をのみます。"
+      ],
+      "explanation": "Modèle : 六時に起きます。水を飲みます。 Chaque phrase est évaluée séparément.",
+      "units": [
+        [
+          "六時に起きます",
+          "6時に起きます",
+          "ろくじにおきます",
+          "６時に起きます"
+        ],
+        [
+          "水を飲みます",
+          "みずをのみます",
+          "水をのみます"
+        ]
+      ]
+    },
+    {
+      "id": "ja3-a60",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je travaille le lundi. Je me repose le dimanche.",
+      "answers": [
+        "月曜日は働きます。日曜日は休みます。",
+        "月曜日は働きます。日曜日に休みます。",
+        "月曜日は働きます。にちようびはやすみます。",
+        "月曜日に働きます。日曜日は休みます。",
+        "月曜日に働きます。日曜日に休みます。",
+        "月曜日に働きます。にちようびはやすみます。",
+        "げつようびははたらきます。日曜日は休みます。",
+        "げつようびははたらきます。日曜日に休みます。",
+        "げつようびははたらきます。にちようびはやすみます。"
+      ],
+      "explanation": "Modèle : 月曜日は働きます。日曜日は休みます。 Chaque phrase est évaluée séparément.",
+      "units": [
+        [
+          "月曜日は働きます",
+          "月曜日に働きます",
+          "げつようびははたらきます"
+        ],
+        [
+          "日曜日は休みます",
+          "日曜日に休みます",
+          "にちようびはやすみます"
+        ]
+      ]
+    },
+    {
+      "id": "ja-A1-3-lab-01",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "食べる : présent poli affirmatif en japonais.",
+      "answers": [
+        "食べます",
+        "たべます"
+      ],
+      "explanation": "Base polie 食べ + ます. La base polie est 食べ ; ajoute ます pour affirmer. Réponse attendue : 食べます."
+    },
+    {
+      "id": "ja-A1-3-lab-02",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "食べる : présent poli négatif en japonais.",
+      "answers": [
+        "食べません",
+        "たべません"
+      ],
+      "explanation": "Base polie 食べ + ません. La base polie est 食べ ; ajoute ません pour nier. Réponse attendue : 食べません."
+    },
+    {
+      "id": "ja-A1-3-lab-03",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "起きる : présent poli affirmatif en japonais.",
+      "answers": [
+        "起きます",
+        "おきます"
+      ],
+      "explanation": "Base polie 起き + ます. La base polie est 起き ; ajoute ます pour affirmer. Réponse attendue : 起きます."
+    },
+    {
+      "id": "ja-A1-3-lab-04",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "起きる : présent poli négatif en japonais.",
+      "answers": [
+        "起きません",
+        "おきません"
+      ],
+      "explanation": "Base polie 起き + ません. La base polie est 起き ; ajoute ません pour nier. Réponse attendue : 起きません."
+    },
+    {
+      "id": "ja-A1-3-lab-05",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "見る : présent poli affirmatif en japonais.",
+      "answers": [
+        "見ます",
+        "みます"
+      ],
+      "explanation": "Base polie 見 + ます. La base polie est 見 ; ajoute ます pour affirmer. Réponse attendue : 見ます."
+    },
+    {
+      "id": "ja-A1-3-lab-06",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "見る : présent poli négatif en japonais.",
+      "answers": [
+        "見ません",
+        "みません"
+      ],
+      "explanation": "Base polie 見 + ません. La base polie est 見 ; ajoute ません pour nier. Réponse attendue : 見ません."
+    },
+    {
+      "id": "ja-A1-3-lab-07",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "飲む : présent poli affirmatif en japonais.",
+      "answers": [
+        "飲みます",
+        "のみます"
+      ],
+      "explanation": "Base polie 飲み + ます. La base polie est 飲み ; ajoute ます pour affirmer. Réponse attendue : 飲みます."
+    },
+    {
+      "id": "ja-A1-3-lab-08",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "飲む : présent poli négatif en japonais.",
+      "answers": [
+        "飲みません",
+        "のみません"
+      ],
+      "explanation": "Base polie 飲み + ません. La base polie est 飲み ; ajoute ません pour nier. Réponse attendue : 飲みません."
+    },
+    {
+      "id": "ja-A1-3-lab-09",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "行く : présent poli affirmatif en japonais.",
+      "answers": [
+        "行きます",
+        "いきます"
+      ],
+      "explanation": "Base polie 行き + ます. La base polie est 行き ; ajoute ます pour affirmer. Réponse attendue : 行きます."
+    },
+    {
+      "id": "ja-A1-3-lab-10",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "行く : présent poli négatif en japonais.",
+      "answers": [
+        "行きません",
+        "いきません"
+      ],
+      "explanation": "Base polie 行き + ません. La base polie est 行き ; ajoute ません pour nier. Réponse attendue : 行きません."
+    },
+    {
+      "id": "ja-A1-3-lab-11",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "帰る : présent poli affirmatif en japonais.",
+      "answers": [
+        "帰ります",
+        "かえります"
+      ],
+      "explanation": "Base polie 帰り + ます. La base polie est 帰り ; ajoute ます pour affirmer. Réponse attendue : 帰ります."
+    },
+    {
+      "id": "ja-A1-3-lab-12",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "帰る : présent poli négatif en japonais.",
+      "answers": [
+        "帰りません",
+        "かえりません"
+      ],
+      "explanation": "Base polie 帰り + ません. La base polie est 帰り ; ajoute ません pour nier. Réponse attendue : 帰りません."
+    },
+    {
+      "id": "ja-A1-3-lab-13",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "読む : présent poli affirmatif en japonais.",
+      "answers": [
+        "読みます",
+        "よみます"
+      ],
+      "explanation": "Base polie 読み + ます. La base polie est 読み ; ajoute ます pour affirmer. Réponse attendue : 読みます."
+    },
+    {
+      "id": "ja-A1-3-lab-14",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "読む : présent poli négatif en japonais.",
+      "answers": [
+        "読みません",
+        "よみません"
+      ],
+      "explanation": "Base polie 読み + ません. La base polie est 読み ; ajoute ません pour nier. Réponse attendue : 読みません."
+    },
+    {
+      "id": "ja-A1-3-lab-15",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "する : présent poli affirmatif en japonais.",
+      "answers": [
+        "します"
+      ],
+      "explanation": "Base polie し + ます. La base polie est し ; ajoute ます pour affirmer. Réponse attendue : します."
+    },
+    {
+      "id": "ja-A1-3-lab-16",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "する : présent poli négatif en japonais.",
+      "answers": [
+        "しません"
+      ],
+      "explanation": "Base polie し + ません. La base polie est し ; ajoute ません pour nier. Réponse attendue : しません."
+    },
+    {
+      "id": "ja-A1-3-lab-17",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "来る : présent poli affirmatif en japonais.",
+      "answers": [
+        "来ます",
+        "きます"
+      ],
+      "explanation": "Base polie 来 + ます. La base polie est 来 ; ajoute ます pour affirmer. Réponse attendue : 来ます."
+    },
+    {
+      "id": "ja-A1-3-lab-18",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "来る : présent poli négatif en japonais.",
+      "answers": [
+        "来ません",
+        "きません"
+      ],
+      "explanation": "Base polie 来 + ません. La base polie est 来 ; ajoute ません pour nier. Réponse attendue : 来ません."
+    },
+    {
+      "id": "ja-A1-3-lab-19",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "働く : présent poli affirmatif en japonais.",
+      "answers": [
+        "働きます",
+        "はたらきます"
+      ],
+      "explanation": "Base polie 働き + ます. La base polie est 働き ; ajoute ます pour affirmer. Réponse attendue : 働きます."
+    },
+    {
+      "id": "ja-A1-3-lab-20",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "働く : présent poli négatif en japonais.",
+      "answers": [
+        "働きません",
+        "はたらきません"
+      ],
+      "explanation": "Base polie 働き + ません. La base polie est 働き ; ajoute ません pour nier. Réponse attendue : 働きません."
+    },
+    {
+      "id": "ja-A1-3-lab-21",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "聞く : présent poli affirmatif en japonais.",
+      "answers": [
+        "聞きます",
+        "ききます"
+      ],
+      "explanation": "Base polie 聞き + ます. La base polie est 聞き ; ajoute ます pour affirmer. Réponse attendue : 聞きます."
+    },
+    {
+      "id": "ja-A1-3-lab-22",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "聞く : présent poli négatif en japonais.",
+      "answers": [
+        "聞きません",
+        "ききません"
+      ],
+      "explanation": "Base polie 聞き + ません. La base polie est 聞き ; ajoute ません pour nier. Réponse attendue : 聞きません."
+    },
+    {
+      "id": "ja-A1-3-lab-23",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "書く : présent poli affirmatif en japonais.",
+      "answers": [
+        "書きます",
+        "かきます"
+      ],
+      "explanation": "Base polie 書き + ます. La base polie est 書き ; ajoute ます pour affirmer. Réponse attendue : 書きます."
+    },
+    {
+      "id": "ja-A1-3-lab-24",
+      "kind": "text",
+      "section": "conjugation",
+      "prompt": "書く : présent poli négatif en japonais.",
+      "answers": [
+        "書きません",
+        "かきません"
+      ],
+      "explanation": "Base polie 書き + ません. La base polie est 書き ; ajoute ません pour nier. Réponse attendue : 書きません."
+    }
+  ],
+  "exam": [
+    {
+      "id": "ja3-e1",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : se coucher",
+      "answers": [
+        "寝ます",
+        "ねます"
+      ],
+      "explanation": "« 寝ます » (ねます) : se coucher"
+    },
+    {
+      "id": "ja3-e2",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : rentrer",
+      "answers": [
+        "帰ります",
+        "かえります"
+      ],
+      "explanation": "帰ります (かえります) signifie rentrer ou retourner chez soi."
+    },
+    {
+      "id": "ja3-e3",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : le déjeuner",
+      "answers": [
+        "昼ご飯",
+        "ひるごはん",
+        "昼ごはん"
+      ],
+      "explanation": "« 昼ご飯 » (ひるごはん) : le déjeuner"
+    },
+    {
+      "id": "ja3-e4",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : chaque soir",
+      "answers": [
+        "毎晩",
+        "まいばん"
+      ],
+      "explanation": "« 毎晩 » (まいばん) : chaque soir"
+    },
+    {
+      "id": "ja3-e5",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en japonais : le parc",
+      "answers": [
+        "公園",
+        "こうえん"
+      ],
+      "explanation": "« 公園 » (こうえん) : le parc"
+    },
+    {
+      "id": "ja3-e6",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 月曜日",
+      "answers": [
+        "lundi"
+      ],
+      "explanation": "« 月曜日 » (げつようび) : lundi"
+    },
+    {
+      "id": "ja3-e7",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 土曜日",
+      "answers": [
+        "samedi"
+      ],
+      "explanation": "« 土曜日 » (どようび) : samedi"
+    },
+    {
+      "id": "ja3-e8",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : よく",
+      "answers": [
+        "souvent"
+      ],
+      "explanation": "« よく » (よく) : souvent"
+    },
+    {
+      "id": "ja3-e9",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 音楽",
+      "answers": [
+        "la musique",
+        "musique"
+      ],
+      "explanation": "« 音楽 » (おんがく) : la musique"
+    },
+    {
+      "id": "ja3-e10",
+      "section": "vocabulary",
+      "kind": "text",
+      "prompt": "Traduis en français : 新聞",
+      "answers": [
+        "le journal",
+        "journal"
+      ],
+      "explanation": "« 新聞 » (しんぶん) : le journal"
+    },
+    {
+      "id": "ja3-e11",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je bois du thé.",
+      "answers": [
+        "お茶を飲みます。",
+        "おちゃをのみます。",
+        "お茶をのみます。",
+        "私はお茶を飲みます。",
+        "私はおちゃをのみます。",
+        "私はお茶をのみます。",
+        "わたしはお茶を飲みます。",
+        "わたしはおちゃをのみます。",
+        "わたしはお茶をのみます。",
+        "おちゃを飲みます。",
+        "私はおちゃを飲みます。",
+        "わたしはおちゃを飲みます。"
+      ],
+      "explanation": "を marque le thé comme objet de 飲みます, forme polie de boire. Réponse de référence : お茶を飲みます。."
+    },
+    {
+      "id": "ja3-e12",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne mange pas à la maison.",
+      "answers": [
+        "家で食べません。",
+        "いえでたべません。",
+        "家でたべません。",
+        "私は家で食べません。",
+        "私はいえでたべません。",
+        "私は家でたべません。",
+        "わたしは家で食べません。",
+        "わたしはいえでたべません。",
+        "わたしは家でたべません。"
+      ],
+      "explanation": "で indique le lieu de l’action ; 食べません est la négation polie de manger. Réponse de référence : 家で食べません。."
+    },
+    {
+      "id": "ja3-e13",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je vais au parc.",
+      "answers": [
+        "公園に行きます。",
+        "公園へ行きます。",
+        "こうえんにいきます。",
+        "こうえんへいきます。",
+        "私は公園に行きます。",
+        "私は公園へ行きます。",
+        "私はこうえんにいきます。",
+        "私はこうえんへいきます。",
+        "わたしは公園に行きます。",
+        "わたしは公園へ行きます。",
+        "わたしはこうえんにいきます。",
+        "わたしはこうえんへいきます。",
+        "公園にいきます。",
+        "こうえんに行きます。"
+      ],
+      "explanation": "に indique la destination ; 行きます est la forme polie de aller. Réponse de référence : 公園に行きます。."
+    },
+    {
+      "id": "ja3-e14",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je rentre à huit heures.",
+      "answers": [
+        "八時に帰ります。",
+        "8時に帰ります。",
+        "はちじにかえります。",
+        "八時にかえります。",
+        "私は八時に帰ります。",
+        "私は8時に帰ります。",
+        "私ははちじにかえります。",
+        "私は八時にかえります。",
+        "わたしは八時に帰ります。",
+        "わたしは8時に帰ります。",
+        "わたしははちじにかえります。",
+        "わたしは八時にかえります。",
+        "８時に帰ります。",
+        "私は８時に帰ります。",
+        "わたしは８時に帰ります。"
+      ],
+      "explanation": "に marque l’heure précise ; 帰ります signifie rentrer. Réponse de référence : 八時に帰ります。."
+    },
+    {
+      "id": "ja3-e15",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Vous lisez le journal ?",
+      "answers": [
+        "新聞を読みますか。",
+        "しんぶんをよみますか。",
+        "新聞をよみますか。"
+      ],
+      "explanation": "を marque le journal comme objet ; か transforme la phrase polie en question. Réponse de référence : 新聞を読みますか。."
+    },
+    {
+      "id": "ja3-e16",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne viens pas aujourd’hui.",
+      "answers": [
+        "今日来ません。",
+        "きょうきません。",
+        "今日は来ません。",
+        "今日はきません。",
+        "私は今日来ません。",
+        "私はきょうきません。",
+        "わたしは今日来ません。",
+        "わたしはきょうきません。",
+        "今日きません。",
+        "きょう来ません。"
+      ],
+      "explanation": "来ません est la négation polie irrégulière de 来る ; 今日 situe l’action aujourd’hui. Réponse de référence : 今日来ません。."
+    },
+    {
+      "id": "ja3-e17",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je me promène avec mon père.",
+      "answers": [
+        "父と散歩します。",
+        "ちちとさんぽします。",
+        "父とさんぽします。",
+        "私は父と散歩します。",
+        "私はちちとさんぽします。",
+        "私は父とさんぽします。",
+        "わたしは父と散歩します。",
+        "わたしはちちとさんぽします。",
+        "わたしは父とさんぽします。"
+      ],
+      "explanation": "と indique ici la personne qui accompagne ; 散歩します signifie se promener. Réponse de référence : 父と散歩します。."
+    },
+    {
+      "id": "ja3-e18",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je mange chaque matin.",
+      "answers": [
+        "毎朝食べます。",
+        "まいあさたべます。",
+        "毎朝たべます。",
+        "私は毎朝食べます。",
+        "私はまいあさたべます。",
+        "私は毎朝たべます。",
+        "わたしは毎朝食べます。",
+        "わたしはまいあさたべます。",
+        "わたしは毎朝たべます。"
+      ],
+      "explanation": "毎朝 exprime une fréquence et ne nécessite pas に ici. Réponse de référence : 毎朝食べます。."
+    },
+    {
+      "id": "ja3-e19",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je ne lis pas beaucoup.",
+      "answers": [
+        "あまり読みません。",
+        "あまりよみません。",
+        "私はあまり読みません。",
+        "私はあまりよみません。",
+        "わたしはあまり読みません。",
+        "わたしはあまりよみません。"
+      ],
+      "explanation": "あまり avec une forme négative signifie pas beaucoup. Réponse de référence : あまり読みません。."
+    },
+    {
+      "id": "ja3-e20",
+      "section": "grammar",
+      "kind": "text",
+      "prompt": "Traduis en japonais : Je travaille à la maison.",
+      "answers": [
+        "家で働きます。",
+        "いえではたらきます。",
+        "家ではたらきます。",
+        "私は家で働きます。",
+        "私はいえではたらきます。",
+        "私は家ではたらきます。",
+        "わたしは家で働きます。",
+        "わたしはいえではたらきます。",
+        "わたしは家ではたらきます。"
+      ],
+      "explanation": "で marque le lieu de l’action ; 働きます signifie travailler. Réponse de référence : 家で働きます。."
+    },
+    {
+      "id": "ja3-e21",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。\nRéponds en français : À quelle heure Yuki se lève-t-elle ?",
+      "answers": [
+        "À sept heures",
+        "7 h",
+        "À 7 h",
+        "Yuki se lève à sept heures",
+        "7:00",
+        "７ h",
+        "À ７ h",
+        "７:００"
+      ],
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À sept heures. Indice : « 毎朝七時に起きます » — À sept heures."
+    },
+    {
+      "id": "ja3-e22",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。\nRéponds en français : Où prend-elle son petit-déjeuner ?",
+      "answers": [
+        "À la maison",
+        "Chez elle",
+        "Elle mange à la maison"
+      ],
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À la maison. Indice : « 家で朝ご飯を食べます » — À la maison."
+    },
+    {
+      "id": "ja3-e23",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。\nRéponds en français : Où va-t-elle à huit heures ?",
+      "answers": [
+        "À son entreprise",
+        "Au travail",
+        "À l’entreprise"
+      ],
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À son entreprise. Indice : « 八時に会社に行きます » — À son entreprise."
+    },
+    {
+      "id": "ja3-e24",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。\nRéponds en français : À quelle heure rentre-t-elle ?",
+      "answers": [
+        "À 19 h",
+        "19 h",
+        "À dix-neuf heures",
+        "À sept heures du soir",
+        "Elle rentre à 19 h",
+        "À 19 heures",
+        "19:00",
+        "À １９ h",
+        "１９ h",
+        "Elle rentre à １９ h",
+        "À １９ heures",
+        "１９:００"
+      ],
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : À 19 h. Indice : « 午後七時に帰ります » — À 19 h."
+    },
+    {
+      "id": "ja3-e25",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。\nRéponds en français : Que fait-elle le soir ?",
+      "answers": [
+        "Elle lit un livre",
+        "Elle lit",
+        "Elle lit des livres"
+      ],
+      "explanation": "Indice : ゆきさんは毎朝七時に起きます。家で朝ご飯を食べます。八時に会社に行きます。午後七時に帰ります。夜は本を読みます。 — Réponse : Elle lit un livre. Indice : « 夜は本を読みます » — Elle lit un livre."
+    },
+    {
+      "id": "ja3-e26",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。\nRéponds en français : Avec qui Ken va-t-il au parc ?",
+      "answers": [
+        "Avec sa mère",
+        "Sa mère",
+        "Il va au parc avec sa mère"
+      ],
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Avec sa mère. Indice : « 母と公園に行きます » — Avec sa mère."
+    },
+    {
+      "id": "ja3-e27",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。\nRéponds en français : À quelle fréquence se promène-t-il ?",
+      "answers": [
+        "Souvent",
+        "Il se promène souvent"
+      ],
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Souvent. Indice : « よく散歩します » — Souvent."
+    },
+    {
+      "id": "ja3-e28",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。\nRéponds en français : Travaille-t-il le dimanche ?",
+      "answers": [
+        "Non",
+        "Non, il ne travaille pas",
+        "Il ne travaille pas le dimanche"
+      ],
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Non. Indice : « 日曜日は働きません » — Non."
+    },
+    {
+      "id": "ja3-e29",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。\nRéponds en français : Qu’écoute-t-il chez lui ?",
+      "answers": [
+        "De la musique",
+        "La musique",
+        "Il écoute de la musique"
+      ],
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : De la musique. Indice : « 家で音楽を聞きます » — De la musique."
+    },
+    {
+      "id": "ja3-e30",
+      "section": "reading",
+      "kind": "text",
+      "prompt": "けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。\nRéponds en français : Regarde-t-il beaucoup la télévision ?",
+      "answers": [
+        "Non",
+        "Non, pas beaucoup",
+        "Il ne regarde pas beaucoup la télévision"
+      ],
+      "explanation": "Indice : けんさんは土曜日に母と公園に行きます。よく散歩します。日曜日は働きません。家で音楽を聞きます。あまりテレビを見ません。 — Réponse : Non. Indice : « あまりテレビを見ません » — Non."
+    },
+    {
+      "id": "ja3-e31",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je me lève à huit heures. Je lis le journal.",
+      "answers": [
+        "八時に起きます。新聞を読みます。",
+        "八時に起きます。しんぶんをよみます。",
+        "八時に起きます。新聞をよみます。",
+        "八時に起きます。私は新聞を読みます。",
+        "8時に起きます。新聞を読みます。",
+        "8時に起きます。しんぶんをよみます。",
+        "8時に起きます。新聞をよみます。",
+        "8時に起きます。私は新聞を読みます。",
+        "はちじにおきます。新聞を読みます。",
+        "はちじにおきます。しんぶんをよみます。",
+        "はちじにおきます。新聞をよみます。",
+        "はちじにおきます。私は新聞を読みます。",
+        "私は八時に起きます。新聞を読みます。",
+        "私は八時に起きます。しんぶんをよみます。",
+        "私は八時に起きます。新聞をよみます。",
+        "私は八時に起きます。私は新聞を読みます。",
+        "８時に起きます。新聞を読みます。",
+        "８時に起きます。しんぶんをよみます。",
+        "８時に起きます。新聞をよみます。",
+        "８時に起きます。私は新聞を読みます。"
+      ],
+      "explanation": "Modèle : 八時に起きます。新聞を読みます。 Chaque phrase est évaluée séparément.",
+      "units": [
+        [
+          "八時に起きます",
+          "8時に起きます",
+          "はちじにおきます",
+          "私は八時に起きます",
+          "８時に起きます",
+          "８時におきます"
+        ],
+        [
+          "新聞を読みます",
+          "しんぶんをよみます",
+          "新聞をよみます",
+          "私は新聞を読みます"
+        ]
+      ]
+    },
+    {
+      "id": "ja3-e32",
+      "section": "writing",
+      "kind": "text",
+      "prompt": "Écris en japonais : Je ne travaille pas le samedi. Je vais au parc.",
+      "answers": [
+        "土曜日は働きません。公園に行きます。",
+        "土曜日は働きません。公園へ行きます。",
+        "土曜日は働きません。こうえんにいきます。",
+        "土曜日は働きません。こうえんへいきます。",
+        "土曜日に働きません。公園に行きます。",
+        "土曜日に働きません。公園へ行きます。",
+        "土曜日に働きません。こうえんにいきます。",
+        "土曜日に働きません。こうえんへいきます。",
+        "どようびははたらきません。公園に行きます。",
+        "どようびははたらきません。公園へ行きます。",
+        "どようびははたらきません。こうえんにいきます。",
+        "どようびははたらきません。こうえんへいきます。",
+        "土曜日ははたらきません。公園に行きます。",
+        "土曜日ははたらきません。公園へ行きます。",
+        "土曜日ははたらきません。こうえんにいきます。",
+        "土曜日ははたらきません。こうえんへいきます。"
+      ],
+      "explanation": "Modèle : 土曜日は働きません。公園に行きます。 Chaque phrase est évaluée séparément.",
+      "units": [
+        [
+          "土曜日は働きません",
+          "土曜日に働きません",
+          "どようびははたらきません",
+          "土曜日ははたらきません"
+        ],
+        [
+          "公園に行きます",
+          "公園へ行きます",
+          "こうえんにいきます",
+          "こうえんへいきます"
+        ]
+      ]
+    },
+    {
+      "id": "ja3-e33",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure la personne dîne-t-elle ?",
+      "answers": [
+        "À 20 h",
+        "20 h",
+        "À vingt heures",
+        "À huit heures du soir",
+        "Elle dîne à 20 h",
+        "À 20 heures",
+        "À ２０ h",
+        "２０ h",
+        "Elle dîne à ２０ h",
+        "À ２０ heures"
+      ],
+      "explanation": "Dans l’extrait « 午後八時に晩ご飯を食べます。 », repère l’information demandée. Réponse : À 20 h.",
+      "audio": "午後八時に晩ご飯を食べます。"
+    },
+    {
+      "id": "ja3-e34",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Quel jour se promène-t-elle avec sa mère ?",
+      "answers": [
+        "Vendredi",
+        "Le vendredi"
+      ],
+      "explanation": "Dans l’extrait « 金曜日に母と散歩します。 », repère l’information demandée. Réponse : Vendredi.",
+      "audio": "金曜日に母と散歩します。"
+    },
+    {
+      "id": "ja3-e35",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle fréquence lit-elle le journal ?",
+      "answers": [
+        "Chaque soir",
+        "Tous les soirs"
+      ],
+      "explanation": "Dans l’extrait « 毎晩新聞を読みます。 », repère l’information demandée. Réponse : Chaque soir.",
+      "audio": "毎晩新聞を読みます。"
+    },
+    {
+      "id": "ja3-e36",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : Où boit-elle de l’eau ?",
+      "answers": [
+        "À la gare",
+        "Dans la gare"
+      ],
+      "explanation": "Dans l’extrait « 駅で水を飲みます。 », repère l’information demandée. Réponse : À la gare.",
+      "audio": "駅で水を飲みます。"
+    },
+    {
+      "id": "ja3-e37",
+      "section": "listening",
+      "kind": "listen",
+      "prompt": "Réponds en français : À quelle heure vient-elle ?",
+      "answers": [
+        "À 10 h 30",
+        "10 h 30",
+        "À dix heures et demie du matin",
+        "10h30",
+        "À １０ h ３０",
+        "１０ h ３０",
+        "１０h３０"
+      ],
+      "explanation": "Dans l’extrait « 午前十時半に来ます。 », repère l’information demandée. Réponse : À 10 h 30.",
+      "audio": "午前十時半に来ます。"
+    },
+    {
+      "id": "ja3-e38",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je prends mon petit-déjeuner à sept heures.",
+      "answers": [
+        "七時に朝ご飯を食べます。",
+        "7時に朝ご飯を食べます。",
+        "しちじにあさごはんをたべます。",
+        "私は七時に朝ご飯を食べます。",
+        "私は7時に朝ご飯を食べます。",
+        "私はしちじにあさごはんをたべます。",
+        "わたしは七時に朝ご飯を食べます。",
+        "わたしは7時に朝ご飯を食べます。",
+        "わたしはしちじにあさごはんをたべます。",
+        "７時に朝ご飯を食べます。",
+        "私は７時に朝ご飯を食べます。",
+        "わたしは７時に朝ご飯を食べます。",
+        "七時に朝ごはんを食べます。",
+        "7時に朝ごはんを食べます。",
+        "私は七時に朝ごはんを食べます。",
+        "私は7時に朝ごはんを食べます。",
+        "わたしは七時に朝ごはんを食べます。",
+        "わたしは7時に朝ごはんを食べます。",
+        "７時に朝ごはんを食べます。",
+        "私は７時に朝ごはんを食べます。",
+        "わたしは７時に朝ごはんを食べます。"
+      ],
+      "explanation": "« 七時に朝ご飯を食べます。 » signifie : Je prends mon petit-déjeuner à sept heures. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-e39",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je ne travaille pas le vendredi.",
+      "answers": [
+        "金曜日は働きません。",
+        "金曜日に働きません。",
+        "きんようびははたらきません。",
+        "私は金曜日に働きません。",
+        "わたしは金曜日に働きません。"
+      ],
+      "explanation": "« 金曜日は働きません。 » signifie : Je ne travaille pas le vendredi. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-e40",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je regarde parfois la télévision.",
+      "answers": [
+        "ときどきテレビを見ます。",
+        "ときどきテレビをみます。",
+        "私はときどきテレビを見ます。",
+        "私はときどきテレビをみます。",
+        "わたしはときどきテレビを見ます。",
+        "わたしはときどきテレビをみます。"
+      ],
+      "explanation": "« ときどきテレビを見ます。 » signifie : Je regarde parfois la télévision. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-e41",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : Je vais à la gare.",
+      "answers": [
+        "駅に行きます。",
+        "駅へ行きます。",
+        "えきにいきます。",
+        "えきへいきます。",
+        "私は駅に行きます。",
+        "私は駅へ行きます。",
+        "私はえきにいきます。",
+        "私はえきへいきます。",
+        "わたしは駅に行きます。",
+        "わたしは駅へ行きます。",
+        "わたしはえきにいきます。",
+        "わたしはえきへいきます。"
+      ],
+      "explanation": "« 駅に行きます。 » signifie : Je vais à la gare. La forme polie se termine par ます ou ません ; か marque une question."
+    },
+    {
+      "id": "ja3-e42",
+      "section": "speaking",
+      "kind": "text",
+      "prompt": "Dis en japonais : À quelle heure rentrez-vous ?",
+      "answers": [
+        "何時に帰りますか。",
+        "なんじにかえりますか。",
+        "何時にかえりますか。"
+      ],
+      "explanation": "« 何時に帰りますか。 » signifie : À quelle heure rentrez-vous ? La forme polie se termine par ます ou ません ; か marque une question."
+    }
+  ]
+}

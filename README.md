@@ -8,3 +8,122 @@ LocalStorage reste la source active, clés historiques conservées en production
 
 ## V0.66 — catalogues versionnés
 Importer l'archive update sur develop, conserver le workflow Ubuntu 24.04. `content/manifest.json` liste les langues actives ; les trois catalogues JSON contiennent 216 modules avec identifiants stables, niveau, exemples, contexte et conjugaisons. `src/services/content.js` charge et valide les catalogues et adapte les données au moteur existant. Les trois catalogues sont encore chargés au démarrage pour préserver les accès synchrones ; le service permet un chargement individuel et met en cache les requêtes. Les anciens fichiers JS restent des références de comparaison : ne pas les supprimer. Les secrets et les ressources communes restent partiellement en JS. `schemas/catalog.schema.json` documente le format ; le validateur JS applique les règles spécifiques. Le fournisseur de correction local est un point d'extension non branché sur l'interface, aucune IA distante. Academy n'est pas encore intégrée. `npm test` vérifie la parité exacte avec les références V0.65. Les tests navigateur doivent passer dans GitHub Actions avant fusion. Exporter une sauvegarde V0.61 avant migration, tester en préproduction puis vérifier une restauration. Aucun changement de clés de stockage.
+
+## V0.67 — laboratoire pédagogique
+Nouveau format v2 expérimental dans content/pilot, quatre langues, page pilot.html accessible depuis Accueil. Aucun changement de progression officielle, examens, sauvegardes ou catalogues historiques. Japonais en laboratoire uniquement. Réponses ouvertes non notées. Pas de reconnaissance manuscrite ni de sauvegarde du pilote. Migration des modules historiques à venir.
+
+## V0.68 — examens pilotes
+Le laboratoire propose neuf activités distinctes dans six compétences pour chaque langue. Barème historique 100 points, seuil 80 et minima par compétence. Les productions libres restent non notées, sans autoévaluation. Le résultat partiel porte sur 70 points ; aucune note finale ni réussite ne sont déterminées et aucun résultat ne débloque un module officiel. Les variantes sont déclarées dans les données, les accents latins sont signalés sans accorder de point, les signes japonais ne sont pas assimilés. Pas de reconnaissance vocale ni de sauvegarde des examens pilotes. Les contenus sont des démonstrateurs courts, non des examens A1 complets.
+
+## V0.69
+Module pilote portugais enrichi : 7 leçons, 48 entrées lexicales, 9 verbes, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 productions orales, 2 écrites et 42 questions d’examen. Parcours officiel et sauvegardes inchangés. Productions libres non notées.
+
+## V0.70
+Modules pilotes espagnol et anglais enrichis indépendamment : chacun 7 leçons, 48 entrées lexicales, 6 verbes, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 productions orales, 2 écrites et 42 activités d’examen. Portugais et japonais inchangés. Productions libres non notées, aucun déblocage officiel. 
+
+## V0.71
+Module japonais enrichi dans le laboratoire : 7 leçons, 48 mots, 15 hiragana, 42 activités d’examen. Parcours officiel et sauvegardes inchangés. Écriture manuscrite reportée.
+
+### V0.72
+Laboratoires japonais facultatifs : 46 hiragana, 46 katakana, 5 kanji introductifs, reconnaissance visuelle et audio, dessin Canvas avec modèle et annulation. Ordre des traits schématique pour les cinq kanji uniquement. XP de session non persistants, sans effet sur la progression officielle. Aucun score de tracé ni reconnaissance manuscrite automatique. Audio dépendant des voix du navigateur.
+
+### V0.73
+Pilot answers and exam drafts persist in a separate versioned localStorage key, scoped like historical storage. Japanese laboratory XP persist across reopening. Historical progression is untouched. No official module migration, backup export integration, cross-device sync or handwriting persistence yet. Storage errors are displayed; invalid stored data is not overwritten.
+
+### V0.76
+Révisions locales par activité fermée vérifiée : erreurs et accents à revoir immédiatement, réussites espacées de 1, 3, 7, 14 et 30 jours. Onglet Révisions par module, carnet d’erreurs et sauvegarde isolée. Aucun import des anciennes réponses, aucun changement des examens, XP ou progression officielle. Les réponses de révision ne remplacent pas les brouillons. Export historique non intégré.
+
+### V0.76
+Pilot: individual exercises, shuffled vocabulary (stable within page session), word audio, voice preference, browser speech transcription, accent keys, Japanese vocabulary readings, automatic review refresh on success. Exam scoring and historical progression unchanged. Browser speech depends on platform and may use remote recognition. No automatic pronunciation scoring. Reading aids cover vocabulary, not all Japanese sentences. Linguistic variants expanded selectively, not certified exhaustively. Browser tests updated but not run locally.
+
+## V0.77
+Examen en six étapes, brouillons conservés, résultat partiel inchangé. Parcours professionnel facultatif (4 domaines, 3 activités chacun par langue), choix local indépendant. Productions libres non notées : validation officielle reportée.
+
+## V0.78
+Export schema 3: réponses, XP pilote, révisions et voix inclus dans les snapshots historiques. Import v1/v2 depuis le compte conserve les nouvelles clés. Les écritures pilote relisent le stockage avant modification; pas de verrou transactionnel multi-onglets. Accès complémentaire au module 1 depuis A1 PT/ES/EN, sans changement de validation officielle. Japonais toujours pilote. Pas de migration des réponses historiques ni de fusion des XP.
+
+## V0.79 — Stabilisation intermédiaire
+- Repères culturels dans les quatre pilotes, alphabet portugais audio, phonétique ES/EN et lectures kana des 27 exemples audio japonais.
+- `tests/stabilization.js` vérifie les volumes, les variantes déclarées, les métadonnées audio et l'absence de réussite artificielle des examens.
+- Aucun changement des identifiants d'activité, du schéma de sauvegarde ou des récompenses officielles.
+- Limites : relecture linguistique non exhaustive, correction libre et migration officielle non résolues, concurrence transactionnelle non résolue, tests navigateur et appareils non exécutés localement. Pas de certification 90/100.
+
+## V0.79.1 — audit correctif
+- Relit les réponses sauvegardées avant la notation du pilote ; clavier accentué dans les examens.
+- Révisions des exercices professionnels fermés, fusion des préférences vocales lors des écritures successives, rejet des transcriptions obsolètes et des variantes mal formées.
+- Aucun changement des identifiants, du format de sauvegarde ou du barème.
+- Limites : pas de notation fiable des productions libres, pas de migration officielle ni de récompenses officielles, pas de verrou transactionnel multi-onglets. Relecture linguistique exhaustive et tests physiques non réalisés. Nouveau scénario Playwright à exécuter sur GitHub.
+
+## V0.79.2 — AI-ready (sans IA)
+Le routeur `src/services/correction-router.js` est utilisé par les entraînements pilotes et les examens pilotes. `correctionRequest` expose le contexte existant sans modifier les catalogues. `routeCorrection` conserve les statuts historiques, ajoute la provenance et laisse le score individuel à null; le barème reste dans pilot-exam. Les productions libres restent non notées (manual en entraînement, pending-review en examen). Aucun fournisseur IA, appel réseau supplémentaire, modèle ou dépendance n'est ajouté. Le moteur historique des 216 modules reste inchangé. La future interface asynchrone, la persistance de la provenance et les objectifs spécifiques par activité restent à développer. Le test de parité constitue un corpus technique initial, non un benchmark sémantique annoté par des linguistes.
+
+## V0.79.3
+Examens pilotes guidés sur 100, seuil global 80 %, grammaire 75 %, autres compétences 60 %. Transcription évaluée, prononciation non évaluée. Les 28 questions modifiées ont de nouveaux identifiants suffixés -guided : anciens brouillons conservés mais non réutilisés pour ces nouvelles consignes. Productions libres en entraînement conservées. Aucun déblocage officiel, aucune IA. Variantes explicites, pas de correction sémantique.
+
+## V0.79.4
+Validation persistante du module 1 via le registre pilote existant. PT/ES/EN : progression et récompenses dérivées par le moteur historique. JA : validation seule, module 2 non disponible. Pas de nouvelle animation de récompense. Aucun changement de schéma.
+
+## V0.79.5
+- Chargement par langue/niveau/numéro : `content/<lang>/A1/module-01.json`. Les fichiers `content/pilot` restent des copies de compatibilité, contrôlées par test.
+- Progression générique au sein de A1, clé historique du module 1 conservée. Les transitions inter-niveaux et l'intégration des modules suivants dans Formation restent à implémenter.
+- Productions guidées multi-phrases : crédit proportionnel aux unités correctes, dans l'ordre et avec séparateurs de phrases. Pas de correction sémantique ni de notation de prononciation. Les réponses exactes historiques restent acceptées.
+- Tests navigateur du parcours espagnol actualisés, non exécutés localement. Aucun modèle IA ni dépendance ajoutés.
+
+
+## V0.79.6
+28 compléments pédagogiques, historique des 100 dernières soumissions notées par module, conseils après échec par compétence, interface de correction asynchrone sans IA. Les anciennes validations sont conservées sans inventer de notes. Les soumissions ne sont pas des tentatives indépendantes. Les animations, la progression japonaise complète, la concurrence multi-onglets et la certification linguistique restent ouvertes.
+
+## V0.79.7 — pilote réduit
+Quatre modules 2 sur la famille : 4 leçons, 20 mots, 17 activités et 26 questions chacun. Navigation A1 1–2. Pas de transition A2 ni de parcours japonais au-delà de 2. Examens réutilisant des phrases du cours, pas de validation linguistique indépendante. Les modules 2 nécessitent une certification enrichie du module 1, même si une ancienne validation existe.
+
+## V0.80 — chantier 1 (archive de travail, non release)
+Le manifeste `content/enriched-manifest.js` déclare les huit modules enrichis et leurs prérequis. Les identifiants et clés de certification existants sont conservés. Les transitions entre niveaux sont testées avec des contenus synthétiques, pas avec un parcours A2 réel. Les anciens fichiers `content/pilot/` restent présents pour compatibilité mais ne sont plus nécessaires aux tests ni au précache. La navigation historique et ses validations restent en coexistence avec la certification enrichie. Playwright doit être exécuté sur GitHub ; aucune nouvelle leçon n'est incluse.
+
+### V0.80 — étape 1, nettoyage intermédiaire
+Le manifeste enrichi est la seule source des modules accessibles et de leur validation. Les anciens catalogues JSON/JS et les quatre copies `content/pilot` ont été retirés. `docs/releases/v0.80/REMOVALS.txt` indique les suppressions à reproduire dans Git (un simple upload ne les supprime pas). Les anciens champs de sauvegarde sont conservés sans donner accès aux modules enrichis. Les anciennes récompenses portugaises de parcours sont conservées via leur compteur historique; la conservation exhaustive des anciennes récompenses espagnoles/anglaises n'est pas garantie. Des fonctions historiques et données intégrées restent dans app.js pour éviter une suppression risquée des dépendances de l'avatar; elles ne constituent plus le parcours Formation. Les tests de parité des catalogues retirés sont remplacés par un contrôle de source unique. Tests navigateur à exécuter. Répartition japonaise provisoire 20/30/30/40/40 pour l'affichage des places futures.
+
+### V0.80 — étape 2, lot portugais
+Module A1-02 enrichi : 7 leçons, 48 mots, 24 exercices de grammaire, 18 de conjugaison, 10 d'écoute, 8 d'oral, 2 productions libres, 42 questions d'examen. Nouveaux identifiants d'examen ; anciennes réponses d'examen non réutilisées, certification existante conservée. Tests Node exécutés ; Playwright et relecture indépendante non effectués. Archive intermédiaire, pas une release.
+
+### V0.80 — étape 2, lot ES
+ES A1-02 enrichi : 7 leçons, 48 mots, 3 dialogues, 24 exercices de grammaire, 18 de conjugaison, 10 écoutes, 8 expressions orales, 2 productions libres, 42 questions d’examen. Identifiants d’examen renouvelés ; certifications conservées. Tests Node ajoutés ; Playwright et relecture indépendante restent à réaliser. Archive intermédiaire, pas une release finale.
+
+### V0.80 — lot EN A1-02
+Module famille enrichi : 7 leçons, 48 mots, 62 activités, 42 questions. 23 suites Node.js ; Playwright non exécuté. Relecture indépendante restante.
+
+### V0.80 — étape 2, japonais
+Module JA A1-02 enrichi : 7 leçons, 48 mots, 24 exercices de grammaire, 10 écoute, 8 oral, 15 hiragana et 2 productions libres, 42 questions. Nouveaux identifiants pour les examens. Tests Node exécutés ; Playwright et relecture indépendante non réalisés.
+
+## Audit Core (intermédiaire)
+Voir docs/audits/v0.80/AUDIT-CORE.md. Les contenus restent inchangés.
+
+### V0.80 Audit Core — lot 2
+Voir docs/audits/v0.80/AUDIT-CORE.md et docs/reports/v0.80/QUALITY-REPORT.json. Orthographe : variantes explicitement autorisées. Les avertissements de qualité sont des candidats à la revue, pas des erreurs confirmées. `npm test` régénère le rapport. Version intermédiaire, ne pas déployer.
+
+Core 3 : voir docs/standards/PEDAGOGICAL-STANDARD.md et docs/reports/v0.80/STANDARD-REPORT.json. Version intermédiaire non destinée au déploiement.
+
+Audit ES : voir docs/audits/v0.80/AUDIT-ES.md et docs/reports/v0.80/TEST-REPORT-ES.txt.
+# UX-09 à UX-12
+- Exemples audio compacts, libellés accessibles, traductions françaises alignées dans les huit modules, aides japonaises conservées.
+- Grammaire : règles repliables et exercices accessibles directement.
+- Vocabulaire : intitulés localisés, clés de sauvegarde inchangées.
+- Examen du module : barre de progression par compétence (pas par réponse), barème inchangé.
+- Cache renouvelé. Scénarios navigateur adaptés et ajoutés. Node : 30 suites réussies. Playwright non exécuté : commande test indisponible dans cet environnement. Pas de capture réelle ni validation linguistique indépendante des nouvelles traductions.
+
+Audit EN : voir docs/audits/v0.80/AUDIT-EN.md et docs/reports/v0.80/TEST-REPORT-EN.txt.
+
+UX3 : voir docs/audits/v0.80/AUDIT-UX3.md ; 32 suites Node réussies, navigateur non vérifié.
+
+Audit JA: see docs/audits/v0.80/AUDIT-JA.md; 33 Node suites passed.
+
+UX4 : voir docs/audits/v0.80/AUDIT-UX4.md.
+
+## Stabilisation V0.80
+Voir docs/audits/v0.80/AUDIT-STABILISATION.md et docs/reports/v0.80/TEST-REPORT-STABILISATION.txt.
+
+## V0.80 RC1
+Voir docs/reports/v0.80/RECETTE-RC1.md et docs/reports/v0.80/TEST-REPORT-RC1.txt.
+
+RC2 : module PT A1-03, spécialisation masquée au A1, documentation dans docs/. Voir docs/audits/v0.80/AUDIT-PT3.md.
+
+RC3 : module ES A1-03, voir docs/audits/v0.80/AUDIT-ES3.md et docs/reports/v0.80/TEST-REPORT-ES3.txt.
