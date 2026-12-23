@@ -1525,11 +1525,12 @@
         "I have an aunt. She lives in Manchester.",
         "I’ve got an aunt. She lives in Manchester."
       ],
-      "explanation": "Respecte le sujet et le verbe de chaque phrase.",
+      "explanation": "Respecte le sujet et le verbe de chaque phrase. Have got et have expriment la possession ou le lien familial ; she lives prend -s.",
       "units": [
         [
           "I have an aunt",
-          "I’ve got an aunt"
+          "I’ve got an aunt",
+          "I have got an aunt"
         ],
         [
           "She lives in Manchester"

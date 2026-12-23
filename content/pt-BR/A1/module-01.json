@@ -1347,60 +1347,92 @@
       "audio": "Até logo!"
     },
     {
-      "id": "s0",
-      "kind": "open",
+      "id": "v80-pt1-speaking-1",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Salue le matin.",
-      "reference": "Bom dia!"
+      "prompt": "Dis puis transcris en portugais : Salue quelqu’un le matin.",
+      "answers": [
+        "Bom dia!"
+      ],
+      "explanation": "Bom dia est la salutation du matin."
     },
     {
-      "id": "s1",
-      "kind": "open",
+      "id": "v80-pt1-speaking-2",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Remercie.",
-      "reference": "Obrigado! / Obrigada!"
+      "prompt": "Dis puis transcris en portugais : Remercie quelqu’un.",
+      "answers": [
+        "Obrigado!",
+        "Obrigada!"
+      ],
+      "explanation": "Obrigado ou obrigada selon le genre du locuteur."
     },
     {
-      "id": "s2",
-      "kind": "open",
+      "id": "v80-pt1-speaking-3",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis ton prénom.",
-      "reference": "Meu nome é Ana."
+      "prompt": "Dis puis transcris en portugais : Dis que tu t’appelles Ana.",
+      "answers": [
+        "Meu nome é Ana.",
+        "Eu me chamo Ana.",
+        "Me chamo Ana."
+      ],
+      "explanation": "Meu nome é Ana signifie mon prénom est Ana ; me chamo Ana signifie je m’appelle Ana."
     },
     {
-      "id": "s3",
-      "kind": "open",
+      "id": "v80-pt1-speaking-4",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique ton origine.",
-      "reference": "Sou da França."
+      "prompt": "Dis puis transcris en portugais : Dis que tu viens de France.",
+      "answers": [
+        "Sou da França.",
+        "Eu sou da França."
+      ],
+      "explanation": "Ser de indique l’origine ; de + a devient da."
     },
     {
-      "id": "s4",
-      "kind": "open",
+      "id": "v80-pt1-speaking-5",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique ton domicile.",
-      "reference": "Moro em Paris."
+      "prompt": "Dis puis transcris en portugais : Dis que tu habites à Paris.",
+      "answers": [
+        "Moro em Paris.",
+        "Eu moro em Paris."
+      ],
+      "explanation": "Morar em indique le domicile ; em Paris ne prend pas d’article."
     },
     {
-      "id": "s5",
-      "kind": "open",
+      "id": "v80-pt1-speaking-6",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Parle de ton travail.",
-      "reference": "Trabalho com dados."
+      "prompt": "Dis puis transcris en portugais : Dis que tu travailles dans les données.",
+      "answers": [
+        "Trabalho com dados.",
+        "Eu trabalho com dados."
+      ],
+      "explanation": "Trabalhar com indique le domaine de travail."
     },
     {
-      "id": "s6",
-      "kind": "open",
+      "id": "v80-pt1-speaking-7",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Indique une langue parlée.",
-      "reference": "Falo francês."
+      "prompt": "Dis puis transcris en portugais : Dis que tu parles français.",
+      "answers": [
+        "Falo francês.",
+        "Eu falo francês."
+      ],
+      "explanation": "Falo est la première personne du présent de falar."
     },
     {
-      "id": "s7",
-      "kind": "open",
+      "id": "v80-pt1-speaking-8",
+      "kind": "text",
       "section": "speaking",
-      "prompt": "Dis ce que tu aimes.",
-      "reference": "Gosto de música."
+      "prompt": "Dis puis transcris en portugais : Dis que tu aimes la musique.",
+      "answers": [
+        "Gosto de música.",
+        "Eu gosto de música."
+      ],
+      "explanation": "Gostar se construit avec de devant ce que l’on aime."
     },
     {
       "id": "w0",

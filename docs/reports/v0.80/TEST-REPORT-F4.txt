@@ -1,0 +1,108 @@
+
+> lingua-preview@0.80.0 test
+> node tests/validate.js && node tests/engines.js && node tests/storage.js && node tests/pedagogy.js && node tests/pilot-exam.js && node tests/japanese-writing.js && node tests/pilot-storage.js && node tests/review.js && node tests/pilot-ux.js && node tests/professional.js && node tests/unified-storage.js && node tests/stabilization.js && node tests/audit-791.js && node tests/correction-router.js && node tests/pilot-progression.js && node tests/industrialization.js && node tests/history-796.js && node tests/pilot-797.js && node tests/registry.js && node tests/clean-architecture.js && node tests/pt-module2.js && node tests/es-module2.js && node tests/en-module2.js && node tests/ja-module2.js && node tests/audit-core.js && node tests/quality-core.js && node tests/standard-core.js && node tests/audit-pt.js && node tests/audit-es.js && node tests/ux2.js && node tests/audit-en.js && node tests/ux3.js && node tests/audit-ja.js && node tests/ux4.js && node tests/stabilisation-v80.js && node tests/recette-v80.js && node tests/pt-module3.js && node tests/pt3-rc21.js && node tests/es-module3.js && node tests/en-module3.js && node tests/ja-module3.js && node tests/pt-module4.js && node tests/pt-module5.js && node tests/rc6-audit.js && node tests/es-module4.js && node tests/es-module5.js && node tests/rc7-audit.js && node tests/en-module4.js && node tests/en-module5.js && node tests/rc8-audit.js && node tests/ja-module4.js && node tests/ja-module5.js && node tests/rc9-audit.js && node tests/cumulative.js && node tests/cumulative-original.js && node tests/rc10-audit.js && node tests/rc11-storage.js && node tests/rc11-exam-audit.js && node tests/rc11-variants-b.js && node tests/rc11-comprehension-c.js && node tests/rc11-traceability.js && node tests/v80-final-pt1.js && node tests/v80-f2b.js && node tests/v80-f3.js
+
+Syntaxe et chemins : OK
+Moteurs : 7 corrections, 4 barèmes, 219 états de progression, 30 bornes de niveau, 525 poses, récompenses et cache : OK
+Sauvegardes : compatibilité v1/v2, isolation, validation et réinitialisation OK
+Pédagogie V0.67 : 4 pilotes, modes, validation, corrections fermées et écritures japonaises OK
+V0.79.3 : examens guidés, seuils par compétence et anciens examens ouverts OK
+V0.70 : volumes ES/EN et écoutes indépendantes OK
+V0.71 : japonais, volumes et écoutes indépendantes OK
+Japanese writing: 92 kana, 5 kanji, recognition checks OK
+Pilot storage: persistence, isolation, duplicate XP, corruption and quota OK
+Review tests passed
+V0.76: variants, audio metadata, readings and shuffle OK
+V0.77 : 16 parcours professionnels, exercices et correction locale OK
+Unified storage: roundtrip, validation, sequential tabs, isolation OK
+V0.79 : quatre catalogues, audio, lectures, variantes et absence de validation artificielle OK
+V0.79.1 : rejet des variantes mal formées dans les quatre catalogues
+Correction router: 3958 parity cases, four languages, no AI enabled
+Progression pilote OK
+Industrialisation : chargement, unités, progression A1 et parité des fichiers OK
+Historique, compatibilité sauvegarde et interface async OK
+4 modules 2 : chargement, examen et progression OK
+Manifeste : huit contenus et transitions synthétiques A1–C1 OK
+Sources uniques, accès manifeste et précache OK
+PT A1-02: volumes, 317 réponses acceptées, erreurs et notation partielle OK
+ES A1-02: volumes, 319 réponses acceptées, erreurs et notation partielle OK
+EN A1-02: volumes, 303 réponses acceptées, erreurs et notation partielle OK
+JA A1-02: 447 réponses acceptées, volumes, lecture et notation partielle OK
+Audit Core: 6 positive/negative/scoping triplets, 4 policy/unit checks, 8 reference exams OK
+Core 2: 4 orthography assertions, all declared activity/exam answers, 20 reference exams; 0 review warnings
+Core 3: 20 modules, 0 avertissements de standard, revue manuelle requise
+pt-BR-A1-1 : variantes audit 100/100
+pt-BR-A1-2 : variantes audit 100/100
+es-A1-1 : variantes audit 100/100
+es-A1-2 : variantes audit 100/100
+UX2: alignement des traductions audio des 8 modules OK
+en-A1-1 : variantes audit 100/100, 3 contresens rejetés
+en-A1-2 : variantes audit 100/100, 3 contresens rejetés
+UX3: completion and lossless reading grouping across 8 modules OK
+ja-A1-1 : 5 variantes, 100/100, 3 réponses invalides rejetées
+ja-A1-2 : 8 variantes, 100/100, 3 réponses invalides rejetées
+UX4: conservative ruby and kana inventory OK
+Stabilisation V80 : six palettes, contraste primaire, huit examens équilibrés, grammaire JA et consignes OK
+Recette : 15 variantes contextuelles et 5 contresens contrôlés
+PT A1-03: 369 réponses déclarées acceptées, volumes, contresens, unités et déblocage OK
+RC2.1: 10 variantes indépendantes, 10 contresens, examen 100/100, 6 pronoms × 3, 2 répétitions orales intentionnelles
+ES A1-03: 544 réponses déclarées, 6 variantes et 6 contresens, examen 100/100, volumes et déblocage OK
+EN A1-03: 309 réponses déclarées, 5 variantes et 5 contresens, examen 100/100, volumes et déblocage OK
+EN M3 : 4 variantes supplémentaires, 4 contresens, 6 groupes × 6, 2 reprises orales et 2 textes groupés OK
+JA M3 : 749 réponses déclarées, 4 variantes et 4 contresens, examen 100, déblocage et notation partielle OK
+PT M4 : 416 réponses déclarées, 5 variantes et 5 contresens, examen et déblocage OK
+PT M5 : 401 réponses déclarées, 5 variantes et 5 contresens, examen et déblocage OK
+pt-BR-A1-1 : 54 conjugaisons, variantes 100/100
+pt-BR-A1-2 : 24 conjugaisons, variantes 100/100
+pt-BR-A1-3 : 42 conjugaisons, variantes 100/100
+pt-BR-A1-4 : 36 conjugaisons, variantes 100/100
+pt-BR-A1-5 : 36 conjugaisons, variantes 100/100
+RC6 : 15 variantes, 15 contresens, 9 reprises lexicales exactes
+ES4 : 509 réponses déclarées, 6 variantes et 6 contresens, examen 100/100, volumes et progression OK
+ES5 : 470 réponses déclarées, 6 variantes et 6 contresens, examen 100/100, volumes et progression OK
+es-A1-1 : 42 conjugaisons, variantes 100/100
+es-A1-2 : 21 conjugaisons, variantes 100/100
+es-A1-3 : 63 conjugaisons, variantes 100/100
+es-A1-4 : 49 conjugaisons, variantes 100/100
+es-A1-5 : 42 conjugaisons, variantes 100/100
+RC7 : 15 variantes, 15 contresens, 11 reprises exactes, 217 conjugaisons
+EN4 : 310 réponses déclarées, 6 variantes et 6 contresens, 36 conjugaisons, examen 100/100, progression OK
+EN5 : 335 réponses déclarées, 6 variantes et 6 contresens, 36 conjugaisons, examen 100/100, progression OK
+1 exam-r2 correct incorrect
+1 exam-r3 correct incorrect
+1 exam-r9 correct incorrect
+en-A1-1 : 36 conjugaisons, examen 100/100
+2 v80-er4 correct incorrect
+2 v80-el3 correct incorrect
+2 v80-el4 correct incorrect
+en-A1-2 : 18 conjugaisons, examen 100/100
+3 ex-reading-21 correct incorrect
+3 ex-reading-24 correct incorrect
+3 ex-reading-25 correct incorrect
+en-A1-3 : 36 conjugaisons, examen 100/100
+4 ex-reading-23 correct incorrect
+4 ex-reading-29 incorrect incorrect
+4 ex-listening-34 correct incorrect
+en-A1-4 : 36 conjugaisons, examen 100/100
+5 ex-reading-24 correct incorrect
+5 ex-reading-29 correct incorrect
+5 ex-listening-34 correct incorrect
+en-A1-5 : 36 conjugaisons, examen 100/100
+RC8 : 14 variantes acceptées, 1 précision non attestée refusée, 15 contresens rejetés, 8 reprises, 162 conjugaisons
+JA M4 : 512 réponses déclarées, 6 variantes et 6 contresens, examen 100, déblocage et notation partielle OK
+JA M5 : 478 réponses déclarées, 6 variantes et 6 contresens, examen 100, déblocage et notation partielle OK
+RC9: 19 paires, 96 transformations, 5 examens, 21 reprises OK
+4 bilans de 60 questions : notation, accès, échec et validation OK
+pt-BR: 60 questions, nouvelles consignes/audio, variantes, crédit partiel et seuil grammatical OK
+es: 60 questions, nouvelles consignes/audio, variantes, crédit partiel et seuil grammatical OK
+en: 60 questions, nouvelles consignes/audio, variantes, crédit partiel et seuil grammatical OK
+ja: 60 questions, nouvelles consignes/audio, variantes, crédit partiel et seuil grammatical OK
+32 independent cases, 240 traceability entries, attempt lifecycle and revision fallback OK
+RC11.1: stale tabs, atomic quota failure, reward, immutable snapshot, malformed backup, isolation OK
+1080 questions, 2809 réponses déclarées, 24 examens de référence, 32 variantes lexicales ciblées
+55 variantes ciblées acceptées, 12 contresens rejetés
+19 variantes de compréhension, 2 variantes de rédaction, 5 contresens rejetés
+1080 références synchronisées, 260 questions lexicales avec indices, variantes cumulatives validées
+PT1 oral: 8 guided tasks, 8 positive and 8 negative cases; free writing preserved
+F2b: 11 positive cases and 11 partial-credit controls passed
+F3: 24 completed exams, 24 unique rewards, legacy data preserved, backup roundtrip and environment isolation OK

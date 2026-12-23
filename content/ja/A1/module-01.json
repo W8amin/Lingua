@@ -1910,11 +1910,12 @@
         "私はケンです。日本じんです。会社員です。",
         "私はケンです。日本じんです。かいしゃいんです。"
       ],
-      "explanation": "Réponse attendue : ケンです。日本人です。会社員です。",
+      "explanation": "Réponse attendue : ケンです。日本人です。会社員です。 私 et わたし représentent le même pronom ; は marque le thème.",
       "units": [
         [
           "ケンです",
-          "私はケンです"
+          "私はケンです",
+          "わたしはケンです"
         ],
         [
           "日本人です",

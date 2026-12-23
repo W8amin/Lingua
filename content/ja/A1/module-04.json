@@ -2147,12 +2147,12 @@
       "id": "ja4-e31",
       "section": "writing",
       "kind": "text",
-      "prompt": "Écris en japonais : J’adore le poisson. Je prends des ramen.",
+      "prompt": "Écris en japonais : J’adore le poisson. Au restaurant, je choisis des ramen.",
       "answers": [
         "魚が大好きです。ラーメンにします。",
         "さかながだいすきです。ラーメンにします。"
       ],
-      "explanation": "Chaque phrase est évaluée séparément. Modèle : 魚が大好きです。ラーメンにします。",
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 魚が大好きです。ラーメンにします。 にします exprime le choix lors de la commande ; を食べます signifie manger.",
       "units": [
         [
           "魚が大好きです",

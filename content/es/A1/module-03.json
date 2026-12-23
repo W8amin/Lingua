@@ -2402,12 +2402,14 @@
       "answers": [
         "Me levanto a las nueve. Leo por la tarde."
       ],
-      "explanation": "Deux phrases : respecte le sujet, la fréquence ou le moment et la négation éventuelle.",
+      "explanation": "Deux phrases : respecte le sujet, la fréquence ou le moment et la négation éventuelle. A las introduit une heure ; nueve et 9 sont équivalents.",
       "units": [
         [
           "Me levanto a las nueve",
           "Yo me levanto a las nueve",
-          "Me levanto a las nueve horas"
+          "Me levanto a las nueve horas",
+          "Me levanto a las 9",
+          "Yo me levanto a las 9"
         ],
         [
           "Leo por la tarde",

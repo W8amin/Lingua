@@ -1895,13 +1895,17 @@
         "Acordo às oito horas. Trabalho à tarde.",
         "Eu acordo às oito horas. Eu trabalho à tarde."
       ],
-      "explanation": "Acordo + às oito ; trabalho + à tarde.",
+      "explanation": "Acordo + às oito ; trabalho + à tarde. Às introduit l’heure ; oito et 8 sont équivalents.",
       "units": [
         [
           "Acordo às oito horas",
           "Eu acordo às oito horas",
           "Acordo às oito",
-          "Eu acordo às oito"
+          "Eu acordo às oito",
+          "Acordo às 8 horas",
+          "Eu acordo às 8 horas",
+          "Acordo às 8",
+          "Eu acordo às 8"
         ],
         [
           "Trabalho à tarde",

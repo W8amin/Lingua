@@ -1757,14 +1757,15 @@
       "answers": [
         "I'd like a sandwich. I pay by card."
       ],
-      "explanation": "Réponse de référence : I'd like a sandwich. I pay by card. Would like exprime un souhait poli ; any est courant dans les questions de quantité. Vérifie les deux phrases séparément.",
+      "explanation": "Réponse de référence : I'd like a sandwich. I pay by card. Would like exprime un souhait poli ; any est courant dans les questions de quantité. Vérifie les deux phrases séparément. Pay by card et pay with a card indiquent le moyen de paiement.",
       "units": [
         [
           "I'd like a sandwich",
           "I would like a sandwich"
         ],
         [
-          "I pay by card"
+          "I pay by card",
+          "I pay with a card"
         ]
       ]
     },

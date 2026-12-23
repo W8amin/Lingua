@@ -2136,12 +2136,14 @@
         "電車で京都へ行きます。駅で降ります。",
         "電車で京都へ行きます。えきでおります。"
       ],
-      "explanation": "Chaque phrase est évaluée séparément. Modèle : 電車で京都に行きます。駅で降ります。",
+      "explanation": "Chaque phrase est évaluée séparément. Modèle : 電車で京都に行きます。駅で降ります。 に ou へ indique la destination et で le moyen de transport ; leur ordre peut varier.",
       "units": [
         [
           "電車で京都に行きます",
           "でんしゃできょうとにいきます",
-          "電車で京都へ行きます"
+          "電車で京都へ行きます",
+          "京都に電車で行きます",
+          "京都へ電車で行きます"
         ],
         [
           "駅で降ります",
