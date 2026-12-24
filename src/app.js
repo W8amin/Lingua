@@ -232,7 +232,7 @@ let set23=setModule;setModule=function(n){for(let h of hiddenPlaces){if(realComp
 let oldNav23=navigate;navigate=function(p){oldNav23(p);if(p==='course')renderLesson23()};renderLesson23();
 
 let characterTab27='cos';let page27='home';
-function characterUI27(){let active=page27==='character';$('character27').classList.toggle('hidden',!active);$('collection').classList.toggle('hidden',!active||characterTab27!=='cos');$('lab').classList.toggle('hidden',!active||characterTab27!=='ani');$('cos27').classList.toggle('active',characterTab27==='cos');$('ani27').classList.toggle('active',characterTab27==='ani')}
+function characterUI27(){let active=page27==='character';$('character27').classList.toggle('hidden',!active);$('collection').classList.toggle('hidden',!active||characterTab27!=='cos');$('lab').classList.toggle('hidden',!active||characterTab27!=='ani');$('cos27').classList.toggle('active',characterTab27==='cos');$('ani27').classList.toggle('active',characterTab27==='ani');$('cos27').setAttribute('aria-pressed',String(characterTab27==='cos'));$('ani27').setAttribute('aria-pressed',String(characterTab27==='ani'))}
 $('cos27').onclick=()=>{characterTab27='cos';characterUI27()};$('ani27').onclick=()=>{characterTab27='ani';characterUI27()};
 let nav27=navigate;navigate=function(p){if(p==='panorama')p='explore';page27=p;document.body.dataset.page27=p;document.body.classList.remove('reaction27');$('home27').classList.toggle('hidden',p!=='home');nav27(p);characterUI27();requestAnimationFrame(resize)};
 let lab27=labOpen;labOpen=function(){lab27();characterUI27()};$('labOpen').onclick=labOpen;
@@ -249,7 +249,8 @@ const starterAni31=new Set(['Repos','Marche','Course']);
 function rewardNames31(){return new Set(pathRewards.slice(0,Math.max(0,legacyRewardCount)).map(a=>a[0].toLowerCase()))}
 function owned31(a){return (a.lang==='Commun'&&starterCos31.has(a.name))||rewardNames31().has(a.name.toLowerCase())&&(a.lang==='Commun'||a.lang==='Brésil')}
 showCollection=function(){let items=collectionData.filter(a=>a.category!=='Animations'&&owned31(a));$('collectionGrid').replaceChildren();$('collectCount').textContent=items.length+' cosmétiques débloqués';for(let a of items){let card=document.createElement('article');let im=document.createElement('img');im.className='collectVisual';im.alt=a.name;im.src=thumbnail(a.name,typeFor(a));card.append(im);let title=document.createElement('b');title.textContent=a.name;card.append(title);let b=document.createElement('button');b.textContent=equipped[equipSlot(a)]?.id===a.id?'Retirer':'Équiper';b.onclick=()=>tryOn(a);card.append(b);if(a.lang==='Commun'&&a.category==='Tenues'){let colors=document.createElement('div');colors.className='swatches36';colors.setAttribute('aria-label','Couleur du vêtement');for(let [name,hex] of [['Noir','#25252b'],['Blanc','#f7f7f5'],['Gris','#8b8d95'],['Bleu','#456f85'],['Vert','#397552'],['Beige','#c8ae89'],['Rouge','#a84648']]){let sw=document.createElement('button');sw.type='button';sw.title=name;sw.setAttribute('aria-label',name);sw.style.setProperty('--swatch',hex);sw.setAttribute('aria-pressed',String((a.color||'#456f85')===hex));sw.onclick=()=>{a.color=hex;for(let el of colors.children)el.setAttribute('aria-pressed',String(el===sw));if(equipped[equipSlot(a)]?.id===a.id)rebuild()};colors.append(sw)}card.append(colors)}$('collectionGrid').append(card)}};
-function animations31(){let rewards=rewardNames31();$('labCatalog').replaceChildren();catalog.forEach((a,i)=>{if(a[1]!=='human'||!starterAni31.has(a[0])&&!rewards.has(a[0].toLowerCase()))return;let b=document.createElement('button');b.textContent=a[0];b.onclick=()=>{animIndex=i;$('animSelect').value=i;labOpen();$('labCatalog').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));view.scrollIntoView({block:'nearest',behavior:'smooth'})};$('labCatalog').append(b)})}
+// Le catalogue reste limité aux récompenses acquises ; la sélection suit le lecteur 3D.
+function animations31(){let rewards=rewardNames31();$('labCatalog').replaceChildren();catalog.forEach((a,i)=>{if(a[1]!=='human'||!starterAni31.has(a[0])&&!rewards.has(a[0].toLowerCase()))return;let b=document.createElement('button');b.textContent=a[0];b.type='button';b.classList.toggle('active',labActive&&animIndex===i);b.setAttribute('aria-pressed',String(labActive&&animIndex===i));b.onclick=()=>{animIndex=i;$('animSelect').value=i;labOpen();$('labPlay').textContent='Ⅱ Pause';view.scrollIntoView({block:'nearest',behavior:'smooth'})};$('labCatalog').append(b)})}
 $('collection').querySelector('h2').textContent='Mes cosmétiques';$('lab').querySelector('h2').textContent='Mes animations';$('lab').querySelector('details').open=true;
 let character31=characterUI27;characterUI27=function(){character31();if(page27==='character'){if(characterTab27==='cos')showCollection();else animations31()}};
 
@@ -282,7 +283,7 @@ const account35=document.createElement('button');account35.className='account35'
 function modal35(){let m=document.createElement('div');m.className='modal35';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');let d=document.createElement('div');d.className='sheet35';m.append(d);document.body.append(m);return [m,d]}
 function elem35(parent,tag,text){let e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
 function button35(parent,text,fn,primary=false){let b=elem35(parent,'button',text);b.onclick=fn;if(primary)b.className='primary35';return b}
-account35.onclick=()=>{let [m,d]=modal35(),i=$('dest').selectedIndex;function draw(){d.replaceChildren();elem35(d,'h2','Mon compte');let sel=elem35(d,'select','');langs32.forEach((v,j)=>{let o=elem35(sel,'option',v);o.value=j});sel.value=i;sel.onchange=()=>{i=+sel.value;draw()};let p={domain:'',job:'',goal:'',time:'3–5 h',level:'A0',...profiles32[i]};function field(label,key,opts){let l=elem35(d,'label',label),n=elem35(l,opts?'select':'input','');if(opts){for(let v of [...new Set([...opts,p[key]])]){let o=elem35(n,'option',v||'Non renseigné');o.value=v}}n.value=p[key];n.oninput=()=>p[key]=n.value}field('Domaine professionnel','domain',['',...Object.keys(domains33)]);field('Métier','job');field('Objectif','goal',['','Voyage','Vie quotidienne','Carrière','Études','Installation à l’étranger']);field('Temps par semaine','time',['1–2 h','3–5 h','5–7 h','8 h et plus']);field('Niveau initial déclaré','level',['A0','A1','A2','B1','B2','C1']);elem35(d,'p','La progression et les examens validés sont conservés.');button35(d,'Enregistrer',()=>{profiles32[i]=p;save32();m.remove();if(page27==='course'&&i===$('dest').selectedIndex){if(screen30==='module')renderLesson23();else course30()}},true);button35(d,'Annuler',()=>m.remove())}draw()};
+account35.onclick=()=>openShellAccount(account35);
 // Additional starter milestone rewards, separate from the cultural map rewards.
 const bonus35={1:[['Casquette','object','Une casquette à équiper et personnaliser dans ton inventaire.'],['Bellingham','animation','Une célébration de victoire, bras ouverts et buste légèrement incliné.']]};
 let names35=rewardNames31;rewardNames31=function(){let n=names35();for(let [k,items] of Object.entries(bonus35))if(+k<=legacyRewardCount)for(let a of items)n.add(a[0].toLowerCase());return n};
@@ -321,8 +322,44 @@ async function import38(file){try{const max=localStorage.indexed?64*1024*1024:50
 async function reset38(){try{if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');await localStorage.snapshotFresh();const expectedRevision=localStorage.revision;if(!confirm('Effacer toute ta progression Língua sur cet appareil ?')||!confirm('Confirmer la réinitialisation ?'))return;restoring38=true;await localStorage.reset({expectedRevision});location.reload()}catch(e){restoring38=false;notice38('Réinitialisation impossible : '+e.message)}}
 /* Restaure une copie de sécurité sans écraser silencieusement une nouvelle révision. */
 async function recover65(key){try{const b=await localStorage.read(key);if(!b)throw Error('Aucune sauvegarde disponible');if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');await localStorage.snapshotFresh();const expectedRevision=localStorage.revision;if(!confirm('Restaurer la sauvegarde du '+b.at+' ?'))return;restoring38=true;await localStorage.restore(b.data,{expectedRevision});location.reload()}catch(e){restoring38=false;notice38('Récupération impossible : '+e.message)}}
-let accountOld38=account35.onclick;account35.onclick=()=>{accountOld38();let d=document.querySelector('.modal35:last-child .sheet35');if(!d)return;attach38(d)};function attach38(d){if(d.querySelector('.backup38'))return;let selector=d.querySelector('select');if(selector&&!selector.dataset.backup38){selector.dataset.backup38='1';let old=selector.onchange;selector.onchange=()=>{old();attach38(d)}}let section=elem35(d,'section','');section.className='backup38';elem35(section,'h3','Sauvegarde et données');let bytes=0;try{bytes=Object.entries(snapshot38()).reduce((n,[k,v])=>n+2*(k.length+v.length),0)}catch{}elem35(section,'p','Stockage estimé : '+(bytes/1024).toFixed(1)+' Kio. '+(localStorage.indexed?'IndexedDB':'LocalStorage')+' · format 3.');button35(section,'Exporter ma progression',export38);if(localStorage.indexed){button35(section,'Exporter les deux sources (diagnostic)',async()=>{const copies=await localStorage.emergencyCopies();if(copies.historical)downloadStorageCopy(copies.historical,'historique');if(copies.indexed)downloadStorageCopy(copies.indexed,'indexeddb');if(failedWrites.size)downloadStorageCopy(Object.fromEntries(failedWrites),'brouillons-non-confirmes');});/* Les versions archivées restent exportables après une réconciliation. */for(const [kind,label] of [['indexed','IndexedDB'],['historical','historique']])button35(section,'Exporter la dernière archive '+label,async()=>{try{const pair=await localStorage.lastReconciliation();if(!pair)throw Error('Aucune réconciliation archivée');downloadStorageCopy(pair[kind].data,'archive-'+kind+'-r'+pair.revision);}catch(e){notice38(e.message)}});}let input=elem35(section,'input','');input.type='file';input.accept='.json,application/json';input.hidden=true;input.onchange=()=>import38(input.files[0]);button35(section,'Restaurer une sauvegarde',()=>input.click());button35(section,'Réinitialiser mes données',reset38);button35(section,'Récupérer la sauvegarde initiale',()=>recover65('initial'));button35(section,'Annuler la dernière restauration ou réinitialisation',()=>recover65('before-restore'));button35(section,'Créer une sauvegarde IndexedDB',async()=>{try{if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');const data=await localStorage.snapshotFresh();await localStorage.checkpoint('manual',data);notice38('Sauvegarde créée')}catch(e){notice38('Sauvegarde impossible : '+e.message)}});button35(section,'Récupérer la sauvegarde manuelle',()=>recover65('manual'));elem35(section,'h3','Donner un retour');let feedback=elem35(section,'textarea','');feedback.placeholder='Décris ton retour ou le problème rencontré';button35(section,'Enregistrer le retour sur cet appareil',async()=>{if(!feedback.value.trim())return;try{let a=JSON.parse(localStorage.getItem('lingua38feedback')||'{"items":[]}');a.items.push({date:new Date().toISOString(),text:feedback.value});if(!await persist('lingua38feedback',JSON.stringify(a)))return;feedback.value='';notice38('Retour enregistré localement. Il n’est pas envoyé automatiquement.')}catch(e){notice38('Enregistrement impossible')}});button35(section,'Copier mes retours',async()=>{try{let a=JSON.parse(localStorage.getItem('lingua38feedback')||'{"items":[]}');let t=a.items.map(x=>x.date+' — '+x.text).join('\n');if(!t){notice38('Aucun retour enregistré');return}await navigator.clipboard.writeText(t);notice38('Retours copiés : partage-les avec le créateur.')}catch{notice38('Copie indisponible : utilise l’export de progression.')}})}
+// Regroupe les actions de sauvegarde existantes sans changer les confirmations ni le format.
+function attach38(d){
+  const section=elem35(d,'section','');section.className='backup38 account82-card';
+  elem35(section,'h3','Sauvegarde et données');
+  let bytes=0;try{bytes=Object.entries(snapshot38()).reduce((n,[k,v])=>n+2*(k.length+v.length),0)}catch{}
+  elem35(section,'p','Stockage estimé : '+(bytes/1024).toFixed(1)+' Kio. '+(localStorage.indexed?'IndexedDB':'LocalStorage')+' · format 3.');
+  const buttons=elem35(section,'div','');buttons.className='account82-actions';
+  button35(buttons,'Exporter ma progression',export38,true);
+  let input=elem35(section,'input','');input.type='file';input.accept='.json,application/json';input.hidden=true;input.onchange=()=>import38(input.files[0]);
+  button35(buttons,'Restaurer une sauvegarde',()=>input.click());
 
+  const recovery=elem35(d,'section','');recovery.className='backup38 account82-card';
+  elem35(recovery,'h3','Copies de sécurité');
+  elem35(recovery,'p','Récupère une copie précédente si tu rencontres un problème. Une confirmation est demandée avant restauration.');
+  const recoveryActions=elem35(recovery,'div','');recoveryActions.className='account82-actions';
+  button35(recoveryActions,'Récupérer la sauvegarde initiale',()=>recover65('initial'));
+  button35(recoveryActions,'Annuler la dernière restauration ou réinitialisation',()=>recover65('before-restore'));
+  button35(recoveryActions,'Créer une sauvegarde IndexedDB',async()=>{try{if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');const data=await localStorage.snapshotFresh();await localStorage.checkpoint('manual',data);notice38('Sauvegarde créée')}catch(e){notice38('Sauvegarde impossible : '+e.message)}});
+  button35(recoveryActions,'Récupérer la sauvegarde manuelle',()=>recover65('manual'));
+  if(localStorage.indexed){
+    const diagnostics=elem35(d,'section','');diagnostics.className='backup38 account82-card';
+    elem35(diagnostics,'h3','Diagnostic et archives');
+    const diagnosticActions=elem35(diagnostics,'div','');diagnosticActions.className='account82-actions';
+    button35(diagnosticActions,'Exporter les deux sources (diagnostic)',async()=>{const copies=await localStorage.emergencyCopies();if(copies.historical)downloadStorageCopy(copies.historical,'historique');if(copies.indexed)downloadStorageCopy(copies.indexed,'indexeddb');if(failedWrites.size)downloadStorageCopy(Object.fromEntries(failedWrites),'brouillons-non-confirmes');});
+    for(const [kind,label] of [['indexed','IndexedDB'],['historical','historique']])button35(diagnosticActions,'Exporter la dernière archive '+label,async()=>{try{const pair=await localStorage.lastReconciliation();if(!pair)throw Error('Aucune réconciliation archivée');downloadStorageCopy(pair[kind].data,'archive-'+kind+'-r'+pair.revision);}catch(e){notice38(e.message)}});
+  }
+  const feedbackSection=elem35(d,'section','');feedbackSection.className='backup38 account82-card';
+  elem35(feedbackSection,'h3','Donner un retour');
+  const feedbackLabel=elem35(feedbackSection,'label','Ton retour');const feedback=elem35(feedbackLabel,'textarea','');
+  feedback.placeholder='Décris ton retour ou le problème rencontré';
+  const feedbackActions=elem35(feedbackSection,'div','');feedbackActions.className='account82-actions';
+  button35(feedbackActions,'Enregistrer le retour sur cet appareil',async()=>{if(!feedback.value.trim())return;try{let a=JSON.parse(localStorage.getItem('lingua38feedback')||'{"items":[]}');a.items.push({date:new Date().toISOString(),text:feedback.value});if(!await persist('lingua38feedback',JSON.stringify(a)))return;feedback.value='';notice38('Retour enregistré localement. Il n’est pas envoyé automatiquement.')}catch(e){notice38('Enregistrement impossible')}});
+  button35(feedbackActions,'Copier mes retours',async()=>{try{let a=JSON.parse(localStorage.getItem('lingua38feedback')||'{"items":[]}');let t=a.items.map(x=>x.date+' — '+x.text).join('\n');if(!t){notice38('Aucun retour enregistré');return}await navigator.clipboard.writeText(t);notice38('Retours copiés : partage-les avec le créateur.')}catch{notice38('Copie indisponible : utilise l’export de progression.')}});
+  const danger=elem35(d,'section','');danger.className='backup38 account82-card account82-danger';
+  elem35(danger,'h3','Réinitialisation');
+  elem35(danger,'p','Cette action efface la progression locale. Exporte une sauvegarde au préalable.');
+  button35(danger,'Réinitialiser mes données',reset38);
+}
 
 const rows39=[["Se présenter", "Identité et présentation", "Je suis étudiant.", "Eu sou estudante.", "Soy estudiante.", "I am a student.", "Nous sommes étudiants.", "Nós somos estudantes.", "Somos estudiantes.", "We are students."], ["La famille", "Possession", "J’ai deux frères.", "Tenho dois irmãos.", "Tengo dos hermanos.", "I have two brothers.", "Elle a une sœur.", "Ela tem uma irmã.", "Ella tiene una hermana.", "She has a sister."], ["La maison", "Localisation", "La clé est sur la table.", "A chave está na mesa.", "La llave está en la mesa.", "The key is on the table.", "Les livres sont dans la chambre.", "Os livros estão no quarto.", "Los libros están en el dormitorio.", "The books are in the bedroom."], ["Les repas", "Expression des goûts", "J’aime le café.", "Gosto de café.", "Me gusta el café.", "I like coffee.", "Nous aimons les fruits.", "Gostamos de frutas.", "Nos gustan las frutas.", "We like fruit."], ["Les achats", "Quantité et prix", "Combien coûte ce livre ?", "Quanto custa este livro?", "¿Cuánto cuesta este libro?", "How much does this book cost?", "Je veux acheter deux pommes.", "Quero comprar duas maçãs.", "Quiero comprar dos manzanas.", "I want to buy two apples."], ["La ville", "Direction et déplacement", "Je vais à la gare.", "Vou à estação.", "Voy a la estación.", "I am going to the station.", "Nous allons au musée.", "Vamos ao museu.", "Vamos al museo.", "We are going to the museum."], ["La journée", "Présent et habitudes", "Je travaille le matin.", "Trabalho de manhã.", "Trabajo por la mañana.", "I work in the morning.", "Elle étudie le soir.", "Ela estuda à noite.", "Ella estudia por la noche.", "She studies in the evening."], ["Le temps", "Heures et rendez-vous", "Le cours commence à neuf heures.", "A aula começa às nove horas.", "La clase empieza a las nueve.", "The class starts at nine.", "La réunion finit à midi.", "A reunião termina ao meio-dia.", "La reunión termina al mediodía.", "The meeting ends at noon."], ["Le travail", "Présent et profession", "Je travaille dans une entreprise.", "Trabalho em uma empresa.", "Trabajo en una empresa.", "I work for a company.", "Nous travaillons en équipe.", "Trabalhamos em equipe.", "Trabajamos en equipo.", "We work as a team."], ["Le budget", "Nombres et dépenses", "Je dépense vingt euros par jour.", "Gasto vinte euros por dia.", "Gasto veinte euros al día.", "I spend twenty euros a day.", "Nous économisons cinquante euros.", "Economizamos cinquenta euros.", "Ahorramos cincuenta euros.", "We save fifty euros."]];
 
@@ -434,26 +471,80 @@ const navigateBeforeShell=navigate;
 navigate=function(p){navigateBeforeShell(p);syncShellView();if(page27==='home')refreshResume82();};
 const characterBeforeShell=characterUI27;
 characterUI27=function(){characterBeforeShell();syncShellView();};
-// Le compte reste la boîte de dialogue réelle jusqu'au lot de refonte du compte.
+// Compte : une seule surface responsive pour le bouton du profil et la navigation commune.
 function openShellAccount(trigger){
   if(document.querySelector('.modal35'))return;
-  account35.click();
-  const dialog=document.querySelector('.modal35:last-child');
-  if(!dialog)return;
+  const [dialog,d]=modal35();
+  dialog.classList.add('account82');
   dialog.setAttribute('aria-label','Mon compte');
-  const heading=dialog.querySelector('h2');
-  if(heading){heading.tabIndex=-1;heading.focus();}
-  // Réutilise Annuler et restaure le focus, sans enregistrer une modification à la fermeture.
+  const top=elem35(d,'div','');top.className='account82-header';
+  const heading=elem35(top,'h2','Mon compte');heading.tabIndex=-1;
+  let saving=false;
+  const cancel=button35(top,'Annuler',()=>{if(!saving)dialog.remove()});
+  const columns=elem35(d,'div','');columns.className='account82-grid';
+  const profile=elem35(columns,'section','');profile.className='account82-card account82-profile';
+  elem35(profile,'h3','Mon profil');
+  const langLabel=elem35(profile,'label','Langue du profil');
+  const selector=elem35(langLabel,'select','');
+  langs32.forEach((v,j)=>{const o=elem35(selector,'option',v);o.value=j});
+  let i=$('dest').selectedIndex;selector.value=i;
+  const fields=elem35(profile,'div','');fields.className='account82-fields';
+  let draft,initial;
+  const status=elem35(profile,'p','');status.className='account82-status';status.setAttribute('role','status');
+  elem35(profile,'p','Les données du profil sont locales. Ta progression et tes examens validés sont conservés.');
+  const save=button35(profile,'Enregistrer',async()=>{
+    if(saving)return;
+    saving=true;cancel.disabled=selector.disabled=save.disabled=true;
+    fields.inert=data.inert=true;status.textContent='Enregistrement…';
+    try{
+      const updated={...profiles32,[i]:draft};
+      if(!await persist('lingua32profiles',JSON.stringify(updated)))throw Error('Sauvegarde non confirmée');
+      profiles32=updated;
+      dialog.remove();
+      if(page27==='course'&&i===$('dest').selectedIndex){if(screen30==='module')renderLesson23();else course30()}
+      if(page27==='home')refreshResume82();
+      notice38('Profil enregistré.');
+    }catch(e){status.textContent='Profil non enregistré. Réessaie. '+e.message;}
+    finally{saving=false;cancel.disabled=selector.disabled=save.disabled=false;fields.inert=data.inert=false;}
+  },true);
+  // Un changement de langue ne modifie pas la langue active de formation ni les preuves d'examen.
+  function draw(){
+    draft={domain:'',job:'',goal:'',time:'3–5 h',level:'A0',...profiles32[i]};
+    initial=JSON.stringify(draft);
+    fields.replaceChildren();status.textContent='';
+    function field(label,key,opts){
+      const l=elem35(fields,'label',label),n=elem35(l,opts?'select':'input','');
+      if(opts)for(const v of [...new Set([...opts,draft[key]])]){const o=elem35(n,'option',v||'Non renseigné');o.value=v;}
+      n.value=draft[key];n.oninput=()=>draft[key]=n.value;
+    }
+    field('Domaine professionnel','domain',['',...Object.keys(domains33)]);
+    field('Métier','job');
+    field('Objectif','goal',['','Voyage','Vie quotidienne','Carrière','Études','Installation à l’étranger']);
+    field('Temps par semaine','time',['1–2 h','3–5 h','5–7 h','8 h et plus']);
+    field('Niveau initial déclaré','level',['A0','A1','A2','B1','B2','C1']);
+  }
+  selector.onchange=()=>{
+    if(JSON.stringify(draft)!==initial&&!confirm('Changer de langue sans enregistrer ces modifications ?')){selector.value=i;return;}
+    i=+selector.value;draw();
+  };
+  draw();
+  const data=elem35(columns,'div','');data.className='account82-data';attach38(data);
+  // L'arrière-plan ne doit pas recevoir le focus pendant l'ouverture du compte.
+  const background=Array.from(document.querySelectorAll('body>header,body>main,body>footer,body>#global-navigation,body>.shell-skip')).map(el=>[el,el.inert]);
+  for(const [el] of background)el.inert=true;
+  setShellCurrent(shellNav,'account');heading.focus();
   dialog.addEventListener('keydown',e=>{
-    if(e.key==='Escape'){const cancel=Array.from(dialog.querySelectorAll('button')).find(b=>b.textContent==='Annuler');if(cancel){e.preventDefault();cancel.click();}}
+    if(e.key==='Escape'){e.preventDefault();if(!saving)cancel.click();return;}
     if(e.key!=='Tab')return;
-    const controls=Array.from(dialog.querySelectorAll('button,input,select,textarea,a[href]')).filter(el=>!el.disabled&&el.getClientRects().length);
-    if(!controls.length)return;
+    const controls=Array.from(dialog.querySelectorAll('button,input,select,textarea,a[href]')).filter(el=>!el.disabled&&!el.closest('[inert]')&&el.getClientRects().length);
+    if(!controls.length){e.preventDefault();return;}
     const first=controls[0],last=controls.at(-1),active=document.activeElement;
     if(e.shiftKey&&(active===first||!controls.includes(active))){e.preventDefault();last.focus();}
     else if(!e.shiftKey&&active===last){e.preventDefault();first.focus();}
   });
-  const observer=new MutationObserver(()=>{if(!dialog.isConnected){observer.disconnect();if(trigger?.isConnected)trigger.focus();}});
+  const observer=new MutationObserver(()=>{
+    if(!dialog.isConnected){observer.disconnect();for(const [el,inert] of background)el.inert=inert;syncShellView();if(trigger?.isConnected)trigger.focus();}
+  });
   observer.observe(document.body,{childList:true});
 }
 function chooseShellView(target,trigger){

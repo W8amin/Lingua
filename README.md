@@ -189,3 +189,10 @@ La candidate statique construit un identifiant de shell SHA-256 à partir des fi
 - Tests automatiques : `npm test` (inclut le contrat de navigation), `npm run test:runtime-exams`, `npm run test:volume` et les tests Playwright existants + `tests/browser/shell-v082b.spec.js`.
 
 Voir `docs/audits/V082-B-responsive-navigation.md` pour la recette et les limites.
+
+## V0.82.E — Mon compte et réglages (0.82.0-alpha.5)
+
+- Refonte responsive du compte réel : profil indépendant par langue, export/import, sauvegardes et récupération, diagnostic develop et actions sensibles. Navigation clavier, focus restitué et confirmation de l'abandon d'un profil modifié.
+- Le message de confirmation du profil attend l'enregistrement effectif. Les formats de sauvegarde et les mécanismes de protection existants restent inchangés.
+- Présentation harmonisée du parcours de personnalisation et des réglages audio ; aucune modification des règles pédagogiques, de la sélection de voix ou des aides japonaises.
+- Develop uniquement. Ne pas publier les artefacts V0.82 dans le workflow V0.81. Voir `docs/audits/V082-E-account.md`.
