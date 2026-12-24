@@ -22,6 +22,28 @@
         "J’ai une sœur.",
         "Ils ont deux enfants.",
         "Nous avons une grande famille."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 188,
+          "kind": "paragraph"
+        },
+        {
+          "start": 188,
+          "end": 354,
+          "kind": "paragraph"
+        },
+        {
+          "start": 355,
+          "end": 538,
+          "kind": "paragraph"
+        },
+        {
+          "start": 538,
+          "end": 628,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -36,6 +58,24 @@
         "Mon oncle habite ici.",
         "Notre grand-mère parle portugais.",
         "Sa sœur travaille."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 183,
+          "kind": "paragraph"
+        },
+        {
+          "start": 183,
+          "end": 371,
+          "kind": "paragraph"
+        },
+        {
+          "start": 373,
+          "end": 518,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -50,6 +90,39 @@
         "J’ai deux sœurs.",
         "Mes parents sont mariés.",
         "Mes tantes sont grandes."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 77,
+          "kind": "paragraph"
+        },
+        {
+          "start": 78,
+          "end": 141,
+          "kind": "paragraph"
+        },
+        {
+          "start": 142,
+          "end": 285,
+          "kind": "paragraph"
+        },
+        {
+          "start": 286,
+          "end": 358,
+          "kind": "paragraph"
+        },
+        {
+          "start": 359,
+          "end": 610,
+          "kind": "paragraph"
+        },
+        {
+          "start": 612,
+          "end": 834,
+          "kind": "section",
+          "label": "Complément de révision"
+        }
       ]
     },
     {
@@ -64,6 +137,18 @@
         "Combien d’enfants as-tu ?",
         "Qui est-elle ?",
         "Non, je n’ai pas de frères et sœurs."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 258,
+          "kind": "paragraph"
+        },
+        {
+          "start": 258,
+          "end": 330,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -78,6 +163,29 @@
         "Salut ! As-tu des frères et sœurs ?",
         "J’ai une sœur. Et toi ?",
         "J’ai deux frères."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 64,
+          "kind": "dialogue"
+        },
+        {
+          "start": 65,
+          "end": 120,
+          "kind": "dialogue"
+        },
+        {
+          "start": 121,
+          "end": 165,
+          "kind": "dialogue"
+        },
+        {
+          "start": 166,
+          "end": 252,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -98,6 +206,34 @@
         "C’est ma tante.",
         "Grand-père",
         "Grand-mère"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 32,
+          "kind": "dialogue"
+        },
+        {
+          "start": 33,
+          "end": 113,
+          "kind": "dialogue"
+        },
+        {
+          "start": 114,
+          "end": 138,
+          "kind": "dialogue"
+        },
+        {
+          "start": 139,
+          "end": 175,
+          "kind": "dialogue"
+        },
+        {
+          "start": 176,
+          "end": 249,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -114,6 +250,44 @@
         "Non, je vis seul.",
         "Ma famille habite à Salvador.",
         "J’ai compris."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 64,
+          "kind": "dialogue"
+        },
+        {
+          "start": 65,
+          "end": 172,
+          "kind": "dialogue"
+        },
+        {
+          "start": 173,
+          "end": 204,
+          "kind": "dialogue"
+        },
+        {
+          "start": 205,
+          "end": 353,
+          "kind": "paragraph"
+        },
+        {
+          "start": 354,
+          "end": 585,
+          "kind": "paragraph"
+        },
+        {
+          "start": 585,
+          "end": 651,
+          "kind": "paragraph"
+        },
+        {
+          "start": 653,
+          "end": 891,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

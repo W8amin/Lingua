@@ -28,7 +28,60 @@
         "Je me lève chaque matin.",
         "Je ne travaille pas le soir.",
         "À quelle heure venez-vous ?"
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 272,
+          "kind": "paragraph"
+        },
+        {
+          "start": 272,
+          "end": 485,
+          "kind": "paragraph"
+        },
+        {
+          "start": 485,
+          "end": 721,
+          "kind": "paragraph"
+        },
+        {
+          "start": 723,
+          "end": 836,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "maiasa okimasu.",
+        "yoru wa hatarakimasen.",
+        "nanji ni kimasu ka."
+      ],
+      "inlineRomaji": {
+        "ます": "masu",
+        "ません": "masen",
+        "私は食べます": "watashi wa tabemasu",
+        "母は食べます": "haha wa tabemasu",
+        "食べる": "taberu",
+        "起きる": "okiru",
+        "る": "ru",
+        "飲む": "nomu",
+        "飲みます": "nomimasu",
+        "行く": "iku",
+        "行きます": "ikimasu",
+        "帰る": "kaeru",
+        "帰ります": "kaerimasu",
+        "する": "suru",
+        "します": "shimasu",
+        "来る": "kuru",
+        "来ます": "kimasu",
+        "きます": "kimasu",
+        "か": "ka",
+        "寝る": "neru",
+        "シャワーを浴びます": "shawā o abimasu",
+        "飲み": "nomi",
+        "し": "shi",
+        "き": "ki"
+      }
     },
     {
       "title": "Les particules et les lieux",
@@ -47,7 +100,61 @@
         "Je lis un livre.",
         "J’étudie à la maison.",
         "Je vais à l’école."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 87,
+          "kind": "paragraph"
+        },
+        {
+          "start": 88,
+          "end": 181,
+          "kind": "paragraph"
+        },
+        {
+          "start": 182,
+          "end": 216,
+          "kind": "paragraph"
+        },
+        {
+          "start": 217,
+          "end": 283,
+          "kind": "paragraph"
+        },
+        {
+          "start": 284,
+          "end": 402,
+          "kind": "paragraph"
+        },
+        {
+          "start": 404,
+          "end": 480,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
+      ],
+      "audioRomaji": [
+        "hon o yomimasu.",
+        "ie de benkyō shimasu.",
+        "gakkō e ikimasu."
+      ],
+      "inlineRomaji": {
+        "を": "o",
+        "本を読みます": "hon o yomimasu",
+        "で": "de",
+        "家で勉強します": "ie de benkyō shimasu",
+        "に": "ni",
+        "へ": "he / e (particule)",
+        "学校に行きます": "gakkō ni ikimasu",
+        "学校へ行きます": "gakkō e ikimasu",
+        "は": "ha / wa (particule)",
+        "家で食べます": "ie de tabemasu",
+        "家に帰ります": "ie ni kaerimasu",
+        "パン": "pan",
+        "六時半": "rokuji han",
+        "ろくじはん": "rokuji han"
+      }
     },
     {
       "title": "Heures et fréquence",
@@ -66,7 +173,119 @@
         "Je me lève à 7 h 30 du matin.",
         "J’étudie chaque jour.",
         "Je ne regarde pas beaucoup la télévision."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 74,
+          "kind": "paragraph"
+        },
+        {
+          "start": 75,
+          "end": 135,
+          "kind": "paragraph"
+        },
+        {
+          "start": 136,
+          "end": 169,
+          "kind": "paragraph"
+        },
+        {
+          "start": 170,
+          "end": 205,
+          "kind": "paragraph"
+        },
+        {
+          "start": 206,
+          "end": 245,
+          "kind": "paragraph"
+        },
+        {
+          "start": 246,
+          "end": 343,
+          "kind": "paragraph"
+        },
+        {
+          "start": 344,
+          "end": 385,
+          "kind": "paragraph"
+        },
+        {
+          "start": 386,
+          "end": 514,
+          "kind": "paragraph"
+        },
+        {
+          "start": 516,
+          "end": 670,
+          "kind": "paragraph"
+        },
+        {
+          "start": 672,
+          "end": 817,
+          "kind": "section",
+          "label": "Complément de révision"
+        }
+      ],
+      "audioRomaji": [
+        "gozen shichiji han ni okimasu.",
+        "mainichi benkyō shimasu.",
+        "amari terebi o mimasen."
+      ],
+      "inlineRomaji": {
+        "時": "ji",
+        "じ": "ji",
+        "四時": "yoji",
+        "よじ": "yoji",
+        "七時": "shichiji",
+        "しちじ": "shichiji",
+        "九時": "kuji",
+        "くじ": "kuji",
+        "半": "han",
+        "はん": "han",
+        "分": "fun",
+        "ふん": "fun",
+        "ぷん": "pun",
+        "五分": "gofun",
+        "ごふん": "gofun",
+        "十分": "juppun",
+        "じゅっぷん": "juppun",
+        "じっぷん": "jippun",
+        "午前": "gozen",
+        "午後": "gogo",
+        "七時に起きます": "shichiji ni okimasu",
+        "毎日": "mainichi",
+        "今日": "kyō",
+        "に": "ni",
+        "よく": "yoku",
+        "ときどき": "tokidoki",
+        "あまり": "amari",
+        "全然": "zenzen",
+        "一分": "ippun",
+        "いっぷん": "ippun",
+        "二分": "nifun",
+        "にふん": "nifun",
+        "三分": "sanpun",
+        "さんぷん": "sanpun",
+        "四分": "yonpun",
+        "よんぷん": "yonpun",
+        "六分": "roppun",
+        "ろっぷん": "roppun",
+        "七分": "nanafun",
+        "ななふん": "nanafun",
+        "八分": "happun",
+        "はっぷん": "happun",
+        "九分": "kyūfun",
+        "きゅうふん": "kyūfun",
+        "今日も働きます": "kyō mo hatarakimasu",
+        "も": "mo",
+        "十二時": "jūniji",
+        "じゅうにじ": "jūniji",
+        "午後十二時": "gogo jūniji",
+        "正午": "shōgo",
+        "しょうご": "shōgo",
+        "十二時に食べます": "jūniji ni tabemasu"
+      }
     },
     {
       "title": "Écritures et rythme",
@@ -85,7 +304,44 @@
         "Je vais à l’école.",
         "Je lis le journal.",
         "Aujourd’hui aussi, je travaille."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 236,
+          "kind": "paragraph"
+        },
+        {
+          "start": 236,
+          "end": 400,
+          "kind": "paragraph"
+        },
+        {
+          "start": 400,
+          "end": 483,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "gakkō ni ikimasu.",
+        "shinbun o yomimasu.",
+        "kyō mo hatarakimasu."
+      ],
+      "inlineRomaji": {
+        "まみむめも": "ma mi mu me mo",
+        "やゆよ": "ya yu yo",
+        "らりるれろ": "ra ri ru re ro",
+        "わをん": "wa o n",
+        "ん": "n",
+        "っ": "petit tsu (consonne doublée)",
+        "がっこう": "gakkō",
+        "が": "ga",
+        "こ": "ko",
+        "う": "u",
+        "ゃゅょ": "petits ya yu yo",
+        "きょ": "kyo",
+        "テレビ": "terebi"
+      }
     },
     {
       "title": "Dialogue 1 — Le matin",
@@ -104,7 +360,48 @@
         "À quelle heure vous levez-vous ?",
         "Je me lève à 6 h 30.",
         "Oui, je mange à la maison."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 13,
+          "kind": "dialogue"
+        },
+        {
+          "start": 14,
+          "end": 27,
+          "kind": "dialogue"
+        },
+        {
+          "start": 28,
+          "end": 42,
+          "kind": "dialogue"
+        },
+        {
+          "start": 43,
+          "end": 57,
+          "kind": "dialogue"
+        },
+        {
+          "start": 58,
+          "end": 251,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "nanji ni okimasu ka.",
+        "rokuji han ni okimasu.",
+        "hai, ie de tabemasu."
+      ],
+      "inlineRomaji": {
+        "何時に起きますか": "nanji ni okimasu ka",
+        "六時半に起きます": "rokuji han ni okimasu",
+        "朝ご飯を食べますか": "asagohan o tabemasu ka",
+        "はい": "hai",
+        "家で食べます": "ie de tabemasu",
+        "朝ご飯": "asagohan",
+        "朝食": "chōshoku"
+      }
     },
     {
       "title": "Dialogue 2 — Après le travail",
@@ -123,7 +420,50 @@
         "Je rentre à 18 h.",
         "Que faites-vous le soir ?",
         "J’écoute de la musique."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 13,
+          "kind": "dialogue"
+        },
+        {
+          "start": 14,
+          "end": 28,
+          "kind": "dialogue"
+        },
+        {
+          "start": 29,
+          "end": 42,
+          "kind": "dialogue"
+        },
+        {
+          "start": 43,
+          "end": 55,
+          "kind": "dialogue"
+        },
+        {
+          "start": 56,
+          "end": 240,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "gogo rokuji ni kaerimasu.",
+        "yoru wa nani o shimasu ka.",
+        "ongaku o kikimasu."
+      ],
+      "inlineRomaji": {
+        "何時に帰りますか": "nanji ni kaerimasu ka",
+        "午後六時に帰ります": "gogo rokuji ni kaerimasu",
+        "夜は何をしますか": "yoru wa nani o shimasu ka",
+        "音楽を聞きます": "ongaku o kikimasu",
+        "何を": "nani o",
+        "なにを": "nani o",
+        "何時": "nanji",
+        "なんじ": "nanji",
+        "帰ります": "kaerimasu"
+      }
     },
     {
       "title": "Dialogue 3 — Le week-end",
@@ -142,7 +482,60 @@
         "Je ne travaille pas le dimanche.",
         "Je vais au parc avec ma mère.",
         "Je me promène souvent."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 14,
+          "kind": "dialogue"
+        },
+        {
+          "start": 15,
+          "end": 39,
+          "kind": "dialogue"
+        },
+        {
+          "start": 40,
+          "end": 53,
+          "kind": "dialogue"
+        },
+        {
+          "start": 54,
+          "end": 69,
+          "kind": "dialogue"
+        },
+        {
+          "start": 70,
+          "end": 300,
+          "kind": "paragraph"
+        },
+        {
+          "start": 300,
+          "end": 366,
+          "kind": "paragraph"
+        },
+        {
+          "start": 368,
+          "end": 606,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
+      ],
+      "audioRomaji": [
+        "nichiyōbi wa hatarakimasen.",
+        "haha to kōen ni ikimasu.",
+        "yoku sanpo shimasu."
+      ],
+      "inlineRomaji": {
+        "日曜日は働きますか": "nichiyōbi wa hatarakimasu ka",
+        "いいえ": "iie",
+        "働きません": "hatarakimasen",
+        "母と公園に行きます": "haha to kōen ni ikimasu",
+        "よく散歩しますか": "yoku sanpo shimasu ka",
+        "はい": "hai",
+        "よく散歩します": "yoku sanpo shimasu",
+        "と": "to"
+      }
     }
   ],
   "vocabulary": [
@@ -156,7 +549,8 @@
       ],
       "frVariants": [
         "se réveiller"
-      ]
+      ],
+      "romaji": "okimasu"
     },
     {
       "id": "v2",
@@ -168,7 +562,8 @@
       ],
       "frVariants": [
         "dormir"
-      ]
+      ],
+      "romaji": "nemasu"
     },
     {
       "id": "v3",
@@ -177,7 +572,8 @@
       "fr": "manger",
       "targetVariants": [
         "たべます"
-      ]
+      ],
+      "romaji": "tabemasu"
     },
     {
       "id": "v4",
@@ -186,7 +582,8 @@
       "fr": "boire",
       "targetVariants": [
         "のみます"
-      ]
+      ],
+      "romaji": "nomimasu"
     },
     {
       "id": "v5",
@@ -195,7 +592,8 @@
       "fr": "aller",
       "targetVariants": [
         "いきます"
-      ]
+      ],
+      "romaji": "ikimasu"
     },
     {
       "id": "v6",
@@ -204,7 +602,8 @@
       "fr": "rentrer",
       "targetVariants": [
         "かえります"
-      ]
+      ],
+      "romaji": "kaerimasu"
     },
     {
       "id": "v7",
@@ -213,7 +612,8 @@
       "fr": "travailler",
       "targetVariants": [
         "はたらきます"
-      ]
+      ],
+      "romaji": "hatarakimasu"
     },
     {
       "id": "v8",
@@ -222,7 +622,8 @@
       "fr": "étudier",
       "targetVariants": [
         "べんきょうします"
-      ]
+      ],
+      "romaji": "benkyō shimasu"
     },
     {
       "id": "v9",
@@ -231,7 +632,8 @@
       "fr": "lire",
       "targetVariants": [
         "よみます"
-      ]
+      ],
+      "romaji": "yomimasu"
     },
     {
       "id": "v10",
@@ -243,7 +645,8 @@
       ],
       "frVariants": [
         "voir"
-      ]
+      ],
+      "romaji": "mimasu"
     },
     {
       "id": "v11",
@@ -255,13 +658,15 @@
       ],
       "frVariants": [
         "entendre"
-      ]
+      ],
+      "romaji": "kikimasu"
     },
     {
       "id": "v12",
       "target": "します",
       "reading": "します",
-      "fr": "faire"
+      "fr": "faire",
+      "romaji": "shimasu"
     },
     {
       "id": "v13",
@@ -270,7 +675,8 @@
       "fr": "venir",
       "targetVariants": [
         "きます"
-      ]
+      ],
+      "romaji": "kimasu"
     },
     {
       "id": "v14",
@@ -279,7 +685,8 @@
       "fr": "se reposer",
       "targetVariants": [
         "やすみます"
-      ]
+      ],
+      "romaji": "yasumimasu"
     },
     {
       "id": "v15",
@@ -288,7 +695,8 @@
       "fr": "se promener",
       "targetVariants": [
         "さんぽします"
-      ]
+      ],
+      "romaji": "sanpo shimasu"
     },
     {
       "id": "v16",
@@ -300,7 +708,8 @@
       ],
       "frVariants": [
         "petit déjeuner"
-      ]
+      ],
+      "romaji": "asagohan"
     },
     {
       "id": "v17",
@@ -312,7 +721,8 @@
       ],
       "frVariants": [
         "déjeuner"
-      ]
+      ],
+      "romaji": "hirugohan"
     },
     {
       "id": "v18",
@@ -324,7 +734,8 @@
       ],
       "frVariants": [
         "dîner"
-      ]
+      ],
+      "romaji": "bangohan"
     },
     {
       "id": "v19",
@@ -336,7 +747,8 @@
       ],
       "frVariants": [
         "midi"
-      ]
+      ],
+      "romaji": "hiru"
     },
     {
       "id": "v20",
@@ -348,7 +760,8 @@
       ],
       "frVariants": [
         "le début de soirée"
-      ]
+      ],
+      "romaji": "yūgata"
     },
     {
       "id": "v21",
@@ -360,7 +773,8 @@
       ],
       "frVariants": [
         "tous les matins"
-      ]
+      ],
+      "romaji": "maiasa"
     },
     {
       "id": "v22",
@@ -372,7 +786,8 @@
       ],
       "frVariants": [
         "tous les jours"
-      ]
+      ],
+      "romaji": "mainichi"
     },
     {
       "id": "v23",
@@ -384,7 +799,8 @@
       ],
       "frVariants": [
         "tous les soirs"
-      ]
+      ],
+      "romaji": "maiban"
     },
     {
       "id": "v24",
@@ -396,7 +812,8 @@
       ],
       "frVariants": [
         "le matin"
-      ]
+      ],
+      "romaji": "gozen"
     },
     {
       "id": "v25",
@@ -408,7 +825,8 @@
       ],
       "frVariants": [
         "l’après-midi"
-      ]
+      ],
+      "romaji": "gogo"
     },
     {
       "id": "v26",
@@ -417,7 +835,8 @@
       "fr": "heure (suffixe)",
       "targetVariants": [
         "じ"
-      ]
+      ],
+      "romaji": "ji"
     },
     {
       "id": "v27",
@@ -426,7 +845,8 @@
       "fr": "minute (suffixe)",
       "targetVariants": [
         "ふん"
-      ]
+      ],
+      "romaji": "fun"
     },
     {
       "id": "v28",
@@ -438,7 +858,8 @@
       ],
       "frVariants": [
         "moitié"
-      ]
+      ],
+      "romaji": "han"
     },
     {
       "id": "v29",
@@ -450,7 +871,8 @@
       ],
       "frVariants": [
         "à quelle heure"
-      ]
+      ],
+      "romaji": "nanji"
     },
     {
       "id": "v30",
@@ -459,7 +881,8 @@
       "fr": "lundi",
       "targetVariants": [
         "げつようび"
-      ]
+      ],
+      "romaji": "getsuyōbi"
     },
     {
       "id": "v31",
@@ -468,7 +891,8 @@
       "fr": "mardi",
       "targetVariants": [
         "かようび"
-      ]
+      ],
+      "romaji": "kayōbi"
     },
     {
       "id": "v32",
@@ -477,7 +901,8 @@
       "fr": "mercredi",
       "targetVariants": [
         "すいようび"
-      ]
+      ],
+      "romaji": "suiyōbi"
     },
     {
       "id": "v33",
@@ -486,7 +911,8 @@
       "fr": "jeudi",
       "targetVariants": [
         "もくようび"
-      ]
+      ],
+      "romaji": "mokuyōbi"
     },
     {
       "id": "v34",
@@ -495,7 +921,8 @@
       "fr": "vendredi",
       "targetVariants": [
         "きんようび"
-      ]
+      ],
+      "romaji": "kinyōbi"
     },
     {
       "id": "v35",
@@ -504,7 +931,8 @@
       "fr": "samedi",
       "targetVariants": [
         "どようび"
-      ]
+      ],
+      "romaji": "doyōbi"
     },
     {
       "id": "v36",
@@ -513,7 +941,8 @@
       "fr": "dimanche",
       "targetVariants": [
         "にちようび"
-      ]
+      ],
+      "romaji": "nichiyōbi"
     },
     {
       "id": "v37",
@@ -525,19 +954,22 @@
       ],
       "frVariants": [
         "week-end"
-      ]
+      ],
+      "romaji": "shūmatsu"
     },
     {
       "id": "v38",
       "target": "いつも",
       "reading": "いつも",
-      "fr": "toujours"
+      "fr": "toujours",
+      "romaji": "itsumo"
     },
     {
       "id": "v39",
       "target": "よく",
       "reading": "よく",
-      "fr": "souvent"
+      "fr": "souvent",
+      "romaji": "yoku"
     },
     {
       "id": "v40",
@@ -546,13 +978,15 @@
       "fr": "parfois",
       "frVariants": [
         "de temps en temps"
-      ]
+      ],
+      "romaji": "tokidoki"
     },
     {
       "id": "v41",
       "target": "あまり",
       "reading": "あまり",
-      "fr": "pas beaucoup (avec négation)"
+      "fr": "pas beaucoup (avec négation)",
+      "romaji": "amari"
     },
     {
       "id": "v42",
@@ -561,7 +995,8 @@
       "fr": "pas du tout (avec négation)",
       "targetVariants": [
         "ぜんぜん"
-      ]
+      ],
+      "romaji": "zenzen"
     },
     {
       "id": "v43",
@@ -573,7 +1008,8 @@
       ],
       "frVariants": [
         "parc"
-      ]
+      ],
+      "romaji": "kōen"
     },
     {
       "id": "v44",
@@ -585,7 +1021,8 @@
       ],
       "frVariants": [
         "musique"
-      ]
+      ],
+      "romaji": "ongaku"
     },
     {
       "id": "v45",
@@ -595,7 +1032,8 @@
       "frVariants": [
         "télévision",
         "la télé"
-      ]
+      ],
+      "romaji": "terebi"
     },
     {
       "id": "v46",
@@ -607,7 +1045,8 @@
       ],
       "frVariants": [
         "journal"
-      ]
+      ],
+      "romaji": "shinbun"
     },
     {
       "id": "v47",
@@ -619,7 +1058,8 @@
       ],
       "frVariants": [
         "gare"
-      ]
+      ],
+      "romaji": "eki"
     },
     {
       "id": "v48",
@@ -628,7 +1068,8 @@
       "fr": "la douche",
       "frVariants": [
         "douche"
-      ]
+      ],
+      "romaji": "shawā"
     }
   ],
   "grammar": [
@@ -637,112 +1078,151 @@
       "forms": [
         {
           "target": "食べます",
-          "fr": "manger (poli)"
+          "fr": "manger (poli)",
+          "romaji": "tabemasu"
         },
         {
           "target": "食べません",
-          "fr": "ne pas manger"
+          "fr": "ne pas manger",
+          "romaji": "tabemasen"
         },
         {
           "target": "起きます",
-          "fr": "se lever"
+          "fr": "se lever",
+          "romaji": "okimasu"
         },
         {
           "target": "起きません",
-          "fr": "ne pas se lever"
+          "fr": "ne pas se lever",
+          "romaji": "okimasen"
         },
         {
           "target": "見ます",
-          "fr": "regarder"
+          "fr": "regarder",
+          "romaji": "mimasu"
         },
         {
           "target": "見ません",
-          "fr": "ne pas regarder"
+          "fr": "ne pas regarder",
+          "romaji": "mimasen"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "食べる": "taberu",
+        "起きる": "okiru",
+        "見る": "miru"
+      }
     },
     {
       "title": "Godan — 飲む / 行く / 帰る / 読む",
       "forms": [
         {
           "target": "飲みます",
-          "fr": "boire"
+          "fr": "boire",
+          "romaji": "nomimasu"
         },
         {
           "target": "飲みません",
-          "fr": "ne pas boire"
+          "fr": "ne pas boire",
+          "romaji": "nomimasen"
         },
         {
           "target": "行きます",
-          "fr": "aller"
+          "fr": "aller",
+          "romaji": "ikimasu"
         },
         {
           "target": "行きません",
-          "fr": "ne pas aller"
+          "fr": "ne pas aller",
+          "romaji": "ikimasen"
         },
         {
           "target": "帰ります",
-          "fr": "rentrer"
+          "fr": "rentrer",
+          "romaji": "kaerimasu"
         },
         {
           "target": "帰りません",
-          "fr": "ne pas rentrer"
+          "fr": "ne pas rentrer",
+          "romaji": "kaerimasen"
         },
         {
           "target": "読みます",
-          "fr": "lire"
+          "fr": "lire",
+          "romaji": "yomimasu"
         },
         {
           "target": "読みません",
-          "fr": "ne pas lire"
+          "fr": "ne pas lire",
+          "romaji": "yomimasen"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "飲む": "nomu",
+        "行く": "iku",
+        "帰る": "kaeru",
+        "読む": "yomu"
+      }
     },
     {
       "title": "Irréguliers — する / 来る",
       "forms": [
         {
           "target": "します",
-          "fr": "faire"
+          "fr": "faire",
+          "romaji": "shimasu"
         },
         {
           "target": "しません",
-          "fr": "ne pas faire"
+          "fr": "ne pas faire",
+          "romaji": "shimasen"
         },
         {
           "target": "来ます",
-          "fr": "venir"
+          "fr": "venir",
+          "romaji": "kimasu"
         },
         {
           "target": "来ません",
-          "fr": "ne pas venir"
+          "fr": "ne pas venir",
+          "romaji": "kimasen"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "する": "suru",
+        "来る": "kuru"
+      }
     },
     {
       "title": "Particules et horaires",
       "forms": [
         {
           "target": "本を読みます",
-          "fr": "Je lis un livre"
+          "fr": "Je lis un livre",
+          "romaji": "hon o yomimasu"
         },
         {
           "target": "家で勉強します",
-          "fr": "J’étudie à la maison"
+          "fr": "J’étudie à la maison",
+          "romaji": "ie de benkyō shimasu"
         },
         {
           "target": "学校へ行きます",
-          "fr": "Je vais à l’école"
+          "fr": "Je vais à l’école",
+          "romaji": "gakkō e ikimasu"
         },
         {
           "target": "七時に起きます",
-          "fr": "Je me lève à sept heures"
+          "fr": "Je me lève à sept heures",
+          "romaji": "shichiji ni okimasu"
         },
         {
           "target": "母と散歩します",
-          "fr": "Je me promène avec ma mère"
+          "fr": "Je me promène avec ma mère",
+          "romaji": "haha to sanpo shimasu"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     }
   ],
   "scripts": [

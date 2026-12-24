@@ -22,6 +22,28 @@
         "J’étudie le portugais.",
         "Elle mange du pain.",
         "Nous ouvrons la fenêtre."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 218,
+          "kind": "paragraph"
+        },
+        {
+          "start": 218,
+          "end": 436,
+          "kind": "paragraph"
+        },
+        {
+          "start": 436,
+          "end": 502,
+          "kind": "paragraph"
+        },
+        {
+          "start": 503,
+          "end": 635,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -36,6 +58,45 @@
         "Je me lève tôt.",
         "Elle rentre chez elle.",
         "Nous préparons le dîner."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 195,
+          "kind": "paragraph"
+        },
+        {
+          "start": 195,
+          "end": 376,
+          "kind": "paragraph"
+        },
+        {
+          "start": 376,
+          "end": 501,
+          "kind": "paragraph"
+        },
+        {
+          "start": 502,
+          "end": 671,
+          "kind": "paragraph"
+        },
+        {
+          "start": 671,
+          "end": 841,
+          "kind": "paragraph"
+        },
+        {
+          "start": 842,
+          "end": 1088,
+          "kind": "section",
+          "label": "Prononciation"
+        },
+        {
+          "start": 1090,
+          "end": 1187,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -50,6 +111,23 @@
         "Il est huit heures.",
         "Je déjeune à midi.",
         "Je dors à dix heures du soir."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 163,
+          "kind": "paragraph"
+        },
+        {
+          "start": 163,
+          "end": 442,
+          "kind": "paragraph"
+        },
+        {
+          "start": 442,
+          "end": 566,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -64,6 +142,28 @@
         "Je marche toujours le matin.",
         "Parfois je lis le soir.",
         "À quelle heure travailles-tu ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 171,
+          "kind": "paragraph"
+        },
+        {
+          "start": 171,
+          "end": 410,
+          "kind": "paragraph"
+        },
+        {
+          "start": 410,
+          "end": 594,
+          "kind": "paragraph"
+        },
+        {
+          "start": 595,
+          "end": 692,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -78,6 +178,34 @@
         "À quelle heure te réveilles-tu ?",
         "Je me réveille à six heures.",
         "Non, j’étudie l’après-midi."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 65,
+          "kind": "dialogue"
+        },
+        {
+          "start": 66,
+          "end": 189,
+          "kind": "dialogue"
+        },
+        {
+          "start": 190,
+          "end": 241,
+          "kind": "dialogue"
+        },
+        {
+          "start": 242,
+          "end": 298,
+          "kind": "dialogue"
+        },
+        {
+          "start": 299,
+          "end": 354,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -92,6 +220,33 @@
         "Que fais-tu le soir ?",
         "Je prépare le dîner et je lis un livre.",
         "Parfois."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 53,
+          "kind": "dialogue"
+        },
+        {
+          "start": 54,
+          "end": 132,
+          "kind": "dialogue"
+        },
+        {
+          "start": 133,
+          "end": 194,
+          "kind": "dialogue"
+        },
+        {
+          "start": 195,
+          "end": 221,
+          "kind": "dialogue"
+        },
+        {
+          "start": 222,
+          "end": 323,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -106,6 +261,44 @@
         "Travailles-tu le samedi ?",
         "Je marche dans le parc avec ma sœur.",
         "Généralement je me repose chez moi."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 58,
+          "kind": "dialogue"
+        },
+        {
+          "start": 59,
+          "end": 149,
+          "kind": "dialogue"
+        },
+        {
+          "start": 150,
+          "end": 188,
+          "kind": "dialogue"
+        },
+        {
+          "start": 189,
+          "end": 263,
+          "kind": "dialogue"
+        },
+        {
+          "start": 264,
+          "end": 426,
+          "kind": "paragraph"
+        },
+        {
+          "start": 426,
+          "end": 594,
+          "kind": "paragraph"
+        },
+        {
+          "start": 596,
+          "end": 834,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

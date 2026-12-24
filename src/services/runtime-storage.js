@@ -1,11 +1,11 @@
-import {allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
+import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
 import {createIndexedPedagogy} from './indexed-pedagogy.js';
 import {examLock} from './exam-lock.js';
 import {reviewStorage} from './review.js';
 import {pilotStorage} from './pilot-storage.js';
 
 const PILOT='lingua-pilot-v1', REVIEW='lingua-review-v1';
-export const usesIndexedRuntime=path=>namespace(path)==='lingua-dev:';
+export const usesIndexedRuntime=protectedIndexedPath;
 const emptyPilot=()=>({schema:1,answers:{},earned:[]});
 const keyOf=(module,kind,id)=>JSON.stringify([module,kind,id]);
 
@@ -50,7 +50,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function publish(){try{channel?.postMessage({revision});}catch{}}
   function notify(){for(const f of listeners){try{f(revision)}catch(e){report(e)}}}
   async function refreshCore(){
-    const rev=await backend.revision();if(cache&&rev===revision)return false;
+    let rev;try{rev=await backend.revision();}catch(e){fail(e);}if(cache&&rev===revision)return false;
     try{adopt(await backend.snapshot());}catch(e){fail(e);}return true;
   }
   function initialize(){
@@ -118,8 +118,35 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   }
   // Copie les deux sources en cas de divergence ou de corruption, sans écriture implicite.
   async function emergencyCopies(){let indexed=null,indexedError=null,historical=null,historicalError=null;try{historical=backend.legacySnapshot()}catch(e){historicalError=e.message;}try{indexed=(await backend.snapshot()).data}catch(e){indexedError=e.message;}return {historical,indexed,historicalError,indexedError};}
+  // Accessible même si l'initialisation a échoué ; l'utilisateur doit recharger après le commit.
+  function previewReconciliation(){return enqueue(()=>lock.run(()=>backend.previewReconciliation()));}
+  function reconcile(choice,preview){
+    writePending++;return enqueue(()=>lock.run(async()=>{
+      if(!blocked)throw Error('Récupération réservée au mode bloqué');
+      revision=await backend.reconcile(choice,preview);
+      // Aucun cache ancien ne peut reprendre les écritures après ce choix.
+      blocked=Error('Réconciliation enregistrée : recharge Língua.');publish();return true;
+    })).finally(()=>{writePending--;});
+  }
+  // Le diagnostic est conservé en mémoire et ne peut pas être remplacé entre lecture et confirmation.
+  let externalPreview;
+  function previewExternalRecovery(backup){return enqueue(()=>lock.run(()=>{
+    if(!blocked||cache)throw Error('Récupération externe réservée à une initialisation bloquée');
+    externalPreview=undefined;
+    const preview=backend.previewExternalRecovery(backup);
+    externalPreview=preview;
+    return {keys:Object.keys(preview.data).length,activeExam:preview.activeExam, historicalKeys:Object.keys(preview.historical).length};
+  }));}
+  function recoverExternal(){
+    writePending++;return enqueue(()=>lock.run(async()=>{
+      if(!blocked||cache||!externalPreview)throw Error('Diagnostic externe requis');
+      const preview=externalPreview;externalPreview=undefined;
+      revision=await backend.recoverExternal(preview);
+      blocked=Error('Sauvegarde externe enregistrée : recharge Língua.');publish();return true;
+    })).finally(()=>{writePending--;});
+  }
   function close(){channel?.close();backend.close();listeners.clear();}
   return {indexed:true,lockSupported:lock.supported,initialize,keys,getItem,readPilot,get revision(){return revision},get blocked(){return blocked},
     setItem(){throw Error('Utilise une sauvegarde asynchrone')},removeItem(){throw Error('Suppression directe interdite')},setItemAsync,savePractice,saveExamDraft,recordReview,withPilotWrite,refresh,subscribe,snapshotCached,snapshotFresh,checkpoint,read,restore,reset:options=>restore({},options),
-    pending:()=>writePending,emergencyCopies,readModule:(m,options)=>backend.readModule(m,options),close};
+    pending:()=>writePending,emergencyCopies,rawDiagnostic:()=>backend.rawDiagnostic(),previewReconciliation,reconcile,previewExternalRecovery,recoverExternal,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};
 }

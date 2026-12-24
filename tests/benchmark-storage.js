@@ -1,0 +1,7 @@
+import {performance} from 'node:perf_hooks';
+import assert from 'node:assert/strict';
+import {officialModules} from '../content/official-exams.js';
+import {gradeExam} from '../src/services/pilot-exam.js';
+import {valid} from '../src/services/storage.js';
+// Historiques valides répartis sur plusieurs modules, sans récompenses artificielles.
+for(const n of [100,500,1000]){const answers={};let remaining=n;for(const [id,m] of Object.entries(officialModules)){if(!remaining)break;const responses=Object.fromEntries(m.exam.map(q=>[q.id,'zzzzwrong']));const r=gradeExam(m.exam,responses,m);assert.equal(r.status,'graded');assert(!r.passed);const snapshot=r.details.map(d=>{const q=m.exam.find(q=>q.id===d.id);return {section:q.section,prompt:q.prompt,response:responses[q.id],status:d.status,fraction:d.fraction,answers:d.answers,explanation:d.explanation}});const count=Math.min(100,remaining);answers[JSON.stringify([id,'history','attempts'])]=JSON.stringify(Array.from({length:count},(_,i)=>({at:new Date(1700000000000+i*1000).toISOString(),passed:r.passed,total:r.total,scores:r.scores,snapshot,proofVersion:1,referenceVersion:'v1'})));remaining-=count;}assert.equal(remaining,0);const data=JSON.stringify({schema:1,answers,earned:[]});const times=[];for(let i=0;i<5;i++){const t=performance.now();assert(valid('lingua-pilot-v1',data));times.push(performance.now()-t);}console.log(JSON.stringify({n,bytes:Buffer.byteLength(data),firstMs:times[0],meanWarmMs:times.slice(1).reduce((a,b)=>a+b)/4}));}

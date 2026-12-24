@@ -22,6 +22,34 @@
         "Je mange du riz.",
         "Je bois de l’eau froide.",
         "Je prends mon petit-déjeuner chez moi."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 215,
+          "kind": "paragraph"
+        },
+        {
+          "start": 215,
+          "end": 358,
+          "kind": "paragraph"
+        },
+        {
+          "start": 359,
+          "end": 455,
+          "kind": "paragraph"
+        },
+        {
+          "start": 456,
+          "end": 509,
+          "kind": "paragraph"
+        },
+        {
+          "start": 510,
+          "end": 753,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -36,6 +64,29 @@
         "J’aime les légumes.",
         "Elle aime cuisiner.",
         "Je préfère le thé sans sucre."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 162,
+          "kind": "paragraph"
+        },
+        {
+          "start": 162,
+          "end": 373,
+          "kind": "paragraph"
+        },
+        {
+          "start": 373,
+          "end": 611,
+          "kind": "paragraph"
+        },
+        {
+          "start": 613,
+          "end": 746,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -50,6 +101,33 @@
         "Je voudrais une soupe, s’il vous plaît.",
         "Vous m’apportez la carte ?",
         "Pouvons-nous commander ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 211,
+          "kind": "paragraph"
+        },
+        {
+          "start": 211,
+          "end": 390,
+          "kind": "paragraph"
+        },
+        {
+          "start": 390,
+          "end": 526,
+          "kind": "paragraph"
+        },
+        {
+          "start": 527,
+          "end": 725,
+          "kind": "paragraph"
+        },
+        {
+          "start": 725,
+          "end": 791,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -64,6 +142,23 @@
         "Cela coûte douze euros et cinquante centimes.",
         "Cela fait trente pesos et vingt centavos.",
         "Je veux un demi-kilo de fromage."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 257,
+          "kind": "paragraph"
+        },
+        {
+          "start": 257,
+          "end": 457,
+          "kind": "paragraph"
+        },
+        {
+          "start": 457,
+          "end": 530,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -78,6 +173,23 @@
         "Je voudrais un café au lait et une tartine grillée.",
         "Avec du sucre ?",
         "Cela fait quatre euros et vingt centimes."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 86,
+          "kind": "dialogue"
+        },
+        {
+          "start": 87,
+          "end": 168,
+          "kind": "dialogue"
+        },
+        {
+          "start": 169,
+          "end": 394,
+          "kind": "dialogue"
+        }
       ]
     },
     {
@@ -92,6 +204,23 @@
         "Qu’allez-vous prendre ?",
         "La sauce contient-elle du lait ?",
         "De l’eau plate, s’il vous plaît."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 28,
+          "kind": "paragraph"
+        },
+        {
+          "start": 29,
+          "end": 110,
+          "kind": "dialogue"
+        },
+        {
+          "start": 111,
+          "end": 394,
+          "kind": "dialogue"
+        }
       ]
     },
     {
@@ -106,6 +235,29 @@
         "L’addition, s’il vous plaît.",
         "Cela fait dix-huit euros et quatre-vingt-dix centimes.",
         "Puis-je payer par carte ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 82,
+          "kind": "dialogue"
+        },
+        {
+          "start": 83,
+          "end": 138,
+          "kind": "dialogue"
+        },
+        {
+          "start": 139,
+          "end": 409,
+          "kind": "dialogue"
+        },
+        {
+          "start": 411,
+          "end": 649,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

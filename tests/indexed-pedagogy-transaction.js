@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {createIndexedPedagogy} from '../src/services/indexed-pedagogy.js';
+import {pilotStorage} from '../src/services/pilot-storage.js';
+import {fill} from './official-fixture.js';
+import {idbDouble} from './idb-double.js';
+const idb=idbDouble(), map=new Map(),raw={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,String(v))};
+const m='pt-BR-A1-1',k='lingua-pilot-v1';const legacy=pilotStorage(raw,'/Lingua/');legacy.set(m,'practice','original','olá');
+for(const [key,value] of Object.entries({'lingua-review-v1':'{"schema":1,"items":{}}','lingua39progress':'{}','lingua23completed':'2','lingua28secrets':'[1]','linguaCollectReview':'{}','lingua24study':'{}'}))raw.setItem(key,value);
+const a=createIndexedPedagogy(raw,idb,'/Lingua/'),b=createIndexedPedagogy(raw,idb,'/Lingua/');
+idb.failNextWrite();await assert.rejects(a.initialize(),/Quota simulé/);assert.equal(raw.getItem(k),map.get(k));assert.equal(await a.readBackup('before-migration'),undefined);
+const init=await Promise.all([a.initialize(),b.initialize()]);assert.equal(init.filter(r=>r.migrated).length,1);assert.equal((await a.readBackup('before-migration')).data[k],raw.getItem(k));assert.equal(Object.keys((await a.snapshot()).data).length,7);
+await Promise.all(Array.from({length:40},(_,i)=>(i%2?a:b).setPractice(m,'practice','q'+i,'value'+i)));
+assert.equal(Object.keys((await b.readModule(m,{includeHistory:false})).answers).length,41);
+const first=await a.snapshot();let tx;await a.mutate(s=>{tx=s;s.setItem('lingua23completed','3');return false});assert.deepEqual(await a.snapshot(),first);assert.throws(()=>tx.getItem(k),/révoqué/);
+await assert.rejects(a.mutate(s=>{s.setItem('lingua23completed','3');throw Error('interruption')}),/interruption/);assert.deepEqual(await a.snapshot(),first);
+idb.failNextWrite();await assert.rejects(a.setPractice(m,'practice','quota','not committed'),/Quota simulé/);assert.deepEqual(await b.snapshot(),first);
+await a.mutate(s=>pilotStorage(s,'/Lingua/').beginExam(m));await assert.rejects(b.setPractice(m,'practice','blocked','x'),/Examen actif/);await assert.rejects(b.reset(),/Examen actif/);
+await assert.rejects(b.restore(first.data,{expectedRevision:first.revision}),/obsolète/);await assert.rejects(b.setPractice(m,'exam','x','y'),/non autorisée/);
+const finished=await a.mutate(s=>{const p=pilotStorage(s,'/Lingua/');return p.finishExam(m,fill(p,m),{generation:'0'});});assert(finished.result);const detail=await b.readModule(m);assert(detail.proof);assert.equal(Object.keys(detail.history).length,1);assert.equal((await b.readModule(m,{includeHistory:false})).proof,null);
+const completed=await b.snapshot();idb.failNextWrite();await assert.rejects(b.reset(),/Quota simulé/);assert.deepEqual(await a.snapshot(),completed);
+await b.reset({expectedRevision:completed.revision});assert.deepEqual((await a.snapshot()).data,{});const checkpoint=await a.readBackup('before-restore');await a.restore(checkpoint.data);assert.deepEqual((await b.snapshot()).data,completed.data);
+const dev=createIndexedPedagogy(raw,idb,'/Lingua-dev/');await dev.initialize();assert.deepEqual((await dev.snapshot()).data,{});assert.equal(raw.getItem(k),(await a.readBackup('before-migration')).data[k]);
+// Une erreur de migration ne marque jamais un jeu de données comme importé.
+raw.setItem('lingua-dev:'+k,'invalid');const other=createIndexedPedagogy(raw,idbDouble(),'/Lingua-dev/');await assert.rejects(other.initialize());assert.equal(raw.getItem('lingua-dev:'+k),'invalid');
+console.log('D.1 transactions simulées : 40 modifications concurrentes, migration unique, annulation et quota, examen, preuve, récupération, isolation et données brutes conservées.');
+// Le prototype couvre 518 IDs distincts sans relire les autres compartiments.
+const large=createIndexedPedagogy({getItem:()=>null},idbDouble(),'/Lingua/');await large.initialize();
+const ids=Array.from({length:518},(_,i)=>'synthetic-'+(i+1));
+await Promise.all(ids.map((id,i)=>large.setPractice(id,'practice','test','réponse '+i)));
+const chosen=await large.readModule(ids[517],{includeHistory:false});assert.equal(Object.values(chosen.answers)[0],'réponse 517');assert.equal(Object.keys(JSON.parse((await large.snapshot()).data[k]).answers).length,518);
+raw.setItem('lingua23completed','8');await assert.rejects(a.initialize(),/réconcilier/);
+console.log('D.1 capacité logique : 518 compartiments distincts ; dérive de LocalStorage détectée à la réouverture.');

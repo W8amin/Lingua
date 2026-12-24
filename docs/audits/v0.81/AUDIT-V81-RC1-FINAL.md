@@ -1,0 +1,6 @@
+# Contre-audit RC1.E.1 — V0.81 RC1
+68 commandes Node réussies. 140 leçons, 648 blocs (523 avant), 122 sections. Comparaison des 20 JSON à V0.80 après retrait des métadonnées de présentation : identiques. 1080 questions, 2809 réponses déclarées, 24 examens de référence. 97 guides, 222 traits ; données KanjiVG inchangées.
+
+Corrections : annulation de la synthèse au changement de leçon ; découpage des dialogues et blocs longs par offsets ; commentaires français et version 0.81.0-rc.1 ; distinction des notes phonétiques, wo/o et cinq lectures kanji ; préférence lecture stockée dans les préférences existantes (chaîne true/false) ; commande commune canvas/SVG, bornes non cycliques, numéros animés, commandes désactivées si masquées ; retrait des anciennes géométries kanji ; test Node supplémentaire et scénarios navigateur enrichis.
+
+Limites : Chromium ERR_BLOCKED_BY_ADMINISTRATOR sur serveur local. Scénarios navigateur syntaxiquement valides mais non exécutés. Pas de note UX ou certification linguistique indépendante. Découpage par offsets semi-automatique, contrôle visuel nécessaire. Les flèches suivent l'apparition du chemin, pas une animation indépendante de la pointe. GO pour recette develop, NO GO fusion main avant validation. Aucun changement de notation ni de contenu canonique.

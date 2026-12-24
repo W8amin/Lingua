@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {groups} from '../src/services/japanese-writing.js';
+import {valid} from '../src/services/storage.js';
+import {strokeData} from '../src/services/japanese-strokes.js';
+assert(valid('lingua-pilot-ux-v1',JSON.stringify({ja:'voice',readingAid:'false'})));
+assert.equal(Object.values(strokeData).reduce((n,x)=>n+x.paths.length,0),222);
+assert.deepEqual(groups.kanji.map(x=>x.romaji),['ichi','ni','san','jū','hito']);
+assert(Object.values(groups).flat().every(x=>!('strokes' in x)));
+const m=JSON.parse(fs.readFileSync('content/pt-BR/A1/module-04.json'));const l=m.lessons.find(x=>x.title.includes('payer'));assert.equal(l.layoutBlocks.filter(x=>x.kind==='dialogue').length,4);
+console.log('RC1.E: préférences compatibles, 222 traits, lectures kanji et dialogue PT4 contrôlés.');

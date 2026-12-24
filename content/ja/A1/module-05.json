@@ -27,7 +27,52 @@
         "Où est la gare ?",
         "Ici, c’est un parc.",
         "Là-bas, c’est une banque."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 231,
+          "kind": "paragraph"
+        },
+        {
+          "start": 231,
+          "end": 392,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "eki wa doko desu ka.",
+        "koko wa kōen desu.",
+        "asoko wa ginkō desu."
+      ],
+      "inlineRomaji": {
+        "街": "machi",
+        "駅": "eki",
+        "地下鉄": "chikatetsu",
+        "ここ": "koko",
+        "そこ": "soko",
+        "あそこ": "asoko",
+        "どこ": "doko",
+        "タ": "ta",
+        "チ": "chi",
+        "ツ": "tsu",
+        "テ": "te",
+        "ト": "to",
+        "ナ": "na",
+        "ニ": "ni",
+        "ヌ": "nu",
+        "ネ": "ne",
+        "ノ": "no",
+        "ハ": "ha",
+        "ヒ": "hi",
+        "フ": "fu",
+        "ヘ": "he",
+        "ホ": "ho",
+        "マ": "ma",
+        "シ": "shi",
+        "ッ": "petit tsu (consonne doublée)",
+        "チケット": "chiketto"
+      }
     },
     {
       "title": "場所 — Localiser",
@@ -46,7 +91,67 @@
         "Il y a une banque devant la gare.",
         "L’hôtel est à côté de la gare.",
         "Il y a des gens dans le parc."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 86,
+          "kind": "paragraph"
+        },
+        {
+          "start": 87,
+          "end": 137,
+          "kind": "paragraph"
+        },
+        {
+          "start": 138,
+          "end": 190,
+          "kind": "paragraph"
+        },
+        {
+          "start": 191,
+          "end": 258,
+          "kind": "paragraph"
+        },
+        {
+          "start": 259,
+          "end": 304,
+          "kind": "paragraph"
+        },
+        {
+          "start": 306,
+          "end": 459,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
+      ],
+      "audioRomaji": [
+        "eki no mae ni ginkō ga arimasu.",
+        "hoteru wa eki no tonari ni arimasu.",
+        "kōen ni hito ga imasu."
+      ],
+      "inlineRomaji": {
+        "場所": "basho",
+        "あります": "arimasu",
+        "います": "imasu",
+        "に": "ni",
+        "が": "ga",
+        "は": "ha / wa (particule)",
+        "駅の前": "eki no mae",
+        "の": "no",
+        "右": "migi",
+        "左": "hidari",
+        "隣": "tonari",
+        "近く": "chikaku",
+        "前": "mae",
+        "後ろ": "ushiro",
+        "切符": "kippu",
+        "きっぷ": "kippu",
+        "っ": "petit tsu (consonne doublée)",
+        "行く": "iku",
+        "行って": "itte",
+        "く": "ku"
+      }
     },
     {
       "title": "交通 — Se déplacer",
@@ -65,7 +170,58 @@
         "Je vais à Tokyo en train.",
         "Je monte dans le bus.",
         "Je descends à la gare."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 76,
+          "kind": "paragraph"
+        },
+        {
+          "start": 77,
+          "end": 114,
+          "kind": "paragraph"
+        },
+        {
+          "start": 115,
+          "end": 135,
+          "kind": "paragraph"
+        },
+        {
+          "start": 136,
+          "end": 216,
+          "kind": "paragraph"
+        },
+        {
+          "start": 217,
+          "end": 252,
+          "kind": "paragraph"
+        },
+        {
+          "start": 253,
+          "end": 294,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "densha de Tōkyō e ikimasu.",
+        "basu ni norimasu.",
+        "eki de orimasu."
+      ],
+      "inlineRomaji": {
+        "交通": "kōtsū",
+        "に": "ni",
+        "へ": "he / e (particule)",
+        "行きます": "ikimasu",
+        "で": "de",
+        "電車で": "densha de",
+        "徒歩で": "toho de",
+        "バスに乗ります": "basu ni norimasu",
+        "バスを降ります": "basu o orimasu",
+        "駅で降ります": "eki de orimasu",
+        "道を渡ります": "michi o watarimasu",
+        "を": "o"
+      }
     },
     {
       "title": "道案内 — Les directions",
@@ -84,7 +240,63 @@
         "Allez tout droit.",
         "Tournez à droite.",
         "Traversez la rue."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 275,
+          "kind": "paragraph"
+        },
+        {
+          "start": 277,
+          "end": 435,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "massugu itte kudasai.",
+        "migi ni magatte kudasai.",
+        "michi o watatte kudasai."
+      ],
+      "inlineRomaji": {
+        "道案内": "michi annai",
+        "て": "te",
+        "ください": "kudasai",
+        "行きます": "ikimasu",
+        "行って": "itte",
+        "曲がります": "magarimasu",
+        "曲がって": "magatte",
+        "渡ります": "watarimasu",
+        "渡って": "watatte",
+        "降ります": "orimasu",
+        "降りて": "orite",
+        "乗ります": "norimasu",
+        "乗って": "notte",
+        "まっすぐ": "massugu",
+        "右に曲がってください": "migi ni magatte kudasai",
+        "すみません": "sumimasen",
+        "う": "u",
+        "つ": "tsu",
+        "る": "ru",
+        "って": "tte",
+        "む": "mu",
+        "ぶ": "bu",
+        "ぬ": "nu",
+        "んで": "nde",
+        "く": "ku",
+        "いて": "ite",
+        "行く": "iku",
+        "ぐ": "gu",
+        "いで": "ide",
+        "す": "su",
+        "して": "shite",
+        "する": "suru",
+        "来る": "kuru",
+        "来て": "kite",
+        "きて": "kite",
+        "降りる": "oriru",
+        "乗る": "noru"
+      }
     },
     {
       "title": "駅への道 — Dans la rue",
@@ -106,7 +318,28 @@
         "Allez tout droit.",
         "Tournez à gauche au prochain carrefour.",
         "Merci beaucoup."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 259,
+          "kind": "section",
+          "label": "Dialogue"
+        }
+      ],
+      "audioRomaji": [
+        "sumimasen, eki wa doko desu ka.",
+        "massugu itte kudasai.",
+        "tsugi no kōsaten de hidari ni magatte kudasai.",
+        "arigatō gozaimasu."
+      ],
+      "inlineRomaji": {
+        "駅への道": "eki e no michi",
+        "すみません": "sumimasen",
+        "次の": "tsugi no",
+        "交差点": "kōsaten",
+        "ありがとうございます": "arigatō gozaimasu"
+      }
     },
     {
       "title": "電車 — Dans les transports",
@@ -128,7 +361,59 @@
         "Voie trois.",
         "Je change de train à la prochaine gare.",
         "Il part à 18 h 30."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 113,
+          "kind": "section",
+          "label": "Dialogue"
+        },
+        {
+          "start": 114,
+          "end": 142,
+          "kind": "paragraph"
+        },
+        {
+          "start": 143,
+          "end": 201,
+          "kind": "paragraph"
+        },
+        {
+          "start": 202,
+          "end": 265,
+          "kind": "paragraph"
+        },
+        {
+          "start": 266,
+          "end": 356,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "densha wa nanbansen desu ka.",
+        "sanbansen desu.",
+        "tsugi no eki de norikaemasu.",
+        "gogo rokuji han ni demasu."
+      ],
+      "inlineRomaji": {
+        "電車": "densha",
+        "何番線": "nanbansen",
+        "番線": "bansen",
+        "ばんせん": "bansen",
+        "乗り換え": "norikae",
+        "乗り換えます": "norikaemasu",
+        "次の駅": "tsugi no eki",
+        "午前": "gozen",
+        "午後": "gogo",
+        "六時半": "rokuji han",
+        "七時": "shichiji",
+        "しちじ": "shichiji",
+        "四時": "yoji",
+        "よじ": "yoji",
+        "九時": "kuji",
+        "くじ": "kuji"
+      }
     },
     {
       "title": "切符 — Acheter un billet",
@@ -150,7 +435,63 @@
         "Un aller simple ?",
         "Oui, un aller simple, s’il vous plaît.",
         "Cela coûte 1 200 yens."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 173,
+          "kind": "section",
+          "label": "Dialogue"
+        },
+        {
+          "start": 174,
+          "end": 202,
+          "kind": "paragraph"
+        },
+        {
+          "start": 203,
+          "end": 342,
+          "kind": "paragraph"
+        },
+        {
+          "start": 344,
+          "end": 446,
+          "kind": "paragraph"
+        },
+        {
+          "start": 448,
+          "end": 686,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
+      ],
+      "audioRomaji": [
+        "Kyōto made no kippu o ichimai kudasai.",
+        "katamichi desu ka.",
+        "hai, katamichi de onegai shimasu.",
+        "sen nihyaku en desu."
+      ],
+      "inlineRomaji": {
+        "切符": "kippu",
+        "まで": "made",
+        "片道": "katamichi",
+        "往復": "ōfuku",
+        "切符を一枚ください": "kippu o ichimai kudasai",
+        "枚": "mai",
+        "一枚": "ichimai",
+        "いちまい": "ichimai",
+        "二枚": "nimai",
+        "にまい": "nimai",
+        "三枚": "sanmai",
+        "さんまい": "sanmai",
+        "円": "en",
+        "客": "kyaku",
+        "京都までの切符を二枚ください": "Kyōto made no kippu o nimai kudasai",
+        "駅員": "ekiin",
+        "片道ですか": "katamichi desu ka",
+        "はい": "hai",
+        "片道でお願いします": "katamichi de onegai shimasu"
+      }
     }
   ],
   "vocabulary": [
@@ -162,7 +503,8 @@
       "targetVariants": [
         "えき"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "eki"
     },
     {
       "id": "v2",
@@ -171,7 +513,8 @@
       "fr": "métro",
       "targetVariants": [
         "ちかてつ"
-      ]
+      ],
+      "romaji": "chikatetsu"
     },
     {
       "id": "v3",
@@ -180,19 +523,22 @@
       "fr": "train",
       "targetVariants": [
         "でんしゃ"
-      ]
+      ],
+      "romaji": "densha"
     },
     {
       "id": "v4",
       "target": "バス",
       "reading": "バス",
-      "fr": "bus"
+      "fr": "bus",
+      "romaji": "basu"
     },
     {
       "id": "v5",
       "target": "タクシー",
       "reading": "タクシー",
-      "fr": "taxi"
+      "fr": "taxi",
+      "romaji": "takushī"
     },
     {
       "id": "v6",
@@ -201,7 +547,8 @@
       "fr": "vélo",
       "targetVariants": [
         "じてんしゃ"
-      ]
+      ],
+      "romaji": "jitensha"
     },
     {
       "id": "v7",
@@ -210,7 +557,8 @@
       "fr": "à pied",
       "targetVariants": [
         "とほ"
-      ]
+      ],
+      "romaji": "toho"
     },
     {
       "id": "v8",
@@ -219,7 +567,8 @@
       "fr": "ville",
       "targetVariants": [
         "まち"
-      ]
+      ],
+      "romaji": "machi"
     },
     {
       "id": "v9",
@@ -231,7 +580,8 @@
       ],
       "frVariants": [
         "rue"
-      ]
+      ],
+      "romaji": "michi"
     },
     {
       "id": "v10",
@@ -240,7 +590,8 @@
       "fr": "carrefour",
       "targetVariants": [
         "こうさてん"
-      ]
+      ],
+      "romaji": "kōsaten"
     },
     {
       "id": "v11",
@@ -249,7 +600,8 @@
       "fr": "feu de circulation",
       "targetVariants": [
         "しんごう"
-      ]
+      ],
+      "romaji": "shingō"
     },
     {
       "id": "v12",
@@ -258,7 +610,8 @@
       "fr": "banque",
       "targetVariants": [
         "ぎんこう"
-      ]
+      ],
+      "romaji": "ginkō"
     },
     {
       "id": "v13",
@@ -267,7 +620,8 @@
       "fr": "bureau de poste",
       "targetVariants": [
         "ゆうびんきょく"
-      ]
+      ],
+      "romaji": "yūbinkyoku"
     },
     {
       "id": "v14",
@@ -276,7 +630,8 @@
       "fr": "hôpital",
       "targetVariants": [
         "びょういん"
-      ]
+      ],
+      "romaji": "byōin"
     },
     {
       "id": "v15",
@@ -285,7 +640,8 @@
       "fr": "pharmacie",
       "targetVariants": [
         "やっきょく"
-      ]
+      ],
+      "romaji": "yakkyoku"
     },
     {
       "id": "v16",
@@ -295,19 +651,22 @@
       "targetVariants": [
         "こうえん"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "kōen"
     },
     {
       "id": "v17",
       "target": "ホテル",
       "reading": "ホテル",
-      "fr": "hôtel"
+      "fr": "hôtel",
+      "romaji": "hoteru"
     },
     {
       "id": "v18",
       "target": "コンビニ",
       "reading": "コンビニ",
-      "fr": "supérette"
+      "fr": "supérette",
+      "romaji": "konbini"
     },
     {
       "id": "v19",
@@ -316,7 +675,8 @@
       "fr": "droite",
       "targetVariants": [
         "みぎ"
-      ]
+      ],
+      "romaji": "migi"
     },
     {
       "id": "v20",
@@ -325,7 +685,8 @@
       "fr": "gauche",
       "targetVariants": [
         "ひだり"
-      ]
+      ],
+      "romaji": "hidari"
     },
     {
       "id": "v21",
@@ -334,7 +695,8 @@
       "fr": "devant",
       "targetVariants": [
         "まえ"
-      ]
+      ],
+      "romaji": "mae"
     },
     {
       "id": "v22",
@@ -343,7 +705,8 @@
       "fr": "derrière",
       "targetVariants": [
         "うしろ"
-      ]
+      ],
+      "romaji": "ushiro"
     },
     {
       "id": "v23",
@@ -352,7 +715,8 @@
       "fr": "à côté",
       "targetVariants": [
         "となり"
-      ]
+      ],
+      "romaji": "tonari"
     },
     {
       "id": "v24",
@@ -361,53 +725,61 @@
       "fr": "près",
       "targetVariants": [
         "ちかく"
-      ]
+      ],
+      "romaji": "chikaku"
     },
     {
       "id": "v25",
       "target": "まっすぐ",
       "reading": "まっすぐ",
-      "fr": "tout droit"
+      "fr": "tout droit",
+      "romaji": "massugu"
     },
     {
       "id": "v26",
       "target": "ここ",
       "reading": "ここ",
       "fr": "ici",
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "koko"
     },
     {
       "id": "v27",
       "target": "そこ",
       "reading": "そこ",
       "fr": "là",
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "soko"
     },
     {
       "id": "v28",
       "target": "あそこ",
       "reading": "あそこ",
-      "fr": "là-bas"
+      "fr": "là-bas",
+      "romaji": "asoko"
     },
     {
       "id": "v29",
       "target": "どこ",
       "reading": "どこ",
       "fr": "où",
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "doko"
     },
     {
       "id": "v30",
       "target": "あります",
       "reading": "あります",
-      "fr": "il y a (objet)"
+      "fr": "il y a (objet)",
+      "romaji": "arimasu"
     },
     {
       "id": "v31",
       "target": "います",
       "reading": "います",
       "fr": "il y a (être animé)",
-      "reviewOf": "ja-A1-2"
+      "reviewOf": "ja-A1-2",
+      "romaji": "imasu"
     },
     {
       "id": "v32",
@@ -417,7 +789,8 @@
       "targetVariants": [
         "いきます"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "ikimasu"
     },
     {
       "id": "v33",
@@ -426,7 +799,8 @@
       "fr": "monter dans un véhicule",
       "targetVariants": [
         "のります"
-      ]
+      ],
+      "romaji": "norimasu"
     },
     {
       "id": "v34",
@@ -435,7 +809,8 @@
       "fr": "descendre d’un véhicule",
       "targetVariants": [
         "おります"
-      ]
+      ],
+      "romaji": "orimasu"
     },
     {
       "id": "v35",
@@ -444,7 +819,8 @@
       "fr": "tourner",
       "targetVariants": [
         "まがります"
-      ]
+      ],
+      "romaji": "magarimasu"
     },
     {
       "id": "v36",
@@ -453,7 +829,8 @@
       "fr": "traverser",
       "targetVariants": [
         "わたります"
-      ]
+      ],
+      "romaji": "watarimasu"
     },
     {
       "id": "v37",
@@ -462,7 +839,8 @@
       "fr": "changer de train",
       "targetVariants": [
         "のりかえます"
-      ]
+      ],
+      "romaji": "norikaemasu"
     },
     {
       "id": "v38",
@@ -471,7 +849,8 @@
       "fr": "partir",
       "targetVariants": [
         "でます"
-      ]
+      ],
+      "romaji": "demasu"
     },
     {
       "id": "v39",
@@ -480,7 +859,8 @@
       "fr": "billet",
       "targetVariants": [
         "きっぷ"
-      ]
+      ],
+      "romaji": "kippu"
     },
     {
       "id": "v40",
@@ -489,7 +869,8 @@
       "fr": "aller simple",
       "targetVariants": [
         "かたみち"
-      ]
+      ],
+      "romaji": "katamichi"
     },
     {
       "id": "v41",
@@ -498,7 +879,8 @@
       "fr": "aller-retour",
       "targetVariants": [
         "おうふく"
-      ]
+      ],
+      "romaji": "ōfuku"
     },
     {
       "id": "v42",
@@ -507,7 +889,8 @@
       "fr": "voie de train",
       "targetVariants": [
         "ばんせん"
-      ]
+      ],
+      "romaji": "bansen"
     },
     {
       "id": "v43",
@@ -516,7 +899,8 @@
       "fr": "suivant",
       "targetVariants": [
         "つぎ"
-      ]
+      ],
+      "romaji": "tsugi"
     },
     {
       "id": "v44",
@@ -526,7 +910,8 @@
       "targetVariants": [
         "ごぜん"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "gozen"
     },
     {
       "id": "v45",
@@ -536,7 +921,8 @@
       "targetVariants": [
         "ごご"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "gogo"
     },
     {
       "id": "v46",
@@ -545,7 +931,8 @@
       "fr": "un objet plat",
       "targetVariants": [
         "いちまい"
-      ]
+      ],
+      "romaji": "ichimai"
     },
     {
       "id": "v47",
@@ -554,7 +941,8 @@
       "fr": "deux objets plats",
       "targetVariants": [
         "にまい"
-      ]
+      ],
+      "romaji": "nimai"
     },
     {
       "id": "v48",
@@ -563,7 +951,8 @@
       "fr": "entrée",
       "targetVariants": [
         "いりぐち"
-      ]
+      ],
+      "romaji": "iriguchi"
     }
   ],
   "grammar": [
@@ -572,88 +961,111 @@
       "forms": [
         {
           "target": "銀行があります",
-          "fr": "Il y a une banque"
+          "fr": "Il y a une banque",
+          "romaji": "ginkō ga arimasu"
         },
         {
           "target": "人がいます",
-          "fr": "Il y a des gens"
+          "fr": "Il y a des gens",
+          "romaji": "hito ga imasu"
         },
         {
           "target": "駅の前にあります",
-          "fr": "C’est devant la gare"
+          "fr": "C’est devant la gare",
+          "romaji": "eki no mae ni arimasu"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     },
     {
       "title": "Particules de déplacement",
       "forms": [
         {
           "target": "東京に行きます",
-          "fr": "Je vais à Tokyo"
+          "fr": "Je vais à Tokyo",
+          "romaji": "Tōkyō ni ikimasu"
         },
         {
           "target": "電車で行きます",
-          "fr": "Je vais en train"
+          "fr": "Je vais en train",
+          "romaji": "densha de ikimasu"
         },
         {
           "target": "バスに乗ります",
-          "fr": "Je monte dans le bus"
+          "fr": "Je monte dans le bus",
+          "romaji": "basu ni norimasu"
         },
         {
           "target": "バスを降ります",
-          "fr": "Je descends du bus"
+          "fr": "Je descends du bus",
+          "romaji": "basu o orimasu"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     },
     {
       "title": "Forme en て — instructions",
       "forms": [
         {
           "target": "行ってください",
-          "fr": "Allez, s’il vous plaît"
+          "fr": "Allez, s’il vous plaît",
+          "romaji": "itte kudasai"
         },
         {
           "target": "曲がってください",
-          "fr": "Tournez, s’il vous plaît"
+          "fr": "Tournez, s’il vous plaît",
+          "romaji": "magatte kudasai"
         },
         {
           "target": "渡ってください",
-          "fr": "Traversez, s’il vous plaît"
+          "fr": "Traversez, s’il vous plaît",
+          "romaji": "watatte kudasai"
         },
         {
           "target": "降りてください",
-          "fr": "Descendez, s’il vous plaît"
+          "fr": "Descendez, s’il vous plaît",
+          "romaji": "orite kudasai"
         },
         {
           "target": "乗ってください",
-          "fr": "Montez, s’il vous plaît"
+          "fr": "Montez, s’il vous plaît",
+          "romaji": "notte kudasai"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "て": "te"
+      }
     },
     {
       "title": "Billets et horaires",
       "forms": [
         {
           "target": "一枚",
-          "fr": "Un objet plat"
+          "fr": "Un objet plat",
+          "romaji": "ichimai"
         },
         {
           "target": "二枚",
-          "fr": "Deux objets plats"
+          "fr": "Deux objets plats",
+          "romaji": "nimai"
         },
         {
           "target": "三枚",
-          "fr": "Trois objets plats"
+          "fr": "Trois objets plats",
+          "romaji": "sanmai"
         },
         {
           "target": "午前九時",
-          "fr": "9 h"
+          "fr": "9 h",
+          "romaji": "gozen kuji"
         },
         {
           "target": "午後九時",
-          "fr": "21 h"
+          "fr": "21 h",
+          "romaji": "gogo kuji"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     }
   ],
   "scripts": [

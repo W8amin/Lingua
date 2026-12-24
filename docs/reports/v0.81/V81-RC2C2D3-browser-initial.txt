@@ -1,0 +1,202 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.18 test:browser
+> node node_modules/@playwright/test/cli.js test --grep develop (résilience|IndexedDB) --workers=3
+
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 30 tests using 3 workers
+
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   3 [desktop] › tests/browser/storage-resilience.spec.js:15:1 › develop résilience : base disparue et historique préservé (1.8s)
+  ✓   4 [desktop] › tests/browser/storage-resilience.spec.js:37:1 › develop résilience : marqueur manquant, diagnostic brut exportable (1.5s)
+  ✓   5 [desktop] › tests/browser/storage-resilience.spec.js:76:1 › develop résilience : LocalStorage inaccessible, écran de protection (923ms)
+  ✓   2 [mobile] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (8.7s)
+  ✓   1 [desktop] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (9.0s)
+  ✓   7 [mobile] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (760ms)
+  ✓   8 [desktop] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (771ms)
+  ✓   9 [mobile] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (1.5s)
+  ✓  10 [desktop] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (1.4s)
+  ✘   6 [desktop] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture (7.0s)
+(node:525) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:525) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  11 [mobile] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (1.5s)
+  ✓  12 [desktop] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (1.6s)
+(node:625) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  13 [mobile] › tests/browser/storage-resilience.spec.js:15:1 › develop résilience : base disparue et historique préservé (1.4s)
+(node:625) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 [desktop] › tests/browser/storage-resilience.spec.js:133:1 › develop résilience : shell versionné disponible hors ligne (2.8s)
+  ✓  15 [mobile] › tests/browser/storage-resilience.spec.js:37:1 › develop résilience : marqueur manquant, diagnostic brut exportable (2.4s)
+  ✓  17 [desktop] › tests/browser/storage-resilience.spec.js:153:1 › develop résilience : connexion invalidée par changement de version (949ms)
+(node:797) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  18 [mobile] › tests/browser/storage-resilience.spec.js:76:1 › develop résilience : LocalStorage inaccessible, écran de protection (415ms)
+(node:797) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  20 [compact] › tests/browser/storage-resilience.spec.js:15:1 › develop résilience : base disparue et historique préservé (831ms)
+  ✓  21 [compact] › tests/browser/storage-resilience.spec.js:37:1 › develop résilience : marqueur manquant, diagnostic brut exportable (511ms)
+  ✓  22 [compact] › tests/browser/storage-resilience.spec.js:76:1 › develop résilience : LocalStorage inaccessible, écran de protection (242ms)
+  ✓  16 [compact] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (5.1s)
+  ✓  24 [compact] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (280ms)
+  ✓  25 [compact] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (872ms)
+  ✓  26 [compact] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (848ms)
+  ✘  19 [mobile] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture (5.9s)
+(node:1072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  23 [compact] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture (5.9s)
+  ✓  27 [mobile] › tests/browser/storage-resilience.spec.js:133:1 › develop résilience : shell versionné disponible hors ligne (1.1s)
+(node:1156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  28 [mobile] › tests/browser/storage-resilience.spec.js:153:1 › develop résilience : connexion invalidée par changement de version (446ms)
+(node:1156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  29 [compact] › tests/browser/storage-resilience.spec.js:133:1 › develop résilience : shell versionné disponible hors ligne (1.2s)
+  ✓  30 [compact] › tests/browser/storage-resilience.spec.js:153:1 › develop résilience : connexion invalidée par changement de version (275ms)
+
+
+  1) [desktop] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('main input[data-practice-id]').first()
+    Expected: "confirmé"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveValue" with timeout 5000ms
+      - waiting for locator('main input[data-practice-id]').first()
+        9 × locator resolved to <input data-practice-id="vocabulary:v29-fr-target"/>
+          - unexpected value ""
+
+
+      26 |  await page.locator('main input[data-practice-id]').first().fill('confirmé');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+      27 |  await page.evaluate(name=>new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>{const db=r.result,t=db.transaction('records','readwrite');t.objectStore('records').clear();t.abort();t.onabort=()=>{db.close();resolve();};t.oncomplete=()=>reject(Error('commit inattendu'));};r.onerror=()=>reject(r.error);}),dbName);
+    > 28 |  await page.close();const p=await context.newPage();await ready(p);await p.getByRole('button',{name:'Apprendre',exact:true}).click();await p.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(p.locator('main input[data-practice-id]').first()).toHaveValue('confirmé');
+         |                                                                                                                                                                                                                                                                          ^
+      29 | });
+      30 | test('develop résilience : shell versionné disponible hors ligne',async({page,context})=>{
+      31 |  await ready(page);
+        at /workspace/scratch/45721971fefe/rc218/tests/browser/storage-resilience.spec.js:28:266
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('main input[data-practice-id]').first()
+    Expected: "confirmé"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveValue" with timeout 5000ms
+      - waiting for locator('main input[data-practice-id]').first()
+        9 × locator resolved to <input data-practice-id="vocabulary:v17-fr-target"/>
+          - unexpected value ""
+
+
+      26 |  await page.locator('main input[data-practice-id]').first().fill('confirmé');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+      27 |  await page.evaluate(name=>new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>{const db=r.result,t=db.transaction('records','readwrite');t.objectStore('records').clear();t.abort();t.onabort=()=>{db.close();resolve();};t.oncomplete=()=>reject(Error('commit inattendu'));};r.onerror=()=>reject(r.error);}),dbName);
+    > 28 |  await page.close();const p=await context.newPage();await ready(p);await p.getByRole('button',{name:'Apprendre',exact:true}).click();await p.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(p.locator('main input[data-practice-id]').first()).toHaveValue('confirmé');
+         |                                                                                                                                                                                                                                                                          ^
+      29 | });
+      30 | test('develop résilience : shell versionné disponible hors ligne',async({page,context})=>{
+      31 |  await ready(page);
+        at /workspace/scratch/45721971fefe/rc218/tests/browser/storage-resilience.spec.js:28:266
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [compact] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('main input[data-practice-id]').first()
+    Expected: "confirmé"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveValue" with timeout 5000ms
+      - waiting for locator('main input[data-practice-id]').first()
+        8 × locator resolved to <input data-practice-id="vocabulary:v4-fr-target"/>
+          - unexpected value ""
+
+
+      26 |  await page.locator('main input[data-practice-id]').first().fill('confirmé');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+      27 |  await page.evaluate(name=>new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>{const db=r.result,t=db.transaction('records','readwrite');t.objectStore('records').clear();t.abort();t.onabort=()=>{db.close();resolve();};t.oncomplete=()=>reject(Error('commit inattendu'));};r.onerror=()=>reject(r.error);}),dbName);
+    > 28 |  await page.close();const p=await context.newPage();await ready(p);await p.getByRole('button',{name:'Apprendre',exact:true}).click();await p.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(p.locator('main input[data-practice-id]').first()).toHaveValue('confirmé');
+         |                                                                                                                                                                                                                                                                          ^
+      29 | });
+      30 | test('develop résilience : shell versionné disponible hors ligne',async({page,context})=>{
+      31 |  await ready(page);
+        at /workspace/scratch/45721971fefe/rc218/tests/browser/storage-resilience.spec.js:28:266
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-compact/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-compact/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-compact/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/storage-resilience-develop-fc7da--et-reprise-après-fermeture-compact/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [desktop] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture 
+    [mobile] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture 
+    [compact] › tests/browser/storage-resilience.spec.js:90:1 › develop résilience : transaction annulée et reprise après fermeture 
+  27 passed (30.2s)
+
+To open last HTML report run:
+
+  npx playwright show-report
+
+EXIT=1

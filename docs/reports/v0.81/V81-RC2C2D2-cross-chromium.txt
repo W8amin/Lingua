@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.17 test:browser:cross
+> node node_modules/@playwright/test/cli.js test --config playwright.cross.config.js --project=chromium
+
+[2m[WebServer] [22m(node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+D.1 Chromium : migration 7 clés, 40 écritures concurrentes, transactions annulées, verrou examen, restauration, isolation, historique. {"rollback":true,"revoked":true,"blocked":true,"restoreBlocked":true,"stale":true,"invalid":true,"completed":true,"proof":true,"history":true,"empty":true,"recovered":true,"isolated":true}
+D.1 Chromium : persistance après rechargement et migration idempotente.
+  ✓  1 [chromium] › tests/browser/indexed-pedagogy.spec.js:4:1 › D.1 IndexedDB natif : migration et concurrence (1.2s)
+{"remaining":0,"intact":true,"restoreMs":2587.2000000000116,"writeMs":1.400000000023283,"bytes":14605401,"estimate":{"quota":568793106,"usage":3040260,"usageDetails":{"indexedDB":3040260}}}
+  ✓  2 [chromium] › tests/browser/native-volume.spec.js:3:1 › IndexedDB natif : volume, persistance et restauration (5.3s)
+  ✓  3 [chromium] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (7.0s)
+  ✓  4 [chromium] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (281ms)
+  ✓  5 [chromium] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (1.2s)
+  ✓  6 [chromium] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (912ms)
+
+  6 passed (17.5s)
+EXIT_CODE=0

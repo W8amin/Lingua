@@ -29,6 +29,36 @@
         "Bonsoir / bonne nuit",
         "Comment ça va ?",
         "Merci"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 198,
+          "kind": "paragraph"
+        },
+        {
+          "start": 198,
+          "end": 344,
+          "kind": "paragraph"
+        },
+        {
+          "start": 346,
+          "end": 610,
+          "kind": "section",
+          "label": "Repère culturel"
+        },
+        {
+          "start": 612,
+          "end": 737,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 738,
+          "end": 981,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -55,6 +85,40 @@
         "Mais",
         "Chien",
         "Rouge"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 215,
+          "kind": "paragraph"
+        },
+        {
+          "start": 215,
+          "end": 347,
+          "kind": "paragraph"
+        },
+        {
+          "start": 348,
+          "end": 507,
+          "kind": "paragraph"
+        },
+        {
+          "start": 509,
+          "end": 580,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 582,
+          "end": 777,
+          "kind": "paragraph"
+        },
+        {
+          "start": 779,
+          "end": 980,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -69,6 +133,24 @@
         "Je suis médecin",
         "Je suis fatiguée",
         "Je suis à Madrid"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 167,
+          "kind": "paragraph"
+        },
+        {
+          "start": 167,
+          "end": 316,
+          "kind": "paragraph"
+        },
+        {
+          "start": 318,
+          "end": 469,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -85,6 +167,24 @@
         "Tu parles",
         "Nous vivons",
         "Parles-tu espagnol ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 174,
+          "kind": "paragraph"
+        },
+        {
+          "start": 174,
+          "end": 282,
+          "kind": "paragraph"
+        },
+        {
+          "start": 284,
+          "end": 413,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -101,6 +201,39 @@
         "J’ai vingt ans",
         "Je m’appelle Ana",
         "L’eau"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 191,
+          "kind": "paragraph"
+        },
+        {
+          "start": 191,
+          "end": 370,
+          "kind": "paragraph"
+        },
+        {
+          "start": 372,
+          "end": 485,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 487,
+          "end": 552,
+          "kind": "paragraph"
+        },
+        {
+          "start": 554,
+          "end": 689,
+          "kind": "paragraph"
+        },
+        {
+          "start": 691,
+          "end": 790,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -117,6 +250,34 @@
         "Je m’appelle Diego",
         "Je suis Lucía, de Séville",
         "Enchanté"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 66,
+          "kind": "dialogue"
+        },
+        {
+          "start": 67,
+          "end": 127,
+          "kind": "dialogue"
+        },
+        {
+          "start": 128,
+          "end": 186,
+          "kind": "dialogue"
+        },
+        {
+          "start": 187,
+          "end": 218,
+          "kind": "dialogue"
+        },
+        {
+          "start": 220,
+          "end": 311,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -139,6 +300,56 @@
         "Un café, s’il vous plaît",
         "Voici",
         "Merci beaucoup"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 40,
+          "kind": "dialogue"
+        },
+        {
+          "start": 41,
+          "end": 98,
+          "kind": "dialogue"
+        },
+        {
+          "start": 99,
+          "end": 139,
+          "kind": "dialogue"
+        },
+        {
+          "start": 140,
+          "end": 170,
+          "kind": "dialogue"
+        },
+        {
+          "start": 171,
+          "end": 228,
+          "kind": "section",
+          "label": "Au café"
+        },
+        {
+          "start": 229,
+          "end": 249,
+          "kind": "paragraph"
+        },
+        {
+          "start": 250,
+          "end": 283,
+          "kind": "paragraph"
+        },
+        {
+          "start": 285,
+          "end": 398,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 400,
+          "end": 638,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

@@ -1,0 +1,15 @@
+file:///workspace/scratch/45721971fefe/rc220/src/services/indexed-pedagogy.js:156
+    if(protectedRuntime)raw.setItem(witness,'1');
+                            ^
+
+TypeError: raw.setItem is not a function
+    at Object.initialize (file:///workspace/scratch/45721971fefe/rc220/src/services/indexed-pedagogy.js:156:29)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9)
+    at async file:///workspace/scratch/45721971fefe/rc220/src/services/runtime-storage.js:60:32
+    at async file:///workspace/scratch/45721971fefe/rc220/src/services/exam-lock.js:14:16
+    at async Object.run (file:///workspace/scratch/45721971fefe/rc220/src/services/exam-lock.js:10:14)
+    at async file:///workspace/scratch/45721971fefe/rc220/src/services/runtime-storage.js:60:7
+
+Node.js v24.24.0
+EXIT=1

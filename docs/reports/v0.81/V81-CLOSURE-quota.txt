@@ -1,0 +1,20 @@
+Quota demandé 70773 quota rapporté 70773
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: La limite imposée n’a pas provoqué le rejet attendu
+
+true !== false
+
+    at file:///workspace/scratch/45721971fefe/rc220/tools/native-quota-probe.mjs:40:9 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: true,
+  expected: false,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+EXIT=1

@@ -147,3 +147,33 @@ Recette : `npm test`, `npm run test:runtime-exams`, `npm run test:volume`, puis 
 ## V0.81.0-rc.2.15 — correctif de recette navigateur
 
 À partir de la RC2.14 : protège les champs et boutons d'examen pendant les transactions et attend le commit avant leur réactivation ; le stockage historique suit aussi les écritures en attente. Le laboratoire japonais affiche le statut d'enregistrement des XP. Les tests de navigation attendent l'étape exacte et les tests de persistance contrôlent les identifiants des réponses et les valeurs sauvegardées. Aucun test désactivé et aucun changement aux contenus ou aux règles de notation. Voir `docs/audits/v0.81/AUDIT-RC2C2D1-HOTFIX.md`. Develop uniquement ; pas de fusion main avant la recette.
+
+## V0.81.0-rc.2.17 — réconciliation explicite develop
+
+Lorsqu'un ancien client modifie LocalStorage, l'écran « Sauvegarde à protéger » propose une comparaison, puis un choix explicite : conserver IndexedDB ou utiliser la source historique (si elle est valide et sans examen actif dans IndexedDB). La révision et la copie historique sont vérifiées à nouveau avant le commit. Les deux sources sont archivées dans IndexedDB, sans écrasement de LocalStorage et sans fusion. Fermer les anciennes pages, exporter les deux sources, confirmer puis recharger. Les dernières archives sont exportables séparément dans Mon compte. Les précédentes restent en base sous leur révision. La production reste sur le stockage historique. Voir `docs/audits/v0.81/AUDIT-RC2C2D2-RECONCILIATION.md`.
+
+## V0.81.0-rc.2.18 — résilience develop
+- Témoin local séparé de la progression : une base disparue après activation ne peut plus être remplacée silencieusement par l'historique.
+- Export de diagnostic brut des magasins records/meta/backups si la base reste accessible ; format technique non importable.
+- Connexions invalidées à la fermeture anormale ou au changement de version : rechargement requis.
+- Cache du shell develop limité à sa version, sans activation forcée ; fermer les onglets pour laisser le nouveau Service Worker prendre le contrôle.
+- Procédure de repli et limites : voir `docs/audits/v0.81/AUDIT-RC2C2D3-RESILIENCE.md`. Aucune bascule production.
+
+## V0.81.0-rc.2.19 — récupération externe develop
+- En cas de disparition IndexedDB avec témoin de migration présent, un export Lingua schema 3 valide peut être vérifié puis restauré explicitement dans une base dont les trois magasins sont vides.
+- Aucun effacement de la base ni de LocalStorage. Une base non vide, un fichier technique/invalide, une historique pédagogique invalide ou un examen actif dans l'historique bloquent ce parcours.
+- La sauvegarde importée et l'historique sont archivés dans la transaction ; rechargement requis. Un examen suspendu présent dans l'export peut être repris.
+- Recette locale de transition/rollback avec la version antérieure : `node tools/release-transition-probe.mjs /chemin/vers/RC2.18` depuis la racine RC2.19 (Chromium Playwright installé). Voir l'audit RC2.C.2.D.4.
+
+## Clôture technique de la RC2.19 (sans changement de version applicative)
+
+Le lot de développement IndexedDB est gelé sur develop. Voir `docs/audits/v0.81/AUDIT-INDEXEDDB-CLOSURE.md` pour la matrice des décisions et `docs/releases/v0.81/INDEXEDDB-PRODUCTION-GATE.md` pour les conditions de mise en production. La production reste sur le stockage historique.
+
+Les tests `npm run test:runtime-exams` et `npm run test:volume` utilisent maintenant un double LocalStorage complet (témoin de migration conservé). Un test navigateur vérifie la séparation des deux environnements sur la même origine. Le probe optionnel `node tools/native-quota-probe.mjs` utilise une limite de quota Chromium provoquée et un profil jetable ; si la limite ne provoque pas un rejet, il échoue explicitement, sans certifier la panne de quota réelle. Il n'est pas ajouté à la CI obligatoire.
+
+## RC2.20.B — préproduction isolée
+Le chemin `/Lingua-preprod/` active le même runtime protégé que develop, avec des clés `lingua-preprod:` et des bases `*-preprod`. Main reste sur le runtime historique. Le serveur de test expose les trois chemins ; aucun hébergement distant de préproduction n'est créé par cette release. Ne pas copier les données personnelles de main vers ce chemin : utiliser des fixtures anonymisées. La recette de transition réelle et le rollback restent à effectuer avant activation de main.
+
+## V0.81 — préparation du repli de production (même contrat IndexedDB)
+
+La candidate statique construit un identifiant de shell SHA-256 à partir des fichiers normalisés, afin de ne pas réutiliser le cache d'une version précédente. Une copie immuable de la candidate IndexedDB précédemment testée sert de repli technique, distinct de main historique. Les tests de recette contrôlent l'aller-retour A → B → A → B sur une même origine. Le job `production-package` génère les deux artefacts après validation de develop ; aucun déploiement n'est déclenché. Voir [la procédure de publication et repli](docs/V81-publication.md). Ne pas fusionner la source brute vers main avant validation du mode de publication.
