@@ -177,3 +177,22 @@ Le chemin `/Lingua-preprod/` active le même runtime protégé que develop, avec
 ## V0.81 — préparation du repli de production (même contrat IndexedDB)
 
 La candidate statique construit un identifiant de shell SHA-256 à partir des fichiers normalisés, afin de ne pas réutiliser le cache d'une version précédente. Une copie immuable de la candidate IndexedDB précédemment testée sert de repli technique, distinct de main historique. Les tests de recette contrôlent l'aller-retour A → B → A → B sur une même origine. Le job `production-package` génère les deux artefacts après validation de develop ; aucun déploiement n'est déclenché. Voir [la procédure de publication et repli](docs/V81-publication.md). Ne pas fusionner la source brute vers main avant validation du mode de publication.
+
+## V0.82.B — socle de navigation et responsive (0.82.0-alpha.2)
+
+**Développement uniquement : appliquer sur develop, ne pas publier ni fusionner vers main.** La V0.81 complète est la référence de départ.
+- Navigation commune Accueil / Formation / Personnage / Animations / Compte, rail latéral sur ordinateur et barre basse sur petit écran. Les deux entrées `index.html` et `pilot.html` conservent leurs routes et moteurs réels ; les destinations sont filtrées et la langue est transportée dans l'URL.
+- Animations utilise encore le catalogue de Personnage ; Compte ouvre encore le dialogue réel. La refonte détaillée de ces écrans et de la carte arrive dans les lots C à E.
+- Le passage d'un examen masque la navigation générale. L'entrée historique protégée continue de rediriger vers la session active, y compris lors d'un accès direct. Les nouveaux liens n'autorisent pas une sortie ordinaire lorsque des sauvegardes sont en attente ou non confirmées.
+- La formation s'élargit sur ordinateur ; les 648 blocs et les aides japonaises restent inchangés, avec une largeur de lecture maximale de 68 ch. L'emphase éditoriale de la maquette sera intégrée au lot F.
+- Nouvelle feuille `styles/shell.css`, nouveau composant `src/services/shell-navigation.js`, nouveau cache de développement ; la construction candidate inclut ces dépendances. Les empreintes de publication V0.81 et du rollback sont inchangées. Les artefacts de CI conservent provisoirement leurs noms V0.81 : **ne pas utiliser ces nouveaux artefacts dans le workflow de publication manuelle V0.81**.
+- Tests automatiques : `npm test` (inclut le contrat de navigation), `npm run test:runtime-exams`, `npm run test:volume` et les tests Playwright existants + `tests/browser/shell-v082b.spec.js`.
+
+Voir `docs/audits/V082-B-responsive-navigation.md` pour la recette et les limites.
+
+## V0.82.E — Mon compte et réglages (0.82.0-alpha.5)
+
+- Refonte responsive du compte réel : profil indépendant par langue, export/import, sauvegardes et récupération, diagnostic develop et actions sensibles. Navigation clavier, focus restitué et confirmation de l'abandon d'un profil modifié.
+- Le message de confirmation du profil attend l'enregistrement effectif. Les formats de sauvegarde et les mécanismes de protection existants restent inchangés.
+- Présentation harmonisée du parcours de personnalisation et des réglages audio ; aucune modification des règles pédagogiques, de la sélection de voix ou des aides japonaises.
+- Develop uniquement. Ne pas publier les artefacts V0.82 dans le workflow V0.81. Voir `docs/audits/V082-E-account.md`.

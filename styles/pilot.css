@@ -43,3 +43,6 @@ summary:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
 .stroke-guide{display:block;width:min(100%,240px);height:auto;color:#343039;background:#fff;border:1px solid var(--edge);border-radius:12px;margin:12px 0}.stroke-number{fill:#a32949;font-weight:700}
 /* Distingue une indication de prononciation d'une transcription latine. */
 .ja-phonetic-note{font-style:normal;font-weight:600}
+
+/* V0.82.F : respiration des blocs et repères éditoriaux, sans élargir la ligne de lecture. */
+.lesson-body{gap:18px;line-height:1.8}.lesson-block p{font-weight:400}.lesson-emphasis{color:inherit}.lesson-block strong.lesson-emphasis{font-weight:750}.lesson-block em.lesson-emphasis{font-style:italic}.lesson-block u.lesson-emphasis{text-underline-offset:.18em;text-decoration-thickness:.08em}.lesson-block--dialogue+.lesson-block--dialogue{margin-top:-6px}@media(max-width:360px){.lesson-body{gap:14px}}

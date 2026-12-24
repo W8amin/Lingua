@@ -1,0 +1,118 @@
+/* Socle commun V0.82.B. Les composants métier et les règles de lecture restent dans leurs feuilles existantes. */
+body.lingua-shell{
+  --shell-sidebar:220px;
+  --shell-content:1560px;
+  --shell-pad:clamp(16px,3vw,40px);
+  --shell-accent:var(--primary,var(--theme,#7351e7));
+  box-sizing:border-box;
+  width:100%;max-width:none;min-height:100vh;min-height:100dvh;
+  margin:0;padding:0 0 0 var(--shell-sidebar);
+  box-shadow:none;overflow-wrap:break-word;overflow-x:visible;
+}
+body.lingua-shell[data-shell-nav="locked"]{padding-inline-start:0}
+body.lingua-shell #global-navigation[hidden]{display:none!important}
+body.lingua-shell #global-navigation{
+  position:fixed;inset:0 auto 0 0;
+  width:var(--shell-sidebar);height:100%;margin:0;padding:106px 18px 20px;
+  z-index:30;transform:none;display:flex!important;flex-direction:column;
+  align-items:stretch;justify-content:flex-start;gap:8px;
+  border:0;border-inline-end:1px solid #e5e2eb;background:white;box-shadow:none;
+  overflow:auto;overscroll-behavior:contain;
+}
+body.lingua-shell #global-navigation [data-shell-view]{
+  box-sizing:border-box;display:flex;flex-direction:row;align-items:center!important;
+  justify-content:flex-start!important;flex:0 0 auto;gap:12px;
+  width:100%!important;min-width:0;min-height:48px;
+  margin:0;padding:10px 12px;border:0;border-radius:12px;
+  color:#302e42;background:transparent;font:700 15px/1.3 Urbanist,system-ui,sans-serif;
+  text-decoration:none;text-align:start!important;white-space:normal;
+}
+body.lingua-shell #global-navigation [data-shell-view]:hover,
+body.lingua-shell #global-navigation [aria-current="page"]{
+  color:var(--shell-accent);background:var(--tint,#f0edf9);
+}
+body.lingua-shell #global-navigation [data-shell-view]:focus-visible{
+  outline:3px solid var(--shell-accent);outline-offset:-3px;
+}
+body.lingua-shell #global-navigation .shell-icon{
+  padding:0;width:24px;flex:0 0 24px;text-align:center;font-size:23px;line-height:1;
+}
+body.lingua-shell .shell-brand{
+  position:fixed;inset:24px auto auto 28px;z-index:31;
+  font:900 32px/1.2 Urbanist,system-ui,sans-serif;letter-spacing:-1.4px;color:#302e42;
+  pointer-events:none;display:block;
+}
+body.lingua-shell .shell-brand span{color:#7351e7}
+body.lingua-shell[data-shell-nav="locked"] .shell-brand{display:none}
+body.lingua-shell .shell-skip{
+  position:fixed;top:-150px;left:var(--shell-sidebar);z-index:10000;
+  padding:12px 16px;background:#fff;color:var(--shell-accent);
+}
+body.lingua-shell .shell-skip:focus{top:0;outline:3px solid var(--shell-accent)}
+body.lingua-shell[data-shell-nav="locked"] .shell-skip{left:12px}
+
+/* Page historique : conserve les noeuds et les comportements, élargit seulement les zones disponibles. */
+body.lingua-index>header{padding:16px var(--shell-pad)}
+body.lingua-index>main{
+  width:100%;max-width:var(--shell-content);min-width:0;margin-inline:auto;
+  padding-inline:var(--shell-pad);
+}
+body.lingua-index>footer{max-width:var(--shell-content);margin-inline:auto;padding-inline:var(--shell-pad)}
+body.lingua-index #collection,body.lingua-index #lab{
+  width:calc(100% - 2 * var(--shell-pad));max-width:calc(var(--shell-content) - 2 * var(--shell-pad))!important;
+  margin:16px auto!important;min-width:0;
+}
+body.lingua-index #languages27{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+body.lingua-index #languages27 button{min-width:0;overflow-wrap:anywhere}
+body.lingua-index #collectionGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+body.lingua-index #labAngles{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))!important}
+body.lingua-index .layout,body.lingua-index .layout>*{min-width:0}
+body.lingua-index .layout canvas{max-width:100%}
+
+/* Formation réelle : plus de place pour les contrôles, mais les blocs conservent leurs 68 ch. */
+body.lingua-pilot{
+  background:#f8f7fb;padding-block-end:24px;
+  color:#243039;
+}
+body.lingua-pilot .pilot-shell-content{
+  box-sizing:border-box;width:100%;max-width:1100px;min-width:0;
+  margin-inline:auto;padding:clamp(12px,3vw,32px) var(--shell-pad) 0;
+}
+body.lingua-pilot #pilot{min-width:0;max-width:100%}
+body.lingua-pilot .pilot-shell-header{
+  background:#fff;border:1px solid var(--edge);border-radius:16px;
+  padding:clamp(12px,2vw,20px);margin-block-end:16px;
+}
+body.lingua-pilot .pilot-shell-header #language{max-width:100%}
+body.lingua-pilot #pilot>section,
+body.lingua-pilot #pilot>div{min-width:0}
+body.lingua-pilot #pilot .lesson{background:#fff}
+body.lingua-pilot #pilot .lesson-body{max-width:68ch}
+body.lingua-pilot #pilot .lesson-block--section{background:var(--tint)}
+body.lingua-pilot :is(#pilot,.pilot-shell-header) :is(input,textarea,select,button){scroll-margin-block:16px 96px}
+
+/* Même seuil que la maquette : rail intermédiaire puis barre basse à cinq destinations. */
+@media(max-width:1100px){
+  body.lingua-shell{--shell-sidebar:180px;--shell-pad:clamp(12px,2.5vw,25px)}
+  body.lingua-shell #global-navigation{padding:90px 10px 16px}
+  body.lingua-shell .shell-brand{left:19px;font-size:29px}
+}
+@media(max-width:700px){
+  body.lingua-shell{--shell-sidebar:0px;--shell-pad:14px;padding:0 0 calc(82px + env(safe-area-inset-bottom))}
+  body.lingua-shell[data-shell-nav="locked"]{padding-bottom:18px}
+  body.lingua-shell .shell-brand{display:none}
+  body.lingua-shell #global-navigation{
+    inset:auto 0 0;width:100%;height:auto;
+    display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    padding:6px 4px max(6px,env(safe-area-inset-bottom));gap:2px!important;
+    border:0;border-top:1px solid #e5e2eb;overflow:visible;
+  }
+  body.lingua-shell #global-navigation [data-shell-view]{
+    flex-direction:column;justify-content:center!important;gap:4px;
+    font-size:clamp(10px,2.5vw,12px);padding:6px 1px;min-height:52px;
+    text-align:center!important;overflow-wrap:anywhere;
+  }
+  body.lingua-shell #global-navigation .shell-icon{width:auto;flex:0 0 auto;font-size:21px}
+  body.lingua-index #languages27{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.lingua-index #collectionGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
