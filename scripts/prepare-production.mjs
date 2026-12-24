@@ -9,7 +9,7 @@ const changes=[
  ['src/services/storage.js',"export const protectedIndexedPath=path=>storageEnvironment(path)!=='prod';","export const protectedIndexedPath=path=>{assertProductionShell();return true;};"],
  ['sw.js',"const DEVELOP=/^\\/Lingua-(?:dev|preprod)(?:\\/|$)/i.test(new URL(self.registration.scope).pathname);","const DEVELOP=true;"],
  ['sw.js',"const RELEASE=null;","const RELEASE='"+marker+"';"],
- ['sw.js',"'lingua-shell-v81-rc220b-shellguard-preprod-'","'lingua-shell-'+RELEASE+'-'"],
+ ['sw.js',"'lingua-shell-v082b-responsive-'","'lingua-shell-'+RELEASE+'-'"],
  ['src/services/production-shell.js','const PRODUCTION_CANDIDATE=false;','const PRODUCTION_CANDIDATE=true;'],
  ['src/services/production-shell.js','const RELEASE=null;',"const RELEASE='"+marker+"';"]
 ];
