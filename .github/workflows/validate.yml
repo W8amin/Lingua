@@ -9,6 +9,8 @@ jobs:
         with:
           node-version: 24
       - run: npm test
+      - run: npm run test:runtime-exams
+      - run: npm run test:volume
   browser:
     needs: checks
     runs-on: ubuntu-24.04
@@ -30,4 +32,29 @@ jobs:
             test-results/
           if-no-files-found: warn
           retention-days: 7
-
+  storage-cross-browser:
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: npm run test:browser:cross -- --project=${{ matrix.browser }}
+      - run: npx playwright test --config playwright.production.config.js --project=${{ matrix.browser }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: storage-${{ matrix.browser }}
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: warn
+          retention-days: 7
