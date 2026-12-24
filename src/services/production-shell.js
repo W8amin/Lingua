@@ -1,6 +1,6 @@
 // Ce mode est activé uniquement par le constructeur de la candidate de production.
 const PRODUCTION_CANDIDATE=false;
-const RELEASE='v81-rc221-shellguard';
+const RELEASE=null;
 let confirmedController;
 const inBrowser=()=>typeof document!=='undefined';
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));

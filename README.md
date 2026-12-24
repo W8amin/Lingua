@@ -173,3 +173,7 @@ Les tests `npm run test:runtime-exams` et `npm run test:volume` utilisent mainte
 
 ## RC2.20.B — préproduction isolée
 Le chemin `/Lingua-preprod/` active le même runtime protégé que develop, avec des clés `lingua-preprod:` et des bases `*-preprod`. Main reste sur le runtime historique. Le serveur de test expose les trois chemins ; aucun hébergement distant de préproduction n'est créé par cette release. Ne pas copier les données personnelles de main vers ce chemin : utiliser des fixtures anonymisées. La recette de transition réelle et le rollback restent à effectuer avant activation de main.
+
+## V0.81 — préparation du repli de production (même contrat IndexedDB)
+
+La candidate statique construit un identifiant de shell SHA-256 à partir des fichiers normalisés, afin de ne pas réutiliser le cache d'une version précédente. Une copie immuable de la candidate IndexedDB précédemment testée sert de repli technique, distinct de main historique. Les tests de recette contrôlent l'aller-retour A → B → A → B sur une même origine. Le job `production-package` génère les deux artefacts après validation de develop ; aucun déploiement n'est déclenché. Voir [la procédure de publication et repli](docs/V81-publication.md). Ne pas fusionner la source brute vers main avant validation du mode de publication.

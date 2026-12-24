@@ -1,5 +1,5 @@
 import {cpSync,mkdirSync,existsSync,readFileSync,writeFileSync,readdirSync} from 'node:fs';
-import {resolve,join} from 'node:path';
+import {resolve,join,relative} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 // Produit un dossier statique neuf, sans toucher au checkout ni aux sauvegardes.
@@ -10,6 +10,6 @@ for(const name of ['src','content','styles','assets','index.html','pilot.html','
 execFileSync(process.execPath,['scripts/prepare-production.mjs',root,'--candidate'],{stdio:'inherit'});
 // Le manifeste permet de comparer exactement la copie testée et celle publiée.
 function files(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(join(dir,e.name)):[join(dir,e.name)]);}
-const manifest=files(root).sort().map(p=>`${createHash('sha256').update(readFileSync(p)).digest('hex')}  ${p.slice(root.length+1)}`).join('\n')+'\n';
+const manifest=files(root).sort().map(p=>`${createHash('sha256').update(readFileSync(p)).digest('hex')}  ${relative(root,p).replaceAll('\\','/')}`).join('\n')+'\n';
 writeFileSync(join(root,'SHA256SUMS.txt'),manifest);
 console.log('Copie candidate prête pour recette, pas pour publication automatique.');
