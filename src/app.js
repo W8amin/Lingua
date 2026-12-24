@@ -1,3 +1,4 @@
+import {enterProductionShell} from './services/production-shell.js';
 import {registry,moduleUrl} from './services/module-registry.js';
 import {accessible as pilotAccessible} from './services/pilot-progression.js';
 import {pilotStorage,pilotReader} from './services/pilot-storage.js';
@@ -16,6 +17,7 @@ import data_native51 from "../content/shared/native51.js";
 import data_advanced49 from "../content/shared/advanced49.js";
 
 import * as T from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+await enterProductionShell();
 // Legacy lesson functions are retained temporarily but have no content source.
 const [tracks52_0,tracks52_1,tracks52_2,context54_0,context54_1,context54_2,pedagogy57_0,pedagogy57_1,pedagogy57_2,secretContext54_0,secretContext54_1,secretContext54_2]=Array.from({length:12},()=>[]);
 const localStorage=getPageStorage(e=>{notice38(e.message);if(localStorage.blocked&&document.getElementById('runtime-ready'))showRuntimeBlock(e);});

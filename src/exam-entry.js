@@ -1,8 +1,10 @@
+import {enterProductionShell} from './services/production-shell.js';
 import {pilotStorage,pilotReader} from './services/pilot-storage.js';
 import {usesIndexedRuntime} from './services/runtime-storage.js';
 import {getPageStorage} from './services/page-storage.js';
 import {storageFailure} from './services/storage-recovery-ui.js';
 
+await enterProductionShell();
 // Le garde d'entrée consulte la même source de vérité que les écrans de formation.
 const indexed=usesIndexedRuntime(location.pathname),runtime=indexed?getPageStorage():null;
 let store,failed=false;

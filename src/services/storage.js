@@ -1,3 +1,4 @@
+import {assertProductionShell} from './production-shell.js';
 import {examLock} from './exam-lock.js';
 import {officialModules} from '../../content/official-exams.js';
 import {accessible,blockAccessible,completionKey} from './pilot-progression.js';

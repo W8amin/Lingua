@@ -4,7 +4,8 @@ import {withOffline} from './offline-network.js';
 test('candidate : migration native, persistance et shell hors ligne',async({page,context,browserName})=>{
  await context.addInitScript(()=>{if(!sessionStorage.getItem('candidate-seeded')){localStorage.setItem('lingua23completed','4');localStorage.setItem('lingua-dev:lingua23completed','7');sessionStorage.setItem('candidate-seeded','1');}});
  await page.goto('/Lingua/pilot.html');
- await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ await expect(page.locator('#save-status')).toContainText('IndexedDB active',{timeout:25000});
+ expect(await page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
  const read=()=>page.evaluate(async()=>{const {createRuntimeStorage}=await import('./src/services/runtime-storage.js');const s=createRuntimeStorage(localStorage,indexedDB,location.pathname,navigator.locks);try{await s.initialize();return {value:s.getItem('lingua23completed'),legacy:localStorage.getItem('lingua23completed'),dev:localStorage.getItem('lingua-dev:lingua23completed')};}finally{s.close();}});
  expect(await read()).toEqual({value:'4',legacy:'4',dev:'7'});
  await page.evaluate(async()=>{const {createRuntimeStorage}=await import('./src/services/runtime-storage.js');const s=createRuntimeStorage(localStorage,indexedDB,location.pathname,navigator.locks);try{await s.initialize();await s.setItemAsync('lingua23completed','5');}finally{s.close();}});

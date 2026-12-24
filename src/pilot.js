@@ -1,3 +1,4 @@
+import {enterProductionShell} from './services/production-shell.js';
 import {renderLessonText,appendRomanized} from './services/lesson-layout.js';
 import {blocks} from '../content/cumulative-exams.js';
 import {blockAccessible,blockCompleted,certifyBlock} from './services/pilot-progression.js';
@@ -17,6 +18,7 @@ import {pilotStorage,pilotReader} from './services/pilot-storage.js';
 import {japaneseLab} from './japanese-lab.js';
 import {gradeExam,weights,revisionSkills} from './services/pilot-exam.js';
 import {loadPilot,vocabularyActivities} from './services/pedagogy.js';
+await enterProductionShell();
 const root=document.querySelector('#pilot'),select=document.querySelector('#language');let generation=0;
 const notice=document.querySelector("#save-status");
 // Conserve les saisies non enregistrées jusqu’à une nouvelle tentative d’écriture.
