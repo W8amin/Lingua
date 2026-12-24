@@ -25,7 +25,64 @@
       "audioTranslations": [
         "C’est ma mère.",
         "Votre mère est-elle enseignante ?"
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 226,
+          "kind": "paragraph"
+        },
+        {
+          "start": 226,
+          "end": 470,
+          "kind": "paragraph"
+        },
+        {
+          "start": 472,
+          "end": 482,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 483,
+          "end": 504,
+          "kind": "paragraph"
+        },
+        {
+          "start": 505,
+          "end": 552,
+          "kind": "paragraph"
+        },
+        {
+          "start": 554,
+          "end": 748,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "haha desu.",
+        "okāsan wa sensei desu ka."
+      ],
+      "inlineRomaji": {
+        "母": "haha",
+        "はは": "haha",
+        "父": "chichi",
+        "ちち": "chichi",
+        "兄": "ani",
+        "あに": "ani",
+        "姉": "ane",
+        "あね": "ane",
+        "弟": "otōto",
+        "おとうと": "otōto",
+        "妹": "imōto",
+        "いもうと": "imōto",
+        "お母さん": "okāsan",
+        "お父さん": "otōsan",
+        "母です": "haha desu",
+        "お母さんは先生ですか": "okāsan wa sensei desu ka",
+        "おとうさん": "otōsan",
+        "おかあさん": "okāsan"
+      }
     },
     {
       "title": "Relier deux noms avec の",
@@ -41,7 +98,59 @@
       "audioTranslations": [
         "C’est mon frère cadet.",
         "C’est une photo de famille."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 167,
+          "kind": "paragraph"
+        },
+        {
+          "start": 167,
+          "end": 363,
+          "kind": "paragraph"
+        },
+        {
+          "start": 365,
+          "end": 375,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 376,
+          "end": 407,
+          "kind": "paragraph"
+        },
+        {
+          "start": 408,
+          "end": 446,
+          "kind": "paragraph"
+        },
+        {
+          "start": 448,
+          "end": 607,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
+      ],
+      "audioRomaji": [
+        "watashi no otōto desu.",
+        "kazoku no shashin desu."
+      ],
+      "inlineRomaji": {
+        "の": "no",
+        "私の母": "watashi no haha",
+        "家族の写真": "kazoku no shashin",
+        "は": "ha / wa (particule)",
+        "が": "ga",
+        "います": "imasu",
+        "私の弟です": "watashi no otōto desu",
+        "家族の写真です": "kazoku no shashin desu",
+        "お父さん": "otōsan",
+        "おとうさん": "otōsan",
+        "父": "chichi",
+        "ちち": "chichi"
+      }
     },
     {
       "title": "Présence et absence : います",
@@ -60,7 +169,57 @@
         "J’ai une sœur cadette.",
         "Ma mère est à la maison.",
         "Il n’y a pas de chien."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 259,
+          "kind": "paragraph"
+        },
+        {
+          "start": 259,
+          "end": 382,
+          "kind": "paragraph"
+        },
+        {
+          "start": 384,
+          "end": 394,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 395,
+          "end": 426,
+          "kind": "paragraph"
+        },
+        {
+          "start": 427,
+          "end": 462,
+          "kind": "paragraph"
+        },
+        {
+          "start": 463,
+          "end": 494,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "imōto ga imasu.",
+        "haha wa ie ni imasu.",
+        "inu wa imasen."
+      ],
+      "inlineRomaji": {
+        "います": "imasu",
+        "が": "ga",
+        "妹がいます": "imōto ga imasu",
+        "いません": "imasen",
+        "は": "ha / wa (particule)",
+        "子供はいません": "kodomo wa imasen",
+        "に": "ni",
+        "母は家にいます": "haha wa ie ni imasu",
+        "あります": "arimasu",
+        "犬はいません": "inu wa imasen"
+      }
     },
     {
       "title": "Compter les personnes et poser des questions",
@@ -76,7 +235,99 @@
       "audioTranslations": [
         "J’ai deux frères aînés.",
         "Combien de personnes compte votre famille ?"
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 91,
+          "kind": "paragraph"
+        },
+        {
+          "start": 92,
+          "end": 146,
+          "kind": "paragraph"
+        },
+        {
+          "start": 147,
+          "end": 186,
+          "kind": "paragraph"
+        },
+        {
+          "start": 187,
+          "end": 270,
+          "kind": "paragraph"
+        },
+        {
+          "start": 271,
+          "end": 358,
+          "kind": "paragraph"
+        },
+        {
+          "start": 360,
+          "end": 370,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 371,
+          "end": 405,
+          "kind": "paragraph"
+        },
+        {
+          "start": 406,
+          "end": 456,
+          "kind": "paragraph"
+        },
+        {
+          "start": 457,
+          "end": 679,
+          "kind": "paragraph"
+        },
+        {
+          "start": 681,
+          "end": 747,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "ani ga futari imasu.",
+        "kazoku wa nannin desu ka."
+      ],
+      "inlineRomaji": {
+        "人": "nin (compteur)",
+        "にん": "nin",
+        "一人": "hitori",
+        "ひとり": "hitori",
+        "二人": "futari",
+        "ふたり": "futari",
+        "四人": "yonin",
+        "よにん": "yonin",
+        "兄が二人います": "ani ga futari imasu",
+        "が": "ga",
+        "います": "imasu",
+        "何人": "nannin",
+        "なんにん": "nannin",
+        "誰": "dare",
+        "だれ": "dare",
+        "か": "ka",
+        "家族は四人です": "kazoku wa yonin desu",
+        "家族は何人ですか": "kazoku wa nannin desu ka",
+        "三人": "sannin",
+        "さんにん": "sannin",
+        "五人": "gonin",
+        "ごにん": "gonin",
+        "六人": "rokunin",
+        "ろくにん": "rokunin",
+        "七人": "shichinin",
+        "しちにん": "shichinin",
+        "八人": "hachinin",
+        "はちにん": "hachinin",
+        "九人": "kyūnin",
+        "きゅうにん": "kyūnin",
+        "十人": "jūnin",
+        "じゅうにん": "jūnin",
+        "しにん": "shinin"
+      }
     },
     {
       "title": "Dialogue 1 — Faire connaissance",
@@ -92,7 +343,65 @@
       "audioTranslations": [
         "Combien de personnes compte votre famille ?",
         "Il y a mon père, ma mère et ma sœur cadette."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 55,
+          "kind": "dialogue"
+        },
+        {
+          "start": 56,
+          "end": 129,
+          "kind": "dialogue"
+        },
+        {
+          "start": 130,
+          "end": 178,
+          "kind": "dialogue"
+        },
+        {
+          "start": 179,
+          "end": 198,
+          "kind": "dialogue"
+        },
+        {
+          "start": 199,
+          "end": 283,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 285,
+          "end": 295,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 296,
+          "end": 328,
+          "kind": "paragraph"
+        },
+        {
+          "start": 329,
+          "end": 385,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "gokazoku wa nannin desu ka.",
+        "chichi to haha to imōto ga imasu."
+      ],
+      "inlineRomaji": {
+        "ご家族は何人ですか": "gokazoku wa nannin desu ka",
+        "四人です": "yonin desu",
+        "父と母と妹がいます": "chichi to haha to imōto ga imasu",
+        "妹さんは学生ですか": "imōtosan wa gakusei desu ka",
+        "はい": "hai",
+        "学生です": "gakusei desu",
+        "と": "to",
+        "私": "watashi"
+      }
     },
     {
       "title": "Dialogue 2 — Une photo",
@@ -108,7 +417,72 @@
       "audioTranslations": [
         "Qui est-ce ?",
         "J’habite à Tokyo (sujet selon le contexte)."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 27,
+          "kind": "dialogue"
+        },
+        {
+          "start": 28,
+          "end": 61,
+          "kind": "dialogue"
+        },
+        {
+          "start": 62,
+          "end": 103,
+          "kind": "dialogue"
+        },
+        {
+          "start": 104,
+          "end": 141,
+          "kind": "dialogue"
+        },
+        {
+          "start": 142,
+          "end": 258,
+          "kind": "paragraph"
+        },
+        {
+          "start": 260,
+          "end": 270,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 271,
+          "end": 294,
+          "kind": "paragraph"
+        },
+        {
+          "start": 295,
+          "end": 328,
+          "kind": "paragraph"
+        },
+        {
+          "start": 329,
+          "end": 605,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "kore wa dare desu ka.",
+        "Tōkyō ni sunde imasu."
+      ],
+      "inlineRomaji": {
+        "これは誰ですか": "kore wa dare desu ka",
+        "私の姉です": "watashi no ane desu",
+        "お姉さんはどこに住んでいますか": "onēsan wa doko ni sunde imasu ka",
+        "東京に住んでいます": "Tōkyō ni sunde imasu",
+        "住んでいます": "sunde imasu",
+        "に": "ni",
+        "これ": "kore",
+        "住む": "sumu",
+        "それ": "sore",
+        "あれ": "are",
+        "それは誰の写真ですか": "sore wa dare no shashin desu ka"
+      }
     },
     {
       "title": "Dialogue 3 — Au travail",
@@ -124,7 +498,93 @@
       "audioTranslations": [
         "Vos parents vivent-ils en France ?",
         "Non, ils n’y sont pas."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 60,
+          "kind": "dialogue"
+        },
+        {
+          "start": 61,
+          "end": 87,
+          "kind": "dialogue"
+        },
+        {
+          "start": 88,
+          "end": 134,
+          "kind": "dialogue"
+        },
+        {
+          "start": 135,
+          "end": 155,
+          "kind": "dialogue"
+        },
+        {
+          "start": 156,
+          "end": 301,
+          "kind": "section",
+          "label": "Repère culturel"
+        },
+        {
+          "start": 302,
+          "end": 346,
+          "kind": "paragraph"
+        },
+        {
+          "start": 347,
+          "end": 420,
+          "kind": "paragraph"
+        },
+        {
+          "start": 421,
+          "end": 486,
+          "kind": "paragraph"
+        },
+        {
+          "start": 488,
+          "end": 498,
+          "kind": "section",
+          "label": "Exemples"
+        },
+        {
+          "start": 499,
+          "end": 555,
+          "kind": "paragraph"
+        },
+        {
+          "start": 556,
+          "end": 572,
+          "kind": "paragraph"
+        },
+        {
+          "start": 574,
+          "end": 812,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
+      ],
+      "audioRomaji": [
+        "goryōshin wa Furansu ni sunde imasu ka.",
+        "iie, imasen."
+      ],
+      "inlineRomaji": {
+        "ご両親はフランスに住んでいますか": "goryōshin wa Furansu ni sunde imasu ka",
+        "はい": "hai",
+        "フランスに住んでいます": "Furansu ni sunde imasu",
+        "兄弟はいますか": "kyōdai wa imasu ka",
+        "いいえ": "iie",
+        "いません": "imasen",
+        "あ": "a",
+        "か": "ka",
+        "さ": "sa",
+        "た": "ta",
+        "な": "na",
+        "は": "ha / wa (particule)",
+        "ち": "chi",
+        "つ": "tsu",
+        "ふ": "fu"
+      }
     }
   ],
   "vocabulary": [
@@ -135,7 +595,8 @@
       "reading": "かぞく",
       "targetVariants": [
         "かぞく"
-      ]
+      ],
+      "romaji": "kazoku"
     },
     {
       "id": "v2",
@@ -144,7 +605,8 @@
       "reading": "はは",
       "targetVariants": [
         "はは"
-      ]
+      ],
+      "romaji": "haha"
     },
     {
       "id": "v3",
@@ -153,7 +615,8 @@
       "reading": "ちち",
       "targetVariants": [
         "ちち"
-      ]
+      ],
+      "romaji": "chichi"
     },
     {
       "id": "v4",
@@ -162,7 +625,8 @@
       "reading": "あに",
       "targetVariants": [
         "あに"
-      ]
+      ],
+      "romaji": "ani"
     },
     {
       "id": "v5",
@@ -171,7 +635,8 @@
       "reading": "あね",
       "targetVariants": [
         "あね"
-      ]
+      ],
+      "romaji": "ane"
     },
     {
       "id": "v6",
@@ -180,7 +645,8 @@
       "reading": "りょうしん",
       "targetVariants": [
         "りょうしん"
-      ]
+      ],
+      "romaji": "ryōshin"
     },
     {
       "id": "v7",
@@ -189,7 +655,8 @@
       "reading": "むすこ",
       "targetVariants": [
         "むすこ"
-      ]
+      ],
+      "romaji": "musuko"
     },
     {
       "id": "v8",
@@ -198,7 +665,8 @@
       "reading": "むすめ",
       "targetVariants": [
         "むすめ"
-      ]
+      ],
+      "romaji": "musume"
     },
     {
       "id": "v9",
@@ -207,7 +675,8 @@
       "reading": "そふ",
       "targetVariants": [
         "そふ"
-      ]
+      ],
+      "romaji": "sofu"
     },
     {
       "id": "v10",
@@ -216,7 +685,8 @@
       "reading": "そぼ",
       "targetVariants": [
         "そぼ"
-      ]
+      ],
+      "romaji": "sobo"
     },
     {
       "id": "v11",
@@ -225,14 +695,16 @@
       "reading": "あかちゃん",
       "targetVariants": [
         "あかちゃん"
-      ]
+      ],
+      "romaji": "akachan"
     },
     {
       "id": "v12",
       "target": "家",
       "fr": "la maison",
       "reading": "いえ",
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "ie"
     },
     {
       "id": "v13",
@@ -243,7 +715,8 @@
         "ともだち",
         "友だち"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "tomodachi"
     },
     {
       "id": "v14",
@@ -252,7 +725,8 @@
       "reading": "こども",
       "targetVariants": [
         "こども"
-      ]
+      ],
+      "romaji": "kodomo"
     },
     {
       "id": "v15",
@@ -261,7 +735,8 @@
       "reading": "に",
       "targetVariants": [
         "に"
-      ]
+      ],
+      "romaji": "ni"
     },
     {
       "id": "v16",
@@ -270,7 +745,8 @@
       "reading": "さん",
       "targetVariants": [
         "さん"
-      ]
+      ],
+      "romaji": "san"
     },
     {
       "id": "v17",
@@ -279,7 +755,8 @@
       "reading": "よん",
       "targetVariants": [
         "よん"
-      ]
+      ],
+      "romaji": "yon"
     },
     {
       "id": "v18",
@@ -288,7 +765,8 @@
       "reading": "ご",
       "targetVariants": [
         "ご"
-      ]
+      ],
+      "romaji": "go"
     },
     {
       "id": "v19",
@@ -297,7 +775,8 @@
       "reading": "おおきい",
       "targetVariants": [
         "おおきい"
-      ]
+      ],
+      "romaji": "ōkii"
     },
     {
       "id": "v20",
@@ -306,7 +785,8 @@
       "reading": "ちいさい",
       "targetVariants": [
         "ちいさい"
-      ]
+      ],
+      "romaji": "chiisai"
     },
     {
       "id": "v21",
@@ -317,7 +797,8 @@
         "おとうと",
         "私の弟",
         "わたしのおとうと"
-      ]
+      ],
+      "romaji": "otōto"
     },
     {
       "id": "v22",
@@ -328,7 +809,8 @@
         "いもうと",
         "私の妹",
         "わたしのいもうと"
-      ]
+      ],
+      "romaji": "imōto"
     },
     {
       "id": "v23",
@@ -337,7 +819,8 @@
       "fr": "les frères et sœurs",
       "targetVariants": [
         "きょうだい"
-      ]
+      ],
+      "romaji": "kyōdai"
     },
     {
       "id": "v24",
@@ -346,7 +829,8 @@
       "fr": "la mère de quelqu’un",
       "targetVariants": [
         "おかあさん"
-      ]
+      ],
+      "romaji": "okāsan"
     },
     {
       "id": "v25",
@@ -355,7 +839,8 @@
       "fr": "le père de quelqu’un",
       "targetVariants": [
         "おとうさん"
-      ]
+      ],
+      "romaji": "otōsan"
     },
     {
       "id": "v26",
@@ -364,7 +849,8 @@
       "fr": "le frère aîné de quelqu’un",
       "targetVariants": [
         "おにいさん"
-      ]
+      ],
+      "romaji": "onīsan"
     },
     {
       "id": "v27",
@@ -373,7 +859,8 @@
       "fr": "la sœur aînée de quelqu’un",
       "targetVariants": [
         "おねえさん"
-      ]
+      ],
+      "romaji": "onēsan"
     },
     {
       "id": "v28",
@@ -382,7 +869,8 @@
       "fr": "le frère cadet de quelqu’un",
       "targetVariants": [
         "おとうとさん"
-      ]
+      ],
+      "romaji": "otōtosan"
     },
     {
       "id": "v29",
@@ -391,7 +879,8 @@
       "fr": "la sœur cadette de quelqu’un",
       "targetVariants": [
         "いもうとさん"
-      ]
+      ],
+      "romaji": "imōtosan"
     },
     {
       "id": "v30",
@@ -400,7 +889,8 @@
       "fr": "les parents de quelqu’un",
       "targetVariants": [
         "ごりょうしん"
-      ]
+      ],
+      "romaji": "goryōshin"
     },
     {
       "id": "v31",
@@ -411,7 +901,8 @@
         "おっと",
         "私の夫",
         "わたしのおっと"
-      ]
+      ],
+      "romaji": "otto"
     },
     {
       "id": "v32",
@@ -422,7 +913,8 @@
         "つま",
         "私の妻",
         "わたしのつま"
-      ]
+      ],
+      "romaji": "tsuma"
     },
     {
       "id": "v33",
@@ -431,7 +923,8 @@
       "fr": "une personne",
       "targetVariants": [
         "ひとり"
-      ]
+      ],
+      "romaji": "hitori"
     },
     {
       "id": "v34",
@@ -440,7 +933,8 @@
       "fr": "deux personnes",
       "targetVariants": [
         "ふたり"
-      ]
+      ],
+      "romaji": "futari"
     },
     {
       "id": "v35",
@@ -449,7 +943,8 @@
       "fr": "trois personnes",
       "targetVariants": [
         "さんにん"
-      ]
+      ],
+      "romaji": "sannin"
     },
     {
       "id": "v36",
@@ -458,7 +953,8 @@
       "fr": "quatre personnes",
       "targetVariants": [
         "よにん"
-      ]
+      ],
+      "romaji": "yonin"
     },
     {
       "id": "v37",
@@ -467,7 +963,8 @@
       "fr": "cinq personnes",
       "targetVariants": [
         "ごにん"
-      ]
+      ],
+      "romaji": "gonin"
     },
     {
       "id": "v38",
@@ -476,7 +973,8 @@
       "fr": "combien de personnes",
       "targetVariants": [
         "なんにん"
-      ]
+      ],
+      "romaji": "nannin"
     },
     {
       "id": "v39",
@@ -485,7 +983,8 @@
       "fr": "une photo",
       "targetVariants": [
         "しゃしん"
-      ]
+      ],
+      "romaji": "shashin"
     },
     {
       "id": "v40",
@@ -495,7 +994,8 @@
       "targetVariants": [
         "いぬ"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "inu"
     },
     {
       "id": "v41",
@@ -505,7 +1005,8 @@
       "targetVariants": [
         "ねこ"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "neko"
     },
     {
       "id": "v42",
@@ -515,7 +1016,8 @@
       "targetVariants": [
         "かいしゃ"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "kaisha"
     },
     {
       "id": "v43",
@@ -524,7 +1026,8 @@
       "fr": "un collègue",
       "targetVariants": [
         "どうりょう"
-      ]
+      ],
+      "romaji": "dōryō"
     },
     {
       "id": "v44",
@@ -533,7 +1036,8 @@
       "fr": "ensemble",
       "targetVariants": [
         "いっしょに"
-      ]
+      ],
+      "romaji": "issho ni"
     },
     {
       "id": "v45",
@@ -542,21 +1046,24 @@
       "fr": "habiter (forme polie)",
       "targetVariants": [
         "すんでいます"
-      ]
+      ],
+      "romaji": "sunde imasu"
     },
     {
       "id": "v46",
       "target": "います",
       "reading": "います",
       "fr": "être présent (être animé)",
-      "targetVariants": []
+      "targetVariants": [],
+      "romaji": "imasu"
     },
     {
       "id": "v47",
       "target": "いません",
       "reading": "いません",
       "fr": "ne pas être présent (être animé)",
-      "targetVariants": []
+      "targetVariants": [],
+      "romaji": "imasen"
     },
     {
       "id": "v48",
@@ -566,7 +1073,8 @@
       "targetVariants": [
         "だれ"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "dare"
     }
   ],
   "grammar": [
@@ -575,68 +1083,88 @@
       "forms": [
         {
           "target": "私の母",
-          "fr": "ma mère"
+          "fr": "ma mère",
+          "romaji": "watashi no haha"
         },
         {
           "target": "家族の写真",
-          "fr": "photo de famille"
+          "fr": "photo de famille",
+          "romaji": "kazoku no shashin"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "の": "no"
+      }
     },
     {
       "title": "います — présence",
       "forms": [
         {
           "target": "妹がいます。",
-          "fr": "J’ai une sœur cadette."
+          "fr": "J’ai une sœur cadette.",
+          "romaji": "imōto ga imasu"
         },
         {
           "target": "妹はいません。",
-          "fr": "Je n’ai pas de sœur cadette."
+          "fr": "Je n’ai pas de sœur cadette.",
+          "romaji": "imōto wa imasen"
         },
         {
           "target": "母は家にいます。",
-          "fr": "Ma mère est à la maison."
+          "fr": "Ma mère est à la maison.",
+          "romaji": "haha wa ie ni imasu"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "います": "imasu"
+      }
     },
     {
       "title": "Compteurs",
       "forms": [
         {
           "target": "一人",
-          "fr": "une personne"
+          "fr": "une personne",
+          "romaji": "hitori"
         },
         {
           "target": "二人",
-          "fr": "deux personnes"
+          "fr": "deux personnes",
+          "romaji": "futari"
         },
         {
           "target": "三人",
-          "fr": "trois personnes"
+          "fr": "trois personnes",
+          "romaji": "sannin"
         },
         {
           "target": "四人",
-          "fr": "quatre personnes"
+          "fr": "quatre personnes",
+          "romaji": "yonin"
         },
         {
           "target": "五人",
-          "fr": "cinq personnes"
+          "fr": "cinq personnes",
+          "romaji": "gonin"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     },
     {
       "title": "Questions",
       "forms": [
         {
           "target": "誰ですか。",
-          "fr": "Qui est-ce ?"
+          "fr": "Qui est-ce ?",
+          "romaji": "dare desu ka"
         },
         {
           "target": "何人ですか。",
-          "fr": "Combien de personnes ?"
+          "fr": "Combien de personnes ?",
+          "romaji": "nannin desu ka"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     }
   ],
   "scripts": [

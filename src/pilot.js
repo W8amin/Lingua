@@ -1,3 +1,4 @@
+import {enterProductionShell} from './services/production-shell.js';
 import {renderLessonText,appendRomanized} from './services/lesson-layout.js';
 import {blocks} from '../content/cumulative-exams.js';
 import {blockAccessible,blockCompleted,certifyBlock} from './services/pilot-progression.js';
@@ -7,6 +8,7 @@ import {registry,moduleUrl} from './services/module-registry.js';
 import {completionKey,completed,accessible} from './services/pilot-progression.js';
 import {routeCorrection} from './services/correction-router.js';
 import {namespace,valid} from './services/storage.js';
+import {browserStorage} from './services/page-storage.js';
 import {createRuntimeStorage} from './services/runtime-storage.js';
 import {storageFailure,downloadStorageCopy} from './services/storage-recovery-ui.js';
 import {profiles,professionalActivities} from "./services/professional.js";
@@ -16,11 +18,13 @@ import {pilotStorage,pilotReader} from './services/pilot-storage.js';
 import {japaneseLab} from './japanese-lab.js';
 import {gradeExam,weights,revisionSkills} from './services/pilot-exam.js';
 import {loadPilot,vocabularyActivities} from './services/pedagogy.js';
+await enterProductionShell();
 const root=document.querySelector('#pilot'),select=document.querySelector('#language');let generation=0;
 const notice=document.querySelector("#save-status");
 // Conserve les saisies non enregistrées jusqu’à une nouvelle tentative d’écriture.
 const pendingAnswers=new Map(),pendingPractice=new Map();let localExamCommands=0;
-const shared=createRuntimeStorage(window.localStorage,window.indexedDB,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
+const {raw,idb}=browserStorage();
+const shared=createRuntimeStorage(raw,idb,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
 const prefix=namespace(location.pathname);
 const adapter={getItem:k=>shared.getItem(k.slice(prefix.length)),setItem(){throw Error('Écriture hors transaction interdite');}};
 if(!shared.lockSupported)notice.textContent='Mode lecture seule : les sauvegardes pédagogiques nécessitent Web Locks.';
@@ -64,7 +68,7 @@ function rememberExam(){observedExam=examSignature();observedContent=examContent
 function syncExam(){if(localExamCommands)return;try{if(shared.indexed&&shared.blocked){render();return;}if(examSignature()!==observedExam||examContentSignature()!==observedContent||progressionSignature()!==observedProgress){if(pendingAnswers.size||pendingPractice.size){notice.textContent='Modification dans un autre onglet : exporte les réponses non sauvegardées avant de recharger.';if(!root.querySelector('[data-draft-export]')){const b=button(root,'Exporter mes brouillons',()=>downloadStorageCopy({exam:[...pendingAnswers.values()],practice:[...pendingPractice.values()]},'brouillons-non-confirmes'));b.dataset.draftExport='1';}return;}render();}}catch(e){notice.textContent=e.message;}}
 function refreshRuntime(){if(shared.indexed)shared.refresh().then(syncExam).catch(()=>syncExam());else syncExam();}
 shared.subscribe(syncExam);window.addEventListener('storage',e=>{if(shared.indexed||e.key===null||e.key===prefix+'lingua-pilot-v1')refreshRuntime();});
-window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPractice.size||shared.pending()){e.preventDefault();e.returnValue='';}});window.addEventListener('pageshow',refreshRuntime);window.addEventListener('focus',refreshRuntime);if(shared.indexed)notice.textContent='Sauvegarde IndexedDB active sur develop.';render();
+window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPractice.size||shared.pending()){e.preventDefault();e.returnValue='';}});window.addEventListener('pageshow',refreshRuntime);window.addEventListener('focus',refreshRuntime);if(shared.indexed)notice.textContent='Sauvegarde IndexedDB active.';render();
 
 /* Construit l’interface de passage de l’examen. */ function examUI(panel,m,isBlock=false){
  // Chaque commande prépare uniquement une mutation. Les effets DOM et l'effacement des brouillons attendent le commit.

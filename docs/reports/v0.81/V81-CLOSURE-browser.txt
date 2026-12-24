@@ -1,0 +1,33 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.19 test:browser
+> node node_modules/@playwright/test/cli.js test storage-closure.spec.js --workers=3
+
+[WebServer] (node:110) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 3 workers
+
+(node:123) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:122) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:124) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:124) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:122) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:123) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [compact] › tests/browser/storage-closure.spec.js:3:1 › develop clôture : isolation effective entre production historique et IndexedDB (4.6s)
+  ✓  2 [desktop] › tests/browser/storage-closure.spec.js:3:1 › develop clôture : isolation effective entre production historique et IndexedDB (4.8s)
+  ✓  3 [mobile] › tests/browser/storage-closure.spec.js:3:1 › develop clôture : isolation effective entre production historique et IndexedDB (4.8s)
+
+  3 passed (6.4s)
+
+To open last HTML report run:
+
+  npx playwright show-report
+
+EXIT=0

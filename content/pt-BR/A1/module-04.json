@@ -23,6 +23,18 @@
         "Je mange du riz au déjeuner.",
         "Je bois de l’eau le matin.",
         "Je veux une salade."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 192,
+          "kind": "paragraph"
+        },
+        {
+          "start": 192,
+          "end": 471,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -37,6 +49,34 @@
         "J’aime les fruits.",
         "Je préfère le thé sans sucre.",
         "Je ne mange pas de viande."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 197,
+          "kind": "paragraph"
+        },
+        {
+          "start": 197,
+          "end": 363,
+          "kind": "paragraph"
+        },
+        {
+          "start": 363,
+          "end": 436,
+          "kind": "paragraph"
+        },
+        {
+          "start": 438,
+          "end": 634,
+          "kind": "paragraph"
+        },
+        {
+          "start": 636,
+          "end": 739,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -51,6 +91,23 @@
         "Je voudrais un café, s’il vous plaît.",
         "Pouvez-vous apporter le menu ?",
         "Je commande une soupe."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 235,
+          "kind": "paragraph"
+        },
+        {
+          "start": 235,
+          "end": 437,
+          "kind": "paragraph"
+        },
+        {
+          "start": 437,
+          "end": 532,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -65,6 +122,28 @@
         "Combien coûte le jus ?",
         "Cela fait vingt-deux reais.",
         "Deux tasses de café, s’il vous plaît."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 240,
+          "kind": "paragraph"
+        },
+        {
+          "start": 240,
+          "end": 437,
+          "kind": "paragraph"
+        },
+        {
+          "start": 437,
+          "end": 638,
+          "kind": "paragraph"
+        },
+        {
+          "start": 638,
+          "end": 766,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -79,6 +158,38 @@
         "Que voulez-vous ?",
         "Je voudrais un pain au fromage et un café, s’il vous plaît.",
         "Sans sucre, merci."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 29,
+          "kind": "dialogue"
+        },
+        {
+          "start": 30,
+          "end": 79,
+          "kind": "dialogue"
+        },
+        {
+          "start": 80,
+          "end": 95,
+          "kind": "dialogue"
+        },
+        {
+          "start": 96,
+          "end": 121,
+          "kind": "dialogue"
+        },
+        {
+          "start": 122,
+          "end": 199,
+          "kind": "paragraph"
+        },
+        {
+          "start": 200,
+          "end": 277,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -93,6 +204,43 @@
         "Le plat contient-il de la viande ?",
         "Il y a du riz, des haricots et des légumes.",
         "Alors je veux ce plat."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 36,
+          "kind": "dialogue"
+        },
+        {
+          "start": 37,
+          "end": 59,
+          "kind": "dialogue"
+        },
+        {
+          "start": 60,
+          "end": 97,
+          "kind": "dialogue"
+        },
+        {
+          "start": 98,
+          "end": 125,
+          "kind": "dialogue"
+        },
+        {
+          "start": 126,
+          "end": 190,
+          "kind": "paragraph"
+        },
+        {
+          "start": 191,
+          "end": 236,
+          "kind": "paragraph"
+        },
+        {
+          "start": 237,
+          "end": 342,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -107,6 +255,59 @@
         "L’addition, s’il vous plaît.",
         "Cela fait quarante reais.",
         "Puis-je payer par carte ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 23,
+          "kind": "dialogue"
+        },
+        {
+          "start": 24,
+          "end": 47,
+          "kind": "dialogue"
+        },
+        {
+          "start": 48,
+          "end": 75,
+          "kind": "dialogue"
+        },
+        {
+          "start": 76,
+          "end": 90,
+          "kind": "dialogue"
+        },
+        {
+          "start": 91,
+          "end": 147,
+          "kind": "paragraph"
+        },
+        {
+          "start": 148,
+          "end": 202,
+          "kind": "paragraph"
+        },
+        {
+          "start": 203,
+          "end": 292,
+          "kind": "paragraph"
+        },
+        {
+          "start": 293,
+          "end": 443,
+          "kind": "paragraph"
+        },
+        {
+          "start": 444,
+          "end": 488,
+          "kind": "paragraph"
+        },
+        {
+          "start": 490,
+          "end": 728,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

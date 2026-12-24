@@ -1,0 +1,42 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lingua-preview@0.81.0-rc.2.17 test:browser
+> node node_modules/@playwright/test/cli.js test --grep develop IndexedDB --workers=3
+
+[2m[WebServer] [22m(node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 12 tests using 3 workers
+
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [compact] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (10.0s)
+  ✓   4 [compact] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (732ms)
+  ✓   3 [mobile] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (10.9s)
+  ✓   6 [mobile] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (816ms)
+  ✓   1 [desktop] › tests/browser/runtime-storage.spec.js:29:1 › develop IndexedDB : écrans, examen, concurrence, reprise et preuve (12.2s)
+  ✓   5 [compact] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (1.6s)
+  ✓   8 [desktop] › tests/browser/runtime-storage.spec.js:120:1 › develop IndexedDB : divergence historique bloquée et deux exports préservés (641ms)
+  ✓   7 [mobile] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (1.5s)
+  ✓   9 [compact] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (1.6s)
+  ✓  10 [desktop] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite indexed (1.8s)
+  ✓  11 [mobile] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (1.9s)
+  ✓  12 [desktop] › tests/browser/runtime-storage.spec.js:139:49 › develop IndexedDB : réconciliation explicite historical (1.9s)
+
+  12 passed (20.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m
+EXIT_CODE=0

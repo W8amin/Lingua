@@ -28,6 +28,29 @@
         "Soixante-dix ans",
         "Quarante ans",
         "Trente-deux ans"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 164,
+          "kind": "paragraph"
+        },
+        {
+          "start": 164,
+          "end": 416,
+          "kind": "paragraph"
+        },
+        {
+          "start": 418,
+          "end": 631,
+          "kind": "paragraph"
+        },
+        {
+          "start": 632,
+          "end": 875,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -42,6 +65,24 @@
         "Ma mère vit ici.",
         "Nos cousines étudient.",
         "Ses enfants travaillent."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 204,
+          "kind": "paragraph"
+        },
+        {
+          "start": 204,
+          "end": 449,
+          "kind": "paragraph"
+        },
+        {
+          "start": 451,
+          "end": 652,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -56,6 +97,29 @@
         "Mes grands-parents vivent à Lima.",
         "Ma famille est petite.",
         "Nous avons deux cousines."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 186,
+          "kind": "paragraph"
+        },
+        {
+          "start": 186,
+          "end": 372,
+          "kind": "paragraph"
+        },
+        {
+          "start": 372,
+          "end": 439,
+          "kind": "paragraph"
+        },
+        {
+          "start": 441,
+          "end": 633,
+          "kind": "section",
+          "label": "Complément de révision"
+        }
       ]
     },
     {
@@ -70,6 +134,18 @@
         "Qui est-elle ?",
         "Combien de sœurs as-tu ?",
         "Nous ne vivons pas ensemble."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 223,
+          "kind": "paragraph"
+        },
+        {
+          "start": 223,
+          "end": 470,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -84,6 +160,39 @@
         "As-tu des frères et sœurs ?",
         "Je suis fille unique.",
         "Je vis avec mes parents."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 32,
+          "kind": "dialogue"
+        },
+        {
+          "start": 33,
+          "end": 86,
+          "kind": "dialogue"
+        },
+        {
+          "start": 87,
+          "end": 131,
+          "kind": "dialogue"
+        },
+        {
+          "start": 132,
+          "end": 153,
+          "kind": "dialogue"
+        },
+        {
+          "start": 154,
+          "end": 173,
+          "kind": "dialogue"
+        },
+        {
+          "start": 174,
+          "end": 389,
+          "kind": "section",
+          "label": "Traduction"
+        }
       ]
     },
     {
@@ -104,6 +213,39 @@
         "Cette photo-ci",
         "Ces cousins-là",
         "Cette maison là-bas"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 30,
+          "kind": "dialogue"
+        },
+        {
+          "start": 31,
+          "end": 54,
+          "kind": "dialogue"
+        },
+        {
+          "start": 55,
+          "end": 110,
+          "kind": "dialogue"
+        },
+        {
+          "start": 111,
+          "end": 143,
+          "kind": "dialogue"
+        },
+        {
+          "start": 144,
+          "end": 360,
+          "kind": "section",
+          "label": "Traduction"
+        },
+        {
+          "start": 362,
+          "end": 628,
+          "kind": "dialogue"
+        }
       ]
     },
     {
@@ -118,6 +260,55 @@
         "Mes parents vivent à Bogotá.",
         "Mon ou ma partenaire travaille ici.",
         "Nous n’avons pas d’enfants."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 28,
+          "kind": "dialogue"
+        },
+        {
+          "start": 29,
+          "end": 92,
+          "kind": "dialogue"
+        },
+        {
+          "start": 93,
+          "end": 113,
+          "kind": "dialogue"
+        },
+        {
+          "start": 114,
+          "end": 143,
+          "kind": "dialogue"
+        },
+        {
+          "start": 144,
+          "end": 247,
+          "kind": "section",
+          "label": "Traduction"
+        },
+        {
+          "start": 248,
+          "end": 276,
+          "kind": "paragraph"
+        },
+        {
+          "start": 277,
+          "end": 348,
+          "kind": "paragraph"
+        },
+        {
+          "start": 349,
+          "end": 472,
+          "kind": "paragraph"
+        },
+        {
+          "start": 474,
+          "end": 712,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

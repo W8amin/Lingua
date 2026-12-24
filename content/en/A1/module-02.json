@@ -24,6 +24,39 @@
         "Il a deux enfants.",
         "J’ai vingt ans.",
         "J’ai une sœur."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 164,
+          "kind": "paragraph"
+        },
+        {
+          "start": 164,
+          "end": 339,
+          "kind": "paragraph"
+        },
+        {
+          "start": 339,
+          "end": 451,
+          "kind": "paragraph"
+        },
+        {
+          "start": 452,
+          "end": 664,
+          "kind": "paragraph"
+        },
+        {
+          "start": 664,
+          "end": 759,
+          "kind": "paragraph"
+        },
+        {
+          "start": 760,
+          "end": 843,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -38,6 +71,24 @@
         "Son frère est ici.",
         "Leurs enfants vivent à Londres.",
         "Le père d’Anna est enseignant."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 205,
+          "kind": "paragraph"
+        },
+        {
+          "start": 205,
+          "end": 482,
+          "kind": "paragraph"
+        },
+        {
+          "start": 484,
+          "end": 666,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -52,6 +103,29 @@
         "Deux enfants vivent ici.",
         "Elle a un oncle.",
         "Ils sont sympathiques."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 194,
+          "kind": "paragraph"
+        },
+        {
+          "start": 194,
+          "end": 461,
+          "kind": "paragraph"
+        },
+        {
+          "start": 463,
+          "end": 629,
+          "kind": "paragraph"
+        },
+        {
+          "start": 631,
+          "end": 855,
+          "kind": "section",
+          "label": "Complément de révision"
+        }
       ]
     },
     {
@@ -68,6 +142,18 @@
         "Elle n’a pas d’enfants.",
         "Combien de frères as-tu ?",
         "Ta mère est-elle ici ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 168,
+          "kind": "paragraph"
+        },
+        {
+          "start": 168,
+          "end": 397,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -84,6 +170,33 @@
         "Oui, j’ai un frère.",
         "Quel âge a-t-il ?",
         "Il a dix-huit ans."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 60,
+          "kind": "dialogue"
+        },
+        {
+          "start": 61,
+          "end": 110,
+          "kind": "dialogue"
+        },
+        {
+          "start": 111,
+          "end": 150,
+          "kind": "dialogue"
+        },
+        {
+          "start": 151,
+          "end": 192,
+          "kind": "dialogue"
+        },
+        {
+          "start": 193,
+          "end": 353,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -100,6 +213,38 @@
         "Voici ma tante Kate.",
         "Où vit-elle ?",
         "Elle vit à York."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 33,
+          "kind": "dialogue"
+        },
+        {
+          "start": 34,
+          "end": 84,
+          "kind": "dialogue"
+        },
+        {
+          "start": 85,
+          "end": 132,
+          "kind": "dialogue"
+        },
+        {
+          "start": 133,
+          "end": 178,
+          "kind": "dialogue"
+        },
+        {
+          "start": 179,
+          "end": 321,
+          "kind": "paragraph"
+        },
+        {
+          "start": 323,
+          "end": 504,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -116,6 +261,39 @@
         "Voici mes parents.",
         "Habitent-ils près d’ici ?",
         "Ils vivent au Canada."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 47,
+          "kind": "dialogue"
+        },
+        {
+          "start": 48,
+          "end": 106,
+          "kind": "dialogue"
+        },
+        {
+          "start": 107,
+          "end": 161,
+          "kind": "dialogue"
+        },
+        {
+          "start": 162,
+          "end": 219,
+          "kind": "dialogue"
+        },
+        {
+          "start": 220,
+          "end": 436,
+          "kind": "paragraph"
+        },
+        {
+          "start": 438,
+          "end": 676,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

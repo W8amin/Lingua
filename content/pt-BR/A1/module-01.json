@@ -33,6 +33,30 @@
         "Ça va ?",
         "Merci (locuteur masculin)",
         "Merci (locutrice féminine)"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 181,
+          "kind": "paragraph"
+        },
+        {
+          "start": 181,
+          "end": 268,
+          "kind": "paragraph"
+        },
+        {
+          "start": 270,
+          "end": 514,
+          "kind": "section",
+          "label": "Repère culturel"
+        },
+        {
+          "start": 516,
+          "end": 639,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -61,6 +85,51 @@
         "Jour",
         "Tante",
         "Noms des 26 lettres de l’alphabet"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 195,
+          "kind": "paragraph"
+        },
+        {
+          "start": 195,
+          "end": 332,
+          "kind": "paragraph"
+        },
+        {
+          "start": 333,
+          "end": 568,
+          "kind": "section",
+          "label": "Alphabet"
+        },
+        {
+          "start": 569,
+          "end": 680,
+          "kind": "paragraph"
+        },
+        {
+          "start": 682,
+          "end": 790,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 792,
+          "end": 959,
+          "kind": "paragraph"
+        },
+        {
+          "start": 959,
+          "end": 1050,
+          "kind": "paragraph"
+        },
+        {
+          "start": 1052,
+          "end": 1180,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -77,6 +146,24 @@
         "Je suis étudiant",
         "Je vais bien",
         "Je suis chez moi"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 179,
+          "kind": "paragraph"
+        },
+        {
+          "start": 179,
+          "end": 297,
+          "kind": "paragraph"
+        },
+        {
+          "start": 299,
+          "end": 457,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -93,6 +180,29 @@
         "Tu parles / vous parlez",
         "Nous parlons",
         "Nous parlons (courant)"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 223,
+          "kind": "paragraph"
+        },
+        {
+          "start": 223,
+          "end": 344,
+          "kind": "paragraph"
+        },
+        {
+          "start": 346,
+          "end": 480,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 481,
+          "end": 716,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -107,6 +217,19 @@
         "J’ai 25 ans",
         "Je ne parle pas espagnol",
         "Je veux apprendre"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 266,
+          "kind": "paragraph"
+        },
+        {
+          "start": 268,
+          "end": 375,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -123,6 +246,40 @@
         "Ça va, et toi ?",
         "Bien, merci. D’où viens-tu ?",
         "Je viens de France. J’habite à Paris."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 18,
+          "kind": "dialogue"
+        },
+        {
+          "start": 19,
+          "end": 41,
+          "kind": "dialogue"
+        },
+        {
+          "start": 42,
+          "end": 77,
+          "kind": "dialogue"
+        },
+        {
+          "start": 78,
+          "end": 112,
+          "kind": "dialogue"
+        },
+        {
+          "start": 113,
+          "end": 230,
+          "kind": "section",
+          "label": "Traduction"
+        },
+        {
+          "start": 232,
+          "end": 325,
+          "kind": "section",
+          "label": "À retenir"
+        }
       ]
     },
     {
@@ -143,6 +300,32 @@
         "Aimes-tu le café ?",
         "Oui, beaucoup.",
         "À bientôt !"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 164,
+          "kind": "section",
+          "label": "Au travail"
+        },
+        {
+          "start": 165,
+          "end": 278,
+          "kind": "section",
+          "label": "Au café"
+        },
+        {
+          "start": 280,
+          "end": 415,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 417,
+          "end": 655,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

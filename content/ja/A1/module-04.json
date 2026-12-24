@@ -28,7 +28,57 @@
         "Je mange du poisson.",
         "Je bois de l’eau.",
         "Je déjeune au restaurant ou dans un établissement."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 234,
+          "kind": "paragraph"
+        },
+        {
+          "start": 234,
+          "end": 407,
+          "kind": "paragraph"
+        },
+        {
+          "start": 407,
+          "end": 472,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "sakana o tabemasu.",
+        "mizu o nomimasu.",
+        "mise de hirugohan o tabemasu."
+      ],
+      "inlineRomaji": {
+        "食べ物": "tabemono",
+        "ご飯": "gohan",
+        "朝ご飯": "asagohan",
+        "昼ご飯": "hirugohan",
+        "晩ご飯": "bangohan",
+        "を": "o",
+        "食べます": "tabemasu",
+        "飲みます": "nomimasu",
+        "で": "de",
+        "ア": "a",
+        "イ": "i",
+        "ウ": "u",
+        "エ": "e",
+        "オ": "o",
+        "カ": "ka",
+        "キ": "ki",
+        "ク": "ku",
+        "ケ": "ke",
+        "コ": "ko",
+        "サ": "sa",
+        "シ": "shi",
+        "ス": "su",
+        "セ": "se",
+        "ソ": "so",
+        "ー": "voyelle longue",
+        "コーヒー": "kōhī"
+      }
     },
     {
       "title": "好きです — Les goûts",
@@ -47,7 +97,77 @@
         "J’aime le poisson.",
         "Je n’aime pas trop la viande.",
         "Ce curry est délicieux."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 100,
+          "kind": "paragraph"
+        },
+        {
+          "start": 101,
+          "end": 152,
+          "kind": "paragraph"
+        },
+        {
+          "start": 153,
+          "end": 226,
+          "kind": "paragraph"
+        },
+        {
+          "start": 227,
+          "end": 249,
+          "kind": "paragraph"
+        },
+        {
+          "start": 250,
+          "end": 314,
+          "kind": "paragraph"
+        },
+        {
+          "start": 316,
+          "end": 475,
+          "kind": "paragraph"
+        },
+        {
+          "start": 477,
+          "end": 646,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
+      ],
+      "audioRomaji": [
+        "sakana ga suki desu.",
+        "niku wa nigate desu.",
+        "kono karē wa oishii desu."
+      ],
+      "inlineRomaji": {
+        "好きです": "suki desu",
+        "好き": "suki",
+        "な": "na",
+        "私は魚が好きです": "watashi wa sakana ga suki desu",
+        "は": "ha / wa (particule)",
+        "が": "ga",
+        "好きではありません": "suki de wa arimasen",
+        "好きじゃありません": "suki ja arimasen",
+        "苦手です": "nigate desu",
+        "嫌いです": "kirai desu",
+        "大好きです": "daisuki desu",
+        "おいしい": "oishii",
+        "い": "i",
+        "おいしいです": "oishii desu",
+        "おいしくないです": "oishikunai desu",
+        "好きます": "sukimasu (forme incorrecte)",
+        "嫌い": "kirai",
+        "苦手": "nigate",
+        "大好き": "daisuki",
+        "くないです": "kunai desu",
+        "一杯": "ippai",
+        "いっぱい": "ippai",
+        "っ": "petit tsu (consonne doublée)",
+        "二杯": "nihai",
+        "にはい": "nihai"
+      }
     },
     {
       "title": "注文 — Commander",
@@ -66,7 +186,51 @@
         "De l’eau, s’il vous plaît.",
         "Un café, s’il vous plaît.",
         "Je prends le curry."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 88,
+          "kind": "paragraph"
+        },
+        {
+          "start": 89,
+          "end": 125,
+          "kind": "paragraph"
+        },
+        {
+          "start": 126,
+          "end": 210,
+          "kind": "paragraph"
+        },
+        {
+          "start": 211,
+          "end": 284,
+          "kind": "paragraph"
+        },
+        {
+          "start": 285,
+          "end": 472,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "mizu o kudasai.",
+        "kōhī o onegai shimasu.",
+        "karē ni shimasu."
+      ],
+      "inlineRomaji": {
+        "注文": "chūmon",
+        "をください": "o kudasai",
+        "をお願いします": "o onegai shimasu",
+        "すみません": "sumimasen",
+        "これ": "kore",
+        "それ": "sore",
+        "何にしますか": "nani ni shimasu ka",
+        "カレーにします": "karē ni shimasu",
+        "に": "ni",
+        "卵アレルギーがあります": "tamago arerugī ga arimasu"
+      }
     },
     {
       "title": "数と値段 — Quantités et prix",
@@ -85,7 +249,77 @@
         "Une tasse de thé, s’il vous plaît.",
         "Deux pains, s’il vous plaît.",
         "Cela coûte 800 yens."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 196,
+          "kind": "paragraph"
+        },
+        {
+          "start": 196,
+          "end": 406,
+          "kind": "paragraph"
+        },
+        {
+          "start": 408,
+          "end": 512,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "ocha o ippai kudasai.",
+        "pan o futatsu kudasai.",
+        "happyaku en desu."
+      ],
+      "inlineRomaji": {
+        "数と値段": "kazu to nedan",
+        "つ": "tsu",
+        "一つ": "hitotsu",
+        "ひとつ": "hitotsu",
+        "二つ": "futatsu",
+        "ふたつ": "futatsu",
+        "三つ": "mittsu",
+        "みっつ": "mittsu",
+        "四つ": "yottsu",
+        "よっつ": "yottsu",
+        "五つ": "itsutsu",
+        "いつつ": "itsutsu",
+        "一杯": "ippai",
+        "いっぱい": "ippai",
+        "二杯": "nihai",
+        "にはい": "nihai",
+        "三杯": "sanbai",
+        "さんばい": "sanbai",
+        "四杯": "yonhai",
+        "よんはい": "yonhai",
+        "五杯": "gohai",
+        "ごはい": "gohai",
+        "っ": "petit tsu (consonne doublée)",
+        "を": "o",
+        "コーヒーを二杯ください": "kōhī o nihai kudasai",
+        "円": "en",
+        "えん": "en",
+        "百": "hyaku",
+        "ひゃく": "hyaku",
+        "三百": "sanbyaku",
+        "さんびゃく": "sanbyaku",
+        "六百": "roppyaku",
+        "ろっぴゃく": "roppyaku",
+        "八百": "happyaku",
+        "はっぴゃく": "happyaku",
+        "千": "sen",
+        "せん": "sen",
+        "三千": "sanzen",
+        "さんぜん": "sanzen",
+        "八千": "hassen",
+        "はっせん": "hassen",
+        "いくらですか": "ikura desu ka",
+        "六つ": "muttsu",
+        "むっつ": "muttsu",
+        "六杯": "roppai",
+        "ろっぱい": "roppai"
+      }
     },
     {
       "title": "カフェ — Au café",
@@ -107,7 +341,30 @@
         "Un café glacé, s’il vous plaît.",
         "Sur place ?",
         "Oui, sur place, s’il vous plaît."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 240,
+          "kind": "section",
+          "label": "Dialogue"
+        }
+      ],
+      "audioRomaji": [
+        "irasshaimase.",
+        "aisu kōhī o ippai onegai shimasu.",
+        "tennai desu ka.",
+        "hai, tennai de onegai shimasu."
+      ],
+      "inlineRomaji": {
+        "カフェ": "kafe",
+        "いらっしゃいませ": "irasshaimase",
+        "店内で": "tennai de",
+        "持ち帰り": "mochikaeri",
+        "お願いします": "onegai shimasu",
+        "アイスコーヒー": "aisu kōhī",
+        "ホットコーヒー": "hotto kōhī"
+      }
     },
     {
       "title": "レストラン — Au restaurant",
@@ -129,7 +386,62 @@
         "Des ramen, s’il vous plaît.",
         "Y a-t-il des œufs dedans ?",
         "Oui, il y en a."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 174,
+          "kind": "section",
+          "label": "Dialogue"
+        },
+        {
+          "start": 175,
+          "end": 222,
+          "kind": "paragraph"
+        },
+        {
+          "start": 223,
+          "end": 280,
+          "kind": "paragraph"
+        },
+        {
+          "start": 281,
+          "end": 351,
+          "kind": "paragraph"
+        },
+        {
+          "start": 352,
+          "end": 412,
+          "kind": "paragraph"
+        },
+        {
+          "start": 414,
+          "end": 533,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "nani ni shimasu ka.",
+        "rāmen o onegai shimasu.",
+        "tamago ga haitte imasu ka.",
+        "hai, haitte imasu."
+      ],
+      "inlineRomaji": {
+        "レストラン": "resutoran",
+        "何にしますか": "nani ni shimasu ka",
+        "入っています": "haitte imasu",
+        "ています": "te imasu",
+        "卵が入っていますか": "tamago ga haitte imasu ka",
+        "いただきます": "itadakimasu",
+        "ごちそうさまでした": "gochisōsama deshita",
+        "入っていません": "haitte imasen",
+        "客": "kyaku",
+        "卵は入っていますか": "tamago wa haitte imasu ka",
+        "店員": "ten'in",
+        "はい": "hai",
+        "では": "de wa",
+        "カレーにします": "karē ni shimasu"
+      }
     },
     {
       "title": "お会計 — Payer",
@@ -151,7 +463,50 @@
         "Cela coûte 1 200 yens.",
         "Je paie par carte.",
         "Merci pour le repas."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 108,
+          "kind": "section",
+          "label": "Dialogue"
+        },
+        {
+          "start": 109,
+          "end": 219,
+          "kind": "paragraph"
+        },
+        {
+          "start": 220,
+          "end": 249,
+          "kind": "paragraph"
+        },
+        {
+          "start": 250,
+          "end": 375,
+          "kind": "paragraph"
+        },
+        {
+          "start": 377,
+          "end": 615,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
+      ],
+      "audioRomaji": [
+        "okaikei onegai shimasu.",
+        "sen nihyaku en desu.",
+        "kādo de haraimasu.",
+        "gochisōsama deshita."
+      ],
+      "inlineRomaji": {
+        "お会計": "okaikei",
+        "お会計お願いします": "okaikei onegai shimasu",
+        "カードで払います": "kādo de haraimasu",
+        "で": "de",
+        "現金で": "genkin de",
+        "ありがとうございます": "arigatō gozaimasu"
+      }
     }
   ],
   "vocabulary": [
@@ -162,7 +517,8 @@
       "fr": "poisson",
       "targetVariants": [
         "さかな"
-      ]
+      ],
+      "romaji": "sakana"
     },
     {
       "id": "v2",
@@ -171,7 +527,8 @@
       "fr": "viande",
       "targetVariants": [
         "にく"
-      ]
+      ],
+      "romaji": "niku"
     },
     {
       "id": "v3",
@@ -180,7 +537,8 @@
       "fr": "légumes",
       "targetVariants": [
         "やさい"
-      ]
+      ],
+      "romaji": "yasai"
     },
     {
       "id": "v4",
@@ -189,7 +547,8 @@
       "fr": "fruits",
       "targetVariants": [
         "くだもの"
-      ]
+      ],
+      "romaji": "kudamono"
     },
     {
       "id": "v5",
@@ -198,7 +557,8 @@
       "fr": "œuf",
       "targetVariants": [
         "たまご"
-      ]
+      ],
+      "romaji": "tamago"
     },
     {
       "id": "v6",
@@ -207,7 +567,8 @@
       "fr": "riz cru",
       "targetVariants": [
         "こめ"
-      ]
+      ],
+      "romaji": "kome"
     },
     {
       "id": "v7",
@@ -219,13 +580,15 @@
       ],
       "frVariants": [
         "repas"
-      ]
+      ],
+      "romaji": "gohan"
     },
     {
       "id": "v8",
       "target": "パン",
       "reading": "パン",
-      "fr": "pain"
+      "fr": "pain",
+      "romaji": "pan"
     },
     {
       "id": "v9",
@@ -235,7 +598,8 @@
       "targetVariants": [
         "みず"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "mizu"
     },
     {
       "id": "v10",
@@ -245,14 +609,16 @@
       "targetVariants": [
         "おちゃ"
       ],
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "ocha"
     },
     {
       "id": "v11",
       "target": "コーヒー",
       "reading": "コーヒー",
       "fr": "café",
-      "reviewOf": "ja-A1-1"
+      "reviewOf": "ja-A1-1",
+      "romaji": "kōhī"
     },
     {
       "id": "v12",
@@ -261,13 +627,15 @@
       "fr": "lait",
       "targetVariants": [
         "ぎゅうにゅう"
-      ]
+      ],
+      "romaji": "gyūnyū"
     },
     {
       "id": "v13",
       "target": "ジュース",
       "reading": "ジュース",
-      "fr": "jus"
+      "fr": "jus",
+      "romaji": "jūsu"
     },
     {
       "id": "v14",
@@ -277,7 +645,8 @@
       "targetVariants": [
         "あさごはん"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "asagohan"
     },
     {
       "id": "v15",
@@ -287,7 +656,8 @@
       "targetVariants": [
         "ひるごはん"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "hirugohan"
     },
     {
       "id": "v16",
@@ -297,61 +667,71 @@
       "targetVariants": [
         "ばんごはん"
       ],
-      "reviewOf": "ja-A1-3"
+      "reviewOf": "ja-A1-3",
+      "romaji": "bangohan"
     },
     {
       "id": "v17",
       "target": "カレー",
       "reading": "カレー",
-      "fr": "curry"
+      "fr": "curry",
+      "romaji": "karē"
     },
     {
       "id": "v18",
       "target": "ラーメン",
       "reading": "ラーメン",
-      "fr": "ramen"
+      "fr": "ramen",
+      "romaji": "rāmen"
     },
     {
       "id": "v19",
       "target": "すし",
       "reading": "すし",
-      "fr": "sushi"
+      "fr": "sushi",
+      "romaji": "sushi"
     },
     {
       "id": "v20",
       "target": "うどん",
       "reading": "うどん",
-      "fr": "udon"
+      "fr": "udon",
+      "romaji": "udon"
     },
     {
       "id": "v21",
       "target": "そば",
       "reading": "そば",
-      "fr": "nouilles soba"
+      "fr": "nouilles soba",
+      "romaji": "soba"
     },
     {
       "id": "v22",
       "target": "サラダ",
       "reading": "サラダ",
-      "fr": "salade"
+      "fr": "salade",
+      "romaji": "sarada"
     },
     {
       "id": "v23",
       "target": "スープ",
       "reading": "スープ",
-      "fr": "soupe"
+      "fr": "soupe",
+      "romaji": "sūpu"
     },
     {
       "id": "v24",
       "target": "アイスクリーム",
       "reading": "アイスクリーム",
-      "fr": "glace"
+      "fr": "glace",
+      "romaji": "aisukurīmu"
     },
     {
       "id": "v25",
       "target": "メニュー",
       "reading": "メニュー",
-      "fr": "menu"
+      "fr": "menu",
+      "romaji": "menyū"
     },
     {
       "id": "v26",
@@ -363,19 +743,22 @@
       ],
       "frVariants": [
         "magasin"
-      ]
+      ],
+      "romaji": "mise"
     },
     {
       "id": "v27",
       "target": "レストラン",
       "reading": "レストラン",
-      "fr": "restaurant"
+      "fr": "restaurant",
+      "romaji": "resutoran"
     },
     {
       "id": "v28",
       "target": "カフェ",
       "reading": "カフェ",
-      "fr": "café (établissement)"
+      "fr": "café (établissement)",
+      "romaji": "kafe"
     },
     {
       "id": "v29",
@@ -384,7 +767,8 @@
       "fr": "aimer",
       "targetVariants": [
         "すき"
-      ]
+      ],
+      "romaji": "suki"
     },
     {
       "id": "v30",
@@ -393,7 +777,8 @@
       "fr": "adorer",
       "targetVariants": [
         "だいすき"
-      ]
+      ],
+      "romaji": "daisuki"
     },
     {
       "id": "v31",
@@ -405,13 +790,15 @@
       ],
       "frVariants": [
         "avoir du mal avec"
-      ]
+      ],
+      "romaji": "nigate"
     },
     {
       "id": "v32",
       "target": "おいしい",
       "reading": "おいしい",
-      "fr": "délicieux"
+      "fr": "délicieux",
+      "romaji": "oishii"
     },
     {
       "id": "v33",
@@ -420,7 +807,8 @@
       "fr": "commande",
       "targetVariants": [
         "ちゅうもん"
-      ]
+      ],
+      "romaji": "chūmon"
     },
     {
       "id": "v34",
@@ -429,7 +817,8 @@
       "fr": "prix",
       "targetVariants": [
         "ねだん"
-      ]
+      ],
+      "romaji": "nedan"
     },
     {
       "id": "v35",
@@ -438,7 +827,8 @@
       "fr": "yen",
       "targetVariants": [
         "えん"
-      ]
+      ],
+      "romaji": "en"
     },
     {
       "id": "v36",
@@ -447,7 +837,8 @@
       "fr": "un objet",
       "targetVariants": [
         "ひとつ"
-      ]
+      ],
+      "romaji": "hitotsu"
     },
     {
       "id": "v37",
@@ -456,7 +847,8 @@
       "fr": "deux objets",
       "targetVariants": [
         "ふたつ"
-      ]
+      ],
+      "romaji": "futatsu"
     },
     {
       "id": "v38",
@@ -465,7 +857,8 @@
       "fr": "trois objets",
       "targetVariants": [
         "みっつ"
-      ]
+      ],
+      "romaji": "mittsu"
     },
     {
       "id": "v39",
@@ -477,7 +870,8 @@
       ],
       "frVariants": [
         "un verre"
-      ]
+      ],
+      "romaji": "ippai"
     },
     {
       "id": "v40",
@@ -489,7 +883,8 @@
       ],
       "frVariants": [
         "deux verres"
-      ]
+      ],
+      "romaji": "nihai"
     },
     {
       "id": "v41",
@@ -501,7 +896,8 @@
       ],
       "frVariants": [
         "trois verres"
-      ]
+      ],
+      "romaji": "sanbai"
     },
     {
       "id": "v42",
@@ -510,7 +906,8 @@
       "fr": "sur place",
       "targetVariants": [
         "てんない"
-      ]
+      ],
+      "romaji": "tennai"
     },
     {
       "id": "v43",
@@ -519,7 +916,8 @@
       "fr": "à emporter",
       "targetVariants": [
         "もちかえり"
-      ]
+      ],
+      "romaji": "mochikaeri"
     },
     {
       "id": "v44",
@@ -528,7 +926,8 @@
       "fr": "addition",
       "targetVariants": [
         "おかいけい"
-      ]
+      ],
+      "romaji": "okaikei"
     },
     {
       "id": "v45",
@@ -540,13 +939,15 @@
       ],
       "frVariants": [
         "argent liquide"
-      ]
+      ],
+      "romaji": "genkin"
     },
     {
       "id": "v46",
       "target": "カード",
       "reading": "カード",
-      "fr": "carte"
+      "fr": "carte",
+      "romaji": "kādo"
     },
     {
       "id": "v47",
@@ -555,13 +956,15 @@
       "fr": "payer",
       "targetVariants": [
         "はらいます"
-      ]
+      ],
+      "romaji": "haraimasu"
     },
     {
       "id": "v48",
       "target": "アレルギー",
       "reading": "アレルギー",
-      "fr": "allergie"
+      "fr": "allergie",
+      "romaji": "arerugī"
     }
   ],
   "grammar": [
@@ -570,80 +973,105 @@
       "forms": [
         {
           "target": "魚が好きです",
-          "fr": "J’aime le poisson"
+          "fr": "J’aime le poisson",
+          "romaji": "sakana ga suki desu"
         },
         {
           "target": "肉が好きじゃありません",
-          "fr": "Je n’aime pas la viande"
+          "fr": "Je n’aime pas la viande",
+          "romaji": "niku ga suki ja arimasen"
         },
         {
           "target": "野菜が大好きです",
-          "fr": "J’adore les légumes"
+          "fr": "J’adore les légumes",
+          "romaji": "yasai ga daisuki desu"
         },
         {
           "target": "卵は苦手です",
-          "fr": "Je n’aime pas trop les œufs"
+          "fr": "Je n’aime pas trop les œufs",
+          "romaji": "tamago wa nigate desu"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "好き": "suki",
+        "苦手": "nigate"
+      }
     },
     {
       "title": "Adjectif en い — おいしい",
       "forms": [
         {
           "target": "おいしいです",
-          "fr": "C’est délicieux"
+          "fr": "C’est délicieux",
+          "romaji": "oishii desu"
         },
         {
           "target": "おいしくないです",
-          "fr": "Ce n’est pas délicieux"
+          "fr": "Ce n’est pas délicieux",
+          "romaji": "oishikunai desu"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "い": "i",
+        "おいしい": "oishii"
+      }
     },
     {
       "title": "Demandes et choix",
       "forms": [
         {
           "target": "水をください",
-          "fr": "De l’eau, s’il vous plaît"
+          "fr": "De l’eau, s’il vous plaît",
+          "romaji": "mizu o kudasai"
         },
         {
           "target": "お茶をお願いします",
-          "fr": "Du thé, s’il vous plaît"
+          "fr": "Du thé, s’il vous plaît",
+          "romaji": "ocha o onegai shimasu"
         },
         {
           "target": "すしにします",
-          "fr": "Je prends des sushis"
+          "fr": "Je prends des sushis",
+          "romaji": "sushi ni shimasu"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     },
     {
       "title": "Compteurs",
       "forms": [
         {
           "target": "一つ",
-          "fr": "Un objet"
+          "fr": "Un objet",
+          "romaji": "hitotsu"
         },
         {
           "target": "二つ",
-          "fr": "Deux objets"
+          "fr": "Deux objets",
+          "romaji": "futatsu"
         },
         {
           "target": "三つ",
-          "fr": "Trois objets"
+          "fr": "Trois objets",
+          "romaji": "mittsu"
         },
         {
           "target": "一杯",
-          "fr": "Une tasse"
+          "fr": "Une tasse",
+          "romaji": "ippai"
         },
         {
           "target": "二杯",
-          "fr": "Deux tasses"
+          "fr": "Deux tasses",
+          "romaji": "nihai"
         },
         {
           "target": "三杯",
-          "fr": "Trois tasses"
+          "fr": "Trois tasses",
+          "romaji": "sanbai"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     }
   ],
   "scripts": [

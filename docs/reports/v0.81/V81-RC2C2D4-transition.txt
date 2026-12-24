@@ -1,0 +1,4 @@
+Shell lingua-shell-v81-rc2c2d4-external-recovery-http%3A%2F%2F127.0.0.1%3A42323%2FLingua-dev%2F
+Shell lingua-shell-v81-rc2c2d3-resilience-http%3A%2F%2F127.0.0.1%3A42323%2FLingua-dev%2F
+RC2.18 → RC2.19 → RC2.18 : clients anciens isolés, cache unique, réponse préservée dans les deux sens.
+EXIT=0

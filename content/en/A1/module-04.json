@@ -22,6 +22,24 @@
         "Je prends mon petit-déjeuner à sept heures.",
         "Elle mange un œuf.",
         "Nous aimons le riz."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 170,
+          "kind": "paragraph"
+        },
+        {
+          "start": 170,
+          "end": 392,
+          "kind": "paragraph"
+        },
+        {
+          "start": 393,
+          "end": 504,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -38,6 +56,24 @@
         "Il n’y a pas de lait.",
         "Pourrais-je avoir du pain ?",
         "De combien d’œufs as-tu besoin ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 247,
+          "kind": "paragraph"
+        },
+        {
+          "start": 247,
+          "end": 458,
+          "kind": "paragraph"
+        },
+        {
+          "start": 460,
+          "end": 586,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -54,6 +90,28 @@
         "Elle préfère le thé.",
         "Je voudrais un sandwich, s’il vous plaît.",
         "Pourrions-nous avoir de l’eau ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 255,
+          "kind": "paragraph"
+        },
+        {
+          "start": 255,
+          "end": 443,
+          "kind": "paragraph"
+        },
+        {
+          "start": 444,
+          "end": 616,
+          "kind": "paragraph"
+        },
+        {
+          "start": 616,
+          "end": 757,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -68,6 +126,18 @@
         "Une tasse de thé coûte deux livres cinquante.",
         "Combien coûte la soupe ?",
         "Cela coûte huit dollars et vingt-cinq cents."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 206,
+          "kind": "paragraph"
+        },
+        {
+          "start": 206,
+          "end": 418,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -84,6 +154,18 @@
         "Je voudrais un café et un croissant, s’il vous plaît.",
         "Sur place ou à emporter ?",
         "Sur place, s’il vous plaît."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 171,
+          "kind": "paragraph"
+        },
+        {
+          "start": 171,
+          "end": 272,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -100,6 +182,18 @@
         "La soupe contient-elle du lait ?",
         "Non.",
         "Je prendrai la soupe et le poulet, s’il vous plaît."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 217,
+          "kind": "paragraph"
+        },
+        {
+          "start": 217,
+          "end": 361,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -116,6 +210,34 @@
         "Bien sûr. Cela fait douze livres quarante.",
         "Puis-je payer par carte ?",
         "Oui, bien sûr."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 82,
+          "kind": "paragraph"
+        },
+        {
+          "start": 83,
+          "end": 137,
+          "kind": "paragraph"
+        },
+        {
+          "start": 138,
+          "end": 236,
+          "kind": "paragraph"
+        },
+        {
+          "start": 237,
+          "end": 283,
+          "kind": "paragraph"
+        },
+        {
+          "start": 285,
+          "end": 523,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

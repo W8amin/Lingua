@@ -36,3 +36,17 @@ Six groupes de personnes par tableau, y compris you singulier et pluriel. Les mo
 
 ### Japonais
 Séparer les transformations grammaticales des exercices de graphie imposée. Accepter les variantes numériques et mixtes explicitement vérifiées, sans équivalence globale des écritures.
+
+### V0.81 — Lisibilité des leçons
+Une leçon par écran. Organiser les explications en paragraphes courts et les dialogues en répliques distinctes. Les sections explicites (À retenir, Point de consolidation, Prononciation, Repère culturel, etc.) ont un titre sémantique et une séparation visuelle. Les exemples audio restent associés à la leçon. Le texte canonique reste la référence ; les `layoutBlocks` sont des plages UTF-16 ordonnées, sans perte de contenu non blanc. Toute modification du texte doit actualiser ces plages et passer le test de conservation. Ne pas couper un exemple ou une règle de façon à en modifier le sens.
+
+### Japonais A1 — romanisation
+Les exemples audio et le vocabulaire affichent une romanisation Hepburn contextualisée (wa/e/o pour les particules, macrons pour les voyelles longues usuelles), distincte de la traduction. Les aides sont désactivables et ne sont pas ajoutées aux questions d’examen. Ne pas déduire une lecture de kanji hors contexte.
+
+Les titres, explications et tableaux grammaticaux japonais A1 comportent aussi des lectures explicites désactivables. Les signes isolés ambigus sont contextualisés (ha/wa, he/e) ; les signes de prolongement ou de gémination sont expliqués plutôt que lus comme une syllabe autonome.
+
+### Tracé japonais (V0.81)
+Chaque guide publié doit présenter les traits numérotés et leur direction, avec une source fiable et une licence documentée ou une validation linguistique et graphique explicite. Le tracé libre ne constitue pas une évaluation automatique.
+
+## RC1.E.1
+Corrections de lisibilité, préférences et tracés ; recette navigateur restante.

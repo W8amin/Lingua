@@ -34,7 +34,49 @@
         "Bonsoir",
         "Merci",
         "Excusez-moi"
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 173,
+          "kind": "paragraph"
+        },
+        {
+          "start": 175,
+          "end": 408,
+          "kind": "section",
+          "label": "Repère culturel"
+        },
+        {
+          "start": 409,
+          "end": 456,
+          "kind": "paragraph"
+        },
+        {
+          "start": 458,
+          "end": 563,
+          "kind": "section",
+          "label": "À retenir"
+        }
+      ],
+      "audioRomaji": [
+        "ohayō gozaimasu",
+        "konnichiwa",
+        "konbanwa",
+        "arigatō gozaimasu",
+        "sumimasen"
+      ],
+      "inlineRomaji": {
+        "おはようございます": "ohayō gozaimasu",
+        "こんにちは": "konnichiwa",
+        "こんばんは": "konbanwa",
+        "ありがとうございます": "arigatō gozaimasu",
+        "すみません": "sumimasen",
+        "はじめまして": "hajimemashite",
+        "よろしくお願いします": "yoroshiku onegai shimasu",
+        "さん": "san",
+        "は": "ha / wa (particule)"
+      }
     },
     {
       "title": "Trois écritures",
@@ -50,7 +92,47 @@
       "audioTranslations": [
         "Je / moi",
         "France"
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 224,
+          "kind": "paragraph"
+        },
+        {
+          "start": 226,
+          "end": 348,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 349,
+          "end": 490,
+          "kind": "paragraph"
+        },
+        {
+          "start": 492,
+          "end": 633,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
+      ],
+      "audioRomaji": [
+        "watashi",
+        "Furansu"
+      ],
+      "inlineRomaji": {
+        "わたし": "watashi",
+        "私": "watashi",
+        "フランス": "Furansu",
+        "日本": "Nihon",
+        "にっぽん": "Nippon",
+        "友達": "tomodachi",
+        "友だち": "tomodachi",
+        "ともだち": "tomodachi",
+        "こんにちは": "konnichiwa",
+        "は": "ha / wa (particule)"
+      }
     },
     {
       "title": "Premiers hiragana",
@@ -69,7 +151,42 @@
         "Voyelles a i u e o",
         "Série ka ki ku ke ko",
         "Série sa shi su se so"
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 166,
+          "kind": "paragraph"
+        },
+        {
+          "start": 168,
+          "end": 272,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 273,
+          "end": 549,
+          "kind": "paragraph"
+        },
+        {
+          "start": 549,
+          "end": 622,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "a i u e o",
+        "ka ki ku ke ko",
+        "sa shi su se so"
+      ],
+      "inlineRomaji": {
+        "あいうえお": "a i u e o",
+        "かきくけこ": "ka ki ku ke ko",
+        "さしすせそ": "sa shi su se so",
+        "ん": "n",
+        "っ": "petit tsu (consonne doublée)"
+      }
     },
     {
       "title": "Se présenter",
@@ -85,7 +202,31 @@
       "audioTranslations": [
         "Je suis étudiant.",
         "Je suis français."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 200,
+          "kind": "paragraph"
+        },
+        {
+          "start": 202,
+          "end": 294,
+          "kind": "section",
+          "label": "À retenir"
+        }
+      ],
+      "audioRomaji": [
+        "watashi wa gakusei desu.",
+        "Furansujin desu."
+      ],
+      "inlineRomaji": {
+        "は": "ha / wa (particule)",
+        "です": "desu",
+        "私は学生です": "watashi wa gakusei desu",
+        "フランス人です": "Furansujin desu",
+        "マリです": "Mari desu"
+      }
     },
     {
       "title": "Les particules",
@@ -104,7 +245,40 @@
         "Êtes-vous étudiant ?",
         "Université japonaise",
         "Moi aussi, je suis étudiant."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 176,
+          "kind": "paragraph"
+        },
+        {
+          "start": 178,
+          "end": 247,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 249,
+          "end": 434,
+          "kind": "paragraph"
+        }
+      ],
+      "audioRomaji": [
+        "gakusei desu ka.",
+        "Nihon no daigaku",
+        "watashi mo gakusei desu."
+      ],
+      "inlineRomaji": {
+        "か": "ka",
+        "の": "no",
+        "日本の大学": "Nihon no daigaku",
+        "も": "mo",
+        "は": "ha / wa (particule)",
+        "私も学生です": "watashi mo gakusei desu",
+        "へ": "he / e (particule)",
+        "を": "o"
+      }
     },
     {
       "title": "Affirmation et négation",
@@ -123,7 +297,32 @@
         "Je suis étudiant.",
         "Je ne suis pas étudiant.",
         "Je ne suis pas étudiant (forme moins formelle)."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 179,
+          "kind": "paragraph"
+        },
+        {
+          "start": 181,
+          "end": 294,
+          "kind": "section",
+          "label": "À retenir"
+        }
+      ],
+      "audioRomaji": [
+        "gakusei desu.",
+        "gakusei de wa arimasen.",
+        "gakusei ja arimasen."
+      ],
+      "inlineRomaji": {
+        "です": "desu",
+        "ではありません": "de wa arimasen",
+        "じゃありません": "ja arimasen",
+        "学生ではありません": "gakusei de wa arimasen",
+        "学生です": "gakusei desu"
+      }
     },
     {
       "title": "Trois dialogues",
@@ -160,7 +359,81 @@
         "Non, je ne suis pas étudiant.",
         "Êtes-vous enseignant ?",
         "Oui, je suis enseignant."
-      ]
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 64,
+          "kind": "section",
+          "label": "Rencontre"
+        },
+        {
+          "start": 65,
+          "end": 99,
+          "kind": "section",
+          "label": "Au travail"
+        },
+        {
+          "start": 100,
+          "end": 162,
+          "kind": "section",
+          "label": "À l’université"
+        },
+        {
+          "start": 163,
+          "end": 278,
+          "kind": "section",
+          "label": "Traductions"
+        },
+        {
+          "start": 279,
+          "end": 338,
+          "kind": "paragraph"
+        },
+        {
+          "start": 339,
+          "end": 466,
+          "kind": "paragraph"
+        },
+        {
+          "start": 468,
+          "end": 570,
+          "kind": "section",
+          "label": "À retenir"
+        },
+        {
+          "start": 572,
+          "end": 810,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
+      ],
+      "audioRomaji": [
+        "hajimemashite.",
+        "Mari desu.",
+        "yoroshiku onegai shimasu.",
+        "kaishain desu ka.",
+        "hai, kaishain desu.",
+        "gakusei desu ka.",
+        "iie, gakusei de wa arimasen.",
+        "sensei desu ka.",
+        "hai, sensei desu."
+      ],
+      "inlineRomaji": {
+        "はじめまして": "hajimemashite",
+        "マリです": "Mari desu",
+        "よろしくお願いします": "yoroshiku onegai shimasu",
+        "会社員ですか": "kaishain desu ka",
+        "はい": "hai",
+        "会社員です": "kaishain desu",
+        "学生ですか": "gakusei desu ka",
+        "いいえ": "iie",
+        "学生ではありません": "gakusei de wa arimasen",
+        "先生ですか": "sensei desu ka",
+        "先生です": "sensei desu",
+        "私": "watashi",
+        "あなた": "anata"
+      }
     }
   ],
   "vocabulary": [
@@ -170,7 +443,8 @@
       "fr": "Bonjour en journée",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "こんにちは"
+      "reading": "こんにちは",
+      "romaji": "konnichiwa"
     },
     {
       "id": "v2",
@@ -178,7 +452,8 @@
       "fr": "Bonjour le matin (poli)",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "おはようございます"
+      "reading": "おはようございます",
+      "romaji": "ohayō gozaimasu"
     },
     {
       "id": "v3",
@@ -186,7 +461,8 @@
       "fr": "Bonsoir",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "こんばんは"
+      "reading": "こんばんは",
+      "romaji": "konbanwa"
     },
     {
       "id": "v4",
@@ -194,7 +470,8 @@
       "fr": "Merci (poli)",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "ありがとうございます"
+      "reading": "ありがとうございます",
+      "romaji": "arigatō gozaimasu"
     },
     {
       "id": "v5",
@@ -205,7 +482,8 @@
         "Pardon",
         "Excuse-moi"
       ],
-      "reading": "すみません"
+      "reading": "すみません",
+      "romaji": "sumimasen"
     },
     {
       "id": "v6",
@@ -216,7 +494,8 @@
         "Enchanté",
         "Enchantée"
       ],
-      "reading": "はじめまして"
+      "reading": "はじめまして",
+      "romaji": "hajimemashite"
     },
     {
       "id": "v7",
@@ -224,7 +503,8 @@
       "fr": "Formule de politesse lors d’une présentation",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "よろしくおねがいします"
+      "reading": "よろしくおねがいします",
+      "romaji": "yoroshiku onegai shimasu"
     },
     {
       "id": "v8",
@@ -232,7 +512,8 @@
       "fr": "Au revoir",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "さようなら"
+      "reading": "さようなら",
+      "romaji": "sayōnara"
     },
     {
       "id": "v9",
@@ -240,7 +521,8 @@
       "fr": "À plus (familier)",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "またね"
+      "reading": "またね",
+      "romaji": "mata ne"
     },
     {
       "id": "v10",
@@ -248,7 +530,8 @@
       "fr": "Oui",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "はい"
+      "reading": "はい",
+      "romaji": "hai"
     },
     {
       "id": "v11",
@@ -256,7 +539,8 @@
       "fr": "Non",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "いいえ"
+      "reading": "いいえ",
+      "romaji": "iie"
     },
     {
       "id": "v12",
@@ -266,7 +550,8 @@
         "わたし"
       ],
       "frVariants": [],
-      "reading": "わたし"
+      "reading": "わたし",
+      "romaji": "watashi"
     },
     {
       "id": "v13",
@@ -278,7 +563,8 @@
       "frVariants": [
         "Prénom"
       ],
-      "reading": "なまえ"
+      "reading": "なまえ",
+      "romaji": "namae"
     },
     {
       "id": "v14",
@@ -290,7 +576,8 @@
       "frVariants": [
         "Étudiante"
       ],
-      "reading": "がくせい"
+      "reading": "がくせい",
+      "romaji": "gakusei"
     },
     {
       "id": "v15",
@@ -303,7 +590,8 @@
         "Professeur",
         "Enseignante"
       ],
-      "reading": "せんせい"
+      "reading": "せんせい",
+      "romaji": "sensei"
     },
     {
       "id": "v16",
@@ -317,7 +605,8 @@
         "Salariée",
         "Employée d’entreprise"
       ],
-      "reading": "かいしゃいん"
+      "reading": "かいしゃいん",
+      "romaji": "kaishain"
     },
     {
       "id": "v17",
@@ -327,7 +616,8 @@
         "だいがく"
       ],
       "frVariants": [],
-      "reading": "だいがく"
+      "reading": "だいがく",
+      "romaji": "daigaku"
     },
     {
       "id": "v18",
@@ -337,7 +627,8 @@
         "がっこう"
       ],
       "frVariants": [],
-      "reading": "がっこう"
+      "reading": "がっこう",
+      "romaji": "gakkō"
     },
     {
       "id": "v19",
@@ -347,7 +638,8 @@
         "かいしゃ"
       ],
       "frVariants": [],
-      "reading": "かいしゃ"
+      "reading": "かいしゃ",
+      "romaji": "kaisha"
     },
     {
       "id": "v20",
@@ -358,7 +650,8 @@
         "にっぽん"
       ],
       "frVariants": [],
-      "reading": "にほん"
+      "reading": "にほん",
+      "romaji": "Nihon"
     },
     {
       "id": "v21",
@@ -366,7 +659,8 @@
       "fr": "France",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "フランス"
+      "reading": "フランス",
+      "romaji": "Furansu"
     },
     {
       "id": "v22",
@@ -376,7 +670,8 @@
         "にほんじん"
       ],
       "frVariants": [],
-      "reading": "にほんじん"
+      "reading": "にほんじん",
+      "romaji": "Nihonjin"
     },
     {
       "id": "v23",
@@ -386,7 +681,8 @@
         "フランスじん"
       ],
       "frVariants": [],
-      "reading": "フランスじん"
+      "reading": "フランスじん",
+      "romaji": "Furansujin"
     },
     {
       "id": "v24",
@@ -396,7 +692,8 @@
         "にほんご"
       ],
       "frVariants": [],
-      "reading": "にほんご"
+      "reading": "にほんご",
+      "romaji": "Nihongo"
     },
     {
       "id": "v25",
@@ -406,7 +703,8 @@
         "フランスご"
       ],
       "frVariants": [],
-      "reading": "フランスご"
+      "reading": "フランスご",
+      "romaji": "Furansugo"
     },
     {
       "id": "v26",
@@ -416,7 +714,8 @@
         "えいご"
       ],
       "frVariants": [],
-      "reading": "えいご"
+      "reading": "えいご",
+      "romaji": "eigo"
     },
     {
       "id": "v27",
@@ -431,7 +730,8 @@
         "Copain",
         "Copine"
       ],
-      "reading": "ともだち"
+      "reading": "ともだち",
+      "romaji": "tomodachi"
     },
     {
       "id": "v28",
@@ -441,7 +741,8 @@
         "ほん"
       ],
       "frVariants": [],
-      "reading": "ほん"
+      "reading": "ほん",
+      "romaji": "hon"
     },
     {
       "id": "v29",
@@ -451,7 +752,8 @@
         "みず"
       ],
       "frVariants": [],
-      "reading": "みず"
+      "reading": "みず",
+      "romaji": "mizu"
     },
     {
       "id": "v30",
@@ -461,7 +763,8 @@
         "おちゃ"
       ],
       "frVariants": [],
-      "reading": "おちゃ"
+      "reading": "おちゃ",
+      "romaji": "ocha"
     },
     {
       "id": "v31",
@@ -469,7 +772,8 @@
       "fr": "Café (boisson)",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "コーヒー"
+      "reading": "コーヒー",
+      "romaji": "kōhī"
     },
     {
       "id": "v32",
@@ -479,7 +783,8 @@
         "きょう"
       ],
       "frVariants": [],
-      "reading": "きょう"
+      "reading": "きょう",
+      "romaji": "kyō"
     },
     {
       "id": "v33",
@@ -489,7 +794,8 @@
         "あした"
       ],
       "frVariants": [],
-      "reading": "あした"
+      "reading": "あした",
+      "romaji": "ashita"
     },
     {
       "id": "v34",
@@ -499,7 +805,8 @@
         "あさ"
       ],
       "frVariants": [],
-      "reading": "あさ"
+      "reading": "あさ",
+      "romaji": "asa"
     },
     {
       "id": "v35",
@@ -512,7 +819,8 @@
         "Nuit",
         "Soir"
       ],
-      "reading": "よる"
+      "reading": "よる",
+      "romaji": "yoru"
     },
     {
       "id": "v36",
@@ -520,7 +828,8 @@
       "fr": "Ici",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "ここ"
+      "reading": "ここ",
+      "romaji": "koko"
     },
     {
       "id": "v37",
@@ -528,7 +837,8 @@
       "fr": "Là (près de l’interlocuteur)",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "そこ"
+      "reading": "そこ",
+      "romaji": "soko"
     },
     {
       "id": "v38",
@@ -540,7 +850,8 @@
       "frVariants": [
         "Que"
       ],
-      "reading": "なに"
+      "reading": "なに",
+      "romaji": "nani"
     },
     {
       "id": "v39",
@@ -550,7 +861,8 @@
         "だれ"
       ],
       "frVariants": [],
-      "reading": "だれ"
+      "reading": "だれ",
+      "romaji": "dare"
     },
     {
       "id": "v40",
@@ -558,7 +870,8 @@
       "fr": "Où",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "どこ"
+      "reading": "どこ",
+      "romaji": "doko"
     },
     {
       "id": "v41",
@@ -568,7 +881,8 @@
         "ひと"
       ],
       "frVariants": [],
-      "reading": "ひと"
+      "reading": "ひと",
+      "romaji": "hito"
     },
     {
       "id": "v42",
@@ -578,7 +892,8 @@
         "くに"
       ],
       "frVariants": [],
-      "reading": "くに"
+      "reading": "くに",
+      "romaji": "kuni"
     },
     {
       "id": "v43",
@@ -588,7 +903,8 @@
         "とうきょう"
       ],
       "frVariants": [],
-      "reading": "とうきょう"
+      "reading": "とうきょう",
+      "romaji": "Tōkyō"
     },
     {
       "id": "v44",
@@ -596,7 +912,8 @@
       "fr": "Paris",
       "targetVariants": [],
       "frVariants": [],
-      "reading": "パリ"
+      "reading": "パリ",
+      "romaji": "Pari"
     },
     {
       "id": "v45",
@@ -606,7 +923,8 @@
         "しごと"
       ],
       "frVariants": [],
-      "reading": "しごと"
+      "reading": "しごと",
+      "romaji": "shigoto"
     },
     {
       "id": "v46",
@@ -616,7 +934,8 @@
         "ねこ"
       ],
       "frVariants": [],
-      "reading": "ねこ"
+      "reading": "ねこ",
+      "romaji": "neko"
     },
     {
       "id": "v47",
@@ -626,7 +945,8 @@
         "いぬ"
       ],
       "frVariants": [],
-      "reading": "いぬ"
+      "reading": "いぬ",
+      "romaji": "inu"
     },
     {
       "id": "v48",
@@ -638,7 +958,8 @@
       "frVariants": [
         "Domicile"
       ],
-      "reading": "いえ"
+      "reading": "いえ",
+      "romaji": "ie"
     }
   ],
   "grammar": [
@@ -647,47 +968,62 @@
       "forms": [
         {
           "target": "学生です。",
-          "fr": "Je suis étudiant."
+          "fr": "Je suis étudiant.",
+          "romaji": "gakusei desu"
         },
         {
           "target": "先生です。",
-          "fr": "Je suis enseignant."
+          "fr": "Je suis enseignant.",
+          "romaji": "sensei desu"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "です": "desu"
+      }
     },
     {
       "title": "ではありません — négation polie",
       "forms": [
         {
           "target": "学生ではありません。",
-          "fr": "Je ne suis pas étudiant."
+          "fr": "Je ne suis pas étudiant.",
+          "romaji": "gakusei de wa arimasen"
         },
         {
           "target": "先生じゃありません。",
-          "fr": "Je ne suis pas enseignant."
+          "fr": "Je ne suis pas enseignant.",
+          "romaji": "sensei ja arimasen"
         }
-      ]
+      ],
+      "inlineRomaji": {
+        "ではありません": "de wa arimasen"
+      }
     },
     {
       "title": "Particules",
       "forms": [
         {
           "target": "私は学生です。",
-          "fr": "Je suis étudiant."
+          "fr": "Je suis étudiant.",
+          "romaji": "watashi wa gakusei desu"
         },
         {
           "target": "学生ですか。",
-          "fr": "Êtes-vous étudiant ?"
+          "fr": "Êtes-vous étudiant ?",
+          "romaji": "gakusei desu ka"
         },
         {
           "target": "日本の大学",
-          "fr": "Une université du Japon"
+          "fr": "Une université du Japon",
+          "romaji": "Nihon no daigaku"
         },
         {
           "target": "私も学生です。",
-          "fr": "Moi aussi, je suis étudiant."
+          "fr": "Moi aussi, je suis étudiant.",
+          "romaji": "watashi mo gakusei desu"
         }
-      ]
+      ],
+      "inlineRomaji": {}
     }
   ],
   "activities": [

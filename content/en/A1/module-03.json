@@ -22,6 +22,24 @@
         "Je travaille tous les jours.",
         "Elle étudie l’anglais.",
         "Il rentre chez lui."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 202,
+          "kind": "paragraph"
+        },
+        {
+          "start": 202,
+          "end": 342,
+          "kind": "paragraph"
+        },
+        {
+          "start": 343,
+          "end": 406,
+          "kind": "section",
+          "label": "Prononciation"
+        }
       ]
     },
     {
@@ -36,6 +54,29 @@
         "Est-ce que tu lis ?",
         "Est-ce qu’il cuisine ?",
         "Elle ne conduit pas."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 91,
+          "kind": "paragraph"
+        },
+        {
+          "start": 92,
+          "end": 225,
+          "kind": "paragraph"
+        },
+        {
+          "start": 226,
+          "end": 285,
+          "kind": "paragraph"
+        },
+        {
+          "start": 287,
+          "end": 422,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -50,6 +91,18 @@
         "Je me réveille à six heures.",
         "Je me lève à sept heures.",
         "Je prends une douche."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 176,
+          "kind": "paragraph"
+        },
+        {
+          "start": 176,
+          "end": 362,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -64,6 +117,33 @@
         "Elle travaille à huit heures.",
         "Il lit le soir.",
         "Elle regarde la télévision."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 167,
+          "kind": "paragraph"
+        },
+        {
+          "start": 167,
+          "end": 373,
+          "kind": "paragraph"
+        },
+        {
+          "start": 373,
+          "end": 545,
+          "kind": "paragraph"
+        },
+        {
+          "start": 545,
+          "end": 629,
+          "kind": "paragraph"
+        },
+        {
+          "start": 630,
+          "end": 817,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -78,6 +158,34 @@
         "À quelle heure te réveilles-tu ?",
         "À six heures. Je me lève à six heures et demie.",
         "Ensuite je prends mon petit-déjeuner."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 137,
+          "kind": "paragraph"
+        },
+        {
+          "start": 139,
+          "end": 168,
+          "kind": "section",
+          "label": "Échange à lire et à écouter"
+        },
+        {
+          "start": 169,
+          "end": 229,
+          "kind": "paragraph"
+        },
+        {
+          "start": 230,
+          "end": 311,
+          "kind": "paragraph"
+        },
+        {
+          "start": 312,
+          "end": 374,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -94,6 +202,39 @@
         "Oui. Je lis parfois aussi.",
         "Est-ce que tu regardes la télévision ?",
         "Non."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 136,
+          "kind": "paragraph"
+        },
+        {
+          "start": 138,
+          "end": 167,
+          "kind": "section",
+          "label": "Échange à lire et à écouter"
+        },
+        {
+          "start": 168,
+          "end": 230,
+          "kind": "paragraph"
+        },
+        {
+          "start": 231,
+          "end": 293,
+          "kind": "paragraph"
+        },
+        {
+          "start": 294,
+          "end": 351,
+          "kind": "paragraph"
+        },
+        {
+          "start": 352,
+          "end": 371,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -110,6 +251,45 @@
         "Je rends visite à mes parents et je me promène.",
         "Travailles-tu le dimanche ?",
         "Non, je ne travaille jamais le dimanche."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 242,
+          "kind": "paragraph"
+        },
+        {
+          "start": 244,
+          "end": 273,
+          "kind": "section",
+          "label": "Échange à lire et à écouter"
+        },
+        {
+          "start": 274,
+          "end": 328,
+          "kind": "paragraph"
+        },
+        {
+          "start": 329,
+          "end": 416,
+          "kind": "paragraph"
+        },
+        {
+          "start": 417,
+          "end": 470,
+          "kind": "paragraph"
+        },
+        {
+          "start": 471,
+          "end": 542,
+          "kind": "paragraph"
+        },
+        {
+          "start": 544,
+          "end": 782,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

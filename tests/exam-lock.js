@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {examLock} from '../src/services/exam-lock.js';
+let tail=Promise.resolve();
+const manager={request(name,opts,fn){assert.equal(name,'lingua:dev:pilot-write');assert.equal(opts.mode,'exclusive');const next=tail.then(()=>fn({name}));tail=next.catch(()=>{});return next;}};
+const a=examLock(manager,'dev'), b=examLock(manager,'dev');
+let value=0;
+await Promise.all([a,b].map(lock=>lock.run(async()=>{const old=value;await Promise.resolve();value=old+1;})));
+assert.equal(value,2);
+await assert.rejects(a.run(()=>{throw Error('write failed')}),/write failed/);
+assert.equal(await b.run(()=>42),42);
+let called=false;
+await assert.rejects(examLock(undefined).run(()=>{called=true}),/indisponible/);
+assert.equal(called,false);
+console.log('OK: sérialisation simulée, libération après erreur, refus sans API');
+// Vérifie le verrou partagé par deux instances du stockage réel.
+import {createStorage} from '../src/services/storage.js';
+const values=new Map();const raw={get length(){return values.size},key:i=>[...values.keys()][i],getItem:k=>values.get(k)??null,setItem:(k,v)=>values.set(k,v),removeItem:k=>values.delete(k)};
+let queue=Promise.resolve();const manager2={request(name,opts,fn){assert.equal(name,'lingua::pilot-write');const next=queue.then(()=>fn({name}));queue=next.catch(()=>{});return next;}};
+const stores=[createStorage(raw,null,'/Lingua/',manager2,true),createStorage(raw,null,'/Lingua/',manager2,true)];
+const key='lingua-pilot-v1';assert.throws(()=>stores[0].setItem(key,'{}'),/sans verrou/);
+await Promise.all(stores.map((s,i)=>s.withPilotWrite(async tx=>{const state=JSON.parse(s.getItem(key)||'{"schema":1,"answers":{},"earned":[]}');await Promise.resolve();state.earned.push(String(i));tx.setItem(key,JSON.stringify(state));})));
+assert.deepEqual(JSON.parse(raw.getItem(key)).earned,['0','1']);
+await assert.rejects(createStorage(raw,null,'/Lingua/',undefined,true).withPilotWrite(()=>42),/indisponible/);
+console.log('Deux instances du stockage : mutations sérialisées et écriture directe refusée.');

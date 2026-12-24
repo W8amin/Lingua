@@ -1,0 +1,1 @@
+{"attempts":1000,"bytes":14605401,"bulkReadsPracticeReviewPreference":0,"bulkReadsExamDraft":0,"restoredHistories":10,"environment":"double Node, aucun quota natif certifié"}

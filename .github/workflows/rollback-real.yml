@@ -1,0 +1,24 @@
+name: Rollback réel IndexedDB
+on:
+  workflow_dispatch:
+    inputs:
+      previous_ref:
+        description: 'SHA ou tag de la RC2.19 consolidée'
+        required: true
+        type: string
+jobs:
+  rollback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.previous_ref }}
+          path: rollback-reference
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/rollback-real.mjs rollback-reference

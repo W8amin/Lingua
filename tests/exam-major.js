@@ -1,0 +1,6 @@
+import {fill} from './official-fixture.js';
+import assert from 'node:assert/strict';
+import {pilotStorage} from '../src/services/pilot-storage.js';
+import {valid,createStorage} from '../src/services/storage.js';
+let value=null;const raw={getItem:()=>value,setItem:(k,v)=>{value=v}};const s=pilotStorage(raw,'/Lingua/');const m='pt-BR-A1-1',r={status:'graded',total:100,passed:true,scores:{}};
+assert(!s.finishExam(m,r,{generation:'0'}));assert(!s.beginExam('unknown'));assert(s.beginExam(m));assert(!s.finishExam(m,r));assert(!s.set(m,'exam-state','step','2.5','0'));assert(s.setExamStatus(m,'0','paused'));assert(!s.set(m,'exam-state','step','4','0'));assert(!s.resetExam(m,'0'));assert(!s.finishExam(m,r,{generation:'0'}));const shared=createStorage(raw,null,'/Lingua/');await assert.rejects(shared.reset(),/Examen actif/);await assert.rejects(shared.restore({lingua23completed:'0'}),/Examen actif/);assert(s.setExamStatus(m,'0','running'));assert(s.finishExam(m,fill(s,m),{generation:'0'}));value='{bad';assert.equal(s.activeExam(),'!corrupt');assert(!s.beginExam(m));assert(!valid('lingua-pilot-v1',JSON.stringify({schema:1,answers:{'["global","exam-session","active"]':'unknown'},earned:[]})));console.log('15 contrôles indépendants : session, suspension, génération, restauration et corruption OK');

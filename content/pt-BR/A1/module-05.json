@@ -23,6 +23,23 @@
         "C’est une pharmacie.",
         "Où se trouve la gare ?",
         "Y a-t-il une banque près d’ici ?"
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 267,
+          "kind": "paragraph"
+        },
+        {
+          "start": 267,
+          "end": 489,
+          "kind": "paragraph"
+        },
+        {
+          "start": 491,
+          "end": 681,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -37,6 +54,24 @@
         "La banque est à côté de la pharmacie.",
         "L’école est en face de la place.",
         "Je suis à la gare."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 190,
+          "kind": "paragraph"
+        },
+        {
+          "start": 190,
+          "end": 286,
+          "kind": "paragraph"
+        },
+        {
+          "start": 288,
+          "end": 460,
+          "kind": "section",
+          "label": "Point de consolidation"
+        }
       ]
     },
     {
@@ -51,6 +86,18 @@
         "Je vais en métro.",
         "Nous allons à pied.",
         "Je sors de la gare."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 170,
+          "kind": "paragraph"
+        },
+        {
+          "start": 170,
+          "end": 389,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -65,6 +112,38 @@
         "Excusez-moi, comment arriver à la gare ?",
         "Continuez tout droit.",
         "Tournez à gauche au prochain coin de rue."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 239,
+          "kind": "paragraph"
+        },
+        {
+          "start": 239,
+          "end": 342,
+          "kind": "paragraph"
+        },
+        {
+          "start": 343,
+          "end": 464,
+          "kind": "paragraph"
+        },
+        {
+          "start": 465,
+          "end": 524,
+          "kind": "paragraph"
+        },
+        {
+          "start": 526,
+          "end": 716,
+          "kind": "paragraph"
+        },
+        {
+          "start": 716,
+          "end": 799,
+          "kind": "paragraph"
+        }
       ]
     },
     {
@@ -79,6 +158,33 @@
         "Où se trouve le marché ?",
         "Continuez tout droit et tournez à droite.",
         "C’est à cinq minutes à pied."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 37,
+          "kind": "dialogue"
+        },
+        {
+          "start": 38,
+          "end": 95,
+          "kind": "dialogue"
+        },
+        {
+          "start": 96,
+          "end": 108,
+          "kind": "dialogue"
+        },
+        {
+          "start": 109,
+          "end": 144,
+          "kind": "dialogue"
+        },
+        {
+          "start": 145,
+          "end": 261,
+          "kind": "dialogue"
+        }
       ]
     },
     {
@@ -93,6 +199,28 @@
         "Quel bus va au centre-ville ?",
         "Où dois-je descendre ?",
         "Au prochain arrêt."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 34,
+          "kind": "dialogue"
+        },
+        {
+          "start": 35,
+          "end": 59,
+          "kind": "dialogue"
+        },
+        {
+          "start": 60,
+          "end": 75,
+          "kind": "dialogue"
+        },
+        {
+          "start": 76,
+          "end": 289,
+          "kind": "dialogue"
+        }
       ]
     },
     {
@@ -107,6 +235,39 @@
         "Je voudrais un billet pour le centre-ville.",
         "Cela fait six reais et cinquante centavos.",
         "Le bus part à huit heures du matin."
+      ],
+      "layoutBlocks": [
+        {
+          "start": 0,
+          "end": 49,
+          "kind": "dialogue"
+        },
+        {
+          "start": 50,
+          "end": 90,
+          "kind": "dialogue"
+        },
+        {
+          "start": 91,
+          "end": 120,
+          "kind": "dialogue"
+        },
+        {
+          "start": 121,
+          "end": 142,
+          "kind": "dialogue"
+        },
+        {
+          "start": 143,
+          "end": 346,
+          "kind": "dialogue"
+        },
+        {
+          "start": 348,
+          "end": 586,
+          "kind": "section",
+          "label": "Entraînement en binôme"
+        }
       ]
     }
   ],

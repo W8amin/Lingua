@@ -1,0 +1,31 @@
+import {test,expect} from '@playwright/test';
+test('Une leçon par écran, navigation et reprise',async({page})=>{
+ await page.goto('/Lingua/pilot.html');
+ await page.locator('#language').selectOption('pt-BR');
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();
+ await page.getByRole('button',{name:'Leçons',exact:true}).click();
+ const lesson=page.locator('.lesson');
+ const picker=page.getByRole('combobox',{name:'Sommaire des leçons'});
+ await expect(lesson).toHaveCount(1);
+ await expect(page.getByRole('button',{name:'‹ Leçon précédente'})).toBeDisabled();
+ await page.getByRole('button',{name:'Leçon suivante ›'}).click();
+ await expect(picker).toHaveValue('1');
+ await expect(lesson).toHaveCount(1);
+ await page.reload();
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();
+ await page.getByRole('button',{name:'Leçons',exact:true}).click();
+ await expect(picker).toHaveValue('1');
+ await picker.selectOption('6');
+ await expect(page.getByRole('button',{name:'Leçon suivante ›'})).toBeDisabled();
+ await page.locator('#language').selectOption('ja');
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();
+ await page.getByRole('button',{name:'Leçons',exact:true}).click();
+ await expect(picker).toHaveValue('0');
+});
+test('la navigation arrête la synthèse vocale',async({page})=>{
+ await page.addInitScript(()=>{window.cancelCount=0;window.speechSynthesis.cancel=()=>{window.cancelCount++}});
+ await page.goto('/Lingua/pilot.html');
+ const next=page.getByRole('button',{name:'Leçon suivante ›'});await expect(next).toBeEnabled();
+ const before=await page.evaluate(()=>window.cancelCount);await next.click();
+ expect(await page.evaluate(()=>window.cancelCount)).toBeGreaterThan(before);
+});

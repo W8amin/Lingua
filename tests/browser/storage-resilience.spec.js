@@ -1,4 +1,5 @@
 import {test,expect} from '@playwright/test';
+import {withOffline} from './offline-network.js';
 const path='/Lingua-dev/',key='lingua-dev:indexed-runtime-established',dbName='lingua-active-dev';
 async function ready(page){await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');}
 async function rawPage(context){const page=await context.newPage();await page.goto(path+'content/pt-BR/A1/module-01.json');return page;}
@@ -28,13 +29,11 @@ test('develop résilience : transaction annulée et reprise après fermeture',as
  await page.evaluate(name=>new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>{const db=r.result,t=db.transaction('records','readwrite');t.objectStore('records').clear();t.abort();t.onabort=()=>{db.close();resolve();};t.oncomplete=()=>reject(Error('commit inattendu'));};r.onerror=()=>reject(r.error);}),dbName);
  await page.close();const p=await context.newPage();await ready(p);await p.getByRole('button',{name:'Apprendre',exact:true}).click();await p.getByRole('button',{name:'Vocabulaire',exact:true}).click();await expect(p.locator('main input[data-practice-id]').first()).toHaveValue('confirmé');
 });
-test('develop résilience : shell versionné disponible hors ligne',async({page,context})=>{
+test('develop résilience : shell versionné disponible hors ligne',async({page,context,browserName})=>{
  await ready(page);
  await page.evaluate(async()=>{await navigator.serviceWorker.register('./sw.js');await navigator.serviceWorker.ready;});
  await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
- await context.setOffline(true);
- try{await page.goto(path+'pilot.html?lang=ja');await expect(page.locator('#save-status')).toContainText('IndexedDB active');await expect(page.locator('#language')).toHaveValue('ja');}
- finally{await context.setOffline(false);}
+ await withOffline({context,browserName,prefix:'/Lingua-dev/'},async()=>{await page.goto(path+'pilot.html?lang=ja');await expect(page.locator('#save-status')).toContainText('IndexedDB active');await expect(page.locator('#language')).toHaveValue('ja');});
 });
 test('develop résilience : connexion invalidée par changement de version',async({page})=>{
  await ready(page);

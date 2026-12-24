@@ -1,0 +1,233 @@
+{
+  "version": "0.81.0-rc.2.15",
+  "files": {
+    "assets/concept.png": {
+      "sha256": "0c3e1f117629d2f905ae418fa1fa31706cede22df47aecd5cd426ec20a2722b5"
+    },
+    "content/cumulative-exams.js": {
+      "sha256": "e88ee284dc5edf9c4aae5f41150f567751fba0f7b48a220f52fd6e0565bf5f4e"
+    },
+    "content/en/A1/module-01.json": {
+      "sha256": "5e354eb5f2c8d1d466d9b4d92c459c7e73618c8f2bdf3264123a7017dbcca703"
+    },
+    "content/en/A1/module-02.json": {
+      "sha256": "f623061917525b8a1be523104e6bae0a97d616ad68288f355522d5e07eef8db2"
+    },
+    "content/en/A1/module-03.json": {
+      "sha256": "d8aa1f7180cca52a314aec6b18832b7e401578e09a0e5e1ea01b3ea688e6d646"
+    },
+    "content/en/A1/module-04.json": {
+      "sha256": "dfea78eb20e293c921f1258d61f5ff1c4714ee9ee8296e1ed11cba5374cd2076"
+    },
+    "content/en/A1/module-05.json": {
+      "sha256": "74c2267ffe5f054a827586adbf6730d246109ac40437e9329fbc2f01a8ac75e4"
+    },
+    "content/enriched-manifest.js": {
+      "sha256": "0858a90432bae45de878b0072fc3d0c44037ddd7285a55d0f4aacfac8d8382c0"
+    },
+    "content/es/A1/module-01.json": {
+      "sha256": "34236ca067ab40a1a57a7309b42b3a3f0aaa58961f94331d23429b83553ace0e"
+    },
+    "content/es/A1/module-02.json": {
+      "sha256": "11326d4863e62d38e2b801a269712f9ab411910db146cf2abf503966ccbf2f58"
+    },
+    "content/es/A1/module-03.json": {
+      "sha256": "5446cd668904ce116670a701e209c2bd9683e3c39654d361ba5b6c03b3ef2a03"
+    },
+    "content/es/A1/module-04.json": {
+      "sha256": "2e9ca2f7206419c0e312654e3de07a8d188a1eb6c4ff9af9945e315253370128"
+    },
+    "content/es/A1/module-05.json": {
+      "sha256": "9a0646ade242aaf2a8a1798b3e29d32974e3ae6db2e590e44412e4a47779aca8"
+    },
+    "content/ja/A1/module-01.json": {
+      "sha256": "30686305826139b71adbb5c3786565f72340636217cb33214d1017c08fb86116"
+    },
+    "content/ja/A1/module-02.json": {
+      "sha256": "fc10bf29dba52b7259d66761fee297027d886ea2ec148f536ed2ee8fa0d8ffe5"
+    },
+    "content/ja/A1/module-03.json": {
+      "sha256": "365858464ede009b5ff94f1f951770bb159482faffcace26b2f50918c37bf006"
+    },
+    "content/ja/A1/module-04.json": {
+      "sha256": "31fe44f91dab1dcfe8b362c3a7f384b7d76a36371454d92c78246f75e94df6fc"
+    },
+    "content/ja/A1/module-05.json": {
+      "sha256": "3c0317752d1f43d301cdf08670efa201514a2894db9f9234d750dab624f96ed6"
+    },
+    "content/official-exams.js": {
+      "sha256": "642920f88521aa47086b579b0b83af4f4b4cdfbfcf3c4521afa0b560293bd8d8"
+    },
+    "content/pt-BR/A1/module-01.json": {
+      "sha256": "292e595e3b83d1a473263905f30164b0fc72ea4adfa3397aa6546fec664a31ae"
+    },
+    "content/pt-BR/A1/module-02.json": {
+      "sha256": "a20a5ed1bdc8ff78643908ac45672110904fd0537da21d978fc115cba070ad61"
+    },
+    "content/pt-BR/A1/module-03.json": {
+      "sha256": "104f478cdb56770700cf18fbefc654ca4463512be9fb6b00cde1bb2f4ac4220a"
+    },
+    "content/pt-BR/A1/module-04.json": {
+      "sha256": "22d8eaedab4fad7f0975e0fecdc25b068846665206d8abe3e8f5589820a5e324"
+    },
+    "content/pt-BR/A1/module-05.json": {
+      "sha256": "2d1f1fdf7eb37df112e4dbd03a9e019688006e863c46aca518f7915220028b42"
+    },
+    "content/shared/advanced49.js": {
+      "sha256": "dec41f4ff5b9e35a1e978d4cda68d2e766ebaf070e16707e970ce385935965b3"
+    },
+    "content/shared/native51.js": {
+      "sha256": "5ebdd0b338f572290f79fcd884c974602d12366b51fef2626fa99ef5030ac2a6"
+    },
+    "content/shared/notes44.js": {
+      "sha256": "ec380b0232ce0e32935627366e6cd7b423ac19ccb512967816132e741e53bb25"
+    },
+    "icon-192.png": {
+      "sha256": "471f1790045163ee1aaba0933caa720cf9e13a41dc418538c2d3677a6ba9beac"
+    },
+    "icon-512.png": {
+      "sha256": "680b14161e4e22f3057988c14c42f75e32393bc27d68ee945e1702f7dd3004f0"
+    },
+    "index.html": {
+      "sha256": "12464d87a61675c41a5fe97990751b1384571742c30918569835ff61924202b9"
+    },
+    "manifest.webmanifest": {
+      "sha256": "b1ee136d8835932f8ad133a3e93e1a41656b67ceb2e4e73312e1763c380db942"
+    },
+    "package.json": {
+      "sha256": "b4729c96e76dadee9c1f434416a6765216dbd71fa28abe965acfc52bddddf4fc"
+    },
+    "pilot.html": {
+      "sha256": "61e3d38a622b599c39c02e820ae9ead5b055fd91389f28ee60049445423b6b67"
+    },
+    "src/app.js": {
+      "sha256": "2ec329fdab65eca9823b7b3d948773f23889a196bcc7bde688b5730539f78185"
+    },
+    "src/engines/animation.js": {
+      "sha256": "59e5c8a16c078e4be4ebca01901326d297b47c24763795dd0407405ddfb7b684"
+    },
+    "src/engines/correction.js": {
+      "sha256": "63636182c510d34634bd81c8cbe9bf43d086e36d8beb59fbf017c92ae26a5ec3"
+    },
+    "src/engines/exam.js": {
+      "sha256": "efe6bcc4c168caaefc9d030715f28043b4a12304d13b564ffeaef99676bf7c76"
+    },
+    "src/engines/immersion.js": {
+      "sha256": "088c6aee982d02d29d0f9b1c714d024860a8b718ad1fa6a8834225624d70bb23"
+    },
+    "src/engines/progression.js": {
+      "sha256": "348351086c9ea0cee26bfaf2c9be2a70902ececc23af2942d16f054a7058a063"
+    },
+    "src/engines/rewards.js": {
+      "sha256": "71b9d6f54af4a9613627705def0ac5bb2e13f69e2b2e7b8d10e65f1632cb9d74"
+    },
+    "src/exam-entry.js": {
+      "sha256": "74e08db8ae4cf4a29fdfcde18a5a315cf63e1dad9d99c7ac5698e6933272ccab"
+    },
+    "src/japanese-lab.js": {
+      "sha256": "40453b71d4f03eaeeb1d8dd4fbb4b14599c61a963ecf44107f63173dc643fa50"
+    },
+    "src/pilot.js": {
+      "sha256": "2ed456c49ae60268974f3f8ffee6919f51c7fa8379fb2510430bf0458fdd7cd5"
+    },
+    "src/services/content.js": {
+      "sha256": "81a90104a5ac21cfb849aaaecd0cbed2fae4847d1187be27c1947aa9a425b582"
+    },
+    "src/services/correction-policy.js": {
+      "sha256": "ebcb6b7599b2256e5b19d665c1c18f963db6bf1f6af6f69fb5caa5bf623f56ff"
+    },
+    "src/services/correction-provider.js": {
+      "sha256": "deab89281901125cd4c67db126f96af649a901be97b1ff7e85dfe7d399556a7e"
+    },
+    "src/services/correction-router.js": {
+      "sha256": "9a49a2800440f6fcbcb9d34202991cb080350d3a1d0af3d8c8c3cf5a4b1d7c6d"
+    },
+    "src/services/exam-display.js": {
+      "sha256": "53963fa377d9b387dd5c5f441d95968bb663e70213afa3de02325adccc559100"
+    },
+    "src/services/exam-lock.js": {
+      "sha256": "fe1582d20246442cfe0f010696d6bfbf1fb6b3cd212fbda24e203e8662aa1231"
+    },
+    "src/services/indexed-pedagogy.js": {
+      "sha256": "ec10801dc33895ccb83c8fe055e3ec09692ba53ab4e0e7a64d67244d2c141611"
+    },
+    "src/services/japanese-display.js": {
+      "sha256": "f69b885ac046d3fc5b08cb3d127abab5edaa2c815807d327d1f07a2526748a85"
+    },
+    "src/services/japanese-strokes.js": {
+      "sha256": "447560b90fbf7b82d369ab04372e854295db5471890c2ac31999cd2278a0742d"
+    },
+    "src/services/japanese-writing.js": {
+      "sha256": "79b722cab7870f85a82fc6c084c58fbe3ea94c280e764afbb43f2d59a44661a3"
+    },
+    "src/services/lesson-layout.js": {
+      "sha256": "7cb79ddd2878ae4f510bc7583dbfe75fa283a5dd721c991b6763df8b0de543b6"
+    },
+    "src/services/module-registry.js": {
+      "sha256": "612be4c9aa126c1f017bca635b8b266ccbc5d2d89667887cf9ee9749f69041b5"
+    },
+    "src/services/official-grading.js": {
+      "sha256": "ced11f075a325e19fa1ee3df47d342ab11702b4f638db4e03047c304bfd9ef20"
+    },
+    "src/services/page-storage.js": {
+      "sha256": "ee3f3eecc3108f04434a446f7ad546284246e9e4f9d46bf1102d26a7f057eb69"
+    },
+    "src/services/pedagogy.js": {
+      "sha256": "c83f29799b4963ae5be1ae981789cd309c7928c59d0bfe2e0da79f18dade5e36"
+    },
+    "src/services/pilot-exam.js": {
+      "sha256": "9d7b219d68339233aca961291c9f4b01dba3ed548a0712d7d9c26478e5e3fe9f"
+    },
+    "src/services/pilot-progression.js": {
+      "sha256": "74cd981d836cf87593b2b659c81122833ecd3d2f8572cf5656e093340cee8a12"
+    },
+    "src/services/pilot-storage.js": {
+      "sha256": "b9b4d588283b92c6182e48119dee67880cf67998e6ee0c3f2cc4a058171be583"
+    },
+    "src/services/pilot-ux.js": {
+      "sha256": "f14c96fc97439163d2eab5ce5899f49a599a266306d074864d979ee79dc6380a"
+    },
+    "src/services/professional.js": {
+      "sha256": "068c920fcdd8aa3152de6e304bcbe85c071d1dbbfbd4268e7044745ef78f37c8"
+    },
+    "src/services/review.js": {
+      "sha256": "f6a959b4c3bdf6d7445f8394f123d1f1c0c3362947bd8ce3853d8cb8094bb6bd"
+    },
+    "src/services/runtime-storage.js": {
+      "sha256": "d99fcae9afa660400546ba4d2eaa83f4144b14240f17b98a2e7f2218d50cff3b"
+    },
+    "src/services/storage-recovery-ui.js": {
+      "sha256": "89ea8ec5d2c5f69e396facc5b65ac7380f2c3fced2aeeb67733ec8230e0dde4b"
+    },
+    "src/services/storage.js": {
+      "sha256": "4437556d735b75cffa7241517f9706e7946f457cc0cf11e43d917d212db25c04"
+    },
+    "src/services/stroke-guide.js": {
+      "sha256": "706aaeac54a420274e01e4bcfa425040a4281fbacf1f377f07f2d45eb1ed8711"
+    },
+    "styles/layer-01.css": {
+      "sha256": "8710a28acdd1fc32aa23679c01a5878a3cafe3b3a81f3bbde833d4e5d204d276"
+    },
+    "styles/layer-02.css": {
+      "sha256": "715f9490e860bf7fe8ee1d303566d5d5927228b65b95fb1d7c7b5c5765565096"
+    },
+    "styles/layer-03.css": {
+      "sha256": "9f81bf0a58318ede45495e1be5a3c20f7fb3824e6404f9c5486d30442f9f36a1"
+    },
+    "styles/layer-04.css": {
+      "sha256": "66d9ec503c9ad02d66db048be01ab0a2f390a31e001e5b63f2a8e91e3d06dd34"
+    },
+    "styles/layer-05.css": {
+      "sha256": "c4654cee51bb471c807e5fbae74ea9b5795b8ddf1349a3575aa761ec3fd73ae6"
+    },
+    "styles/layer-06.css": {
+      "sha256": "10bf5e707b0d4878d529a33e0157b3eebd44402106162bc6158c35006f3fae4c"
+    },
+    "styles/pilot.css": {
+      "sha256": "62e45a47c8b5b9fb2ae6288dd9fc5a0628d4e2e2163d65ef23995083b85e1423"
+    },
+    "sw.js": {
+      "sha256": "f30c8640afb8dbb95bfa8822dc2e95f9a347ca86577877df1e8885f5a4d90474"
+    }
+  }
+}
