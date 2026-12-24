@@ -420,8 +420,18 @@ function syncShellView(){
   setShellCurrent(shellNav,page27==='character'&&characterTab27==='ani'?'animations':page27);
   if(page27==='character'){$('heading').textContent=characterTab27==='ani'?'Mes animations.':pages.character[0];$('desc').textContent=characterTab27==='ani'?'Découvre et joue tes célébrations culturelles.':pages.character[1];}
 }
+// Présente la prochaine leçon accessible à partir des preuves officielles, sans écrire de progression.
+function refreshResume82(){
+  const lang=['pt-BR','es','en','fr','it','ja'][lang39()];
+  const entries=registry.list(lang);
+  const next=entries.find(e=>!pilotCompleted(runtimePilot,e.id)&&pilotAccessible(runtimePilot,e.id));
+  const panel=$('resume82');panel.hidden=!next||!profiles32[lang39()];
+  if(panel.hidden)return;
+  $('resume82-detail').textContent=langs32[lang39()]+' · '+next.level+' · '+next.title;
+  $('resume82-action').onclick=()=>goToFormation(moduleUrl(next));
+}
 const navigateBeforeShell=navigate;
-navigate=function(p){navigateBeforeShell(p);syncShellView();};
+navigate=function(p){navigateBeforeShell(p);syncShellView();if(page27==='home')refreshResume82();};
 const characterBeforeShell=characterUI27;
 characterUI27=function(){characterBeforeShell();syncShellView();};
 // Le compte reste la boîte de dialogue réelle jusqu'au lot de refonte du compte.
@@ -463,6 +473,6 @@ $('module').disabled=true;$('progress').disabled=true;for(let id of ['prevModule
 if(location.protocol==='https:'||location.hostname==='localhost'){navigator.serviceWorker?.register('./sw.js').catch(e=>console.warn('PWA',e))}
 
 // Ne recharge que les données d'avancement lorsque l'autre onglet valide un examen.
-if(localStorage.indexed){const refreshProgress=()=>{realCompleted=chain42(0);if(page27==='course')course30();if(mode==='world'){try{secretSet=new Set(JSON.parse(localStorage.getItem('lingua28secrets')||'[]'));set23(realCompleted);}catch{}}};localStorage.subscribe(refreshProgress);const refreshRuntime=()=>localStorage.refresh().catch(e=>notice38(e.message));window.addEventListener('focus',refreshRuntime);window.addEventListener('pageshow',refreshRuntime);window.addEventListener('storage',refreshRuntime);}
+if(localStorage.indexed){const refreshProgress=()=>{realCompleted=chain42(0);if(page27==='course')course30();if(page27==='home')refreshResume82();if(mode==='world'){try{secretSet=new Set(JSON.parse(localStorage.getItem('lingua28secrets')||'[]'));set23(realCompleted);}catch{}}};localStorage.subscribe(refreshProgress);const refreshRuntime=()=>localStorage.refresh().catch(e=>notice38(e.message));window.addEventListener('focus',refreshRuntime);window.addEventListener('pageshow',refreshRuntime);window.addEventListener('storage',refreshRuntime);}
 
 if(localStorage.indexed){const ready=document.createElement('span');ready.id='runtime-ready';ready.hidden=true;document.body.append(ready);pilotLink.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();goToFormation(pilotLink.href);});}
