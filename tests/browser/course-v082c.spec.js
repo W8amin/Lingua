@@ -21,6 +21,11 @@ test('V0.82.C : reprise, carte interactive et ordre responsive des widgets',asyn
   const svg=page.locator('#map25 svg');const before=await svg.getAttribute('viewBox');
   await page.locator('#map25 .mapTools button').nth(1).click();await expect(svg).not.toHaveAttribute('viewBox',before);
   await page.locator('#formation30').getByRole('button',{name:/A1 ·/}).click();
+  // Le premier accès au niveau demande un choix d’immersion avant toute navigation.
+  const guide=page.getByRole('dialog',{name:/Présentation du niveau A1/});
+  await expect(guide).toBeVisible();
+  await guide.getByRole('button',{name:'Suivre l’immersion recommandée',exact:true}).click();
+  await expect(guide).toBeHidden();
   await expect(page.locator('#formation30').getByRole('button',{name:/Module 2 ·/})).toBeDisabled();
   await page.getByRole('navigation',{name:'Navigation principale'}).getByRole('button',{name:'Accueil',exact:true}).click();
   await page.locator('#resume82-action').click();await expect(page).toHaveURL(/pilot\.html\?lang=pt-BR&level=A1&module=1/);
