@@ -25,7 +25,6 @@ const notice=document.querySelector("#save-status");
 const pendingAnswers=new Map(),pendingPractice=new Map();let localExamCommands=0;
 const {raw,idb}=browserStorage();
 const shared=createRuntimeStorage(raw,idb,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
-const shared=createRuntimeStorage(window.localStorage,window.indexedDB,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
 const prefix=namespace(location.pathname);
 const adapter={getItem:k=>shared.getItem(k.slice(prefix.length)),setItem(){throw Error('Écriture hors transaction interdite');}};
 if(!shared.lockSupported)notice.textContent='Mode lecture seule : les sauvegardes pédagogiques nécessitent Web Locks.';
@@ -70,7 +69,6 @@ function syncExam(){if(localExamCommands)return;try{if(shared.indexed&&shared.bl
 function refreshRuntime(){if(shared.indexed)shared.refresh().then(syncExam).catch(()=>syncExam());else syncExam();}
 shared.subscribe(syncExam);window.addEventListener('storage',e=>{if(shared.indexed||e.key===null||e.key===prefix+'lingua-pilot-v1')refreshRuntime();});
 window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPractice.size||shared.pending()){e.preventDefault();e.returnValue='';}});window.addEventListener('pageshow',refreshRuntime);window.addEventListener('focus',refreshRuntime);if(shared.indexed)notice.textContent='Sauvegarde IndexedDB active.';render();
-window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPractice.size||shared.pending()){e.preventDefault();e.returnValue='';}});window.addEventListener('pageshow',refreshRuntime);window.addEventListener('focus',refreshRuntime);if(shared.indexed)notice.textContent='Sauvegarde IndexedDB active sur develop.';render();
 
 /* Construit l’interface de passage de l’examen. */ function examUI(panel,m,isBlock=false){
  // Chaque commande prépare uniquement une mutation. Les effets DOM et l'effacement des brouillons attendent le commit.

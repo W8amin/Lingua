@@ -34,13 +34,6 @@ test('develop résilience : shell versionné disponible hors ligne',async({page,
  await page.evaluate(async()=>{await navigator.serviceWorker.register('./sw.js');await navigator.serviceWorker.ready;});
  await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
  await withOffline({context,browserName,prefix:'/Lingua-dev/'},async()=>{await page.goto(path+'pilot.html?lang=ja');await expect(page.locator('#save-status')).toContainText('IndexedDB active');await expect(page.locator('#language')).toHaveValue('ja');});
-test('develop résilience : shell versionné disponible hors ligne',async({page,context})=>{
- await ready(page);
- await page.evaluate(async()=>{await navigator.serviceWorker.register('./sw.js');await navigator.serviceWorker.ready;});
- await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
- await context.setOffline(true);
- try{await page.goto(path+'pilot.html?lang=ja');await expect(page.locator('#save-status')).toContainText('IndexedDB active');await expect(page.locator('#language')).toHaveValue('ja');}
- finally{await context.setOffline(false);}
 });
 test('develop résilience : connexion invalidée par changement de version',async({page})=>{
  await ready(page);

@@ -1,5 +1,4 @@
 import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
-import {allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
 import {createIndexedPedagogy} from './indexed-pedagogy.js';
 import {examLock} from './exam-lock.js';
 import {reviewStorage} from './review.js';
@@ -7,7 +6,6 @@ import {pilotStorage} from './pilot-storage.js';
 
 const PILOT='lingua-pilot-v1', REVIEW='lingua-review-v1';
 export const usesIndexedRuntime=protectedIndexedPath;
-export const usesIndexedRuntime=path=>namespace(path)==='lingua-dev:';
 const emptyPilot=()=>({schema:1,answers:{},earned:[]});
 const keyOf=(module,kind,id)=>JSON.stringify([module,kind,id]);
 
@@ -53,7 +51,6 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function notify(){for(const f of listeners){try{f(revision)}catch(e){report(e)}}}
   async function refreshCore(){
     let rev;try{rev=await backend.revision();}catch(e){fail(e);}if(cache&&rev===revision)return false;
-    const rev=await backend.revision();if(cache&&rev===revision)return false;
     try{adopt(await backend.snapshot());}catch(e){fail(e);}return true;
   }
   function initialize(){
@@ -152,8 +149,4 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   return {indexed:true,lockSupported:lock.supported,initialize,keys,getItem,readPilot,get revision(){return revision},get blocked(){return blocked},
     setItem(){throw Error('Utilise une sauvegarde asynchrone')},removeItem(){throw Error('Suppression directe interdite')},setItemAsync,savePractice,saveExamDraft,recordReview,withPilotWrite,refresh,subscribe,snapshotCached,snapshotFresh,checkpoint,read,restore,reset:options=>restore({},options),
     pending:()=>writePending,emergencyCopies,rawDiagnostic:()=>backend.rawDiagnostic(),previewReconciliation,reconcile,previewExternalRecovery,recoverExternal,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};
-  function close(){channel?.close();backend.close();listeners.clear();}
-  return {indexed:true,lockSupported:lock.supported,initialize,keys,getItem,readPilot,get revision(){return revision},get blocked(){return blocked},
-    setItem(){throw Error('Utilise une sauvegarde asynchrone')},removeItem(){throw Error('Suppression directe interdite')},setItemAsync,savePractice,saveExamDraft,recordReview,withPilotWrite,refresh,subscribe,snapshotCached,snapshotFresh,checkpoint,read,restore,reset:options=>restore({},options),
-    pending:()=>writePending,emergencyCopies,readModule:(m,options)=>backend.readModule(m,options),close};
 }
