@@ -1,0 +1,38 @@
+/* V0.82.E : le compte est une fenêtre de travail dédiée, sans modifier les autres modales. */
+.modal35.account82{padding:clamp(10px,2.4vw,36px);background:#25223899}
+.account82 .sheet35{width:min(100%,1140px);max-width:100%;max-height:calc(100dvh - 2 * clamp(10px,2.4vw,36px));padding:0;background:#f8f7fb;overscroll-behavior:contain}
+.account82-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px clamp(16px,3vw,28px);position:sticky;top:0;background:white;z-index:2;border-bottom:1px solid #e5e2eb}
+.account82-header h2{margin:0;color:#302e42;font-size:clamp(22px,3vw,28px)}
+.account82-header button{min-height:44px;margin:0}
+.account82-grid{padding:clamp(12px,2.4vw,28px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);gap:20px;align-items:start}
+.account82-card{min-width:0;background:white;border:1px solid #e5e2eb;border-radius:16px;padding:clamp(14px,2vw,22px);overflow-wrap:anywhere}
+.account82 .backup38{margin:0;border:1px solid #e5e2eb;padding:clamp(14px,2vw,22px)}
+.account82-card h3{font-size:19px;color:#302e42;margin:0 0 12px}
+.account82-card p{color:#5d586c;font-size:14px;line-height:1.55;margin:10px 0 14px}
+.account82-data{display:grid;gap:14px;min-width:0}
+.account82 .sheet35 label{font-weight:600;line-height:1.4;margin:0 0 14px}
+.account82 .sheet35 :is(input,textarea,select){min-height:44px;min-width:0;max-width:100%;border:1px solid #d9d5e4;border-radius:10px;font:inherit;padding:10px 12px;margin-top:6px;color:#302e42;background:white}
+.account82 .sheet35 input[hidden]{display:none!important}
+.account82 .sheet35 textarea{display:block;width:100%;min-height:96px;resize:vertical}
+.account82-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
+.account82 .sheet35 button{min-height:44px;white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+.account82 .account82-actions button{margin:0}
+.account82-status:empty{display:none}
+.account82-danger{border-color:#e4bfc1!important;background:#fffafa}
+.account82-danger button{color:#9e2933!important;border-color:#e4bfc1;background:#fff}
+.account82-danger button:hover{background:#9e2933;color:white!important}
+.account82 :is(button,input,textarea,select):focus-visible{outline:3px solid var(--theme,#7351e7);outline-offset:2px;scroll-margin-block:96px 16px}
+@media(max-width:850px){.account82-grid{grid-template-columns:minmax(0,1fr);gap:14px}}
+@media(max-width:400px){.account82-header{padding:12px}.account82-actions{grid-template-columns:minmax(0,1fr)}}
+
+/* Le formulaire historique et le réglage audio gardent leurs champs et leurs gestionnaires. */
+body.lingua-index #onboard32:not([hidden]){width:min(100%,760px);margin:clamp(12px,3vw,32px) auto;padding:clamp(16px,3vw,32px);line-height:1.55}
+body.lingua-index #onboard32 p{margin:12px 0 18px;max-width:68ch}
+body.lingua-index #onboard32 :is(input,select,button){min-height:44px;max-width:100%;min-width:0;font:inherit}
+body.lingua-index #onboard32 label{line-height:1.45;font-weight:600;margin:16px 0}
+body.lingua-pilot .pilot-audio-settings{max-width:100%;min-width:0;border-radius:14px;background:white;padding:12px 16px}
+body.lingua-pilot .pilot-audio-settings summary{min-height:44px;line-height:1.45;align-content:center}
+body.lingua-pilot .pilot-audio-settings label{margin:10px 0 12px;font-weight:600}
+body.lingua-pilot .pilot-audio-settings select{display:block;width:min(100%,480px);min-width:0;margin-top:8px}
+body.lingua-pilot .pilot-audio-settings button{margin:0;min-height:44px}
+@media(max-width:480px){body.lingua-pilot .pilot-audio-settings button{width:100%}}

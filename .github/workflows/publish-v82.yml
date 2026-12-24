@@ -1,0 +1,156 @@
+name: Publication manuelle V0.82
+
+# Aucune publication suite à un push ou à une fusion.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'ID numérique du run Validation vert de develop (URL /actions/runs/...)'
+        required: true
+        type: string
+      operation:
+        description: 'Vérifier uniquement, publier la V0.82 ou appliquer le repli compatible'
+        required: true
+        type: choice
+        default: verify
+        options:
+          - verify
+          - production
+          - rollback
+      confirm_publication:
+        description: 'Je confirme le GO explicite et le risque résiduel, y compris appareils physiques et quota'
+        required: true
+        type: boolean
+        default: false
+
+permissions: {}
+concurrency:
+  # Même groupe que V0.81 : aucun déploiement concurrent des deux versions.
+  group: lingua-v81-publication
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pages: read
+    steps:
+      - name: Vérifier la commande manuelle
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+          OPERATION: ${{ inputs.operation }}
+          CONFIRM: ${{ inputs.confirm_publication }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/main'
+          test "$GITHUB_EVENT_NAME" = 'workflow_dispatch'
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]]
+          case "$OPERATION" in
+            verify) ;;
+            production|rollback) test "$CONFIRM" = 'true' ;;
+            *) exit 1 ;;
+          esac
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Vérifier la provenance et tous les jobs du run Validation
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" > "$RUNNER_TEMP/lingua-run.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs?filter=latest&per_page=100" > "$RUNNER_TEMP/lingua-jobs.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts?per_page=100" > "$RUNNER_TEMP/lingua-artifacts.json"
+          SHA=$(node scripts/verify-publication-v82.mjs run "$RUNNER_TEMP/lingua-run.json" "$RUNNER_TEMP/lingua-jobs.json" "$RUNNER_TEMP/lingua-artifacts.json" "$RUN_ID" "$GITHUB_REPOSITORY")
+          printf 'sha=%s\n' "$SHA" >> "$GITHUB_OUTPUT"
+          printf 'Run Validation : %s\nSHA develop validé : %s\n' "$RUN_ID" "$SHA" >> "$GITHUB_STEP_SUMMARY"
+      # Télécharger les deux images exactes du même run, même en mode verify.
+      - uses: actions/download-artifact@v4
+        with:
+          name: lingua-v81-production-${{ steps.source.outputs.sha }}
+          path: ${{ runner.temp }}/lingua-production
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.run_id }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: lingua-v81-compatible-rollback-${{ steps.source.outputs.sha }}
+          path: ${{ runner.temp }}/lingua-rollback
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.run_id }}
+      - name: Vérifier les empreintes épinglées et chaque fichier
+        run: |
+          set -euo pipefail
+          node scripts/verify-publication-v82.mjs pair "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
+          node tests/verify-publication-v82.mjs "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
+      - name: Vérifier la source Pages et sélectionner l'image exacte
+        id: target
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPERATION: ${{ inputs.operation }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/lingua-pages.json"
+          test "$(jq -r '.build_type' "$RUNNER_TEMP/lingua-pages.json")" = 'workflow'
+          node scripts/verify-publication-v82.mjs site "$(jq -r '.html_url' "$RUNNER_TEMP/lingua-pages.json")"
+          case "$OPERATION" in
+            production) TARGET="$RUNNER_TEMP/lingua-production" ;;
+            rollback) TARGET="$RUNNER_TEMP/lingua-rollback" ;;
+            verify) exit 0 ;;
+            *) exit 1 ;;
+          esac
+          printf 'path=%s\n' "$TARGET" >> "$GITHUB_OUTPUT"
+      - name: Préparer exclusivement l'image statique vérifiée
+        if: inputs.operation != 'verify'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ steps.target.outputs.path }}
+
+  deploy:
+    needs: verify
+    if: inputs.operation != 'verify'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publier sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  live-check:
+    # Un échec ici signifie que le déploiement a pu avoir lieu ; aucune restauration automatique.
+    needs: [verify, deploy]
+    if: inputs.operation != 'verify'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Contrôler tous les fichiers effectivement servis et le manifeste
+        env:
+          OPERATION: ${{ inputs.operation }}
+          SITE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: node scripts/verify-publication-v82.mjs live "$OPERATION" "$SITE_URL"
