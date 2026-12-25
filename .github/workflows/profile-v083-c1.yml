@@ -1,0 +1,190 @@
+name: Profil CI V0.83.C.1
+# Diagnostic isolé : aucune modification de Validation, aucune publication.
+on:
+  push:
+    branches: [develop]
+    paths:
+      - '.github/workflows/profile-v083-c1.yml'
+      - 'scripts/profile-ci-c1.mjs'
+      - 'tests/profile-ci-c1.test.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+env:
+  LINGUA_CI_WORKERS: '2'
+jobs:
+  checks:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Tests Node
+        run: npm test
+      - name: Runtime exams
+        run: npm run test:runtime-exams
+      - name: Volume
+        run: npm run test:volume
+      - name: Isolation serveur
+        run: node tests/server-isolation.mjs
+      - name: Isolation workers
+        run: node tests/worker-server-isolation.mjs
+  browser:
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Installation npm
+        run: npm install --no-audit --no-fund
+      - name: Installation navigateur
+        run: npx playwright install --with-deps chromium
+      - name: Tests Browser
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: ${{ runner.temp }}/browser.json
+          PLAYWRIGHT_HTML_OPEN: never
+        run: npm run test:browser -- --workers="$LINGUA_CI_WORKERS" --reporter=list,html,json
+      - name: Rapports habituels
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: c1-profile-playwright-report-${{ github.run_attempt }}
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Export JSON diagnostic
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: c1-profile-browser-raw-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/browser.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  storage-cross-browser:
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Installation npm
+        run: npm install --no-audit --no-fund
+      - name: Installation navigateur
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Tests stockage
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: ${{ runner.temp }}/storage-${{ matrix.browser }}.json
+        run: npm run test:browser:cross -- --project=${{ matrix.browser }} --workers="$LINGUA_CI_WORKERS" --reporter=list,json
+      - name: Tests production
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: ${{ runner.temp }}/production-${{ matrix.browser }}.json
+        run: npx playwright test --config playwright.production.config.js --project=${{ matrix.browser }} --workers="$LINGUA_CI_WORKERS" --reporter=list,json
+      - name: Rapports habituels
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: c1-profile-storage-${{ matrix.browser }}-${{ github.run_attempt }}
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Export JSON diagnostic
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: c1-profile-${{ matrix.browser }}-raw-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/storage-${{ matrix.browser }}.json
+            ${{ runner.temp }}/production-${{ matrix.browser }}.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  production-package:
+    # Ne déploie rien : les deux archives sont disponibles seulement après recette complète de develop.
+    if: github.ref == 'refs/heads/develop'
+    needs: [checks, browser, storage-cross-browser]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Construire et vérifier les deux images statiques
+        run: |
+          node scripts/package-production.mjs "$RUNNER_TEMP/lingua-production"
+          node scripts/package-compatible-rollback.mjs "$RUNNER_TEMP/lingua-rollback"
+          (cd "$RUNNER_TEMP/lingua-production" && sha256sum -c SHA256SUMS.txt)
+          (cd "$RUNNER_TEMP/lingua-rollback" && sha256sum -c SHA256SUMS.txt)
+      - name: Recette publication V0.82 épinglée
+        run: |
+          node scripts/verify-publication-v82.mjs pair "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
+          node tests/verify-publication-v82.mjs "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
+      - name: Export image candidate diagnostic
+        uses: actions/upload-artifact@v4
+        with:
+          name: c1-profile-production-${{ github.run_attempt }}-${{ github.sha }}
+          path: ${{ runner.temp }}/lingua-production/
+          if-no-files-found: error
+      - name: Export image rollback diagnostic
+        uses: actions/upload-artifact@v4
+        with:
+          name: c1-profile-rollback-${{ github.run_attempt }}-${{ github.sha }}
+          path: ${{ runner.temp }}/lingua-rollback/
+          if-no-files-found: error
+
+  summary:
+    name: Synthèse C.1
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/develop' }}
+    needs: [checks, browser, storage-cross-browser, production-package]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Vérifier les contrôles de synthèse
+        run: node --test tests/profile-ci-c1.test.mjs
+      - name: Télécharger les rapports de cette tentative
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: c1-profile-*-raw-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/c1-input
+          merge-multiple: false
+      - name: Mesurer les étapes GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/c1-jobs.json"
+      - name: Construire la synthèse
+        run: node scripts/profile-ci-c1.mjs "$RUNNER_TEMP/c1-jobs.json" "$RUNNER_TEMP/c1-input" "$RUNNER_TEMP/c1-output"
+      - name: Export synthèse C.1
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: c1-profile-synthesis-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/c1-output/
+          if-no-files-found: warn
+          retention-days: 7
