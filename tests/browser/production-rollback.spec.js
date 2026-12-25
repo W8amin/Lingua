@@ -2,7 +2,8 @@ import {test,expect} from '@playwright/test';
 import {withOffline} from './offline-network.js';
 const url='/Lingua/pilot.html',reference='v81-rc221-shellguard';
 const status=p=>p.locator('#save-status');
-const cacheKey=release=>'lingua-shell-'+release+'-'+encodeURIComponent('http://127.0.0.1:4173/Lingua/');
+// Le cache est lié à l'origine réelle du serveur de recette.
+const cacheKey=(release,origin)=>'lingua-shell-'+release+'-'+encodeURIComponent(new URL('/Lingua/',origin).href);
 const practice=p=>p.locator('main input[data-practice-id]').first();
 const draft=p=>p.locator('[data-exam-id]').first();
 const selectRelease=async(request,release)=>expect((await request.post('/__test/release',{params:{release},timeout:5000})).status()).toBe(204);
@@ -64,9 +65,9 @@ async function swap({page,context,request,to,outgoing,expected,whileWaiting}){
  await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update();});
  const waiting=expect.poll(async()=> (await shellState(page)).waiting,{timeout:20000});
  if(typeof expected==='string')await waiting.toBe(expected);else await waiting.toMatch(expected);
- const pending=await shellState(page),next=pending.waiting;
+ const pending=await shellState(page),next=pending.waiting,origin=page.url();
  expect(next).not.toBe(outgoing);expect(pending.controller).toBe(outgoing);expect(pending.active).toBe(outgoing);
- expect(pending.keys).toEqual([cacheKey(outgoing),cacheKey(next)].sort());
+ expect(pending.keys).toEqual([cacheKey(outgoing,origin),cacheKey(next,origin)].sort());
  // Un fetch contrôlé doit encore renvoyer le module de l'ancien cache.
  const source=await page.evaluate(async()=>await (await fetch('./src/services/production-shell.js')).text());
  expect(source).toContain("const RELEASE='"+outgoing+"';");
@@ -79,7 +80,7 @@ async function swap({page,context,request,to,outgoing,expected,whileWaiting}){
   const r=await navigator.serviceWorker.getRegistration('/Lingua/');
   const keys=(await caches.keys()).filter(k=>k.startsWith('lingua-shell-'));
   return {waiting:!!r?.waiting,state:r?.active?.state,keys};
- }),{timeout:25000}).toEqual({waiting:false,state:'activated',keys:[cacheKey(next)]});
+ }),{timeout:25000}).toEqual({waiting:false,state:'activated',keys:[cacheKey(next,origin)]});
  await observer.close();
  const p=await context.newPage();await ready(p);
  expect((await shellState(p)).controller).toBe(next);
