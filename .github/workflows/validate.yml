@@ -11,6 +11,7 @@ jobs:
       - run: npm test
       - run: npm run test:runtime-exams
       - run: npm run test:volume
+      - run: node tests/server-isolation.mjs
   browser:
     needs: checks
     runs-on: ubuntu-24.04
@@ -23,6 +24,8 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+        env:
+          LINGUA_TEST_PORT: 4174
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -49,6 +52,8 @@ jobs:
       - run: npx playwright install --with-deps ${{ matrix.browser }}
       - run: npm run test:browser:cross -- --project=${{ matrix.browser }}
       - run: npx playwright test --config playwright.production.config.js --project=${{ matrix.browser }}
+        env:
+          LINGUA_TEST_PORT: 4175
       - uses: actions/upload-artifact@v4
         if: always()
         with:
