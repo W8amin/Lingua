@@ -18,7 +18,7 @@ jobs:
       - run: node tests/server-isolation.mjs
       - run: node tests/worker-server-isolation.mjs
   browser:
-    needs: checks
+    # C.3.A : exécution indépendante de checks, sans modifier la recette finale.
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -39,7 +39,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
   storage-cross-browser:
-    needs: checks
+    # C.3.A : les trois moteurs démarrent sans attendre checks.
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
