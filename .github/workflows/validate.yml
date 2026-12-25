@@ -1,9 +1,5 @@
 name: Validation
 on: [push, pull_request]
-# B.5 : deux workers ont été validés sur les sept suites du benchmark B.4.
-# Revenir à '1' ici suffit pour désactiver la parallélisation en CI.
-env:
-  LINGUA_CI_WORKERS: '2'
 jobs:
   checks:
     runs-on: ubuntu-24.04
@@ -21,6 +17,9 @@ jobs:
     needs: checks
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    # B.7 : quatre workers réduisent la durée du job Browser, mesurée en B.6.
+    env:
+      LINGUA_CI_WORKERS: '4'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -46,6 +45,10 @@ jobs:
       fail-fast: false
       matrix:
         browser: [chromium, firefox, webkit]
+    # B.7 : WebKit gagne à quatre workers ; Chromium et Firefox restent à deux.
+    # La matrice conserve les noms des jobs requis par la recette de publication.
+    env:
+      LINGUA_CI_WORKERS: ${{ matrix.browser == 'webkit' && '4' || '2' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
