@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 // Mesure native sur develop : aucun historique réel ni CDN n'est utilisé.
 test('IndexedDB natif : volume, persistance et restauration',async({page})=>{
  await page.goto('/Lingua-dev/pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');

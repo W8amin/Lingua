@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 const path='/Lingua-dev/',dbName='lingua-active-dev';
 async function ready(page){await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');}
 async function backup(page){return page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return {app:'Lingua',schema:3,data:(await db.snapshot()).data};}finally{db.close();}});}

@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 test('Navigation UX, tableaux et réglages',async({page})=>{
  await page.goto('/Lingua/pilot.html?lang=pt-BR');
  await expect(page.getByRole('button',{name:'Apprendre',exact:true})).toHaveAttribute('aria-pressed','true');

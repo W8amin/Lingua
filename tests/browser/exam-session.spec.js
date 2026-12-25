@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 test('session examen : verrouillage et reprise',async({page})=>{
  await page.goto('/Lingua/pilot.html');await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();
  await expect(page.getByRole('button',{name:'Apprendre',exact:true})).toHaveCount(0);await expect(page.locator('#language')).toBeDisabled();

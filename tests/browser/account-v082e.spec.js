@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {readFile} from 'node:fs/promises';
 
 const nav=page=>page.getByRole('navigation',{name:'Navigation principale'});

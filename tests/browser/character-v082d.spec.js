@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 // Le catalogue réel et le même canvas sont utilisés sur les deux vues.
 test('V0.82.D : personnage, équipement, animations et responsive',async({page})=>{
   test.setTimeout(120000);

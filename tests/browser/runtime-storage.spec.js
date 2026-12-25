@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 // Recette native des écrans sur develop : elle ne touche pas aux sauvegardes production.
 const path='/Lingua-dev/';
 async function stored(page){return page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return (await db.snapshot()).data;}finally{db.close();}});}

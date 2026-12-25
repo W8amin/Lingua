@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {seedProofs} from './seed-proof.js';
 test('JA module 3 : accès, grammaire, A1 sans spécialisation et examen',async({page})=>{
  await seedProofs(page,'ja',2);

@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {withOffline} from './offline-network.js';
 const url='/Lingua/pilot.html',reference='v81-rc221-shellguard';
 const status=p=>p.locator('#save-status');

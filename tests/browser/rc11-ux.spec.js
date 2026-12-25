@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 for(const lang of ['pt-BR','es','en','ja']) test('RC11.4 navigation accessible '+lang,async({page})=>{
  await page.goto('/Lingua/pilot.html?lang='+lang);
  await page.getByRole('button',{name:'Examen',exact:true}).click();await page.getByRole('button',{name:'Commencer l’examen'}).click();

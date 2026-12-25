@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 
 const targets=['home','course','character','animations','account'];
 const names=['Accueil','Formation','Personnage','Animations','Compte'];

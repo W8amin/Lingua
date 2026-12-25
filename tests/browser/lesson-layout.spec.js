@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 test('leçon structurée et titres pédagogiques visibles',async({page})=>{
  await page.goto('/Lingua/pilot.html');
  await page.locator('#language').selectOption('pt-BR');

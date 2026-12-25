@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {withOffline} from './offline-network.js';
 const path='/Lingua-dev/',key='lingua-dev:indexed-runtime-established',dbName='lingua-active-dev';
 async function ready(page){await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');}

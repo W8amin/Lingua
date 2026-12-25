@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 // Vérifie les sept écrans réels à chaque largeur, sans valider artificiellement de module.
 const widths=[320,390,700,768,1024,1100,1440,1920,2560,3840];
 const nav=page=>page.getByRole('navigation',{name:'Navigation principale'});

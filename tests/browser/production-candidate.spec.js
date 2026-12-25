@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {withOffline} from './offline-network.js';
 // Vérifie le vrai moteur navigateur et le namespace historique de main, sans données personnelles.
 test('candidate : migration native, persistance et shell hors ligne',async({page,context,browserName})=>{

@@ -25,4 +25,6 @@ try{
  child=spawn(process.execPath,[resolve('tests/server.js')],{cwd:root,stdio:'inherit',env:{...process.env,LINGUA_LEGACY_ROOT:legacy,LINGUA_OBSERVED_ROOT:observed,LINGUA_ROLLBACK_ROOT:rollback}});
  child.on('exit',code=>{rmSync(workspace,{recursive:true,force:true});process.exit(code??0);});
  for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>child.kill(signal));
+ // Si le worker Playwright disparaît, arrêter aussi le serveur et nettoyer les images.
+ if(process.connected)process.once('disconnect',()=>child.kill('SIGTERM'));
 }catch(e){rmSync(workspace,{recursive:true,force:true});throw e;}

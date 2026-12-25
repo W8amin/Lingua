@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {withOffline} from './offline-network.js';
 const url='/Lingua/pilot.html';
 // Restaure le serveur dans un hook distinct : un timeout du scénario ne doit pas masquer sa cause.

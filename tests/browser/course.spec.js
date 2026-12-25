@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 const profile={domain:'Data et IA',job:'',goal:'',time:'3–5 h',level:'A0'};
 async function start(page){await page.addInitScript(p=>{if(!localStorage.getItem('lingua37intro'))localStorage.setItem('lingua37intro',JSON.stringify({done:true,created:true}));if(!localStorage.getItem('lingua32profiles'))localStorage.setItem('lingua32profiles',JSON.stringify({0:p,1:p,2:p}));},profile);await page.goto('/Lingua/');await expect(page.locator('#languages27 button').nth(1)).toBeVisible();}
 async function spanish(page,first){await page.locator('#languages27 button').nth(1).click();const form=page.locator('#formation30');await form.getByRole('button',{name:/A1 ·/}).click();if(first)await page.getByRole('button',{name:'Suivre l’immersion recommandée'}).click();return form;}

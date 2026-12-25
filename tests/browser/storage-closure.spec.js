@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 // Vérifie les deux versions sur la même origine locale, avec des données de test jetables.
 test('develop clôture : isolation effective entre production historique et IndexedDB',async({page,context})=>{
  await context.addInitScript(()=>{Math.random=()=>0.999999;});

@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 test('romanisation japonaise distincte et désactivable',async({page})=>{
  await page.goto('/Lingua/pilot.html?lang=ja');
  await page.getByRole('combobox',{name:'Sommaire des leçons'}).selectOption('0');

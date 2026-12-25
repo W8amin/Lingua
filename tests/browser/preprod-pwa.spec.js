@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {withOffline} from './offline-network.js';
 // Recette du shell hors ligne et de la persistance dans le namespace de préproduction.
 test('préproduction : shell PWA hors ligne et reprise de la progression',async({page,context,browserName})=>{

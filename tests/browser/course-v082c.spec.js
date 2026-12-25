@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 // Vérifie le vrai parcours et l'ordre des widgets, sans simuler une réussite d'examen.
 test('V0.82.C : reprise, carte interactive et ordre responsive des widgets',async({page})=>{
   test.setTimeout(120000);

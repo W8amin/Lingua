@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 import {seedProofs} from './seed-proof.js';
 test('bilan cumulatif : accès, notation et historique',async({page})=>{
  await seedProofs(page,'en',5);

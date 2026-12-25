@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test';
+import {test,expect} from './isolated-test.js';
 test('guide de tracé, étapes et entraînement libre',async({page})=>{
  await page.goto('/Lingua/pilot.html?lang=ja');
  await page.getByRole('button',{name:'Pratiquer',exact:true}).click();
