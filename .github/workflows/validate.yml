@@ -125,10 +125,10 @@ jobs:
           node scripts/package-compatible-rollback.mjs "$RUNNER_TEMP/lingua-rollback"
           (cd "$RUNNER_TEMP/lingua-production" && sha256sum -c SHA256SUMS.txt)
           (cd "$RUNNER_TEMP/lingua-rollback" && sha256sum -c SHA256SUMS.txt)
-      - name: Recette publication V0.83 D.2.C.3.D.2 hotfix épinglée
+      - name: Recette publication V0.83 D.2.C.3.D.3.A épinglée
         run: |
-          node scripts/verify-candidate-v83-d2c3d2fix.mjs pair "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
-          node tests/verify-candidate-v83-d2c3d2fix.mjs "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
+          node scripts/verify-candidate-v83-d2c3d3a.mjs pair "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
+          node tests/verify-candidate-v83-d2c3d3a.mjs "$RUNNER_TEMP/lingua-production" "$RUNNER_TEMP/lingua-rollback"
       - uses: actions/upload-artifact@v4
         with:
           name: lingua-v81-production-${{ github.sha }}
