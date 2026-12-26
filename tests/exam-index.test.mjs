@@ -6,8 +6,10 @@ import {officialModules} from '../content/official-exams.js';
 import {blocks} from '../content/cumulative-exams.js';
 import {entries} from '../content/enriched-manifest.js';
 import {examIndex} from '../scripts/generated/exam-index.js';
-import {buildExamIndex,renderExamIndex,outputPath} from '../scripts/build-exam-index.mjs';
-import {examIds,questionKnown} from '../src/services/storage.js';
+import {examIndex as runtimeIndex} from '../src/services/exam-index.generated.js';
+import {examMetadataIds,knownExamQuestion,knownExamReward} from '../src/services/exam-metadata.js';
+import {buildExamIndex,renderExamIndex,outputPath,runtimeOutputPath} from '../scripts/build-exam-index.mjs';
+import {examIds,questionKnown,valid,validExamState} from '../src/services/storage.js';
 import {accessible,blockAccessible,completionKey} from '../src/services/pilot-progression.js';
 
 const references=new Map([...Object.entries(officialModules),...Object.values(blocks).map(b=>[b.id,b])]);
@@ -37,9 +39,9 @@ test('parité des questions connues, y compris les identifiants partagés et inc
  const questions=new Set([...references.values()].flatMap(r=>r.exam.map(q=>q.id)));
  questions.add('unknown');questions.add('__proto__');questions.add('constructor');
  for(const id of [...references.keys(),'unknown','__proto__','constructor']){
-  const row=Object.hasOwn(examIndex,id)?examIndex[id]:null;
+  const reference=references.get(id);
   for(const q of questions)
-   assert.equal(row?.questionIds.includes(q)??false,questionKnown(id,q),id+' / '+q);
+   assert.equal(reference?.exam.some(a=>a.id===q)??false,questionKnown(id,q),id+' / '+q);
  }
 });
 
@@ -78,6 +80,8 @@ test('génération déterministe et index sur disque à jour',()=>{
  const fresh=buildExamIndex();
  assert.deepEqual(fresh,examIndex);
  assert.equal(renderExamIndex(fresh),readFileSync(outputPath,'utf8'));
+ assert.equal(readFileSync(runtimeOutputPath,'utf8'),readFileSync(outputPath,'utf8'));
+ assert.deepEqual(runtimeIndex,examIndex);
  assert.equal(renderExamIndex(fresh),renderExamIndex(buildExamIndex()));
 });
 
@@ -109,4 +113,35 @@ for(const [name,mutate] of [
 ])test('refus : '+name,()=>{
  const source=inputs();mutate(source);
  assert.throws(()=>buildExamIndex(source));
+});
+
+// Les entrées invalides sont refusées par le véritable chemin de validation du stockage.
+test('parité des brouillons et des récompenses historiques pour les 24 examens',()=>{
+ assert.deepEqual(examMetadataIds,[...references.keys()]);
+ assert.equal(questionKnown,knownExamQuestion);
+ const key=(...parts)=>JSON.stringify(parts);
+ const save=(answers,earned=[],legacyRewards=[])=>JSON.stringify({schema:1,answers,earned,legacyRewards});
+ for(const [id,reference] of references){
+  const block=Object.hasOwn(officialModules,id)===false;
+  const reward=block?`official:block:${reference.language}:A1:1:v1`:completionKey(id);
+  assert(knownExamReward(reward));
+  assert(valid('lingua-pilot-v1',save({},[],[reward])));
+  // Un identifiant de récompense connu n'est jamais une preuve de réussite.
+  assert(!valid('lingua-pilot-v1',save({},[reward])));
+  for(const q of reference.exam){
+   const answers={[key(id,'exam',q.id)]:'brouillon',[key(id,'exam-state','focus')]:q.id};
+   assert(validExamState(answers),id+' / '+q.id);
+   assert(valid('lingua-pilot-v1',save(answers)),id+' / '+q.id);
+  }
+  for(const q of ['unknown','__proto__','constructor']){
+   assert(!validExamState({[key(id,'exam',q)]:'brouillon'}));
+   assert(!validExamState({[key(id,'exam-state','focus')]:q}));
+  }
+ }
+ for(const reward of ['official:unknown:v1','official:constructor:v1','official:block:xx:A1:1:v1']){
+  assert(!knownExamReward(reward));
+  assert(!valid('lingua-pilot-v1',save({},[reward])));
+  assert(!valid('lingua-pilot-v1',save({},[],[reward])));
+ }
+ assert(!validExamState({[key('global','exam-session','active')]:'unknown'}));
 });

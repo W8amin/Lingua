@@ -59,19 +59,23 @@ export function buildExamIndex({modules=officialModules,cumulative=blocks,catalo
 // Une ligne par examen : diff lisible, format compact et ordre déterministe.
 export function renderExamIndex(index){
  const rows=Object.entries(index).map(([id,record])=>'  '+JSON.stringify(id)+': '+JSON.stringify(record));
- return '// Fichier généré : ne pas modifier manuellement.\n// D.2.C.1 : outil de développement, non utilisé par le runtime.\nconst records = {\n'+rows.join(',\n')+'\n};\n'+
+ return '// Fichier généré : ne pas modifier manuellement.\n// Métadonnées uniquement : aucune preuve de réussite.\nconst records = {\n'+rows.join(',\n')+'\n};\n'+
   '// Protège aussi les tableaux internes avant une utilisation ultérieure.\n'+
   'Object.setPrototypeOf(records,null);\nfor(const record of Object.values(records)){\n  Object.freeze(record.questionIds);\n  Object.freeze(record.requiredRewards);\n  Object.freeze(record);\n}\nexport const examIndex=Object.freeze(records);\n';
 }
 export const outputPath=new URL('./generated/exam-index.js',import.meta.url);
+export const runtimeOutputPath=new URL('../src/services/exam-index.generated.js',import.meta.url);
 if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){
  const args=process.argv.slice(2);
  assert(args.length===0||(args.length===1&&args[0]==='--check'),'Utiliser build-exam-index.mjs [--check]');
  const index=buildExamIndex(),output=renderExamIndex(index);
- if(args[0]==='--check')assert.equal(readFileSync(outputPath,'utf8'),output,'Index des examens obsolète : node scripts/build-exam-index.mjs');
- else{
-  mkdirSync(new URL('.',outputPath),{recursive:true});
-  writeFileSync(outputPath,output);
+ // Les outils de développement et le shell utilisent exactement les mêmes métadonnées.
+ for(const path of [outputPath,runtimeOutputPath]){
+  if(args[0]==='--check')assert.equal(readFileSync(path,'utf8'),output,'Index des examens obsolète : '+path.pathname+' ; node scripts/build-exam-index.mjs');
+  else{
+   mkdirSync(new URL('.',path),{recursive:true});
+   writeFileSync(path,output);
+  }
  }
  console.log('Index des examens : '+Object.keys(index).length+' examens, '+Object.values(index).reduce((n,r)=>n+r.questionIds.length,0)+' questions.');
 }

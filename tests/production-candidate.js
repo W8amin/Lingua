@@ -14,6 +14,12 @@ try{
  assert.equal(release(root),release(second));
  assert.equal(readFileSync(join(root,'SHA256SUMS.txt'),'utf8'),readFileSync(join(second,'SHA256SUMS.txt'),'utf8'));
  assert(readFileSync(join(root,'sw.js'),'utf8').includes("const RELEASE='"+release(root)+"';"));
+ // Le shell hors ligne et le manifeste incluent les deux dépendances runtime.
+ for(const file of ['src/services/exam-index.generated.js','src/services/exam-metadata.js']){
+  assert(readFileSync(join(root,'sw.js'),'utf8').includes('"./'+file+'"'));
+  assert(readFileSync(join(root,'SHA256SUMS.txt'),'utf8').includes('  '+file+'\n'));
+  assert.equal(readFileSync(join(root,file),'utf8'),readFileSync(file,'utf8'));
+ }
  // Le même stockage mais une modification d'un fichier statique doit changer l'identité.
  const variant=join(temp,'variant');mkdirSync(variant);
  for(const name of ['src','content','styles','assets','index.html','pilot.html','sw.js','manifest.webmanifest','icon-192.png','icon-512.png'])cpSync(name,join(variant,name),{recursive:true});
@@ -25,6 +31,9 @@ try{
  assert.equal(release(rollback),'v81-rc221-shellguard');
  // package.json sert uniquement à importer le moteur ESM dans Node, hors manifest publié.
  cpSync('package.json',join(root,'package.json'));
+ const {examMetadataIds,knownExamQuestion}=await import(pathToFileURL(join(root,'src/services/exam-metadata.js')));
+ assert.equal(examMetadataIds.length,24);
+ assert(knownExamQuestion('pt-BR-A1-1','exam-v1'));
  const {createRuntimeStorage}=await import(pathToFileURL(join(root,'src/services/runtime-storage.js')));
  const map=new Map([['lingua23completed','4'],['lingua-dev:lingua23completed','7']]);
  const raw={get length(){return map.size},key:i=>[...map.keys()][i],getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,String(v)),removeItem:k=>map.delete(k)};
