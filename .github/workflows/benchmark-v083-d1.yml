@@ -1,5 +1,6 @@
 name: Benchmark applicatif V0.83.D.1
 # Diagnostic manuel indépendant ; aucune publication ni modification de Validation.
+# Benchmark V0.83 D.2.B
 on:
   workflow_dispatch:
   push:
