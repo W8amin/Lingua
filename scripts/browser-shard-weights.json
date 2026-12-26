@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "source": {
+    "commit": "2a9c8e1efafbd729b2b0dfcd4f7820dca89f0925",
+    "runId": "51863050379",
+    "attempt": "1",
+    "sha256": "d9e8e47e4f1721563b4db5d712d91260d6d60335a8330df56a0a661b50c4ce5c"
+  },
+  "files": [
+    {
+      "file": "account-v082e.spec.js",
+      "tests": 9,
+      "ms": 46964
+    },
+    {
+      "file": "character-v082d.spec.js",
+      "tests": 3,
+      "ms": 51745
+    },
+    {
+      "file": "course-v082c.spec.js",
+      "tests": 3,
+      "ms": 22196
+    },
+    {
+      "file": "course.spec.js",
+      "tests": 3,
+      "ms": 29042
+    },
+    {
+      "file": "cumulative.spec.js",
+      "tests": 3,
+      "ms": 32875
+    },
+    {
+      "file": "en3.spec.js",
+      "tests": 3,
+      "ms": 15560
+    },
+    {
+      "file": "en5.spec.js",
+      "tests": 3,
+      "ms": 21193
+    },
+    {
+      "file": "es3.spec.js",
+      "tests": 3,
+      "ms": 15358
+    },
+    {
+      "file": "es4.spec.js",
+      "tests": 3,
+      "ms": 17730
+    },
+    {
+      "file": "es5.spec.js",
+      "tests": 3,
+      "ms": 21810
+    },
+    {
+      "file": "exam-session.spec.js",
+      "tests": 6,
+      "ms": 13115
+    },
+    {
+      "file": "external-recovery.spec.js",
+      "tests": 9,
+      "ms": 20183
+    },
+    {
+      "file": "indexed-pedagogy.spec.js",
+      "tests": 3,
+      "ms": 3568
+    },
+    {
+      "file": "ja3.spec.js",
+      "tests": 3,
+      "ms": 15443
+    },
+    {
+      "file": "ja4.spec.js",
+      "tests": 3,
+      "ms": 19196
+    },
+    {
+      "file": "ja5.spec.js",
+      "tests": 3,
+      "ms": 21573
+    },
+    {
+      "file": "lesson-emphasis.spec.js",
+      "tests": 3,
+      "ms": 2739
+    },
+    {
+      "file": "lesson-layout.spec.js",
+      "tests": 3,
+      "ms": 2717
+    },
+    {
+      "file": "lesson-navigation.spec.js",
+      "tests": 6,
+      "ms": 6945
+    },
+    {
+      "file": "native-volume.spec.js",
+      "tests": 3,
+      "ms": 15553
+    },
+    {
+      "file": "palettes.spec.js",
+      "tests": 3,
+      "ms": 2535
+    },
+    {
+      "file": "pilot.spec.js",
+      "tests": 18,
+      "ms": 73654
+    },
+    {
+      "file": "preprod-pwa.spec.js",
+      "tests": 3,
+      "ms": 7573
+    },
+    {
+      "file": "pt3.spec.js",
+      "tests": 3,
+      "ms": 16815
+    },
+    {
+      "file": "pt4.spec.js",
+      "tests": 3,
+      "ms": 18336
+    },
+    {
+      "file": "pt5.spec.js",
+      "tests": 3,
+      "ms": 22263
+    },
+    {
+      "file": "rc11-ux.spec.js",
+      "tests": 21,
+      "ms": 35135
+    },
+    {
+      "file": "release-v082g.spec.js",
+      "tests": 3,
+      "ms": 50643
+    },
+    {
+      "file": "romaji.spec.js",
+      "tests": 3,
+      "ms": 4518
+    },
+    {
+      "file": "runtime-storage.spec.js",
+      "tests": 12,
+      "ms": 32375
+    },
+    {
+      "file": "shell-v082b.spec.js",
+      "tests": 12,
+      "ms": 59467
+    },
+    {
+      "file": "storage-closure.spec.js",
+      "tests": 6,
+      "ms": 9910
+    },
+    {
+      "file": "storage-resilience.spec.js",
+      "tests": 21,
+      "ms": 37835
+    },
+    {
+      "file": "storage.spec.js",
+      "tests": 6,
+      "ms": 2609
+    },
+    {
+      "file": "stroke-guide.spec.js",
+      "tests": 3,
+      "ms": 3806
+    },
+    {
+      "file": "ux.spec.js",
+      "tests": 6,
+      "ms": 6275
+    },
+    {
+      "file": "worker-isolation.spec.js",
+      "tests": 6,
+      "ms": 2899
+    }
+  ]
+}
