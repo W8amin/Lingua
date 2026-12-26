@@ -20,33 +20,114 @@ const check=(condition,message)=>{if(!condition)throw Error(message);};
 function fileOK(f){return typeof f==='string'&&f.endsWith('.spec.js')&&f.split('/').every(x=>/^[A-Za-z0-9_][A-Za-z0-9_.-]*$/.test(x));}
 const escapeRegex=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 
-// Calcul déterministe à chaque commit : les nouveaux fichiers reçoivent le poids moyen
-// par scénario ; les anciens sont ajustés au nombre de scénarios effectivement découverts.
-export function makePlan(inventory,weights){
- check(weights?.schema===1&&Array.isArray(weights.files)&&weights.files.length>0,'Historique de durées invalide');
- const byFile=new Map();
- for(const f of weights.files){
-  check(fileOK(f.file)&&Number.isInteger(f.tests)&&f.tests>0&&Number.isFinite(f.ms)&&f.ms>0&&!byFile.has(f.file),'Poids de fichier invalide ou dupliqué');
-  byFile.set(f.file,f);
+// Une simulation indicative : groupes fichier/profil dans l'ordre de découverte
+// habituel, deux slots, affectation au premier libre. Aucun changement de
+// l'ordonnanceur Playwright ; les délais de nettoyage sont des hypothèses.
+export function simulateShard(files,scenario='blend'){
+ const slots=Array(WORKERS).fill(0);
+ const ordered=[...files].sort((a,b)=>compare(a.file,b.file));
+ for(const project of projects)for(const f of ordered){
+  if(!f.profiles[project])continue;
+  const cost=f.profiles[project];
+  const i=slots.indexOf(Math.min(...slots));
+  slots[i]+=cost[scenario];
  }
- const avg=weights.files.reduce((n,f)=>n+f.ms,0)/weights.files.reduce((n,f)=>n+f.tests,0);
+ return Math.max(...slots);
+}
+const scenarios=['blend','recent','reference'];
+const complete=files=>projects.every(p=>files.some(f=>f.profiles[p]));
+const score=shards=>{
+ const walls=scenarios.map(k=>shards.map(s=>simulateShard(s,k)));
+ return [Math.max(...walls.flat()),Math.max(...walls[0]),walls[0].reduce((a,b)=>a+b,0)];
+};
+const better=(a,b)=>{for(let i=0;i<a.length;i++){if(a[i]!==b[i])return a[i]<b[i];}return false;};
+
+// Recherche locale bornée et déterministe : déplacements et échanges de fichiers
+// entiers. Ne retient que des améliorations du modèle multi-scénarios.
+export function improveShards(initial){
+ let shards=initial.map(s=>[...s]);
+ for(let step=0;step<8;step++){
+  let best=score(shards),next=null;
+  const consider=candidate=>{
+   if(candidate.some(s=>!complete(s)))return;
+   const value=score(candidate);
+   if(better(value,best)){best=value;next=candidate;}
+  };
+  const ordered=shards.map(s=>[...s].sort((a,b)=>compare(a.file,b.file)));
+  for(let i=0;i<SHARDS;i++)for(let j=i+1;j<SHARDS;j++){
+   for(const a of ordered[i])for(const b of ordered[j]){
+    const c=shards.map(s=>[...s]);
+    c[i]=c[i].filter(f=>f!==a).concat(b);c[j]=c[j].filter(f=>f!==b).concat(a);
+    consider(c);
+   }
+   for(const [from,to] of [[i,j],[j,i]])for(const f of ordered[from]){
+    if(shards[from].length<=1)continue;
+    const c=shards.map(s=>[...s]);
+    c[from]=c[from].filter(x=>x!==f);c[to].push(f);
+    consider(c);
+   }
+  }
+  if(!next)break;
+  shards=next;
+ }
+ return shards;
+}
+
+// Pondération C.3.C : 75 % du profil récent, 25 % de C.1, et un coût fixe
+// par groupe connu pour le nettoyage hors durée du test. Teste également les
+// deux profils séparés (C.1 ramené au volume temporel récent).
+// Les nouveaux scénarios utilisent la moyenne de leur profil ; le coût fixe
+// s'applique une seule fois par groupe, indépendamment du nombre de tests.
+export function makePlan(inventory,weights){
+ check(weights?.schema===2&&Array.isArray(weights.files)&&weights.files.length>0,'Historique de durées invalide');
+ const byFile=new Map(),totals=Object.fromEntries(projects.map(p=>[p,{tests:0,ms:0,referenceMs:0}]));
+ const positive=n=>Number.isSafeInteger(n)&&n>0;
+ for(const f of weights.files){
+  check(fileOK(f.file)&&!byFile.has(f.file)&&f.profiles&&Object.keys(f.profiles).length===projects.length,'Poids de fichier invalide ou dupliqué');
+  for(const p of projects){
+   const w=f.profiles[p];
+   check(w&&positive(w.tests)&&positive(w.ms)&&positive(w.referenceMs)&&Number.isSafeInteger(w.afterMs)&&w.afterMs>=0,'Poids de profil invalide : '+f.file+' / '+p);
+   for(const k of ['tests','ms','referenceMs'])totals[p][k]+=w[k];
+  }
+  byFile.set(f.file,f.profiles);
+ }
+ const sum=k=>projects.reduce((n,p)=>n+totals[p][k],0);
+ const scale=sum('ms')/sum('referenceMs');
  const groups=new Map();
- for(const [id,{spec}] of inventory){
-  check(fileOK(spec.file),'Nom de fichier de test non autorisé : '+spec.file);
-  const a=groups.get(spec.file)??[];a.push(id);groups.set(spec.file,a);
+ for(const [id,{spec,test}] of inventory){
+  check(fileOK(spec.file)&&projects.includes(test.projectName),'Nom de fichier ou profil de test non autorisé : '+spec.file);
+  const g=groups.get(spec.file)??{ids:[],counts:{}};
+  g.ids.push(id);g.counts[test.projectName]=(g.counts[test.projectName]??0)+1;groups.set(spec.file,g);
  }
  check(groups.size>=SHARDS,'Pas assez de fichiers pour trois lots');
- const files=[...groups].map(([file,ids])=>{
-  const w=byFile.get(file);
-  return {file,ids:ids.sort(compare),ms:Math.round(ids.length*(w?w.ms/w.tests:avg))};
+ const files=[...groups].map(([file,g])=>{
+  const profiles={};
+  for(const p of projects){
+   const count=g.counts[p]??0;if(!count)continue;
+   const w=byFile.get(file)?.[p]??{...totals[p],afterMs:0};
+   const recent=count*w.ms/w.tests,ref=count*w.referenceMs/w.tests;
+   profiles[p]={
+    blend:Math.max(1,Math.round(.75*recent+.25*ref))+w.afterMs,
+    recent:Math.max(1,Math.round(recent))+w.afterMs,
+    reference:Math.max(1,Math.round(ref*scale))+w.afterMs
+   };
+  }
+  return {file,ids:g.ids.sort(compare),profiles,ms:Object.values(profiles).reduce((n,p)=>n+p.blend,0)};
  }).sort((a,b)=>b.ms-a.ms||compare(a.file,b.file));
- const shards=Array.from({length:SHARDS},(_,i)=>({id:i+1,files:[],ids:[],estimatedMs:0}));
+ const seeds=Array.from({length:SHARDS},(_,i)=>({id:i,files:[],ms:0}));
  for(const f of files){
-  const s=[...shards].sort((a,b)=>a.estimatedMs-b.estimatedMs||a.id-b.id)[0];
-  s.files.push(f.file);s.ids.push(...f.ids);s.estimatedMs+=f.ms;
+  const s=[...seeds].sort((a,b)=>a.ms-b.ms||a.id-b.id)[0];
+  s.files.push(f);s.ms+=f.ms;
  }
+ const shards=improveShards(seeds.map(s=>s.files));
+ check(shards.every(complete),'Un lot ne couvre pas les trois profils');
  return {schema:1,workers:WORKERS,total:inventory.size,inventorySha256:digestInventory(inventory),
-  shards:shards.map(s=>({id:s.id,files:s.files.sort(compare),count:s.ids.length,estimatedMs:s.estimatedMs,inventorySha256:hash(JSON.stringify(s.ids.sort(compare)))}))};
+  shards:shards.map((s,i)=>{
+   const ids=s.flatMap(f=>f.ids).sort(compare);
+   return {id:i+1,files:s.map(f=>f.file).sort(compare),count:ids.length,estimatedMs:s.reduce((n,f)=>n+f.ms,0),
+    simulatedMs:simulateShard(s),modeledMaxMs:Math.max(...scenarios.map(k=>simulateShard(s,k))),
+    inventorySha256:hash(JSON.stringify(ids))};
+  })};
 }
 export function filtersFor(shard){return shard.files.map(f=>'[\\\\/]tests[\\\\/]browser[\\\\/]'+escapeRegex(f).replaceAll('/','[\\\\/]')+'$');}
 const planHash=p=>hash(JSON.stringify(p));
@@ -75,7 +156,7 @@ export function verifyCoverage(plan,items){
   check(s&&!seen.has(s.id),'Lot absent ou dupliqué');seen.add(s.id);
   const {inv,run}=verifyShard(item.report,s,item.wallMs);
   for(const [id,entry] of inv){check(!union.has(id),'Scénario présent dans deux lots : '+id);union.set(id,entry);}
-  results.push({id:s.id,files:s.files,count:s.count,estimatedMs:s.estimatedMs,wallMs:run.wallMs,playwrightMs:run.playwrightMs,slots:run.slots,passed:run.passed});
+  results.push({id:s.id,files:s.files,count:s.count,estimatedMs:s.estimatedMs,simulatedMs:s.simulatedMs,modeledMaxMs:s.modeledMaxMs,wallMs:run.wallMs,playwrightMs:run.playwrightMs,slots:run.slots,passed:run.passed});
  }
  check(union.size===plan.total&&digestInventory(union)===plan.inventorySha256,'Union des lots différente de la découverte complète');
  return {schema:1,total:union.size,inventorySha256:plan.inventorySha256,shards:results.sort((a,b)=>a.id-b.id)};
@@ -119,7 +200,7 @@ function main(){
   check(out&&/^[123]$/.test(arg??''),'Lot invalide');
   const plan=discover(resolve(directory,'discovery')),shard=plan.shards[id-1];
   const json=resolve(directory,'report.json'),blob=resolve(directory,'report-'+id+'.zip');
-  console.log('Lot '+id+' / 3 : '+shard.count+' tests, '+shard.files.length+' fichiers, '+shard.estimatedMs+' ms historiques');
+  console.log('Lot '+id+' / 3 : '+shard.count+' tests, '+shard.files.length+' fichiers, '+shard.estimatedMs+' ms de charge estimée ; simulation '+shard.simulatedMs+' ms');
   const start=performance.now();
   const exitCode=execute(['test','--workers=2','--forbid-only','--reporter=list,blob,json',...filtersFor(shard)],{PLAYWRIGHT_JSON_OUTPUT_FILE:json,PLAYWRIGHT_BLOB_OUTPUT_FILE:blob});
   const wallMs=performance.now()-start;

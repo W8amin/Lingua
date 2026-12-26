@@ -1,6 +1,13 @@
 {
-  "schema": 1,
+  "schema": 2,
   "source": {
+    "commit": "32add3ac9ab247bf876ca65c29e2124ce2e29bd3",
+    "runId": "51868194247",
+    "attempt": "1",
+    "sha256": "cce42daf65e23d1fedc56f2d2d5c8525f8e0d7d1275b36c5e0376a0e7e2eaca7",
+    "inventorySha256": "dbcabd6120b37d88a59e055b9be481c458f8ca36c2f0b2c75b70228e3532dc87"
+  },
+  "reference": {
     "commit": "2a9c8e1efafbd729b2b0dfcd4f7820dca89f0925",
     "runId": "51863050379",
     "attempt": "1",
@@ -9,188 +16,854 @@
   "files": [
     {
       "file": "account-v082e.spec.js",
-      "tests": 9,
-      "ms": 46964
+      "profiles": {
+        "desktop": {
+          "tests": 3,
+          "ms": 16273,
+          "referenceMs": 18340,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 3,
+          "ms": 13130,
+          "referenceMs": 13423,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 3,
+          "ms": 10785,
+          "referenceMs": 15201,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "character-v082d.spec.js",
-      "tests": 3,
-      "ms": 51745
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 9988,
+          "referenceMs": 29177,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 12119,
+          "referenceMs": 13091,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 8579,
+          "referenceMs": 9477,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "course-v082c.spec.js",
-      "tests": 3,
-      "ms": 22196
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 7124,
+          "referenceMs": 8613,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 5972,
+          "referenceMs": 6731,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 5363,
+          "referenceMs": 6852,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "course.spec.js",
-      "tests": 3,
-      "ms": 29042
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 11906,
+          "referenceMs": 13989,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 9244,
+          "referenceMs": 6744,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 7645,
+          "referenceMs": 8309,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "cumulative.spec.js",
-      "tests": 3,
-      "ms": 32875
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 11044,
+          "referenceMs": 13955,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 8459,
+          "referenceMs": 9471,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 6975,
+          "referenceMs": 9449,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "en3.spec.js",
-      "tests": 3,
-      "ms": 15560
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 5846,
+          "referenceMs": 7659,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 3213,
+          "referenceMs": 4756,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 4537,
+          "referenceMs": 3145,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "en5.spec.js",
-      "tests": 3,
-      "ms": 21193
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 8832,
+          "referenceMs": 9166,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 5461,
+          "referenceMs": 6910,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 4058,
+          "referenceMs": 5117,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "es3.spec.js",
-      "tests": 3,
-      "ms": 15358
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 6973,
+          "referenceMs": 7096,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 4021,
+          "referenceMs": 4893,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3002,
+          "referenceMs": 3369,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "es4.spec.js",
-      "tests": 3,
-      "ms": 17730
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 7109,
+          "referenceMs": 8210,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 4182,
+          "referenceMs": 5380,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3376,
+          "referenceMs": 4140,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "es5.spec.js",
-      "tests": 3,
-      "ms": 21810
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 8398,
+          "referenceMs": 9843,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 4321,
+          "referenceMs": 6476,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3582,
+          "referenceMs": 5491,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "exam-session.spec.js",
-      "tests": 6,
-      "ms": 13115
+      "profiles": {
+        "desktop": {
+          "tests": 2,
+          "ms": 6592,
+          "referenceMs": 6745,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 2,
+          "ms": 3206,
+          "referenceMs": 3716,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 2,
+          "ms": 2310,
+          "referenceMs": 2654,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "external-recovery.spec.js",
-      "tests": 9,
-      "ms": 20183
+      "profiles": {
+        "desktop": {
+          "tests": 3,
+          "ms": 6119,
+          "referenceMs": 9153,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 3,
+          "ms": 5194,
+          "referenceMs": 6297,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 3,
+          "ms": 4492,
+          "referenceMs": 4733,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "indexed-pedagogy.spec.js",
-      "tests": 3,
-      "ms": 3568
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 1269,
+          "referenceMs": 1488,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 2317,
+          "referenceMs": 1243,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 649,
+          "referenceMs": 837,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "ja3.spec.js",
-      "tests": 3,
-      "ms": 15443
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 7796,
+          "referenceMs": 7262,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 3056,
+          "referenceMs": 4581,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 2656,
+          "referenceMs": 3600,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "ja4.spec.js",
-      "tests": 3,
-      "ms": 19196
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 8415,
+          "referenceMs": 9480,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 3577,
+          "referenceMs": 5451,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3002,
+          "referenceMs": 4265,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "ja5.spec.js",
-      "tests": 3,
-      "ms": 21573
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 9074,
+          "referenceMs": 9597,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 4039,
+          "referenceMs": 6865,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3444,
+          "referenceMs": 5111,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "lesson-emphasis.spec.js",
-      "tests": 3,
-      "ms": 2739
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 1433,
+          "referenceMs": 1225,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 899,
+          "referenceMs": 998,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 490,
+          "referenceMs": 516,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "lesson-layout.spec.js",
-      "tests": 3,
-      "ms": 2717
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 1186,
+          "referenceMs": 1412,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 781,
+          "referenceMs": 916,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 393,
+          "referenceMs": 389,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "lesson-navigation.spec.js",
-      "tests": 6,
-      "ms": 6945
+      "profiles": {
+        "desktop": {
+          "tests": 2,
+          "ms": 3044,
+          "referenceMs": 3269,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 2,
+          "ms": 2026,
+          "referenceMs": 2171,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 2,
+          "ms": 1638,
+          "referenceMs": 1505,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "native-volume.spec.js",
-      "tests": 3,
-      "ms": 15553
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 3764,
+          "referenceMs": 5821,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 3012,
+          "referenceMs": 5376,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 2677,
+          "referenceMs": 4356,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "palettes.spec.js",
-      "tests": 3,
-      "ms": 2535
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 1456,
+          "referenceMs": 1197,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 951,
+          "referenceMs": 810,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 606,
+          "referenceMs": 528,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "pilot.spec.js",
-      "tests": 18,
-      "ms": 73654
+      "profiles": {
+        "desktop": {
+          "tests": 6,
+          "ms": 30340,
+          "referenceMs": 35071,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 6,
+          "ms": 17359,
+          "referenceMs": 21638,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 6,
+          "ms": 13735,
+          "referenceMs": 16945,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "preprod-pwa.spec.js",
-      "tests": 3,
-      "ms": 7573
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 3391,
+          "referenceMs": 3464,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 2070,
+          "referenceMs": 2457,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 1364,
+          "referenceMs": 1652,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "pt3.spec.js",
-      "tests": 3,
-      "ms": 16815
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 6835,
+          "referenceMs": 7938,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 3799,
+          "referenceMs": 5119,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 2895,
+          "referenceMs": 3758,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "pt4.spec.js",
-      "tests": 3,
-      "ms": 18336
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 6847,
+          "referenceMs": 8443,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 4677,
+          "referenceMs": 5520,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3439,
+          "referenceMs": 4373,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "pt5.spec.js",
-      "tests": 3,
-      "ms": 22263
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 6885,
+          "referenceMs": 10170,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 4303,
+          "referenceMs": 6782,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 3649,
+          "referenceMs": 5311,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "rc11-ux.spec.js",
-      "tests": 21,
-      "ms": 35135
+      "profiles": {
+        "desktop": {
+          "tests": 7,
+          "ms": 13409,
+          "referenceMs": 16243,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 7,
+          "ms": 9278,
+          "referenceMs": 10636,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 7,
+          "ms": 7734,
+          "referenceMs": 8256,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "release-v082g.spec.js",
-      "tests": 3,
-      "ms": 50643
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 12324,
+          "referenceMs": 16547,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 13080,
+          "referenceMs": 17380,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 9550,
+          "referenceMs": 16716,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "romaji.spec.js",
-      "tests": 3,
-      "ms": 4518
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 2188,
+          "referenceMs": 2050,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 1265,
+          "referenceMs": 1474,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 758,
+          "referenceMs": 994,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "runtime-storage.spec.js",
-      "tests": 12,
-      "ms": 32375
+      "profiles": {
+        "desktop": {
+          "tests": 4,
+          "ms": 13439,
+          "referenceMs": 12801,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 4,
+          "ms": 10098,
+          "referenceMs": 10699,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 4,
+          "ms": 9825,
+          "referenceMs": 8875,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "shell-v082b.spec.js",
-      "tests": 12,
-      "ms": 59467
+      "profiles": {
+        "desktop": {
+          "tests": 4,
+          "ms": 16866,
+          "referenceMs": 26519,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 4,
+          "ms": 14358,
+          "referenceMs": 19017,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 4,
+          "ms": 9226,
+          "referenceMs": 13931,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "storage-closure.spec.js",
-      "tests": 6,
-      "ms": 9910
+      "profiles": {
+        "desktop": {
+          "tests": 2,
+          "ms": 4700,
+          "referenceMs": 4083,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 2,
+          "ms": 4104,
+          "referenceMs": 3596,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 2,
+          "ms": 2245,
+          "referenceMs": 2231,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "storage-resilience.spec.js",
-      "tests": 21,
-      "ms": 37835
+      "profiles": {
+        "desktop": {
+          "tests": 7,
+          "ms": 14782,
+          "referenceMs": 15340,
+          "afterMs": 30000
+        },
+        "mobile": {
+          "tests": 7,
+          "ms": 12460,
+          "referenceMs": 12113,
+          "afterMs": 30000
+        },
+        "compact": {
+          "tests": 7,
+          "ms": 9967,
+          "referenceMs": 10382,
+          "afterMs": 30000
+        }
+      }
     },
     {
       "file": "storage.spec.js",
-      "tests": 6,
-      "ms": 2609
+      "profiles": {
+        "desktop": {
+          "tests": 2,
+          "ms": 976,
+          "referenceMs": 672,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 2,
+          "ms": 836,
+          "referenceMs": 1254,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 2,
+          "ms": 556,
+          "referenceMs": 683,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "stroke-guide.spec.js",
-      "tests": 3,
-      "ms": 3806
+      "profiles": {
+        "desktop": {
+          "tests": 1,
+          "ms": 1649,
+          "referenceMs": 1165,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 1,
+          "ms": 1220,
+          "referenceMs": 1545,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 1,
+          "ms": 899,
+          "referenceMs": 1096,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "ux.spec.js",
-      "tests": 6,
-      "ms": 6275
+      "profiles": {
+        "desktop": {
+          "tests": 2,
+          "ms": 2971,
+          "referenceMs": 2108,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 2,
+          "ms": 1945,
+          "referenceMs": 2332,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 2,
+          "ms": 1678,
+          "referenceMs": 1835,
+          "afterMs": 0
+        }
+      }
     },
     {
       "file": "worker-isolation.spec.js",
-      "tests": 6,
-      "ms": 2899
+      "profiles": {
+        "desktop": {
+          "tests": 2,
+          "ms": 886,
+          "referenceMs": 1154,
+          "afterMs": 0
+        },
+        "mobile": {
+          "tests": 2,
+          "ms": 781,
+          "referenceMs": 1059,
+          "afterMs": 0
+        },
+        "compact": {
+          "tests": 2,
+          "ms": 552,
+          "referenceMs": 686,
+          "afterMs": 0
+        }
+      }
     }
   ]
 }
