@@ -44,3 +44,32 @@ for(const choice of ['indexed','historical'])test('develop IndexedDB : réconcil
  if(choice==='indexed')expect(JSON.parse(data.active['lingua-pilot-v1']).answers[JSON.stringify(['pt-BR-A1-1','practice',qid])]).toBe('donnée IndexedDB');
  else{expect(data.active.lingua23completed).toBe('3');expect(data.active['lingua-pilot-v1']).toBeUndefined();}
 });
+
+// Une empreinte incorrecte interdit l'ouverture ; le fragment valide peut être rechargé sans mutation.
+test('develop IndexedDB : fragment officiel contrôlé avant ouverture et reprise',async({page})=>{
+ await page.addInitScript(()=>{
+  window.rejectExamRef=true;
+  const digest=crypto.subtle.digest.bind(crypto.subtle);
+  crypto.subtle.digest=async(...args)=>{if(window.rejectExamRef)return new Uint8Array(32).buffer;if(window.delayExamRef)await new Promise(resolve=>{window.releaseExamRef=resolve;});return digest(...args);};
+ });
+ await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ const before=await stored(page);
+ await page.getByRole('button',{name:'Examen',exact:true}).click();
+ await expect(page.getByText('Référentiel d’examen indisponible. Aucune tentative n’a été modifiée.')).toBeVisible();
+ await expect(page.getByRole('button',{name:'Commencer l’examen'})).toHaveCount(0);expect(await stored(page)).toEqual(before);
+ await page.evaluate(()=>{window.rejectExamRef=false;window.delayExamRef=true;});
+ await page.getByRole('button',{name:'Réessayer',exact:true}).click();
+ await page.waitForFunction(()=>typeof window.releaseExamRef==='function');
+ await page.getByRole('button',{name:'Apprendre',exact:true}).click();
+ await page.evaluate(()=>{window.delayExamRef=false;window.releaseExamRef();});
+ await expect(page.getByRole('button',{name:'Vocabulaire',exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Commencer l’examen'})).toHaveCount(0);
+ await page.getByRole('button',{name:'Examen',exact:true}).click();
+ await page.getByRole('button',{name:'Commencer l’examen'}).click();await expect(page.locator('[data-exam-id]').first()).toBeVisible();
+ await page.locator('[data-exam-id]').first().fill('brouillon');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+ await page.reload();await expect(page.getByText('Référentiel d’examen indisponible. Aucune tentative n’a été modifiée.')).toBeVisible();
+ await expect(page.locator('#language')).toBeDisabled();
+ await page.evaluate(()=>{window.rejectExamRef=false;});
+ await page.getByRole('button',{name:'Réessayer',exact:true}).click();
+ await expect(page.locator('[data-exam-id]').first()).toHaveValue('brouillon');
+});
