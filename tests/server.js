@@ -1,6 +1,6 @@
 import {testPort} from './test-origin.js';
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
-const root=process.cwd(), types={'.json':'application/json','.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.webmanifest':'application/manifest+json'};
+const root=process.cwd(), types={'.json':'application/json','.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.webp':'image/webp','.webmanifest':'application/manifest+json'};
 // Coupure réseau ciblée pour la recette : aucun fichier applicatif ne peut être servi.
 const prefixes=['/Lingua/','/Lingua-dev/','/Lingua-preprod/'];
 const unavailable=new Set();
