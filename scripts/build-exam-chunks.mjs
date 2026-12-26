@@ -4,7 +4,7 @@ import {officialModules} from '../content/official-exams.js';
 import {blocks} from '../content/cumulative-exams.js';
 import {examIndex} from './generated/exam-index.js';
 import {createHash} from 'node:crypto';
-const dir=new URL('./generated/exam-chunks/',import.meta.url);
+const dirs=[new URL('./generated/exam-chunks/',import.meta.url),new URL('../src/services/exam-chunks/',import.meta.url)];
 const refs=Object.assign(Object.create(null),officialModules,Object.fromEntries(Object.values(blocks).map(b=>[b.id,b])));
 assert.deepEqual(Object.keys(refs).sort(),Object.keys(examIndex).sort());
 // Chaque fragment conserve le référentiel intégral et son ordre historique.
@@ -15,11 +15,14 @@ for(const [id,ref] of Object.entries(refs)){
  files.set(`${id}.js`,`// Fichier généré : ne pas modifier manuellement.\nexport default ${JSON.stringify(ref)};\n`);
 }
 const check=process.argv.includes('--check');
-if(!check)mkdirSync(dir,{recursive:true});
-for(const [name,source] of files){
- const path=new URL(name,dir);
- if(check)assert.equal(readFileSync(path,'utf8'),source,`Fragment obsolète : ${name}`);
- else writeFileSync(path,source);
+// Les deux destinations doivent contenir les octets exacts du même référentiel.
+for(const dir of dirs){
+ if(!check)mkdirSync(dir,{recursive:true});
+ for(const [name,source] of files){
+  const path=new URL(name,dir);
+  if(check)assert.equal(readFileSync(path,'utf8'),source,`Fragment obsolète : ${path.pathname}`);
+  else writeFileSync(path,source);
+ }
+ assert.deepEqual(readdirSync(dir).sort(),[...files.keys()].sort(),'Fragments inattendus');
 }
-assert.deepEqual(readdirSync(dir).sort(),[...files.keys()].sort(),'Fragments inattendus');
 console.log(`${files.size} fragments officiels vérifiés.`);

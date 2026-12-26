@@ -19,3 +19,16 @@ test('Nouvelle tentative après erreur',async()=>{let n=0;const load=createExamC
 test('Référence incohérente refusée',async()=>{const load=createExamChunkLoader(()=>({default:{...refs[id],exam:[]}}));await assert.rejects(load(id));});
 
 test('Réponse modifiée refusée',async()=>{const ref=structuredClone(refs[id]);ref.exam[0].answers=['altération'];await assert.rejects(createExamChunkLoader(()=>({default:ref}))(id),/Empreinte/);});
+
+test('Les octets vérifiés sont ceux de la copie figée avant le digest',async()=>{
+ const source=structuredClone(refs[id]),actual=globalThis.crypto,descriptor=Object.getOwnPropertyDescriptor(globalThis,'crypto');
+ try{
+  Object.defineProperty(globalThis,'crypto',{configurable:true,value:{subtle:{async digest(...args){
+   // Simule une mutation de la référence pendant l'attente de cryptographie.
+   source.exam[0].answers=['altération après capture'];
+   return actual.subtle.digest(...args);
+  }}}});
+  const result=await createExamChunkLoader(()=>({default:source}))(id);
+  assert.deepEqual(result,refs[id]);assert.notDeepEqual(result,source);assert(Object.isFrozen(result.exam[0].answers));
+ }finally{Object.defineProperty(globalThis,'crypto',descriptor);}
+});

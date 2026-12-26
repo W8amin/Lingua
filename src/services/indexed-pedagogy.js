@@ -1,11 +1,13 @@
 import {storageEnvironment,protectedIndexedPath,namespace, valid, parseBackup, schema, answerKey, allowed, examIds, questionKnown} from './storage.js';
 import {reviewStorage} from './review.js';
+import {createPedagogyProofGate} from './pedagogy-proof-gate.js';
 
 // Les préférences et le personnage restent hors de ce périmètre pédagogique.
 export const criticalKeys = Object.freeze(['lingua-pilot-v1','lingua-review-v1','lingua39progress','lingua23completed','lingua28secrets','linguaCollectReview','lingua24study']);
 const pilotKey = criticalKeys[0], reviewKey = criticalKeys[1];
 const recordId = (...parts) => JSON.stringify(parts);
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
+const sameRecords=(a,b)=>a.size===b.size&&[...a].every(([k,v])=>b.has(k)&&same(v,b.get(k)));
 // Comparaison exacte des chaînes de la source historique, sans sérialiser de nouveau les historiques.
 const sameLegacy=(a,b)=>Object.keys(a).length===Object.keys(b).length&&Object.keys(a).every(k=>Object.hasOwn(b,k)&&a[k]===b[k]);
 const group = (map, key, value) => (map.get(key) || (map.set(key, []), map.get(key))).push(value);
@@ -106,6 +108,9 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   let baseline,baselineEpoch;
   // Témoin séparé des données historiques : empêche une migration silencieuse après éviction de la base.
   const protectedRuntime=allKeys&&protectedIndexedPath(path), witness=prefix+'indexed-runtime-established';
+  // Le prototype de stockage et la source historique gardent leur contrat synchrone.
+  const proofGate=protectedRuntime?createPedagogyProofGate():null;
+  async function verifyData(data){encode(data);if(proofGate)await proofGate(data);}
   let invalidated=false;
   let opening, dbConnection;
   function open(allowMissing=false){
@@ -134,6 +139,15 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   // Copie et valide une seule fois ; le marqueur et le contenu sont écrits ensemble.
   async function initialize(){
+    let prepared;
+    if(proofGate){
+      // Aucune attente de fragment dans une transaction IndexedDB ; la source est comparée au commit.
+      const current=await run(['meta'],'readonly',tx=>request(tx.objectStore('meta').get('state')));
+      if(!current){
+        const original=readLegacy(raw,prefix,allKeys),data=normalize(original);
+        await verifyData(data);prepared={original,data};
+      }
+    }
     const result=await run(['records','meta','backups'],'readwrite',async tx=>{
       const meta=tx.objectStore('meta'), old=await request(meta.get('state'));
       if(old){
@@ -143,10 +157,13 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
         baseline=original.data;baselineEpoch=old.reconciliationRevision||0;
         return {revision:old.revision,migrated:false};
       }
-      const original=readLegacy(raw,prefix,allKeys), originalData=normalize(original), records=encode(originalData);
+      const original=readLegacy(raw,prefix,allKeys);
+      if(proofGate&&(!prepared||!sameLegacy(original,prepared.original)))throw Error('Source historique modifiée : réessaie la migration');
+      const originalData=prepared?prepared.data:normalize(original), records=encode(originalData);
       baseline=original;baselineEpoch=0;
       const store=tx.objectStore('records');
       if(await request(store.count())||await request(tx.objectStore('backups').count())||(protectedRuntime&&raw.getItem(witness)!==null))throw Error('Données IndexedDB sans marqueur : récupération nécessaire');
+      if(proofGate&&!sameLegacy(original,readLegacy(raw,prefix,allKeys)))throw Error('Source historique modifiée : réessaie la migration');
       writeDiff(store,new Map(),records);
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:original},'before-migration');
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:originalData},'initial');
@@ -161,6 +178,16 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   function legacySnapshot(){return readLegacy(raw,prefix,allKeys);}
   async function revision(){return run(['meta'],'readonly',async tx=>{const meta=await check(tx);if(baselineEpoch!==undefined&&baselineEpoch!==(meta.reconciliationRevision||0))throw Error('Réconciliation effectuée dans un autre onglet : recharge Língua.');return meta.revision;});}
   async function snapshot(){return run(['records','meta'],'readonly',async tx=>{const meta=await check(tx);return {revision:meta.revision,data:decodePedagogy(await allRecords(tx.objectStore('records')))};});}
+  // Lecture destinée à l'écran : aucune preuve non vérifiée n'est publiée dans le cache actif.
+  async function verifiedSnapshot(){
+    if(!proofGate)return snapshot();
+    for(let i=0;i<3;i++){
+      const state=await snapshot();await verifyData(state.data);
+      const current=await snapshot();
+      if(current.revision===state.revision&&sameLegacy(current.data,state.data))return state;
+    }
+    throw Error('Révision obsolète : progression modifiée pendant la vérification');
+  }
   // Lecture ciblée : aucun historique d’un autre module n’est chargé.
   async function readModule(module,{includeHistory=true}={}){
     return run(['records','meta'],'readonly',async tx=>{
@@ -171,18 +198,52 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   // Le callback synchrone utilise les moteurs existants sur un état frais et révocable.
   // Toutes les mutations concurrentes des différents onglets sont sérialisées par IndexedDB.
+  // Prépare une mutation sur une copie privée et révoque le contexte avant tout await.
+  function stageMutation(data,operation){
+      let live=true;
+      const guard=()=>{if(!live)throw Error('Contexte révoqué');};
+      const context=Object.freeze({getItem(k){guard();return data[k]??null;},keys(){guard();return Object.keys(data);},setItem(k,v){guard();if(!allowedKey(k)||!valid(k,v))throw Error('Données pédagogiques invalides');data[k]=v;},removeItem(k){guard();if(!allowedKey(k)||activeExam(data))throw Error('Suppression interdite');delete data[k];}});
+      let result;
+      try{result=operation(context);if(result&&typeof result.then==='function'){result.catch(()=>{});throw Error('Le callback doit être synchrone');}}finally{live=false;}
+    return result;
+  }
+  async function mutateVerified(operation,{practice,expectedRevision,returnData,checkLegacy}){
+    const base=await run(['records','meta'],'readonly',async tx=>{
+      const meta=await check(tx);
+      if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
+      if(checkLegacy)assertLegacyUnchanged(meta);
+      return {meta,records:await allRecords(tx.objectStore('records'))};
+    });
+    const data=decodePedagogy(base.records);
+    await verifyData(data);
+    if(practice&&activeExam(data))throw Error('Examen actif');
+    const result=stageMutation(data,operation);
+    const after=result===false?base.records:encode(data);
+    if(result!==false)await proofGate(data);
+    // Le callback ne sera jamais rejoué : révision, époque et octets de départ doivent toujours correspondre.
+    return run(['records','meta'],'readwrite',async tx=>{
+      const meta=await check(tx),store=tx.objectStore('records');
+      if(meta.revision!==base.meta.revision||(meta.reconciliationRevision||0)!==(base.meta.reconciliationRevision||0))throw Error('Révision obsolète pendant la vérification');
+      const current=await allRecords(store);
+      if(!sameRecords(current,base.records))throw Error('Données modifiées pendant la vérification');
+      if(checkLegacy)assertLegacyUnchanged(meta);
+      if(result===false)return {result,revision:meta.revision,...(returnData?{data:decodePedagogy(current)}:{})};
+      if(!sameRecords(current,after)){
+        if(!Number.isSafeInteger(meta.revision+1))throw Error('Révision invalide');
+        writeDiff(store,current,after);meta.revision++;tx.objectStore('meta').put(meta,'state');
+      }
+      return {result,revision:meta.revision,...(returnData?{data}:{})};
+    });
+  }
   async function mutate(operation,{practice=false,expectedRevision,returnData=false,checkLegacy=false}={}){
+    if(proofGate)return mutateVerified(operation,{practice,expectedRevision,returnData,checkLegacy});
     return run(['records','meta'],'readwrite',async tx=>{
       const meta=await check(tx);
       if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'), before=await allRecords(store), data=decodePedagogy(before);
       if(checkLegacy)assertLegacyUnchanged(meta);
       if(practice&&activeExam(data))throw Error('Examen actif');
-      let live=true;
-      const guard=()=>{if(!live)throw Error('Contexte révoqué');};
-      const context=Object.freeze({getItem(k){guard();return data[k]??null;},keys(){guard();return Object.keys(data);},setItem(k,v){guard();if(!allowedKey(k)||!valid(k,v))throw Error('Données pédagogiques invalides');data[k]=v;},removeItem(k){guard();if(!allowedKey(k)||activeExam(data))throw Error('Suppression interdite');delete data[k];}});
-      let result;
-      try{result=operation(context);if(result&&typeof result.then==='function'){result.catch(()=>{});throw Error('Le callback doit être synchrone');}}finally{live=false;}
+      const result=stageMutation(data,operation);
       if(result===false)return {result,revision:meta.revision,...(returnData?{data:decodePedagogy(before)}:{})};
       const after=encode(data);
       if(checkLegacy)assertLegacyUnchanged(meta);
@@ -262,13 +323,23 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   // Restauration ou réinitialisation atomique, avec sauvegarde préalable dans la même transaction.
   async function restore(data,{expectedRevision,checkLegacy=false}={}){
+    let prepared,base;
+    if(proofGate){
+      const captured={...data};
+      base=await verifiedSnapshot();
+      if(expectedRevision!==undefined&&expectedRevision!==base.revision)throw Error('Révision obsolète');
+      if(activeExam(base.data))throw Error('Examen actif');
+      // Copie normalisée et vérifiée avant le commit, indépendante du fichier de l'appelant.
+      prepared=normalize(captured);await verifyData(prepared);
+    }
     return run(['records','meta','backups'],'readwrite',async tx=>{
       const meta=await check(tx);
       if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'), before=await allRecords(store), previous=decodePedagogy(before);
       if(checkLegacy)assertLegacyUnchanged(meta);
+      if(base&&(meta.revision!==base.revision||!sameLegacy(previous,base.data)))throw Error('Révision obsolète pendant la vérification');
       if(activeExam(previous))throw Error('Examen actif');
-      const after=encode(normalize(data));
+      const after=encode(prepared??normalize(data));
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:previous,revision:meta.revision},'before-restore');
       writeDiff(store,before,after);meta.revision++;tx.objectStore('meta').put(meta,'state');
       return meta.revision;
@@ -368,5 +439,5 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   async function readBackup(key){return run(['backups'],'readonly',tx=>request(tx.objectStore('backups').get(key)));}
   function close(){dbConnection?.close();dbConnection=undefined;opening=undefined;}
-  return {initialize,snapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,rawDiagnostic,previewExternalRecovery,recoverExternal,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
+  return {initialize,snapshot,verifiedSnapshot,revision,readModule,mutate,setPractice,setDraft,recordReview,setValue,checkpoint,restore,reset:options=>restore({},options),readBackup,rawDiagnostic,previewExternalRecovery,recoverExternal,previewReconciliation,reconcile,lastReconciliation,assertLegacyUnchanged,legacySnapshot,close};
 }

@@ -1,0 +1,75 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createIndexedPedagogy} from '../src/services/indexed-pedagogy.js';
+import {createRuntimeStorage} from '../src/services/runtime-storage.js';
+import {pilotStorage} from '../src/services/pilot-storage.js';
+import {idbDouble} from './idb-double.js';
+import {localStorageDouble} from './local-storage-double.js';
+import {fill} from './official-fixture.js';
+
+const path='/Lingua-dev/',prefix='lingua-dev:',id='pt-BR-A1-1',key='lingua-pilot-v1';
+const lock={request:async(n,o,fn)=>fn({name:n})};
+const fixture=()=>{const raw=localStorageDouble(),db=idbDouble(),make=()=>createIndexedPedagogy(raw,db,path,{allKeys:true});return {raw,db,make};};
+const seed=raw=>{const p=pilotStorage(raw,path);assert(p.beginExam(id));assert(p.finishExam(id,fill(p,id),{generation:'0'}));return raw.getItem(prefix+key);};
+function cryptoOverride(digest){
+ const descriptor=Object.getOwnPropertyDescriptor(globalThis,'crypto'),native=globalThis.crypto.subtle;
+ Object.defineProperty(globalThis,'crypto',{configurable:true,value:{subtle:{digest:(...args)=>digest(native,...args)}}});
+ return ()=>Object.defineProperty(globalThis,'crypto',descriptor);
+}
+function delayDigest(){
+ let entered,release;const started=new Promise(r=>entered=r),wait=new Promise(r=>release=r);
+ const undo=cryptoOverride(async(native,...args)=>{entered();await wait;return native.digest(...args);});
+ return {started,release,undo};
+}
+
+test('Indisponibilité au démarrage : aucune migration ni témoin et reprise intacte',async()=>{
+ const {raw,db,make}=fixture(),original=seed(raw),runtime=createRuntimeStorage(raw,db,path,lock);
+ const undo=cryptoOverride(()=>Promise.reject(Error('indisponible')));
+ try{
+  await assert.rejects(runtime.initialize(),/Référentiel.*indisponible/);
+  assert.equal(raw.getItem(prefix+key),original);assert.equal(raw.getItem(prefix+'indexed-runtime-established'),null);
+  const probe=make();assert.equal(await probe.readBackup('before-migration'),undefined);probe.close();
+  assert.throws(()=>runtime.readPilot(),/indisponible/);
+ }finally{undo();runtime.close();}
+ const retry=createRuntimeStorage(raw,db,path,lock);await retry.initialize();
+ assert(retry.readPilot().earned.includes('official:'+id+':v1'));assert.equal(raw.getItem(prefix+key),original);retry.close();
+});
+
+test('Migration : une source modifiée pendant le digest ne peut pas être écrasée', {timeout:8000},async()=>{
+ const {raw,make}=fixture(),original=seed(raw),a=make(),gate=delayDigest();
+ const job=a.initialize();
+ const rejected=assert.rejects(job,/Source historique modifiée/);
+ try{await gate.started;raw.setItem(prefix+'lingua23completed','3');gate.release();await rejected;
+  assert.equal(await a.readBackup('before-migration'),undefined);assert.equal(raw.getItem(prefix+key),original);
+  assert.equal(raw.getItem(prefix+'indexed-runtime-established'),null);
+ }finally{gate.release();gate.undo();a.close();}
+});
+
+test('Finalisation : refus CAS après une écriture concurrente pendant le digest', {timeout:8000},async()=>{
+ const {make}=fixture(),a=make(),b=make();await a.initialize();await b.initialize();
+ await a.mutate(tx=>pilotStorage(tx,'/Lingua/').beginExam(id),{checkLegacy:true});
+ const base=await a.snapshot(),gate=delayDigest();let calls=0,staged;
+ const finish=tx=>{calls++;staged=tx;const p=pilotStorage(tx,'/Lingua/');return p.finishExam(id,fill(p,id),{generation:'0'});};
+ const job=a.mutate(finish,{expectedRevision:base.revision,checkLegacy:true,returnData:true});
+ const rejected=assert.rejects(job,/Révision obsolète/);
+ try{
+  await gate.started;assert.throws(()=>staged.getItem(key),/révoqué/);
+  // Cette écriture n'a pas à attendre le digest : aucune transaction d'écriture n'est ouverte.
+  await b.setValue('lingua38appearance','{"color":"blue"}',{checkLegacy:true});
+  gate.release();await rejected;assert.equal(calls,1);
+  const unchanged=await a.snapshot();assert.equal(unchanged.data[key],base.data[key]);assert.equal(unchanged.data.lingua38appearance,'{"color":"blue"}');
+  const final=await a.mutate(finish,{expectedRevision:unchanged.revision,checkLegacy:true,returnData:true});assert(final.result);assert.equal(calls,2);
+  assert(JSON.parse(final.data[key]).earned.includes('official:'+id+':v1'));
+ }finally{gate.release();gate.undo();a.close();b.close();}
+});
+
+test('Restauration : preuve incontestable et source copiée avant attente, CAS sur la révision', {timeout:8000},async()=>{
+ const {raw,make}=fixture(),a=make(),b=make(),source=localStorageDouble(),value=seed(source);
+ await a.initialize();await b.initialize();
+ const incoming={[key]:value},base=await a.snapshot(),gate=delayDigest();
+ const job=a.restore(incoming,{expectedRevision:base.revision,checkLegacy:true}),rejected=assert.rejects(job,/Révision obsolète/);
+ try{await gate.started;incoming[key]='altéré après capture';await b.setValue('lingua38appearance','{"color":"green"}',{checkLegacy:true});gate.release();await rejected;
+  assert.equal((await a.snapshot()).data[key],undefined);assert.equal(await a.readBackup('before-restore'),undefined);
+  assert.equal(raw.getItem(prefix+key),null);
+ }finally{gate.release();gate.undo();a.close();b.close();}
+});

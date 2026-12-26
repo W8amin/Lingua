@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {mkdtempSync,cpSync,rmSync,readFileSync,appendFileSync,mkdirSync} from 'node:fs';
+import {mkdtempSync,cpSync,rmSync,readFileSync,appendFileSync,mkdirSync,readdirSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -15,7 +15,7 @@ try{
  assert.equal(readFileSync(join(root,'SHA256SUMS.txt'),'utf8'),readFileSync(join(second,'SHA256SUMS.txt'),'utf8'));
  assert(readFileSync(join(root,'sw.js'),'utf8').includes("const RELEASE='"+release(root)+"';"));
  // Le shell hors ligne et le manifeste incluent les deux dépendances runtime.
- for(const file of ['src/services/exam-index.generated.js','src/services/exam-metadata.js']){
+ for(const file of ['src/services/exam-index.generated.js','src/services/exam-metadata.js','src/services/exam-chunk-loader.js','src/services/exam-proof-deferred.js','src/services/pedagogy-proof-gate.js',...readdirSync('src/services/exam-chunks').map(name=>'src/services/exam-chunks/'+name)]){
   assert(readFileSync(join(root,'sw.js'),'utf8').includes('"./'+file+'"'));
   assert(readFileSync(join(root,'SHA256SUMS.txt'),'utf8').includes('  '+file+'\n'));
   assert.equal(readFileSync(join(root,file),'utf8'),readFileSync(file,'utf8'));

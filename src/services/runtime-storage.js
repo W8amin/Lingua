@@ -51,13 +51,13 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function notify(){for(const f of listeners){try{f(revision)}catch(e){report(e)}}}
   async function refreshCore(){
     let rev;try{rev=await backend.revision();}catch(e){fail(e);}if(cache&&rev===revision)return false;
-    try{adopt(await backend.snapshot());}catch(e){fail(e);}return true;
+    try{const state=await backend.verifiedSnapshot();backend.assertLegacyUnchanged();adopt(state);}catch(e){fail(e);}return true;
   }
   function initialize(){
     if(initPromise)return initPromise;
     initPromise=enqueue(async()=>{
       if(!lock.supported)throw Error('Mode lecture seule : Web Locks est nécessaire pour protéger la migration.');
-      await lock.run(async()=>{await backend.initialize();adopt(await backend.snapshot());guard();});
+      await lock.run(async()=>{await backend.initialize();adopt(await backend.verifiedSnapshot());guard();});
       return true;
     }).catch(e=>fail(e));return initPromise;
   }
@@ -110,10 +110,11 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function checkpoint(key='manual'){return write(()=>backend.checkpoint(key,{checkLegacy:true}));}
   async function read(key){if(key==='latest'){const data=await snapshotFresh();return {schema,at:new Date().toISOString(),data,revision};}return backend.readBackup(key);}
   function restore(data,{expectedRevision}={}){
+    const captured={...data};
     return write(async()=>{
       if(expectedRevision!==undefined&&expectedRevision!==revision)throw Error('La progression a changé : ouvre de nouveau la restauration.');
-      const normalized=Object.keys(data).length?parseBackup({app:'Lingua',schema,data}):{};
-      await backend.restore(normalized,{expectedRevision:revision,checkLegacy:true});adopt(await backend.snapshot());writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
+      const normalized=Object.keys(captured).length?parseBackup({app:'Lingua',schema,data:captured}):{};
+      await backend.restore(normalized,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot());writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
     });
   }
   // Copie les deux sources en cas de divergence ou de corruption, sans écriture implicite.
