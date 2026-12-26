@@ -110,7 +110,8 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   const protectedRuntime=allKeys&&protectedIndexedPath(path), witness=prefix+'indexed-runtime-established';
   // Le prototype de stockage et la source historique gardent leur contrat synchrone.
   const proofGate=protectedRuntime?createPedagogyProofGate():null;
-  async function verifyData(data){encode(data);if(proofGate)await proofGate(data);}
+  // Valide la lecture sans reconstruire des registres qui ne seront pas écrits.
+  async function verifyData(data){for(const [k,v] of Object.entries(data))if(!allowedKey(k)||!valid(k,v))throw Error('Données pédagogiques invalides : '+k);if(proofGate)await proofGate(data);}
   let invalidated=false;
   let opening, dbConnection;
   function open(allowMissing=false){
@@ -184,9 +185,12 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     for(let i=0;i<3;i++){
       const state=await snapshot();await verifyData(state.data);
       const current=await snapshot();
-      if(current.revision===state.revision&&sameLegacy(current.data,state.data))return state;
+      if(current.revision===state.revision){
+        if(!sameLegacy(current.data,state.data))throw Error('Données modifiées sans changement de révision');
+        if(await revision()===state.revision)return state;
+      }
     }
-    throw Error('Révision obsolète : progression modifiée pendant la vérification');
+    throw Object.assign(Error('Révision obsolète : progression modifiée pendant la vérification'),{code:'LINGUA_STALE_VERIFICATION'});
   }
   // Lecture ciblée : aucun historique d’un autre module n’est chargé.
   async function readModule(module,{includeHistory=true}={}){

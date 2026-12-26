@@ -30,7 +30,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   const prefix=namespace(path), backend=createIndexedPedagogy(raw,idb,path,{allKeys:true}),lock=examLock(manager,prefix);
   let cache=null,pilot=null,pilotDirty=false,revision=0,initPromise,blocked=null,pending=0,writePending=0,tail=Promise.resolve();
   const listeners=new Set(),pendingValues=new Map(),writeBaseline=new Map();
-  let channel;
+  let channel,broadcastDirty=false,broadcastJob=null,closed=false;
   try{channel=channelFactory?.('lingua-active-'+prefix);}catch{/* Le rafraîchissement au focus reste disponible. */}
   // La file locale préserve l'ordre des interactions et IndexedDB sérialise les autres onglets.
   function enqueue(fn){pending++;const job=tail.then(fn);tail=job.catch(()=>{}).finally(()=>{pending--;});return job;}
@@ -51,13 +51,16 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function notify(){for(const f of listeners){try{f(revision)}catch(e){report(e)}}}
   async function refreshCore(){
     let rev;try{rev=await backend.revision();}catch(e){fail(e);}if(cache&&rev===revision)return false;
-    try{const state=await backend.verifiedSnapshot();backend.assertLegacyUnchanged();adopt(state);}catch(e){fail(e);}return true;
+    try{const state=await backend.verifiedSnapshot();backend.assertLegacyUnchanged();adopt(state,{trusted:true});}catch(e){
+      // Une révision concurrente ne signifie pas une corruption : le prochain rafraîchissement peut réussir.
+      if(e.code==='LINGUA_STALE_VERIFICATION')throw e;fail(e);
+    }return true;
   }
   function initialize(){
     if(initPromise)return initPromise;
     initPromise=enqueue(async()=>{
       if(!lock.supported)throw Error('Mode lecture seule : Web Locks est nécessaire pour protéger la migration.');
-      await lock.run(async()=>{await backend.initialize();adopt(await backend.verifiedSnapshot());guard();});
+      await lock.run(async()=>{await backend.initialize();adopt(await backend.verifiedSnapshot(),{trusted:true});guard();});
       return true;
     }).catch(e=>fail(e));return initPromise;
   }
@@ -102,11 +105,26 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   }
   // Une lecture de progression expose uniquement les données déjà validées en mémoire.
   function readPilot(){usable();return pilot;}
-  function refresh(){return enqueue(async()=>{guard();const changed=await refreshCore();if(changed)notify();return changed;}).catch(e=>{report(e);throw e});}
-  if(channel)channel.onmessage=()=>{refresh().catch(()=>{});};
+  // Les lectures vérifiées partagent le verrou des écritures, sans le reprendre dans write().
+  function refresh(){return enqueue(()=>lock.run(async()=>{guard();const changed=await refreshCore();if(changed)notify();return changed;})).catch(e=>{if(blocked)notify();report(e);throw e});}
+  // Regroupe les notifications d'une rafale de réponses ; conserve la dernière révision à lire.
+  if(channel)channel.onmessage=()=>{
+    if(closed||blocked)return;
+    broadcastDirty=true;if(broadcastJob)return;
+    broadcastJob=(async()=>{
+      while(broadcastDirty&&!closed&&!blocked){
+        broadcastDirty=false;
+        try{await refresh();}catch(e){
+          // Une seule nouvelle tentative en cas de contention hors verrou ou attente expirée.
+          if(!closed&&!blocked&&(e.code==='LINGUA_STALE_VERIFICATION'||e.name==='AbortError'))
+            try{await refresh();}catch{/* Un prochain événement ou focus relancera la lecture. */}
+        }
+      }
+    })().finally(()=>{broadcastJob=null;});
+  };
   function subscribe(fn){listeners.add(fn);return ()=>listeners.delete(fn);}
   function snapshotCached(){return Object.fromEntries(keys().map(k=>[k,readCache(k)]));}
-  function snapshotFresh(){return enqueue(async()=>{guard();const changed=await refreshCore();if(changed)notify();return snapshotCached();});}
+  function snapshotFresh(){return enqueue(()=>lock.run(async()=>{guard();const changed=await refreshCore();if(changed)notify();return snapshotCached();}));}
   function checkpoint(key='manual'){return write(()=>backend.checkpoint(key,{checkLegacy:true}));}
   async function read(key){if(key==='latest'){const data=await snapshotFresh();return {schema,at:new Date().toISOString(),data,revision};}return backend.readBackup(key);}
   function restore(data,{expectedRevision}={}){
@@ -114,7 +132,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
     return write(async()=>{
       if(expectedRevision!==undefined&&expectedRevision!==revision)throw Error('La progression a changé : ouvre de nouveau la restauration.');
       const normalized=Object.keys(captured).length?parseBackup({app:'Lingua',schema,data:captured}):{};
-      await backend.restore(normalized,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot());writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
+      await backend.restore(normalized,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot(),{trusted:true});writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
     });
   }
   // Copie les deux sources en cas de divergence ou de corruption, sans écriture implicite.
@@ -146,7 +164,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
       blocked=Error('Sauvegarde externe enregistrée : recharge Língua.');publish();return true;
     })).finally(()=>{writePending--;});
   }
-  function close(){channel?.close();backend.close();listeners.clear();}
+  function close(){closed=true;channel?.close();backend.close();listeners.clear();}
   return {indexed:true,lockSupported:lock.supported,initialize,keys,getItem,readPilot,get revision(){return revision},get blocked(){return blocked},
     setItem(){throw Error('Utilise une sauvegarde asynchrone')},removeItem(){throw Error('Suppression directe interdite')},setItemAsync,savePractice,saveExamDraft,recordReview,withPilotWrite,refresh,subscribe,snapshotCached,snapshotFresh,checkpoint,read,restore,reset:options=>restore({},options),
     pending:()=>writePending,emergencyCopies,rawDiagnostic:()=>backend.rawDiagnostic(),previewReconciliation,reconcile,previewExternalRecovery,recoverExternal,lastReconciliation:()=>backend.lastReconciliation(),readModule:(m,options)=>backend.readModule(m,options),close};

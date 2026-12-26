@@ -1,6 +1,7 @@
 // Double de test déterministe : sérialisation, copie transactionnelle, abort et panne injectée.
 // Ne prétend pas reproduire le cycle de vie ou les quotas d'IndexedDB des navigateurs.
-export function idbDouble(){
+// Le crochet de lecture simule les révisions externes sans toucher aux données persistées.
+export function idbDouble({transformRead=(value)=>value}={}){
  const databases=new Map();let injectFailure=false;
  const reads={point:0,bulk:0};
  const api={reads,failNextWrite(){injectFailure=true;},open(name){
@@ -11,7 +12,7 @@ export function idbDouble(){
    r.result={close(){},createObjectStore(k){db.stores.set(k,new Map());},transaction(names,mode){
     let staged,active=false,aborted=false,finished=false,pending=0,release;const queued=[];
     const tx={error:null,abort(){if(finished||aborted)throw Error('Transaction inactive');aborted=true;if(active)finish(false)},objectStore(k){return{
-     get:key=>req(()=>{reads.point++;return structuredClone(staged.get(k).get(key));}),getAllKeys:()=>req(()=>{reads.bulk++;return [...staged.get(k).keys()]}),getAll:()=>req(()=>{reads.bulk++;return structuredClone([...staged.get(k).values()]);}),count:()=>req(()=>staged.get(k).size),
+     get:key=>req(()=>{reads.point++;return transformRead(structuredClone(staged.get(k).get(key)),{store:k,key,names,mode});}),getAllKeys:()=>req(()=>{reads.bulk++;return [...staged.get(k).keys()]}),getAll:()=>req(()=>{reads.bulk++;return structuredClone([...staged.get(k).values()]);}),count:()=>req(()=>staged.get(k).size),
      put:(v,key)=>req(()=>{if(mode!=='readwrite')throw Error('Lecture seule');if(injectFailure){injectFailure=false;throw Error('Quota simulé');}staged.get(k).set(key,structuredClone(v));}),
      delete:key=>req(()=>{if(mode!=='readwrite')throw Error('Lecture seule');staged.get(k).delete(key);})
     }}};

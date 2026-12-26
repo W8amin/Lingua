@@ -21,10 +21,11 @@ export function createDeferredProofVerifier(){
   if(!examMetadata(id)||typeof serialized!=='string')return 'invalid';
   let r;try{r=JSON.parse(serialized);if(!validShape(r))return 'invalid';}catch{return 'invalid';}
   if(r.snapshot===undefined)return 'informational';
-  const key=JSON.stringify([id,r]);if(cache.has(key))return cache.get(key);
+  // La date a déjà été contrôlée ; seule la correction exacte détermine le rejeu.
+  const {at,...correction}=r;const key=JSON.stringify([id,correction]);if(cache.has(key))return cache.get(key);
   let module;try{module=await load(id);}catch{return 'unavailable';}
   let status;try{status=replay(module,r)?(r.passed?'verified':'failed'):'invalid';}catch{return 'invalid';}
-  // Cache borné par contenu exact, uniquement après chargement réussi.
+  // Cache borné par correction exacte, uniquement après chargement réussi.
   if(cache.size>=128)cache.delete(cache.keys().next().value);cache.set(key,status);return status;
  };
 }

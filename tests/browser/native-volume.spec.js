@@ -21,6 +21,7 @@ test('IndexedDB natif : volume, persistance et restauration',async({page})=>{
  }finally{db.close();}
  });
  expect(result.remaining).toBe(0);expect(result.intact).toBe(true);console.log(JSON.stringify(result));
- await page.reload();await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ const reloadStart=Date.now();await page.reload();await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ console.log(JSON.stringify({reloadReadyMs:Date.now()-reloadStart}));
  const persisted=await page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return (await db.readModule('pt-BR-A1-1')).answers['["pt-BR-A1-1","practice","volume"]'];}finally{db.close();}});expect(persisted).toBe('olá');
 });

@@ -73,3 +73,70 @@ test('Restauration : preuve incontestable et source copiée avant attente, CAS s
   assert.equal(raw.getItem(prefix+key),null);
  }finally{gate.release();gate.undo();a.close();b.close();}
 });
+
+// Les lectures d'un autre onglet et les écritures utilisent un même verrou exclusif.
+test('Rafraîchissement : une écriture attend le digest, puis le dernier état est publié', {timeout:8000},async()=>{
+ const {raw,db}=fixture();let tail=Promise.resolve(),held=0,requested=0;
+ const manager={request(name,opts,fn){requested++;const next=tail.then(async()=>{held++;try{return await fn({name});}finally{held--;}});tail=next.catch(()=>{});return next;}};
+ const a=createRuntimeStorage(raw,db,path,manager),b=createRuntimeStorage(raw,db,path,manager);
+ await a.initialize();await b.initialize();
+ assert(await a.withPilotWrite(tx=>pilotStorage(tx,'/Lingua/').beginExam(id)));
+ await b.refresh();assert.equal(b.readPilot().answers[JSON.stringify(['global','exam-session','active'])],id);
+ assert(await a.withPilotWrite(tx=>{const p=pilotStorage(tx,'/Lingua/');return p.finishExam(id,fill(p,id),{generation:'0'});}));
+ const gate=delayDigest(),notifications=[];
+ b.subscribe(rev=>notifications.push(rev));
+ const refresh=b.refresh();let writing;
+ try{
+  await gate.started;assert.equal(held,1,'la lecture vérifiée doit posséder le verrou');
+  const before=a.revision,requests=requested;
+  writing=a.setItemAsync('lingua38appearance','{"color":"blue"}');
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(requested,requests+1);assert.equal(a.revision,before);
+  assert.equal(held,1,'l’écriture ne peut pas commencer pendant le digest');
+  gate.release();assert(await refresh);assert(await writing);
+  assert.equal(b.readPilot().answers[JSON.stringify(['global','exam-session','active'])],undefined);
+  assert(b.readPilot().earned.includes('official:'+id+':v1'));
+  await b.refresh();assert.equal(b.getItem('lingua38appearance'),'{"color":"blue"}');
+  assert.equal(b.blocked,null);assert.equal(notifications.at(-1),a.revision);
+ }finally{gate.release();gate.undo();await Promise.allSettled([refresh,writing]);a.close();b.close();}
+});
+
+test('Notifications groupées : la dernière révision est lue, sans file de 40 lectures', {timeout:8000},async()=>{
+ const {raw,db}=fixture();let tail=Promise.resolve(),requests=0;
+ const manager={request(name,opts,fn){requests++;const next=tail.then(()=>fn({name}));tail=next.catch(()=>{});return next;}};
+ const channel={close(){}},a=createRuntimeStorage(raw,db,path,manager),b=createRuntimeStorage(raw,db,path,manager,{channelFactory:()=>channel});
+ try{
+  await a.initialize();await b.initialize();
+  await a.savePractice(id,'practice','burst','premier');
+  const before=requests;
+  for(let i=0;i<40;i++)channel.onmessage();
+  // Attend que les deux lecteurs groupés aient quitté la file de verrous.
+  await new Promise(resolve=>setImmediate(resolve));await tail;
+  await new Promise(resolve=>setImmediate(resolve));await tail;
+  assert.equal(b.readPilot().answers[JSON.stringify([id,'practice','burst'])],'premier');
+  assert(requests-before<=2,'les messages ne doivent pas créer une lecture chacun');
+  await a.savePractice(id,'practice','burst','dernier');channel.onmessage();
+  await new Promise(resolve=>setImmediate(resolve));await tail;
+  assert.equal(b.readPilot().answers[JSON.stringify([id,'practice','burst'])],'dernier');
+  assert.equal(b.blocked,null);
+ }finally{a.close();b.close();}
+});
+
+test('Révisions concurrentes répétées : le cache reste intact et peut reprendre', {timeout:8000},async()=>{
+ const raw=localStorageDouble();let conflict=false,reads=0;
+ // Simule un écrivain hors verrou qui change la révision entre les deux lectures de chaque essai.
+ const db=idbDouble({transformRead(value,{store,key,names,mode}){
+  if(conflict&&mode==='readonly'&&names.includes('records')&&store==='meta'&&key==='state'&&++reads%2===0)
+    return {...value,revision:value.revision+1};
+  return value;
+ }});
+ const a=createRuntimeStorage(raw,db,path,lock),b=createRuntimeStorage(raw,db,path,lock);
+ try{
+  await a.initialize();await b.initialize();
+  const before=b.revision,cached=b.snapshotCached();await a.savePractice(id,'practice','conflit','réponse');
+  conflict=true;await assert.rejects(b.refresh(),/Révision obsolète/);assert.equal(reads,6);
+  assert.equal(b.blocked,null);assert.equal(b.revision,before);assert.deepEqual(b.snapshotCached(),cached);
+  conflict=false;assert(await b.refresh());assert.equal(b.revision,a.revision);
+  assert.equal(b.readPilot().answers[JSON.stringify([id,'practice','conflit'])],'réponse');
+ }finally{a.close();b.close();}
+});
