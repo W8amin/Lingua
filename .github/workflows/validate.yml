@@ -1,7 +1,7 @@
 name: Validation
 on: [push, pull_request]
 # B.8 : retour à deux workers après trois mesures du workflow B.7.
-# Revenir à '1' ici suffit pour désactiver la parallélisation en CI.
+# C.3.B : la variable pilote les suites natives ; les lots Browser sont épinglés à deux workers.
 env:
   LINGUA_CI_WORKERS: '2'
 jobs:
@@ -17,10 +17,14 @@ jobs:
       - run: npm run test:volume
       - run: node tests/server-isolation.mjs
       - run: node tests/worker-server-isolation.mjs
-  browser:
-    # C.3.A : exécution indépendante de checks, sans modifier la recette finale.
+  browser-shard:
+    # C.3.B : trois runners indépendants, deux workers chacun ; aucun filtre manuel.
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,15 +32,54 @@ jobs:
           node-version: 24
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
-      - run: npm run test:browser -- --workers="$LINGUA_CI_WORKERS"
-      - uses: actions/upload-artifact@v4
+      - name: Exécuter le lot Browser pondéré
+        run: node scripts/ci-browser-shards.mjs run ${{ matrix.shard }} "$RUNNER_TEMP/lingua-browser-shard"
+      - name: Exporter les preuves et traces du lot
+        uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: playwright-report
+          name: browser-shard-${{ matrix.shard }}-attempt-${{ github.run_attempt }}
           path: |
-            playwright-report/
-            test-results/
+            ${{ runner.temp }}/lingua-browser-shard/report.json
+            ${{ runner.temp }}/lingua-browser-shard/report-${{ matrix.shard }}.zip
+            ${{ runner.temp }}/lingua-browser-shard/provenance.json
           if-no-files-found: warn
+          retention-days: 7
+
+  browser:
+    # Nom historique requis par la publication. Le besoin matrice impose trois lots verts.
+    needs: browser-shard
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Vérifier les contrôles d'agrégation
+        run: node --test tests/ci-browser-shards.test.mjs
+      - name: Télécharger les preuves de cette tentative
+        uses: actions/download-artifact@v4
+        with:
+          pattern: browser-shard-*-attempt-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/lingua-browser-input
+          merge-multiple: false
+      - name: Vérifier la couverture complète et la provenance
+        run: node scripts/ci-browser-shards.mjs prepare "$RUNNER_TEMP/lingua-browser-input" "$RUNNER_TEMP/lingua-browser-merge"
+      - name: Fusionner les rapports Playwright
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: ${{ runner.temp }}/lingua-browser-merge/merged.json
+          PLAYWRIGHT_HTML_OPEN: never
+        run: npx playwright merge-reports --reporter=html,json "$RUNNER_TEMP/lingua-browser-merge/blobs"
+      - name: Vérifier la couverture du rapport fusionné
+        run: node scripts/ci-browser-shards.mjs finalize "$RUNNER_TEMP/lingua-browser-merge" "$RUNNER_TEMP/lingua-browser-merge/merged.json" playwright-report
+      - name: Exporter le rapport Browser unifié
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          if-no-files-found: error
           retention-days: 7
   storage-cross-browser:
     # C.3.A : les trois moteurs démarrent sans attendre checks.
