@@ -25,7 +25,13 @@ try{
  const coldReadyMs=await timed(async()=>{await page.goto(server.origin+'/Lingua-dev/',{waitUntil:'domcontentloaded'});await ready();await page.locator('#runtime-ready').waitFor({state:'attached'});});const cold=await resources();
  const warmReadyMs=await timed(async()=>{await page.reload({waitUntil:'domcontentloaded'});await ready();await page.locator('#runtime-ready').waitFor({state:'attached'});});const warm=await resources();
  const visit=async(name,selector)=>timed(async()=>{await nav.getByRole('button',{name,exact:true}).click();await page.locator(selector).waitFor({state:'visible'});});
- const courseMs=await visit('Formation','#map25 svg');const characterMs=await visit('Personnage','#collection');const animationsMs=await visit('Animations','#lab');await page.locator('#view canvas').waitFor({state:'visible'});
+ const courseMs=await visit('Formation','#map25 svg');
+ // Le panneau peut s'afficher avant le moteur D.2.B : distinguer accès et rendu complet.
+ const characterStart=performance.now();const characterMs=await visit('Personnage','#collection');
+ await page.locator('#view canvas').waitFor({state:'visible',timeout:45000});
+ await page.locator('#collectionGrid img[src^="data:image/png"]').first().waitFor({state:'visible',timeout:45000});
+ const characterRenderReadyMs=performance.now()-characterStart;
+ const animationsMs=await visit('Animations','#lab');
  const cdp=await context.newCDPSession(page);await cdp.send('Performance.enable');const get=async()=>Object.fromEntries((await cdp.send('Performance.getMetrics')).metrics.map(x=>[x.name,x.value]));
  const before=await get();const idleFrames=await page.evaluate(()=>new Promise(resolve=>{let count=0;const start=performance.now();function frame(now){count++;if(now-start>=2000)resolve(count);else requestAnimationFrame(frame);}requestAnimationFrame(frame);}));const after=await get();
  const idleTaskMs=(after.TaskDuration-before.TaskDuration)*1000;
@@ -33,7 +39,7 @@ try{
  // Mesure le vrai adaptateur IndexedDB, sur une réponse fictive, avec vérification de lecture.
  const storage=await page.evaluate(async()=>{const {getPageStorage}=await import('/Lingua-dev/src/services/page-storage.js');const store=getPageStorage();await store.initialize();if(!store.indexed)throw Error('IndexedDB non actif');let t=performance.now();await store.savePractice('pt-BR-A1-1','practice','d1-fixture','benchmark');const indexedWriteMs=performance.now()-t;t=performance.now();const data=await store.readModule('pt-BR-A1-1',{includeHistory:false});const indexedReadMs=performance.now()-t;if(data.answers[JSON.stringify(['pt-BR-A1-1','practice','d1-fixture'])]!=='benchmark')throw Error('Lecture IndexedDB incohérente');return {indexedWriteMs,indexedReadMs};});
  if(errors.length)throw Error('Erreurs JavaScript : '+errors.join('; '));
- rows.push({profile,iteration,coldReadyMs,warmReadyMs,courseMs,characterMs,animationsMs,lessonReadyMs,idleTaskMs,idleFrames,...storage,coldTransferBytes:cold.transferBytes,warmTransferBytes:warm.transferBytes,cold,warm,heapBytes:after.JSHeapUsedSize??null});
+ rows.push({profile,iteration,coldReadyMs,warmReadyMs,courseMs,characterMs,characterRenderReadyMs,animationsMs,lessonReadyMs,idleTaskMs,idleFrames,...storage,coldTransferBytes:cold.transferBytes,warmTransferBytes:warm.transferBytes,cold,warm,heapBytes:after.JSHeapUsedSize??null});
  console.log(profile,iteration,'OK');
  }finally{await context.close();}
  }

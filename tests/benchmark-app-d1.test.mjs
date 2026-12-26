@@ -1,5 +1,5 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';import {summarize} from '../scripts/benchmark-app-d1-summary.mjs';
-const metrics=['coldReadyMs','warmReadyMs','lessonReadyMs','courseMs','characterMs','animationsMs','idleTaskMs','idleFrames','indexedWriteMs','indexedReadMs','coldTransferBytes','warmTransferBytes'];
+const metrics=['coldReadyMs','warmReadyMs','lessonReadyMs','courseMs','characterMs','characterRenderReadyMs','animationsMs','idleTaskMs','idleFrames','indexedWriteMs','indexedReadMs','coldTransferBytes','warmTransferBytes'];
 const rows=()=>['desktop','mobile'].flatMap(profile=>Array.from({length:5},(_,i)=>({profile,iteration:i+1,...Object.fromEntries(metrics.map(m=>[m,i+1]))})));
 test('médiane et bornes',()=>assert.deepEqual(summarize(rows()).desktop.coldReadyMs,{min:1,median:3,max:5}));
 test('mesure manquante',()=>assert.throws(()=>summarize(rows().slice(1))));

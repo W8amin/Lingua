@@ -1,6 +1,6 @@
 // Agrège uniquement des mesures complètes et finies ; aucune valeur manquante n'est remplacée par zéro.
 export function summarize(rows, repetitions=5){
- const profiles=['desktop','mobile']; const metrics=['coldReadyMs','warmReadyMs','lessonReadyMs','courseMs','characterMs','animationsMs','idleTaskMs','idleFrames','indexedWriteMs','indexedReadMs','coldTransferBytes','warmTransferBytes'];
+ const profiles=['desktop','mobile']; const metrics=['coldReadyMs','warmReadyMs','lessonReadyMs','courseMs','characterMs','characterRenderReadyMs','animationsMs','idleTaskMs','idleFrames','indexedWriteMs','indexedReadMs','coldTransferBytes','warmTransferBytes'];
  if(rows.length!==profiles.length*repetitions)throw Error('Nombre de mesures incorrect');
  return Object.fromEntries(profiles.map(profile=>{
  const group=rows.filter(r=>r.profile===profile);
