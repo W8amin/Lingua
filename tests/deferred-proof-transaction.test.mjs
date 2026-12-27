@@ -6,6 +6,10 @@ import {pilotStorage} from '../src/services/pilot-storage.js';
 import {idbDouble} from './idb-double.js';
 import {localStorageDouble} from './local-storage-double.js';
 import {fill} from './official-fixture.js';
+import {createPedagogyProofGate} from '../src/services/pedagogy-proof-gate.js';
+import {createStorageValidator} from '../src/services/storage-validation.js';
+import {valid,parseBackup} from '../src/services/storage.js';
+import {readFileSync} from 'node:fs';
 
 const path='/Lingua-dev/',prefix='lingua-dev:',id='pt-BR-A1-1',key='lingua-pilot-v1';
 const lock={request:async(n,o,fn)=>fn({name:n})};
@@ -219,4 +223,60 @@ test('Réconciliation : conserver IndexedDB archive la source historique même s
   const archives=await a.lastReconciliation();assert.equal(archives.historical.data[key],original);
   assert.equal((await a.verifiedSnapshot()).data[key],undefined);assert.equal(raw.getItem(prefix+key),original);
  }finally{undo();a.close();}
+});
+
+
+test('Validateur commun : aucune banque ni façade historique dans les imports du gate',()=>{
+ for(const file of ['storage-validation.js','pedagogy-proof-gate.js']){
+  const code=readFileSync('src/services/'+file,'utf8');
+  assert(!/from\s+['"][^'"]*(?:exam-reference-legacy|official-exams|cumulative-exams|\/storage)\.js['"]/.test(code));
+ }
+ assert.throws(()=>createStorageValidator(),/Vérificateur/);
+ const source=localStorageDouble(),value=seed(source);
+ assert(valid(key,value));
+ assert.equal(createStorageValidator(()=>false).valid(key,value),false);
+ assert.equal(createStorageValidator(()=> 'verified').valid(key,value),false);
+});
+
+test('Normalisation différée : parité historique, refus des preuves altérées et dates invalides',async()=>{
+ const source=localStorageDouble(),value=seed(source),gate=createPedagogyProofGate();
+ const state=JSON.parse(value);delete state.successProofs;
+ const legacy={[key]:JSON.stringify(state)};
+ assert.deepEqual(await gate.normalize(legacy),parseBackup({app:'Lingua',schema:3,data:legacy}));
+ for(const change of [
+  x=>{x.successProofs[id].snapshot[0].response='falsifié';},
+  x=>{x.successProofs[id].at='date invalide';},
+  x=>{x.earned.push('official:en-A1-4:v1');x.successProofs['en-A1-4']=x.successProofs[id];}
+ ]){
+  const bad=JSON.parse(value);change(bad);
+  const data={[key]:JSON.stringify(bad)};assert(!valid(key,data[key]));
+  await assert.rejects(gate(data));
+  await assert.rejects(gate.normalize(data));
+ }
+ // Les récompenses historiques non prouvées restent archivées, pas actives.
+ const orphan={[key]:JSON.stringify({schema:1,answers:{},earned:['official:'+id+':v1']})};
+ assert.deepEqual(await gate.normalize(orphan),parseBackup({app:'Lingua',schema:3,data:orphan}));
+});
+
+test('Sauvegarde manuelle : preuve indisponible ne crée pas de copie et reprise possible',async()=>{
+ const {raw,make}=fixture();seed(raw);const a=make();await a.initialize();a.close();
+ const b=make(),undo=cryptoOverride(()=>Promise.reject(Error('indisponible')));
+ try{
+  await assert.rejects(b.checkpoint('manual'),/Référentiel.*indisponible/);
+  assert.equal(await b.readBackup('manual'),undefined);
+ }finally{undo();}
+ const before=await b.snapshot();assert.equal(await b.checkpoint('manual'),before.revision);
+ assert.deepEqual((await b.readBackup('manual')).data,before.data);b.close();
+});
+
+test('Sauvegarde manuelle : révision concurrente pendant digest, aucun instantané obsolète', {timeout:8000},async()=>{
+ const {raw,make}=fixture();seed(raw);const a=make();await a.initialize();a.close();
+ const b=make(),c=make(),gate=delayDigest();
+ const job=b.checkpoint('manual');
+ try{
+  await gate.started;await c.setValue('lingua38appearance','{"color":"blue"}');gate.release();
+  // verifiedSnapshot peut relire la révision récente, mais n'archive jamais l'ancienne.
+  await job;const saved=await b.readBackup('manual'),current=await b.snapshot();
+  assert.equal(saved.revision,current.revision);assert.deepEqual(saved.data,current.data);
+ }finally{gate.release();gate.undo();b.close();c.close();}
 });

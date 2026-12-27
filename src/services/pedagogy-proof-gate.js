@@ -1,24 +1,31 @@
 import {createDeferredProofVerifier} from './exam-proof-deferred.js';
-import {answerKey} from './storage.js';
+import {createStorageValidator} from './storage-validation.js';
 
-// Contrôle supplémentaire, après la validation globale synchrone. Ne modifie ni état ni droits.
+// Le contrôle structurel collecte les corrections ; aucun état n'est accepté avant leur rejeu.
+// La capture contient uniquement des chaînes immuables, le collecteur reste privé à chaque appel.
 export function createPedagogyProofGate(){
  const verify=createDeferredProofVerifier();
- async function requireStatus(id,row,permanent=false){
-  const status=await verify(id,JSON.stringify(row));
-  if(status==='unavailable')throw Error('Référentiel d’examen indisponible : réessaie sans modifier la sauvegarde.');
-  const expected=permanent?'verified':row.snapshot===undefined?'informational':row.passed?'verified':'failed';
-  if(status!==expected)throw Error('Preuve d’examen invalide : '+id);
- }
- return async function verifyData(data){
-  const raw=data['lingua-pilot-v1'];
-  if(raw===undefined)return;
-  // Capture les chaînes avant toute attente ; les preuves permanentes exigent une réussite rejouée.
-  const state=JSON.parse(raw);
-  for(const [key,value] of Object.entries(state.answers)){
-   const [id,kind]=answerKey(key);
-   if(kind==='history')for(const row of JSON.parse(value))await requireStatus(id,row);
+ async function verifyData(data){
+  const entries=Object.entries(data),pending=[];
+  const validator=createStorageValidator((id,row)=>{
+   pending.push({id,serialized:JSON.stringify(row),expected:row.passed?'verified':'failed'});
+   return true;
+  });
+  for(const [key,value] of entries)if(!validator.valid(key,value))throw Error('Données pédagogiques invalides : '+key);
+  // Les notes sans instantané ont été contrôlées par les règles communes ; elles ne sont jamais des preuves.
+  for(const {id,serialized,expected} of pending){
+   const status=await verify(id,serialized);
+   if(status==='unavailable')throw Error('Référentiel d’examen indisponible : réessaie sans modifier la sauvegarde.');
+   if(status!==expected)throw Error('Preuve d’examen invalide : '+id);
   }
-  for(const [id,row] of Object.entries(state.successProofs||{}))await requireStatus(id,row,true);
- };
+ }
+ // Une migration reste provisoire jusqu'au contrôle complet des preuves de sa sortie.
+ async function normalize(data){
+  const captured={...data};
+  if(!Object.keys(captured).length)return {};
+  const provisional=createStorageValidator(()=>true).parseBackup({app:'Lingua',schema:3,data:captured});
+  await verifyData(provisional);
+  return provisional;
+ }
+ return Object.assign(verifyData,{normalize});
 }

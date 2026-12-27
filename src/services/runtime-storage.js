@@ -1,4 +1,4 @@
-import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,parseBackup,schema,snapshot,valid} from './storage.js';
+import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,schema,snapshot,valid} from './storage.js';
 import {createIndexedPedagogy} from './indexed-pedagogy.js';
 import {examLock} from './exam-lock.js';
 import {reviewStorage} from './review.js';
@@ -131,8 +131,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
     const captured={...data};
     return write(async()=>{
       if(expectedRevision!==undefined&&expectedRevision!==revision)throw Error('La progression a changé : ouvre de nouveau la restauration.');
-      const normalized=Object.keys(captured).length?parseBackup({app:'Lingua',schema,data:captured}):{};
-      await backend.restore(normalized,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot(),{trusted:true});writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
+      await backend.restore(captured,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot(),{trusted:true});writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
     });
   }
   // Copie les deux sources en cas de divergence ou de corruption, sans écriture implicite.
