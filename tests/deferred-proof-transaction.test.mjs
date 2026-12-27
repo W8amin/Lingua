@@ -140,3 +140,83 @@ test('Révisions concurrentes répétées : le cache reste intact et peut repren
   assert.equal(b.readPilot().answers[JSON.stringify([id,'practice','conflit'])],'réponse');
  }finally{a.close();b.close();}
 });
+
+// Les voies de récupération exigent aussi les fragments, avant le premier commit.
+test('Réconciliation : fragment historique indisponible, choix historique refusé et archive préservée',async()=>{
+ const {raw,make}=fixture(),a=make();await a.initialize();
+ const original=seed(raw),before=await a.snapshot();
+ const undo=cryptoOverride(()=>Promise.reject(Error('indisponible')));
+ try{
+  const preview=await a.previewReconciliation();
+  assert.match(preview.historicalProblem,/Référentiel.*indisponible/);
+  await assert.rejects(a.reconcile('historical',preview),/Référentiel.*indisponible/);
+  assert.deepEqual(await a.snapshot(),before);assert.equal(await a.lastReconciliation(),null);
+  assert.equal(raw.getItem(prefix+key),original);
+ }finally{undo();}
+ const preview=await a.previewReconciliation();assert.equal(preview.historicalProblem,null);
+ await a.reconcile('historical',preview);
+ const state=JSON.parse((await a.verifiedSnapshot()).data[key]);
+ assert(state.earned.includes('official:'+id+':v1'));assert.equal(raw.getItem(prefix+key),original);
+ a.close();
+});
+
+test('Réconciliation : changement de source pendant le digest, aucun commit ni archive', {timeout:8000},async()=>{
+ const {raw,make}=fixture(),a=make();await a.initialize();seed(raw);
+ const preview=await a.previewReconciliation(),before=await a.snapshot();a.close();
+ const b=make(),gate=delayDigest();
+ const job=b.reconcile('historical',preview),rejected=assert.rejects(job,/Source historique modifiée/);
+ try{await gate.started;raw.setItem(prefix+'lingua23completed','4');gate.release();await rejected;
+  assert.deepEqual(await b.snapshot(),before);assert.equal(await b.lastReconciliation(),null);
+ }finally{gate.release();gate.undo();b.close();}
+});
+
+test('Récupération externe : fragment indisponible, aucun registre créé, reprise possible',async()=>{
+ const {raw,make}=fixture(),source=localStorageDouble(),value=seed(source),a=make();
+ raw.setItem(prefix+'indexed-runtime-established','1');
+ const backup={app:'Lingua',schema:3,data:{[key]:value}},undo=cryptoOverride(()=>Promise.reject(Error('indisponible')));
+ try{
+  await assert.rejects(a.previewExternalRecovery(backup),/Référentiel.*indisponible/);
+  await assert.rejects(a.recoverExternal({data:backup.data,historical:{}}),/Référentiel.*indisponible/);
+  assert.equal(raw.getItem(prefix+key),null);
+  await assert.rejects(a.snapshot(),/disparue/);
+ }finally{undo();a.close();}
+ const b=make(),preview=await b.previewExternalRecovery(backup);
+ assert.equal(await b.recoverExternal(preview),1);
+ assert(JSON.parse((await b.verifiedSnapshot()).data[key]).earned.includes('official:'+id+':v1'));
+ assert.equal((await b.readBackup('external-recovery')).data[key],value);
+ b.close();
+});
+
+test('Récupération externe : source brute modifiée pendant le digest, aucune création', {timeout:8000},async()=>{
+ const {raw,make}=fixture(),source=localStorageDouble(),value=seed(source),a=make();
+ raw.setItem(prefix+'indexed-runtime-established','1');
+ const preview=await a.previewExternalRecovery({app:'Lingua',schema:3,data:{[key]:value}});a.close();
+ const b=make(),gate=delayDigest();
+ const job=b.recoverExternal(preview),rejected=assert.rejects(job,/Source historique modifiée/);
+ try{await gate.started;raw.setItem(prefix+'lingua23completed','3');gate.release();await rejected;
+  await assert.rejects(b.snapshot(),/disparue/);assert.equal(raw.getItem(prefix+key),null);
+ }finally{gate.release();gate.undo();b.close();}
+});
+
+test('Réconciliation : une révision concurrente pendant le digest ne peut pas être remplacée', {timeout:8000},async()=>{
+ const {raw,make}=fixture(),a=make();await a.initialize();seed(raw);
+ const preview=await a.previewReconciliation();a.close();
+ const b=make(),c=make(),gate=delayDigest();
+ const job=b.reconcile('historical',preview),rejected=assert.rejects(job,/Révision obsolète/);
+ try{await gate.started;
+  await c.setValue('lingua38appearance','{"color":"green"}');
+  gate.release();await rejected;
+  const state=await b.snapshot();assert.equal(state.data.lingua38appearance,'{"color":"green"}');
+  assert.equal(state.data[key],undefined);assert.equal(await b.lastReconciliation(),null);
+ }finally{gate.release();gate.undo();b.close();c.close();}
+});
+
+test('Réconciliation : conserver IndexedDB archive la source historique même si son fragment manque',async()=>{
+ const {raw,make}=fixture(),a=make();await a.initialize();const original=seed(raw),undo=cryptoOverride(()=>Promise.reject(Error('indisponible')));
+ try{
+  const preview=await a.previewReconciliation();assert(preview.historicalProblem);
+  await a.reconcile('indexed',preview);
+  const archives=await a.lastReconciliation();assert.equal(archives.historical.data[key],original);
+  assert.equal((await a.verifiedSnapshot()).data[key],undefined);assert.equal(raw.getItem(prefix+key),original);
+ }finally{undo();a.close();}
+});

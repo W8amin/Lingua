@@ -1,4 +1,6 @@
 import {test,expect} from './isolated-test.js';
+import {pilotStorage} from '../../src/services/pilot-storage.js';
+import {fill} from '../official-fixture.js';
 const path='/Lingua-dev/',dbName='lingua-active-dev';
 async function ready(page){await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');}
 async function backup(page){return page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return {app:'Lingua',schema:3,data:(await db.snapshot()).data};}finally{db.close();}});}
@@ -54,4 +56,20 @@ test('develop récupération externe : base non vide jamais remplacée',async({p
  await expect(p.getByText(/IndexedDB non vide/)).toBeVisible();
  const diagnostic=await p.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return await db.rawDiagnostic();}finally{db.close();}});
  expect(JSON.stringify(diagnostic.stores.records)).toContain('à protéger');expect(diagnostic.stores.meta).toEqual([]);expect(diagnostic.stores.backups.some(([k])=>k==='external-recovery')).toBe(false);
+});
+
+// Une preuve réelle doit passer le digest avant que la restauration soit proposée.
+test('develop récupération externe : fragment indisponible puis preuve restaurée',async({page,context})=>{
+ const module='pt-BR-A1-1',raw=new Map(),fixture=pilotStorage({getItem:k=>raw.get(k)??null,setItem:(k,v)=>raw.set(k,v)},path);
+ expect(fixture.beginExam(module)).toBe(true);
+ expect(fixture.finishExam(module,fill(fixture,module),{generation:'0'})).toBe(true);
+ const file={app:'Lingua',schema:3,data:{'lingua-pilot-v1':[...raw.values()][0]}};
+ await ready(page);const p=await breakBase(page,context);
+ await p.evaluate(()=>{window.originalDigest=crypto.subtle.digest;crypto.subtle.digest=()=>Promise.reject(Error('indisponible'));});
+ await choose(p,file);await expect(p.getByText(/Référentiel d’examen indisponible/)).toBeVisible();
+ await expect(p.getByRole('button',{name:'Restaurer la sauvegarde externe'})).toBeDisabled();
+ await p.evaluate(()=>{crypto.subtle.digest=window.originalDigest;delete window.originalDigest;});
+ await choose(p,file);await restore(p);
+ const state=JSON.parse((await backup(p)).data['lingua-pilot-v1']);
+ expect(state.earned).toContain('official:'+module+':v1');expect(state.successProofs[module]).toBeTruthy();
 });

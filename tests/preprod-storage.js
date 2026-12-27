@@ -24,7 +24,7 @@ assert.equal(raw.getItem(prefix+'lingua23completed'),'3');assert.equal(raw.getIt
 await assert.rejects(a.savePractice(mid,'practice','x','x'),/Sauvegarde/);a.close();b.close();
 const restored=make(db);await restored.initialize();assert.equal(restored.getItem('lingua23completed'),'2');assert.equal(restored.readPilot().answers[JSON.stringify([mid,'practice','external'])],'olá');
 assert.equal((await restored.read('before-migration')).data.lingua23completed,'3');assert.equal((await restored.read('external-recovery')).data.lingua23completed,'2');await assert.rejects(restored.previewExternalRecovery(file),/initialisation bloquée/);
-const prod=createIndexedPedagogy(raw,db,'/Lingua/',{allKeys:true});assert.throws(()=>prod.previewExternalRecovery(file),/develop/);
+const prod=createIndexedPedagogy(raw,db,'/Lingua/',{allKeys:true});await assert.rejects(prod.previewExternalRecovery(file),/develop/);
 assert.equal(dev.getItem('lingua23completed'),'7');assert.equal(raw.getItem('lingua-dev:lingua23completed'),'7');dev.close();restored.close();
 // Une historique possédant un examen actif reste protégée.
 raw.setItem(prefix+'lingua-pilot-v1',JSON.stringify({schema:1,answers:{'["global","exam-session","active"]':mid,'["pt-BR-A1-1","exam-session","status"]':'running'},earned:[]}));

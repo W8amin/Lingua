@@ -140,19 +140,20 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   // Accessible même si l'initialisation a échoué ; l'utilisateur doit recharger après le commit.
   function previewReconciliation(){return enqueue(()=>lock.run(()=>backend.previewReconciliation()));}
   function reconcile(choice,preview){
+    const captured=preview?.historical&&preview.indexed?{...preview,historical:{...preview.historical},indexed:{...preview.indexed}}:preview;
     writePending++;return enqueue(()=>lock.run(async()=>{
       if(!blocked)throw Error('Récupération réservée au mode bloqué');
-      revision=await backend.reconcile(choice,preview);
+      revision=await backend.reconcile(choice,captured);
       // Aucun cache ancien ne peut reprendre les écritures après ce choix.
       blocked=Error('Réconciliation enregistrée : recharge Língua.');publish();return true;
     })).finally(()=>{writePending--;});
   }
   // Le diagnostic est conservé en mémoire et ne peut pas être remplacé entre lecture et confirmation.
   let externalPreview;
-  function previewExternalRecovery(backup){return enqueue(()=>lock.run(()=>{
+  function previewExternalRecovery(backup){const captured=backup?.data&&typeof backup.data==='object'&&!Array.isArray(backup.data)?{...backup,data:{...backup.data}}:backup;return enqueue(()=>lock.run(async()=>{
     if(!blocked||cache)throw Error('Récupération externe réservée à une initialisation bloquée');
     externalPreview=undefined;
-    const preview=backend.previewExternalRecovery(backup);
+    const preview=await backend.previewExternalRecovery(captured);
     externalPreview=preview;
     return {keys:Object.keys(preview.data).length,activeExam:preview.activeExam, historicalKeys:Object.keys(preview.historical).length};
   }));}

@@ -351,34 +351,53 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   }
   // Examine un conflit sans modifier les sources. La réconciliation est limitée aux runtimes protégés.
   function requireReconciliation(){if(!protectedRuntime)throw Error('Réconciliation réservée à develop ou préproduction');}
-  async function previewReconciliation(){
+  // Capture les deux sources et la révision avant tout chargement de référentiel.
+  async function reconciliationSource(){
     requireReconciliation();
     return run(['records','meta','backups'],'readonly',async tx=>{
       const meta=await check(tx),backups=tx.objectStore('backups');
       const original=await request(backups.get(meta.reconciliationRevision?'reconcile-'+meta.reconciliationRevision+'-historical':'before-migration'));
       if(!original)throw Error('Source de référence indisponible');
-      const historical=legacySnapshot(),indexed=decodePedagogy(await allRecords(tx.objectStore('records')));
+      const historical=legacySnapshot(),records=await allRecords(tx.objectStore('records')),indexed=decodePedagogy(records);
       if(sameLegacy(original.data,historical))throw Error('Aucune divergence historique à réconcilier');
-      encode(indexed);let historicalProblem=null;
-      try{encode(normalize(historical));}catch(e){historicalProblem=e.message;}
-      return {revision:meta.revision,historical,indexed,historicalProblem,indexedExam:activeExam(indexed)};
+      return {meta,historical,indexed,records};
     });
   }
+  async function previewReconciliation(){
+    const base=await reconciliationSource();
+    await verifyData(base.indexed);
+    let historicalProblem=null;
+    try{await verifyData(normalize(base.historical));}catch(e){historicalProblem=e.message;}
+    // Une source invalide peut être archivée, mais ne doit jamais devenir la progression active.
+    const current=await reconciliationSource();
+    if(current.meta.revision!==base.meta.revision||!sameRecords(current.records,base.records)||!sameLegacy(current.historical,base.historical))throw Error('Diagnostic obsolète : actualise le diagnostic');
+    return {revision:base.meta.revision,historical:base.historical,indexed:base.indexed,historicalProblem,indexedExam:activeExam(base.indexed)};
+  }
   // Archive les deux versions et accepte uniquement le choix explicite sur une révision encore identique.
-  // LocalStorage n'est jamais réécrit ; l'empreinte de référence est mise à jour dans la même transaction.
+  // Aucun chargement de fragment dans la transaction d'écriture.
   async function reconcile(choice,preview){
     requireReconciliation();
-    if(!['indexed','historical'].includes(choice)||!preview||!Number.isSafeInteger(preview.revision)||!preview.historical)throw Error('Choix de récupération invalide');
+    if(!['indexed','historical'].includes(choice)||!preview||!Number.isSafeInteger(preview.revision)||!preview.historical||!preview.indexed)throw Error('Choix de récupération invalide');
+    const captured={revision:preview.revision,historical:{...preview.historical},indexed:{...preview.indexed}};
+    const base=await reconciliationSource();
+    if(base.meta.revision!==captured.revision||!sameLegacy(base.indexed,captured.indexed))throw Error('Révision obsolète : actualise le diagnostic');
+    if(!sameLegacy(base.historical,captured.historical))throw Error('Source historique modifiée : actualise le diagnostic');
+    await verifyData(base.indexed);
+    if(choice==='historical'&&activeExam(base.indexed))throw Error('Examen IndexedDB actif : conserve IndexedDB pour reprendre l’examen');
+    let after=base.records;
+    if(choice==='historical'){
+      const normalized=normalize(base.historical);
+      await verifyData(normalized);after=encode(normalized);
+    }
     const result=await run(['records','meta','backups'],'readwrite',async tx=>{
       const meta=await check(tx),backups=tx.objectStore('backups'),store=tx.objectStore('records');
-      if(meta.revision!==preview.revision)throw Error('Révision obsolète : actualise le diagnostic');
+      if(meta.revision!==base.meta.revision||(meta.reconciliationRevision||0)!==(base.meta.reconciliationRevision||0))throw Error('Révision obsolète : actualise le diagnostic');
       const original=await request(backups.get(meta.reconciliationRevision?'reconcile-'+meta.reconciliationRevision+'-historical':'before-migration'));
       const historical=legacySnapshot();
       if(!original||sameLegacy(original.data,historical))throw Error('Aucune divergence historique à réconcilier');
-      if(!sameLegacy(preview.historical,historical))throw Error('Source historique modifiée : actualise le diagnostic');
-      const before=await allRecords(store),indexed=decodePedagogy(before);encode(indexed);
-      if(choice==='historical'&&activeExam(indexed))throw Error('Examen IndexedDB actif : conserve IndexedDB pour reprendre l’examen');
-      const after=choice==='historical'?encode(normalize(historical)):before;
+      if(!sameLegacy(base.historical,historical))throw Error('Source historique modifiée : actualise le diagnostic');
+      const before=await allRecords(store),indexed=decodePedagogy(before);
+      if(!sameRecords(before,base.records))throw Error('Données IndexedDB modifiées : actualise le diagnostic');
       if(!sameLegacy(historical,legacySnapshot()))throw Error('Source historique modifiée : actualise le diagnostic');
       const next=meta.revision+1,at=new Date().toISOString();
       if(!Number.isSafeInteger(next))throw Error('Révision invalide');
@@ -403,19 +422,23 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     });
   }
   // Un fichier de progression externe est une source explicite, jamais un diagnostic brut.
-  function previewExternalRecovery(backup){
+  async function previewExternalRecovery(backup){
     if(!protectedRuntime||raw.getItem(witness)!=='1')throw Error('Récupération externe réservée à une base develop ou préproduction précédemment activée');
     if(backup?.app!=='Lingua'||backup.schema!==schema||!backup.data||Array.isArray(backup.data)||typeof backup.data!=='object'||!Object.keys(backup.data).length||Object.entries(backup.data).some(([k,v])=>!valid(k,v)))throw Error('Sauvegarde externe invalide : un export Lingua schema 3 est requis');
+    // Capture des chaînes avant le digest ; le fichier et la source brute restent intacts.
     const data=parseBackup(backup),historical=legacySnapshot();
     // L'historique reste intact, mais un examen éventuellement actif exige une recette supervisée.
     if(activeExam(historical))throw Error('Examen actif dans la source historique : récupération supervisée nécessaire');
+    await verifyData(data);
+    if(raw.getItem(witness)!=='1'||!sameLegacy(historical,legacySnapshot()))throw Error('Source historique modifiée : actualise le diagnostic');
     return {data,historical,activeExam:activeExam(data)};
   }
   // Création autorisée uniquement sur les trois magasins vides. Aucun effacement ni remplacement.
   async function recoverExternal(preview){
     if(!preview?.data||!preview.historical)throw Error('Diagnostic externe requis');
-    const verified=previewExternalRecovery({app:'Lingua',schema,data:preview.data});
-    if(!sameLegacy(verified.historical,preview.historical))throw Error('Source historique modifiée : actualise le diagnostic');
+    const captured={data:{...preview.data},historical:{...preview.historical}};
+    const verified=await previewExternalRecovery({app:'Lingua',schema,data:captured.data});
+    if(!sameLegacy(verified.historical,captured.historical))throw Error('Source historique modifiée : actualise le diagnostic');
     const records=encode(verified.data);
     await transact(await open(true),['records','meta','backups'],'readwrite',async tx=>{
       const store=tx.objectStore('records'),meta=tx.objectStore('meta'),backups=tx.objectStore('backups');
