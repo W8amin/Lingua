@@ -1,4 +1,5 @@
-import {blocks} from '../../content/cumulative-exams.js';
+import {legacyExamReference} from './exam-reference-legacy.js';
+import {blockExamId,metadataPrerequisitesMet} from './exam-metadata.js';
 import {registry,parseId} from './module-registry.js';
 import {gradeExam} from './pilot-exam.js';
 const languages=['pt-BR','es','en','ja'];
@@ -10,5 +11,5 @@ export const completionKey=id=>`official:${languages.includes(id)?id+'-A1-1':id}
 
 /* Détermine si un bilan cumulatif est requis. */ function blockRequired(id){const p=parseId(id);return p&&p.number%5===0;}
 /* Vérifie la validation du bilan cumulatif. */ export function blockCompleted(store,language,level='A1',block=1){return store.earned().has(`official:block:${language}:${level}:${block}:v1`);}
-/* Vérifie si les cinq modules requis sont terminés. */ export function blockAccessible(store,language){return !!blocks[language]&&[1,2,3,4,5].every(n=>completed(store,`${language}-A1-${n}`));}
-/* Valide le bilan cumulatif après réussite. */ export function certifyBlock(store,language,responses){const m=blocks[language];if(!m||!blockAccessible(store,language)||!gradeExam(m.exam,responses,m).passed)return false;return blockCompleted(store,language)||store.award(`official:block:${language}:A1:1:v1`);}
+/* Vérifie si les cinq modules requis sont terminés. */ export function blockAccessible(store,language){const id=blockExamId(language);return !!id&&metadataPrerequisitesMet(id,store.earned());}
+/* Valide le bilan cumulatif après réussite. */ export function certifyBlock(store,language,responses){const m=legacyExamReference(blockExamId(language));if(!m||!blockAccessible(store,language)||!gradeExam(m.exam,responses,m).passed)return false;return blockCompleted(store,language)||store.award(`official:block:${language}:A1:1:v1`);}

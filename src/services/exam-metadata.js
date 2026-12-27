@@ -13,3 +13,10 @@ export function metadataPrerequisitesMet(id,earned){
  const meta=examMetadata(id);
  return !!meta&&earned instanceof Set&&meta.requiredRewards.every(reward=>earned.has(reward));
 }
+
+// Le bilan actuel est identifié par l'index, sans charger ses questions.
+export function blockExamId(language,level='A1',number=1){
+ if(typeof language!=='string'||typeof level!=='string'||!Number.isInteger(number))return null;
+ const id=`${language}-${level}-block-${number}`;
+ return examMetadata(id)?.kind==='block'?id:null;
+}

@@ -1,4 +1,6 @@
 import {test,expect} from './isolated-test.js';
+import {pilotStorage} from '../../src/services/pilot-storage.js';
+import {fill} from '../official-fixture.js';
 // Recette native des écrans sur develop : elle ne touche pas aux sauvegardes production.
 const path='/Lingua-dev/';
 async function stored(page){return page.evaluate(async()=>{const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});try{return (await db.snapshot()).data;}finally{db.close();}});}
@@ -72,4 +74,33 @@ test('develop IndexedDB : fragment officiel contrôlé avant ouverture et repris
  await page.evaluate(()=>{window.rejectExamRef=false;});
  await page.getByRole('button',{name:'Réessayer',exact:true}).click();
  await expect(page.locator('[data-exam-id]').first()).toHaveValue('brouillon');
+});
+
+// Le bilan utilise l'index pour ses prérequis, mais conserve un vrai référentiel pour la tentative.
+test('develop IndexedDB : bilan cumulatif, suspension et reprise',async({page})=>{
+ const raw=new Map(),fixture=pilotStorage({getItem:k=>raw.get(k)??null,setItem:(k,v)=>raw.set(k,v)},path);
+ for(let n=1;n<=5;n++){
+  const id='en-A1-'+n;expect(fixture.beginExam(id)).toBe(true);
+  expect(fixture.finishExam(id,fill(fixture,id),{generation:'0'})).toBe(true);
+ }
+ await page.goto(path+'pilot.html');await expect(page.locator('#save-status')).toContainText('IndexedDB active');
+ await page.evaluate(async data=>{
+  const {createIndexedPedagogy}=await import('./src/services/indexed-pedagogy.js');
+  const db=createIndexedPedagogy(localStorage,indexedDB,location.pathname,{allKeys:true});
+  try{await db.restore(data);}finally{db.close();}
+ },{'lingua-pilot-v1':[...raw.values()][0]});
+ await page.goto(path+'pilot.html?lang=en&module=5');
+ await page.getByRole('button',{name:'Examen',exact:true}).click();
+ await page.getByRole('button',{name:'Bilan des modules 1 à 5',exact:true}).click();
+ await page.getByRole('button',{name:'Commencer l’examen'}).click();
+ const input=page.locator('[data-exam-id]').first();
+ await input.fill('brouillon du bilan');await expect(page.locator('#save-status')).toHaveText('Réponses sauvegardées.');
+ await page.getByRole('button',{name:'Suspendre l’examen'}).click();
+ // Le clic déclenche une transaction asynchrone : attendre sa confirmation avant le rechargement.
+ await expect(page.getByRole('heading',{name:'Examen suspendu'})).toBeVisible();
+ await page.reload();await page.getByRole('button',{name:'Reprendre mon examen'}).click();
+ await expect(input).toHaveValue('brouillon du bilan');await expect(page.locator('#language')).toBeDisabled();
+ const state=JSON.parse((await stored(page))['lingua-pilot-v1']);
+ expect(state.answers[JSON.stringify(['global','exam-session','active'])]).toBe('en-A1-block-1');
+ expect(state.earned).not.toContain('official:block:en:A1:1:v1');
 });
