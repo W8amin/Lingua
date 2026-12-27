@@ -280,3 +280,46 @@ test('Sauvegarde manuelle : révision concurrente pendant digest, aucun instanta
   assert.equal(saved.revision,current.revision);assert.deepEqual(saved.data,current.data);
  }finally{gate.release();gate.undo();b.close();c.close();}
 });
+
+test('Mutation différée : une correction falsifiée intermédiaire interdit aussi une sortie valide',async()=>{
+ const {raw,make}=fixture();const original=seed(raw),a=make();await a.initialize();
+ const before=await a.snapshot(),altered=JSON.parse(original);
+ altered.successProofs[id].snapshot[0].explanation+=' falsifiée';
+ const forged=JSON.stringify(altered);assert(!valid(key,forged));
+ let ctx;
+ try{
+  await assert.rejects(a.mutate(tx=>{
+   ctx=tx;tx.setItem(key,forged);
+   // Même une restauration de la valeur exacte ne blanchit pas une étape intermédiaire.
+   tx.setItem(key,before.data[key]);tx.setItem('lingua23completed','3');return true;
+  }),/Preuve d’examen invalide/);
+  assert.deepEqual(await a.snapshot(),before);
+  assert.throws(()=>ctx.getItem(key),/révoqué/);
+  assert.deepEqual(await a.mutate(tx=>{tx.setItem(key,forged);return false;},{returnData:true}),{result:false,...before});
+  assert.deepEqual(await a.snapshot(),before);
+ }finally{a.close();}
+});
+
+test('Mutation protégée : le pilote utilise le contexte révocable et le fragment préparé',async()=>{
+ const {make}=fixture(),a=make();await a.initialize();
+ const {prepareOfficialExam}=await import('../src/services/exam-grading-deferred.js');
+ const ref=await prepareOfficialExam(id);
+ const {gradeExam}=await import('../src/services/pilot-exam.js');
+ let pilot;
+ try{
+  await a.mutate(tx=>{pilot=pilotStorage(tx,'/Lingua/',undefined,{requirePreparedExam:true});return pilot.beginExam(id);});
+  assert.equal(pilot.set(id,'practice','late','interdit'),false);
+  const responses=Object.fromEntries(ref.exam.map(q=>[q.id,q.answers[0]]));
+  const grade=gradeExam(ref.exam,responses,ref);
+  const base=await a.snapshot(),undo=cryptoOverride(()=>Promise.reject(Error('indisponible')));
+  const finish=tx=>{
+   const p=pilotStorage(tx,'/Lingua/',undefined,{requirePreparedExam:true});
+   for(const [q,v] of Object.entries(responses))assert(p.set(id,'exam',q,v,'0'));
+   return p.finishExam(id,grade,{generation:'0'});
+  };
+  try{await assert.rejects(a.mutate(finish),/Référentiel.*indisponible/);assert.deepEqual(await a.snapshot(),base);}finally{undo();}
+  const final=await a.mutate(finish,{returnData:true});
+  assert.equal(final.result,true);assert(JSON.parse(final.data[key]).earned.includes('official:'+id+':v1'));
+  assert.equal(JSON.parse(final.data[key]).answers[JSON.stringify(['global','exam-session','active'])],undefined);
+ }finally{a.close();}
+});

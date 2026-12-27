@@ -37,7 +37,7 @@ const readError=()=>{notice.textContent="Sauvegarde indisponible : les nouvelles
 const store=shared.indexed?pilotReader(()=>shared.readPilot(),readError):pilotStorage(adapter,location.pathname,readError);
 // Exécute une mutation sous verrou et signale les refus sans effacer la saisie.
 // Construit les services de mutation uniquement avec le contexte de cette opération.
-function locked(fn,practice=false){return shared.withPilotWrite(context=>{const scopedAdapter={getItem:k=>context.getItem(k.slice(prefix.length)),setItem:(k,v)=>context.setItem(k.slice(prefix.length),v)};return fn(pilotStorage(scopedAdapter,location.pathname,undefined,{requirePreparedExam:shared.indexed}),reviewStorage(scopedAdapter,location.pathname))},{practice}).catch(e=>{notice.textContent=e.message;return false;});}
+function locked(fn,practice=false){return shared.withPilotWrite(context=>{const scopedAdapter={getItem:k=>context.getItem(k.slice(prefix.length)),setItem:(k,v)=>context.setItem(k.slice(prefix.length),v)};return fn(pilotStorage(shared.indexed?context:scopedAdapter,shared.indexed?'/Lingua/':location.pathname,undefined,{requirePreparedExam:shared.indexed}),reviewStorage(scopedAdapter,location.pathname))},{practice}).catch(e=>{notice.textContent=e.message;return false;});}
 const reviews=reviewStorage(adapter,location.pathname,()=>{notice.textContent="Sauvegarde des révisions indisponible."});
 
 // Navigation globale : le verrou d'examen et les sauvegardes priment sur les changements de vue.

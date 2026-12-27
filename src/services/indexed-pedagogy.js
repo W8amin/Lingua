@@ -1,5 +1,7 @@
 import {storageEnvironment,protectedIndexedPath,namespace, valid, parseBackup, schema, answerKey, allowed, examIds, questionKnown} from './storage.js';
 import {reviewStorage} from './review.js';
+import {bindMutationValidator} from './pilot-mutation-context.js';
+import {createStorageValidator} from './storage-validation.js';
 import {createPedagogyProofGate} from './pedagogy-proof-gate.js';
 
 // Les préférences et le personnage restent hors de ce périmètre pédagogique.
@@ -92,12 +94,16 @@ function normalize(data) {
   if(!Object.keys(data).length)return {};
   return parseBackup({app:'Lingua',schema,data});
 }
-function activeExam(data) {
+function activeExam(data,validate=valid) {
   const v=data[pilotKey];
   if(v===undefined)return false;
-  if(!valid(pilotKey,v))throw Error('Sauvegarde pédagogique invalide');
+  if(!validate(pilotKey,v))throw Error('Sauvegarde pédagogique invalide');
   return !!JSON.parse(v).answers[recordId('global','exam-session','active')];
 }
+// Réservé à une copie dont toutes les preuves ont déjà été vérifiées.
+const verifiedActiveExam=data=>!!(data[pilotKey]&&JSON.parse(data[pilotKey]).answers[recordId('global','exam-session','active')]);
+// Les clés non officielles n'ont jamais besoin d'un référentiel d'examen.
+const validOther=createStorageValidator(()=>false).valid;
 function readLegacy(raw,prefix,allKeys=false) {
   const keys=allKeys?Array.from({length:raw.length},(_,i)=>raw.key(i)).filter(k=>k?.startsWith(prefix)).map(k=>k.slice(prefix.length)).filter(allowed).sort():criticalKeys;
   return fromEntries(keys.flatMap(k=>{const v=raw.getItem(prefix+k);return v===null?[]:[[k,v]]}));
@@ -211,10 +217,12 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
   // Le callback synchrone utilise les moteurs existants sur un état frais et révocable.
   // Toutes les mutations concurrentes des différents onglets sont sérialisées par IndexedDB.
   // Prépare une mutation sur une copie privée et révoque le contexte avant tout await.
-  function stageMutation(data,operation){
+  function stageMutation(data,operation,provisional){
       let live=true;
       const guard=()=>{if(!live)throw Error('Contexte révoqué');};
-      const context=Object.freeze({getItem(k){guard();return data[k]??null;},keys(){guard();return Object.keys(data);},setItem(k,v){guard();if(!allowedKey(k)||!valid(k,v))throw Error('Données pédagogiques invalides');data[k]=v;},removeItem(k){guard();if(!allowedKey(k)||activeExam(data))throw Error('Suppression interdite');delete data[k];}});
+      const validate=(k,v)=>{guard();return provisional?provisional.valid(k,v):valid(k,v);};
+      const context=Object.freeze({getItem(k){guard();return data[k]??null;},keys(){guard();return Object.keys(data);},setItem(k,v){guard();if(!allowedKey(k)||!validate(k,v))throw Error('Données pédagogiques invalides');data[k]=v;},removeItem(k){guard();if(!allowedKey(k)||activeExam(data,validate))throw Error('Suppression interdite');delete data[k];}});
+      if(provisional)bindMutationValidator(context,validate);
       let result;
       try{result=operation(context);if(result&&typeof result.then==='function'){result.catch(()=>{});throw Error('Le callback doit être synchrone');}}finally{live=false;}
     return result;
@@ -228,9 +236,9 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     });
     const data=decodePedagogy(base.records);
     await verifyData(data);
-    if(practice&&activeExam(data))throw Error('Examen actif');
-    const result=stageMutation(data,operation);
-    if(result!==false)await verifyData(data);
+    if(practice&&verifiedActiveExam(data))throw Error('Examen actif');
+    const provisional=proofGate.stage(),result=stageMutation(data,operation,provisional);
+    if(result!==false){await provisional.complete();await verifyData(data);}
     const after=result===false?base.records:encodeValidatedPedagogy(data);
     // Le callback ne sera jamais rejoué : révision, époque et octets de départ doivent toujours correspondre.
     return run(['records','meta'],'readwrite',async tx=>{
@@ -305,17 +313,17 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const [global,entries,reviewMeta]=await Promise.all([request(store.get(recordId('answers','global'))),request(store.get(key)),request(store.get(metaKey))]);
       if(checkLegacy)assertLegacyUnchanged(meta);if(global?.some(([k,v])=>k===recordId('global','exam-session','active')&&v))throw Error('Examen actif');
       if((entries&&!reviewMeta)||(reviewMeta&&reviewMeta.schema!==1))throw Error('Registre de révisions incomplet');
-      const original=JSON.stringify({...reviewMeta,schema:1,items:fromEntries(entries||[])});if(!valid(reviewKey,original))throw Error('Révisions invalides');
+      const original=JSON.stringify({...reviewMeta,schema:1,items:fromEntries(entries||[])});if(!validOther(reviewKey,original))throw Error('Révisions invalides');
       let serialized=original;
       const reviews=reviewStorage({getItem:()=>serialized,setItem:(_,v)=>{serialized=v;}},'/Lingua/');
       const result=reviews.record(module,activity,status);if(!result)return {result:false,revision:meta.revision};
-      if(!valid(reviewKey,serialized))throw Error('Révisions invalides');
+      if(!validOther(reviewKey,serialized))throw Error('Révisions invalides');
       const {items}=JSON.parse(serialized);if(!reviewMeta)store.put({schema:1},metaKey);store.put(Object.entries(items),key);meta.revision++;tx.objectStore('meta').put(meta,'state');return {result:true,revision:meta.revision,items};
     });
   }
   // Écrit une clé non officielle sans relire les historiques ; comparaison avec la valeur connue de l'écran.
   async function setValue(k,v,{expectedValue,expectedRevision,checkLegacy=false}={}){
-    if(!allowedKey(k)||[pilotKey,reviewKey].includes(k)||!valid(k,v))throw Error('Écriture directe interdite ou invalide');
+    if(!allowedKey(k)||[pilotKey,reviewKey].includes(k)||!validOther(k,v))throw Error('Écriture directe interdite ou invalide');
     return run(['records','meta'],'readwrite',async tx=>{
       const meta=await check(tx);if(expectedRevision!==undefined&&expectedRevision!==meta.revision)throw Error('Révision obsolète');
       const store=tx.objectStore('records'),key=recordId('legacy',k),previous=await request(store.get(key));
@@ -344,7 +352,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const captured={...data};
       base=await verifiedSnapshot();
       if(expectedRevision!==undefined&&expectedRevision!==base.revision)throw Error('Révision obsolète');
-      if(activeExam(base.data))throw Error('Examen actif');
+      if(verifiedActiveExam(base.data))throw Error('Examen actif');
       // Copie normalisée et vérifiée avant le commit, indépendante du fichier de l'appelant.
       prepared=await proofGate.normalize(captured);
     }
@@ -354,7 +362,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
       const store=tx.objectStore('records'), before=await allRecords(store), previous=decodePedagogy(before);
       if(checkLegacy)assertLegacyUnchanged(meta);
       if(base&&(meta.revision!==base.revision||!sameLegacy(previous,base.data)))throw Error('Révision obsolète pendant la vérification');
-      if(activeExam(previous))throw Error('Examen actif');
+      if(base?verifiedActiveExam(previous):activeExam(previous))throw Error('Examen actif');
       const after=prepared?encodeValidatedPedagogy(prepared):encode(normalize(data));
       tx.objectStore('backups').put({schema,at:new Date().toISOString(),data:previous,revision:meta.revision},'before-restore');
       writeDiff(store,before,after);meta.revision++;tx.objectStore('meta').put(meta,'state');
@@ -383,7 +391,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     // Une source invalide peut être archivée, mais ne doit jamais devenir la progression active.
     const current=await reconciliationSource();
     if(current.meta.revision!==base.meta.revision||!sameRecords(current.records,base.records)||!sameLegacy(current.historical,base.historical))throw Error('Diagnostic obsolète : actualise le diagnostic');
-    return {revision:base.meta.revision,historical:base.historical,indexed:base.indexed,historicalProblem,indexedExam:activeExam(base.indexed)};
+    return {revision:base.meta.revision,historical:base.historical,indexed:base.indexed,historicalProblem,indexedExam:verifiedActiveExam(base.indexed)};
   }
   // Archive les deux versions et accepte uniquement le choix explicite sur une révision encore identique.
   // Aucun chargement de fragment dans la transaction d'écriture.
@@ -395,7 +403,7 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     if(base.meta.revision!==captured.revision||!sameLegacy(base.indexed,captured.indexed))throw Error('Révision obsolète : actualise le diagnostic');
     if(!sameLegacy(base.historical,captured.historical))throw Error('Source historique modifiée : actualise le diagnostic');
     await verifyData(base.indexed);
-    if(choice==='historical'&&activeExam(base.indexed))throw Error('Examen IndexedDB actif : conserve IndexedDB pour reprendre l’examen');
+    if(choice==='historical'&&verifiedActiveExam(base.indexed))throw Error('Examen IndexedDB actif : conserve IndexedDB pour reprendre l’examen');
     let after=base.records;
     if(choice==='historical'){
       const normalized=await proofGate.normalize(base.historical);
@@ -440,12 +448,13 @@ export function createIndexedPedagogy(raw,idb,path,{allKeys=false}={}) {
     // Capture des chaînes avant le digest ; le fichier et la source brute restent intacts.
     const captured={...backup.data},historical=legacySnapshot();
     // L'historique reste intact, mais un examen éventuellement actif exige une recette supervisée.
-    if(activeExam(historical))throw Error('Examen actif dans la source historique : récupération supervisée nécessaire');
+    if(Object.hasOwn(historical,pilotKey))await verifyData({[pilotKey]:historical[pilotKey]});
+    if(verifiedActiveExam(historical))throw Error('Examen actif dans la source historique : récupération supervisée nécessaire');
     // Contrairement à une migration historique, le fichier externe doit être valide avant normalisation.
     try{await verifyData(captured);}catch(e){if(/Référentiel.*indisponible/.test(e.message))throw e;throw Error('Sauvegarde externe invalide : '+e.message);}
     const data=await proofGate.normalize(captured);
     if(raw.getItem(witness)!=='1'||!sameLegacy(historical,legacySnapshot()))throw Error('Source historique modifiée : actualise le diagnostic');
-    return {data,historical,activeExam:activeExam(data)};
+    return {data,historical,activeExam:verifiedActiveExam(data)};
   }
   // Création autorisée uniquement sur les trois magasins vides. Aucun effacement ni remplacement.
   async function recoverExternal(preview){

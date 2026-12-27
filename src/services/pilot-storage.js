@@ -1,13 +1,16 @@
+import {mutationValidator} from './pilot-mutation-context.js';
 import {metadataPrerequisitesMet} from './exam-metadata.js';
 import {officialGrade} from './official-grading.js';
 import {gradePreparedOfficialExam} from './exam-grading-deferred.js';
 import {namespace,valid,answerKey,examIds,questionKnown} from './storage.js';
 export const pilotKey=path=>namespace(path)+'lingua-pilot-v1';
 /* Gère les réponses, tentatives et récompenses locales. */ export function pilotStorage(raw,path,onError=()=>{},{requirePreparedExam=false}={}){
+ // Le contexte IndexedDB vérifie les corrections après le callback, avant toute écriture.
+ const validate=mutationValidator(raw)??valid;
  const key=pilotKey(path),empty=()=>({schema:1,answers:{},earned:[]});
- /* Lit les données enregistrées. */ function read(){const saved=raw.getItem(key);if(saved===null)return empty();if(!valid('lingua-pilot-v1',saved))throw Error('Sauvegarde incompatible');return JSON.parse(saved)}
+ /* Lit les données enregistrées. */ function read(){const saved=raw.getItem(key);if(saved===null)return empty();if(!validate('lingua-pilot-v1',saved))throw Error('Sauvegarde incompatible');return JSON.parse(saved)}
  /* Protège la lecture contre les données invalides. */ function safe(){try{return read()}catch(e){onError(e);return empty()}}
- /* Relit puis enregistre une modification du stockage. */ function change(fn){try{const state=read();if(!fn(state))return false;const serialized=JSON.stringify(state);if(!valid('lingua-pilot-v1',serialized))return false;raw.setItem(key,serialized);return true}catch(e){onError(e);return false}}
+ /* Relit puis enregistre une modification du stockage. */ function change(fn){try{const state=read();if(!fn(state))return false;const serialized=JSON.stringify(state);if(!validate('lingua-pilot-v1',serialized))return false;raw.setItem(key,serialized);return true}catch(e){onError(e);return false}}
  const id=(m,k,a)=>JSON.stringify([m,k,a]);
  const token=(s,m)=>s.answers[id(m,'exam-state','generation')]||'0';
  const finished=(s,m)=>s.answers[id(m,'exam-state','finished')]==='1';

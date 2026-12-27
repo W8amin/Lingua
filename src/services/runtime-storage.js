@@ -1,9 +1,11 @@
-import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,schema,snapshot,valid} from './storage.js';
+import {protectedIndexedPath,allowed,answerKey,createStorage,namespace,schema,snapshot} from './storage.js';
+import {createStorageValidator} from './storage-validation.js';
 import {createIndexedPedagogy} from './indexed-pedagogy.js';
 import {examLock} from './exam-lock.js';
 import {reviewStorage} from './review.js';
 import {pilotStorage} from './pilot-storage.js';
 
+const validOther=createStorageValidator(()=>false).valid;
 const PILOT='lingua-pilot-v1', REVIEW='lingua-review-v1';
 export const usesIndexedRuntime=protectedIndexedPath;
 const emptyPilot=()=>({schema:1,answers:{},earned:[]});
@@ -38,9 +40,9 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function fail(e){blocked=e;report(e);throw e;}
   function usable(){if(!cache)throw blocked||Error('Sauvegarde en cours de chargement');}
   function guard(){usable();if(blocked)throw blocked;try{backend.assertLegacyUnchanged()}catch(e){fail(e);}}
-  function adopt(state,{trusted=false}={}){
+  // Toutes les voies d’adoption retournent des copies vérifiées par le backend.
+  function adopt(state){
     const {data,revision:next}=state;
-    if(!trusted&&Object.entries(data).some(([k,v])=>!valid(k,v)))throw Error('Sauvegarde IndexedDB invalide : exporte une copie avant récupération.');
     if(!cache)for(const [k,v] of Object.entries(data))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);
     cache={...data};pilot=Object.hasOwn(data,PILOT)?JSON.parse(data[PILOT]):emptyPilot();pilotDirty=false;revision=next;
   }
@@ -51,7 +53,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   function notify(){for(const f of listeners){try{f(revision)}catch(e){report(e)}}}
   async function refreshCore(){
     let rev;try{rev=await backend.revision();}catch(e){fail(e);}if(cache&&rev===revision)return false;
-    try{const state=await backend.verifiedSnapshot();backend.assertLegacyUnchanged();adopt(state,{trusted:true});}catch(e){
+    try{const state=await backend.verifiedSnapshot();backend.assertLegacyUnchanged();adopt(state);}catch(e){
       // Une révision concurrente ne signifie pas une corruption : le prochain rafraîchissement peut réussir.
       if(e.code==='LINGUA_STALE_VERIFICATION')throw e;fail(e);
     }return true;
@@ -60,7 +62,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
     if(initPromise)return initPromise;
     initPromise=enqueue(async()=>{
       if(!lock.supported)throw Error('Mode lecture seule : Web Locks est nécessaire pour protéger la migration.');
-      await lock.run(async()=>{await backend.initialize();adopt(await backend.verifiedSnapshot(),{trusted:true});guard();});
+      await lock.run(async()=>{await backend.initialize();adopt(await backend.verifiedSnapshot());guard();});
       return true;
     }).catch(e=>fail(e));return initPromise;
   }
@@ -69,7 +71,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
   async function withPilotWrite(operation,{practice=false}={}){
     return write(async()=>{
       const state=await backend.mutate(operation,{practice,expectedRevision:revision,returnData:true,checkLegacy:true});
-      adopt(state,{trusted:state.result!==false});return state.result;
+      adopt(state);return state.result;
     });
   }
   function savePractice(module,kind,id,value){
@@ -92,7 +94,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
     Object.assign(review.items,result.items);cache[REVIEW]=JSON.stringify(review);revision=result.revision;return true;
   });}
   function setItemAsync(k,value){
-    try{guard();const v=String(value);if(!allowed(k)||[PILOT,REVIEW].includes(k)||!valid(k,v))throw Error('Écriture directe non autorisée');
+    try{guard();const v=String(value);if(!allowed(k)||[PILOT,REVIEW].includes(k)||!validOther(k,v))throw Error('Écriture directe non autorisée');
       // Compare à la dernière valeur connue par cet écran, y compris les écritures locales encore en file.
       const previous=pendingValues.has(k)?pendingValues.get(k).value:(writeBaseline.get(k)??null);
       if(previous===v&&pendingValues.has(k))return pendingValues.get(k).job;
@@ -131,7 +133,7 @@ export function createRuntimeStorage(raw,idb,path,manager,{channelFactory,onErro
     const captured={...data};
     return write(async()=>{
       if(expectedRevision!==undefined&&expectedRevision!==revision)throw Error('La progression a changé : ouvre de nouveau la restauration.');
-      await backend.restore(captured,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot(),{trusted:true});writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
+      await backend.restore(captured,{expectedRevision:revision,checkLegacy:true});adopt(await backend.verifiedSnapshot());writeBaseline.clear();for(const [k,v] of Object.entries(cache))if(![PILOT,REVIEW].includes(k))writeBaseline.set(k,v);return true;
     });
   }
   // Copie les deux sources en cas de divergence ou de corruption, sans écriture implicite.

@@ -5,19 +5,32 @@ import {createStorageValidator} from './storage-validation.js';
 // La capture contient uniquement des chaînes immuables, le collecteur reste privé à chaque appel.
 export function createPedagogyProofGate(){
  const verify=createDeferredProofVerifier();
- async function verifyData(data){
-  const entries=Object.entries(data),pending=[];
-  const validator=createStorageValidator((id,row)=>{
-   pending.push({id,serialized:JSON.stringify(row),expected:row.passed?'verified':'failed'});
+ // Les écritures intermédiaires sont contrôlées elles aussi, même si elles sont remplacées.
+ function stage(){
+  const pending=new Map();
+  function valid(key,value){
+   const captured=[];
+   const validator=createStorageValidator((id,row)=>{
+    captured.push({id,serialized:JSON.stringify(row),expected:row.passed?'verified':'failed'});
+    return true;
+   });
+   if(!validator.valid(key,value))return false;
+   for(const row of captured)pending.set(JSON.stringify([row.id,row.serialized]),row);
    return true;
-  });
-  for(const [key,value] of entries)if(!validator.valid(key,value))throw Error('Données pédagogiques invalides : '+key);
-  // Les notes sans instantané ont été contrôlées par les règles communes ; elles ne sont jamais des preuves.
-  for(const {id,serialized,expected} of pending){
-   const status=await verify(id,serialized);
-   if(status==='unavailable')throw Error('Référentiel d’examen indisponible : réessaie sans modifier la sauvegarde.');
-   if(status!==expected)throw Error('Preuve d’examen invalide : '+id);
   }
+  async function complete(){
+   for(const {id,serialized,expected} of pending.values()){
+    const status=await verify(id,serialized);
+    if(status==='unavailable')throw Error('Référentiel d’examen indisponible : réessaie sans modifier la sauvegarde.');
+    if(status!==expected)throw Error('Preuve d’examen invalide : '+id);
+   }
+  }
+  return {valid,complete};
+ }
+ async function verifyData(data){
+  const validation=stage();
+  for(const [key,value] of Object.entries(data))if(!validation.valid(key,value))throw Error('Données pédagogiques invalides : '+key);
+  await validation.complete();
  }
  // Une migration reste provisoire jusqu'au contrôle complet des preuves de sa sortie.
  async function normalize(data){
@@ -27,5 +40,5 @@ export function createPedagogyProofGate(){
   await verifyData(provisional);
   return provisional;
  }
- return Object.assign(verifyData,{normalize});
+ return Object.assign(verifyData,{normalize,stage});
 }
