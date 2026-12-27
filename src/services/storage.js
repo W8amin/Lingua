@@ -1,4 +1,3 @@
-import {assertProductionShell} from './production-shell.js';
 import {examLock} from './exam-lock.js';
 import {legacyExamReference} from './exam-reference-legacy.js';
 import {replayExamCorrection} from './exam-proof-rules.js';
@@ -12,10 +11,8 @@ function validCorrectionSnapshot(m,r){const {at,...correction}=r;const key=JSON.
 const legacyValidator=createStorageValidator(validCorrectionSnapshot);
 export const {valid,validHistory,validExamState,migratePilot,parseBackup}=legacyValidator;
 const {normalizePilot}=legacyValidator;
-// La préproduction possède ses propres clés et bases, sans toucher aux utilisateurs de main.
-export const namespace=path=>/^\/Lingua-preprod(?:\/|$)/i.test(path)?'lingua-preprod:':/^\/Lingua-dev(?:\/|$)/i.test(path)?'lingua-dev:':'';
-export const storageEnvironment=path=>({'lingua-dev:':'dev','lingua-preprod:':'preprod'}[namespace(path)]||'prod');
-export const protectedIndexedPath=path=>storageEnvironment(path)!=='prod';
+import {namespace,storageEnvironment} from './storage-environment.js';
+export {namespace,storageEnvironment,protectedIndexedPath} from './storage-environment.js';
 /* Isole les clés de stockage par environnement. */ export function scoped(raw,prefix=''){return {getItem:k=>raw.getItem(prefix+k),setItem:(k,v)=>raw.setItem(prefix+k,v),removeItem:k=>raw.removeItem(prefix+k),keys:()=>Array.from({length:raw.length},(_,i)=>raw.key(i)).filter(k=>k?.startsWith(prefix)).map(k=>k.slice(prefix.length)).filter(allowed)}}
 /* Capture les données du stockage courant. */ export function snapshot(store){return Object.fromEntries(store.keys().map(k=>[k,store.getItem(k)]))}
 /* Remplace les données avec restauration en cas d’erreur. */ export function replace(store,data){const old=snapshot(store);try{store.keys().forEach(k=>store.removeItem(k));Object.entries(data).forEach(([k,v])=>store.setItem(k,v))}catch(e){store.keys().forEach(k=>store.removeItem(k));Object.entries(old).forEach(([k,v])=>store.setItem(k,v));throw e}}

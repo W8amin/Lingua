@@ -53,3 +53,17 @@ test('Les banques historiques ne sont importées que par leur adaptateur',()=>{
  const consumers=readdirSync('src',{recursive:true}).filter(p=>p.endsWith('.js')).filter(p=>/from\s*['"][^'"]*\/(?:official-exams|cumulative-exams)\.js['"]/.test(readFileSync('src/'+p,'utf8')));
  assert.deepEqual(consumers,['services/exam-reference-legacy.js']);
 });
+
+// Un import dynamique de l'adaptateur historique est autorisé, jamais un import statique depuis les écrans.
+test('Graphe protégé : aucun import statique des banques ni des façades historiques',async()=>{
+ const {resolve,dirname,relative}=await import('node:path');
+ const forbidden=/\/(?:official-exams|cumulative-exams|exam-reference-legacy|official-grading|page-runtime-legacy|storage|runtime-storage|indexed-pedagogy|pilot-storage|pilot-progression)\.js$/;
+ for(const entry of ['src/exam-entry.js','src/app.js','src/pilot.js']){
+  const seen=new Set();
+  function visit(file){
+   if(seen.has(file))return;seen.add(file);assert(!forbidden.test(file),relative(process.cwd(),file));
+   for(const m of readFileSync(file,'utf8').matchAll(/(?:^|\n)\s*(?:import|export)\b[^;\n]*?\bfrom\s*['"](\.[^'"]+)['"]/g))visit(resolve(dirname(file),m[1]));
+  }
+  visit(resolve(entry));assert(seen.size>10);
+ }
+});

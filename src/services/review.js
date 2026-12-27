@@ -1,4 +1,4 @@
-import {namespace} from './storage.js';
+import {namespace} from './storage-environment.js';
 export const reviewKey=path=>namespace(path)+'lingua-review-v1';
 const DAY=86400000, intervals=[1,3,7,14,30];
 /* Gère les révisions espacées et leurs échéances. */ export function reviewStorage(raw,path,onError=()=>{},now=Date.now){

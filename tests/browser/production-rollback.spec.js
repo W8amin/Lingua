@@ -31,12 +31,10 @@ async function vocabulary(page){
 }
 async function save(page,field,value){await field.fill(value);await expect(status(page)).toHaveText('Réponses sauvegardées.');}
 async function ledger(page){return page.evaluate(async()=>{
- const {createRuntimeStorage}=await import('./src/services/runtime-storage.js');
- const s=createRuntimeStorage(localStorage,indexedDB,location.pathname,navigator.locks);
- try{
-  await s.initialize();const p=s.readPilot();
-  return {proofs:p.successProofs,earned:p.earned,raw:localStorage.getItem('lingua-pilot-v1'),witness:localStorage.getItem('indexed-runtime-established'),dev:localStorage.getItem('lingua-dev:lingua23completed')};
- }finally{s.close();}
+ const {getPageStorage}=await import('./src/services/page-storage.js');
+ const s=getPageStorage();await s.initialize();await s.refresh();
+ const p=s.readPilot();
+ return {proofs:p.successProofs,earned:p.earned,raw:localStorage.getItem('lingua-pilot-v1'),witness:localStorage.getItem('indexed-runtime-established'),dev:localStorage.getItem('lingua-dev:lingua23completed')};
 });}
 async function prove(page,moduleId){return page.evaluate(async id=>{
  const {createRuntimeStorage}=await import('./src/services/runtime-storage.js');

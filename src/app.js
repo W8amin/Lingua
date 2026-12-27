@@ -1,11 +1,11 @@
 import {mountShellNavigation,setShellCurrent,setShellAvailable,requestedShellView,requestedShellLanguage} from './services/shell-navigation.js';
 import {enterProductionShell} from './services/production-shell.js';
 import {registry,moduleUrl} from './services/module-registry.js';
-import {accessible as pilotAccessible} from './services/pilot-progression.js';
-import {pilotStorage,pilotReader} from './services/pilot-storage.js';
-import {completed as pilotCompleted} from './services/pilot-progression.js';
-import { parseBackup, valid } from "./services/storage.js";
-import {getPageStorage} from "./services/page-storage.js";
+import {accessible as pilotAccessible} from './services/pilot-progression-core.js';
+import {pilotReader} from './services/pilot-storage-core.js';
+import {completed as pilotCompleted} from './services/pilot-progression-core.js';
+import {createPedagogyProofGate} from "./services/pedagogy-proof-gate.js";
+import {getPageStorage,preparePageRuntime} from "./services/page-storage.js";
 import {storageFailure,downloadStorageCopy} from "./services/storage-recovery-ui.js";
 import { synonyms46, clean46, canonical46, equivalent46, normalize43, equal43, grade46, nuance47, extra48, openReview48 } from "./engines/correction.js";
 import { pass43 } from "./engines/exam.js";
@@ -18,12 +18,13 @@ import data_native51 from "../content/shared/native51.js";
 import data_advanced49 from "../content/shared/advanced49.js";
 
 await enterProductionShell();
+const legacy=await preparePageRuntime(),parseBackup=legacy?.parseBackup??createPedagogyProofGate().parseBackup;
 // Legacy lesson functions are retained temporarily but have no content source.
 const [tracks52_0,tracks52_1,tracks52_2,context54_0,context54_1,context54_2,pedagogy57_0,pedagogy57_1,pedagogy57_2,secretContext54_0,secretContext54_1,secretContext54_2]=Array.from({length:12},()=>[]);
 const localStorage=getPageStorage(e=>{notice38(e.message);if(localStorage.blocked&&document.getElementById('runtime-ready'))showRuntimeBlock(e);});
 // Le chargement de la carte attend la migration ; aucun état vide n'est initialisé en cas d'échec.
 try{await localStorage.initialize()}catch(e){if(localStorage.indexed){storageFailure(document.body,localStorage,e);throw e;}console.warn('Sauvegarde IndexedDB',e);}
-const runtimePilot=localStorage.indexed?pilotReader(()=>localStorage.readPilot()):pilotStorage(window.localStorage,location.pathname);
+const runtimePilot=localStorage.indexed?pilotReader(()=>localStorage.readPilot()):legacy.pilotStorage(window.localStorage,location.pathname);
 const failedWrites=new Map();
 /* Sauvegarde asynchrone, avec conservation du dernier brouillon si la transaction échoue. */
 async function persist(k,v){const value=String(v);failedWrites.set(k,value);try{await localStorage.setItemAsync(k,value);if(failedWrites.get(k)===value)failedWrites.delete(k);return true;}catch(e){notice38('Sauvegarde non confirmée : '+e.message);return false;}}
@@ -357,7 +358,7 @@ function snapshot38(){return localStorage.snapshotCached()}
 /* Exporte un instantané confirmé ; si conflit, propose les deux sources indépendantes. */
 async function export38(){try{if(!await saveAppearance38())throw Error('Dernière sauvegarde non confirmée');downloadStorageCopy(await localStorage.snapshotFresh(),'sauvegarde');}catch(e){notice38('Export standard impossible : '+e.message)}}
 /* Importe les anciens schémas sans écraser implicitement un pilote déjà présent. */
-async function import38(file){try{const max=localStorage.indexed?64*1024*1024:5000000;if(!file||file.size>max)throw Error('Fichier absent ou trop volumineux');const backup=JSON.parse(await file.text()),data=parseBackup(backup);if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');const current=await localStorage.snapshotFresh(),expectedRevision=localStorage.revision;if(backup.schema<3){for(const [k,v] of Object.entries(current))if(k.startsWith('lingua-pilot-')||k==='lingua-review-v1')data[k]=v;}if(!confirm('Remplacer la progression locale par cette sauvegarde ?'))return;restoring38=true;await localStorage.restore(data,{expectedRevision});location.reload()}catch(e){restoring38=false;notice38('Restauration impossible : '+e.message)}}
+async function import38(file){try{const max=localStorage.indexed?64*1024*1024:5000000;if(!file||file.size>max)throw Error('Fichier absent ou trop volumineux');const backup=JSON.parse(await file.text()),data=await parseBackup(backup);if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');const current=await localStorage.snapshotFresh(),expectedRevision=localStorage.revision;if(backup.schema<3){for(const [k,v] of Object.entries(current))if(k.startsWith('lingua-pilot-')||k==='lingua-review-v1')data[k]=v;}if(!confirm('Remplacer la progression locale par cette sauvegarde ?'))return;restoring38=true;await localStorage.restore(data,{expectedRevision});location.reload()}catch(e){restoring38=false;notice38('Restauration impossible : '+e.message)}}
 /* Les opérations destructives attendent la confirmation et contrôlent la révision. */
 async function reset38(){try{if(!await saveAppearance38())throw Error('Sauvegarde non confirmée');await localStorage.snapshotFresh();const expectedRevision=localStorage.revision;if(!confirm('Effacer toute ta progression Língua sur cet appareil ?')||!confirm('Confirmer la réinitialisation ?'))return;restoring38=true;await localStorage.reset({expectedRevision});location.reload()}catch(e){restoring38=false;notice38('Réinitialisation impossible : '+e.message)}}
 /* Restaure une copie de sécurité sans écraser silencieusement une nouvelle révision. */

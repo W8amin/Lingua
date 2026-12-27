@@ -243,6 +243,12 @@ test('Normalisation différée : parité historique, refus des preuves altérée
  const state=JSON.parse(value);delete state.successProofs;
  const legacy={[key]:JSON.stringify(state)};
  assert.deepEqual(await gate.normalize(legacy),parseBackup({app:'Lingua',schema:3,data:legacy}));
+ // L'import depuis le compte doit garder la compatibilité des trois schémas.
+ for(const schema of [1,2,3]){
+  const backup={app:'Lingua',schema,data:legacy};
+  assert.deepEqual(await gate.parseBackup(backup),parseBackup(backup));
+ }
+ await assert.rejects(gate.parseBackup({app:'Lingua',schema:4,data:legacy}),/Format incompatible/);
  for(const change of [
   x=>{x.successProofs[id].snapshot[0].response='falsifié';},
   x=>{x.successProofs[id].at='date invalide';},
@@ -252,6 +258,7 @@ test('Normalisation différée : parité historique, refus des preuves altérée
   const data={[key]:JSON.stringify(bad)};assert(!valid(key,data[key]));
   await assert.rejects(gate(data));
   await assert.rejects(gate.normalize(data));
+  await assert.rejects(gate.parseBackup({app:'Lingua',schema:3,data}));
  }
  // Les récompenses historiques non prouvées restent archivées, pas actives.
  const orphan={[key]:JSON.stringify({schema:1,answers:{},earned:['official:'+id+':v1']})};

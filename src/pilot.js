@@ -1,33 +1,33 @@
 import {mountShellNavigation,setShellAvailable,setShellLanguage} from './services/shell-navigation.js';
 import {enterProductionShell} from './services/production-shell.js';
 import {renderLessonText,appendRomanized} from './services/lesson-layout.js';
-import {legacyExamReference} from './services/exam-reference-legacy.js';
 import {blockExamId,examMetadata} from './services/exam-metadata.js';
-import {blockAccessible,blockCompleted} from './services/pilot-progression.js';
+import {blockAccessible,blockCompleted} from './services/pilot-progression-core.js';
 import {readingParts} from './services/japanese-display.js';
 import {answered,completion,readingGroups,lockExamControls} from './services/exam-display.js';
 import {registry,moduleUrl} from './services/module-registry.js';
-import {completionKey,completed,accessible} from './services/pilot-progression.js';
+import {completionKey,completed,accessible} from './services/pilot-progression-core.js';
 import {routeCorrection} from './services/correction-router.js';
-import {namespace,valid} from './services/storage.js';
-import {browserStorage} from './services/page-storage.js';
-import {createRuntimeStorage} from './services/runtime-storage.js';
+import {namespace} from './services/storage-environment.js';
+import {createStorageValidator} from './services/storage-validation.js';
+import {getPageStorage,preparePageRuntime} from './services/page-storage.js';
 import {storageFailure,downloadStorageCopy} from './services/storage-recovery-ui.js';
 import {profiles,professionalActivities} from "./services/professional.js";
 import {shuffled,locales,accents} from './services/pilot-ux.js';
 import {reviewStorage} from './services/review.js';
-import {pilotStorage,pilotReader} from './services/pilot-storage.js';
+import {createPilotStorageCore,pilotReader} from './services/pilot-storage-core.js';
 import {japaneseLab} from './japanese-lab.js';
 import {gradeExam,weights,revisionSkills} from './services/pilot-exam.js';
 import {prepareOfficialExam} from './services/exam-grading-deferred.js';
 import {loadPilot,vocabularyActivities} from './services/pedagogy.js';
 await enterProductionShell();
+const legacy=await preparePageRuntime(),valid=legacy?.valid??createStorageValidator(()=>false).valid;
+const pilotStorage=legacy?.pilotStorage??createPilotStorageCore;
 const root=document.querySelector('#pilot'),select=document.querySelector('#language');let generation=0;
 const notice=document.querySelector("#save-status");
 // Conserve les saisies non enregistrées jusqu’à une nouvelle tentative d’écriture.
 const pendingAnswers=new Map(),pendingPractice=new Map();let localExamCommands=0;
-const {raw,idb}=browserStorage();
-const shared=createRuntimeStorage(raw,idb,location.pathname,navigator.locks,{channelFactory:typeof BroadcastChannel==='function'?name=>new BroadcastChannel(name):undefined,onError:e=>{notice.textContent=e.message;}});
+const shared=getPageStorage(e=>{notice.textContent=e.message;});
 const prefix=namespace(location.pathname);
 const adapter={getItem:k=>shared.getItem(k.slice(prefix.length)),setItem(){throw Error('Écriture hors transaction interdite');}};
 if(!shared.lockSupported)notice.textContent='Mode lecture seule : les sauvegardes pédagogiques nécessitent Web Locks.';
@@ -99,7 +99,7 @@ window.addEventListener('beforeunload',e=>{if(pendingAnswers.size||pendingPracti
 
 // Charge uniquement le référentiel de l'examen ouvert, hors du verrou de sauvegarde.
 function openExam(panel,m,isBlock=false){
- if(!shared.indexed){examUI(panel,isBlock?legacyExamReference(m.id):m,isBlock);return;}
+ if(!shared.indexed){examUI(panel,isBlock?legacy.legacyExamReference(m.id):m,isBlock);return;}
  const marker=el(panel,'div'),token=generation;
  el(marker,'p','Chargement de l’examen…');
  const current=()=>marker.isConnected&&token===generation;

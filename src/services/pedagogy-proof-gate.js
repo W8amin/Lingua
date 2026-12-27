@@ -40,5 +40,10 @@ export function createPedagogyProofGate(){
   await verifyData(provisional);
   return provisional;
  }
- return Object.assign(verifyData,{normalize,stage});
+ async function parseBackup(backup){
+  const provisional=createStorageValidator(()=>true).parseBackup(backup);
+  await verifyData(provisional);
+  return provisional;
+ }
+ return Object.assign(verifyData,{normalize,stage,parseBackup});
 }

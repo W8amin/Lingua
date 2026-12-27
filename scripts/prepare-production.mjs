@@ -6,10 +6,10 @@ const root=resolve(process.argv[2]||'.');
 if(!process.argv[2]||!process.argv.includes('--candidate'))throw Error('Indiquer une copie de release et --candidate');
 const marker='__LINGUA_RELEASE_ID__';
 const changes=[
- ['src/services/storage.js',"export const protectedIndexedPath=path=>storageEnvironment(path)!=='prod';","export const protectedIndexedPath=path=>{assertProductionShell();return true;};"],
+ ['src/services/storage-environment.js',"export const protectedIndexedPath=path=>storageEnvironment(path)!=='prod';","export const protectedIndexedPath=path=>{assertProductionShell();return true;};"],
  ['sw.js',"const DEVELOP=/^\\/Lingua-(?:dev|preprod)(?:\\/|$)/i.test(new URL(self.registration.scope).pathname);","const DEVELOP=true;"],
  ['sw.js',"const RELEASE=null;","const RELEASE='"+marker+"';"],
- ['sw.js',"'lingua-shell-v083d2c3d3c3-'","'lingua-shell-'+RELEASE+'-'"],
+ ['sw.js',"'lingua-shell-v083d2c3d3d-'","'lingua-shell-'+RELEASE+'-'"],
  ['src/services/production-shell.js','const PRODUCTION_CANDIDATE=false;','const PRODUCTION_CANDIDATE=true;'],
  ['src/services/production-shell.js','const RELEASE=null;',"const RELEASE='"+marker+"';"]
 ];
