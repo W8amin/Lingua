@@ -1,6 +1,7 @@
 name: Benchmark applicatif V0.83.D.1
 # Diagnostic manuel indépendant ; aucune publication ni modification de Validation.
 # Benchmark V0.83 D.2.B
+# Benchmark V0.83 D2C5 - validation du chargement différé des examens
 on:
   workflow_dispatch:
   push:
