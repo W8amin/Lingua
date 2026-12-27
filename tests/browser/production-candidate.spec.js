@@ -18,11 +18,17 @@ test('candidate : migration native, persistance et shell hors ligne',async({page
  await page.evaluate(async()=>{await navigator.serviceWorker.register('./sw.js');await navigator.serviceWorker.ready;});
  await page.reload();await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
  expect(await read()).toEqual({value:'5',legacy:'4',dev:'7'});
+ // Retire uniquement le routage de test avant la coupure réseau native ; l’observateur reste actif.
+ await context.unroute(banks);
+ // Vérifie que le document est réellement disponible dans CacheStorage avant le rechargement.
+ expect(await page.evaluate(async()=>!!(await caches.match(location.href)))).toBe(true);
  await withOffline({context,browserName,prefix:'/Lingua/'},async()=>{await page.reload();await expect(page.locator('#save-status')).toContainText('IndexedDB active');expect(await read()).toEqual({value:'5',legacy:'4',dev:'7'});
   // Le nouveau consommateur et le fragment doivent être disponibles sans réseau.
   await page.getByRole('button',{name:'Examen',exact:true}).click();
   await expect(page.getByRole('button',{name:'Commencer l’examen'})).toBeVisible();
  });
+ // Rétablit le blocage des banques pour le contrôle de la carte en ligne.
+ await context.route(banks,route=>route.abort());
  await page.goto('/Lingua/index.html');await expect(page.locator('#runtime-ready')).toHaveCount(1);
  expect(requests).toEqual([]);
 });
