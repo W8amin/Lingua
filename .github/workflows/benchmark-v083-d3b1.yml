@@ -1,0 +1,27 @@
+name: Benchmark moteur pédagogique V0.83.D.3.B.1
+on:
+  workflow_dispatch:
+  push:
+    branches: [develop]
+    paths:
+      - '.github/workflows/benchmark-v083-d3b1.yml'
+      - 'scripts/benchmark-pedagogy-d3b1.mjs'
+permissions:
+  contents: read
+jobs:
+  comparison:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/benchmark-pedagogy-d3b1.mjs "$RUNNER_TEMP/d3b1"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-v083-d3b1-attempt-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/d3b1/
+          if-no-files-found: warn
