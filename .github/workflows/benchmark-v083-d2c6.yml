@@ -1,5 +1,5 @@
 name: Benchmark applicatif V0.83.D.2.C.6
-# Diagnostic manuel indépendant ; aucune publication ni modification de Validation.
+# D2C6.1 : candidate protégée, Service Worker obligatoire ; aucune publication.
 on:
   workflow_dispatch:
   push:
