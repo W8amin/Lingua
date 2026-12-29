@@ -1,0 +1,31 @@
+name: Benchmark moteur pédagogique V0.83.D.3.A
+# Diagnostic isolé, sans navigateur, sans publication et sans ralentir validate.yml.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - develop
+    paths:
+      - '.github/workflows/benchmark-v083-d3a.yml'
+      - 'scripts/benchmark-pedagogy-d3a.mjs'
+      - 'tests/benchmark-pedagogy-d3a.test.mjs'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tests/benchmark-pedagogy-d3a.test.mjs
+      - run: node scripts/benchmark-pedagogy-d3a.mjs "$RUNNER_TEMP/benchmark-pedagogy-d3a"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-v083-d3a-attempt-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/benchmark-pedagogy-d3a/
+          if-no-files-found: error
+          retention-days: 7
